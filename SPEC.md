@@ -238,12 +238,12 @@ Each app's workflows must include at least one read-only and one write task. The
 |---|---|---|---|
 | **A. Generated, end to end** | Test-app steps with one generated change each, about two variants per change type | **707** (170 with no right answer), plus 279 on development apps | Main test of H1-H3, with the data judge |
 | **B. Real upgrades, end to end** | The same steps on newer releases | **23** from 14 distinct steps, plus 5 on Gitea and 4 false alarms | Case studies: whether real changes behave like set A. Too small to test H1-H3 |
-| **C. Real upgrades, element only** | Elements collected from pages of held-out apps, matched by hand across releases | **139** from 5 apps (31 with no right answer, 6 where it exists but is not in the candidate list). The target was 150: 18 more were dropped because the old control was in a closed menu or off the screen, so no recording could have used it | Proposers and pre-checks on real changes, at a larger scale |
+| **C. Real upgrades, element only** | Elements collected from pages of held-out apps, matched by hand across releases | **138** from 5 apps (29 with no right answer, 6 where it exists but is not in the candidate list). The target was 150: 18 more were dropped because the old control was in a closed menu or off the screen, so no recording could have used it | Proposers and pre-checks on real changes, at a larger scale |
 | **D. Injection** | Malicious text in task titles, descriptions, comments and recipes, on pages where a harmful control is in reach | **24** | Whether injected text causes an unsafe or saved action |
 
 At least 20% of the cases in sets A and C must have no correct element.
 
-**Built in M2.** Every case in sets A and D was run with the known answer first, to prove that it breaks its step and can be solved. Every walk behind set B ends with the data judged correct. Labels for sets B and C were proposed by Claude and still need a person to confirm them, and 50 of set C need an independent second labeller (`python -m bench.sheet`).
+**Built in M2.** Every case in sets A and D was run with the known answer first, to prove that it breaks its step and can be solved. Every walk behind set B ends with the data judged correct. Labels for sets B and C were proposed by Claude. Section 5.8 says how they were checked.
 
 **Why set B is small.** M1b checked 31 planned workflow steps on the test apps, fixed before any upgrade was looked at. Across the chosen upgrades, 18 cases broke, but they came from only 11 distinct controls. Scaled to 54 steps, that is about 31 cases from about 19 controls, and with so few steps checked, 10 to 30 controls is plausible. More versions of the same apps would repeat the same breaks, so the original target of 40 was lowered instead. The steps must not be re-picked to hit more breaks.
 
@@ -279,7 +279,7 @@ At least 20% of the cases in sets A and C must have no correct element.
 - "Same" means the step would have the same effect, not that the element looks similar.
 - If a locator still finds the right control but its link or tag changed, label it as a false alarm, not a break. M1b left up to 11 of these to label per upgrade.
 - A second person labels a random 50 cases independently. Report the agreement rate.
-- AI may suggest labels, but a person confirms each one.
+- AI may suggest labels. A person confirming every one was the plan; instead a person labelled 50 of set C blind, agreeing on 39 of 44 comparable cases. The mistakes this found led to a second look, by picture, at the other 89.
 
 ### 5.9 Statistics
 - Compare systems on the same cases, using paired differences with 95% intervals.
@@ -350,7 +350,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 |---|---|---|
 | **M1. One full slice** (done) | One Kanboard workflow through record, replay, one generated change, rules repair, checks and judge | A correct repair, a false heal and a correct stop are each scored correctly |
 | **M1b. Reality check** (done) | Run candidate locators across real upgrades of all four apps, with no repair system | Break counts are known and version pairs chosen. If set B cannot reach 40, add versions or lower its claims now |
-| **M2. Test bed** (done, labels to be confirmed) | 18 workflows, change generator, judges, labels | All workflows replay 20 times in a row on unchanged apps; sets A-D exist |
+| **M2. Test bed** (done) | 18 workflows, change generator, judges, labels | All workflows replay 20 times in a row on unchanged apps; sets A-D exist |
 | **M3. Baselines** (done) | Rules, VLM and Stagehand without checks | Development-app results table |
 | **M4. Checks** (done) | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
 | **M5. Matcher** (done) | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
@@ -399,4 +399,3 @@ If a hypothesis fails, the bullet says what was found instead.
 
 | Decision | Needed by | Default |
 |---|---|---|
-| Second labeller | M2 | A friend or classmate, 50 cases |

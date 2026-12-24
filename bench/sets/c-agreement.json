@@ -1,0 +1,127 @@
+{
+ "by": "Aadyant",
+ "cases": 50,
+ "unsure": 3,
+ "not_comparable": 3,
+ "compared": 44,
+ "agreed": 39,
+ "differed": [
+  "ghost/5.105.0/005",
+  "nextcloud/29-apache/009",
+  "keycloak/26.0.5/009",
+  "mealie/v3.10.0/007",
+  "nextcloud/29-apache/028"
+ ],
+ "answers": {
+  "keycloak/26.0.5/031": [
+   45
+  ],
+  "keycloak/26.0.5/016": [],
+  "vikunja/2.9.1/023": [
+   71
+  ],
+  "ghost/5.105.0/015": "unsure",
+  "mealie/v2.8.0/030": [],
+  "ghost/5.105.0/020": [],
+  "ghost/5.105.0/005": [],
+  "keycloak/26.0.5/019": [
+   33
+  ],
+  "mealie/v3.10.0/014": [
+   16
+  ],
+  "vikunja/1.0.0/033": [],
+  "nextcloud/29-apache/009": [],
+  "mealie/v3.33.0/021": [],
+  "mealie/v3.33.0/026": [],
+  "ghost/5.105.0/003": [],
+  "keycloak/26.0.5/010": [
+   19
+  ],
+  "keycloak/26.0.5/009": [
+   35
+  ],
+  "mealie/v3.10.0/007": [
+   9
+  ],
+  "vikunja/2.9.1/006": [
+   66
+  ],
+  "ghost/5.105.0/002": [],
+  "nextcloud/29-apache/027": [
+   37
+  ],
+  "mealie/v2.8.0/010": [
+   38
+  ],
+  "vikunja/1.0.0/019": [
+   63
+  ],
+  "nextcloud/29-apache/028": [
+   26
+  ],
+  "mealie/v3.33.0/029": [],
+  "nextcloud/29-apache/013": [],
+  "keycloak/26.0.5/032": [
+   22
+  ],
+  "mealie/v3.33.0/003": [
+   59
+  ],
+  "vikunja/1.0.0/030": [
+   39
+  ],
+  "nextcloud/29-apache/034": [
+   35
+  ],
+  "keycloak/26.0.5/028": [
+   44
+  ],
+  "nextcloud/29-apache/031": [],
+  "nextcloud/29-apache/029": [
+   67
+  ],
+  "vikunja/0.24.6/025": [],
+  "keycloak/26.0.5/029": [
+   38
+  ],
+  "vikunja/2.9.1/020": [
+   34
+  ],
+  "keycloak/26.0.5/013": [
+   17
+  ],
+  "mealie/v3.10.0/000": [
+   11
+  ],
+  "ghost/5.105.0/007": [
+   13
+  ],
+  "nextcloud/29-apache/010": [
+   59
+  ],
+  "ghost/5.105.0/008": [],
+  "keycloak/26.0.5/025": [
+   24
+  ],
+  "nextcloud/29-apache/021": [
+   39
+  ],
+  "nextcloud/29-apache/003": "unsure",
+  "nextcloud/29-apache/006": [
+   54
+  ],
+  "vikunja/1.0.0/014": [],
+  "nextcloud/29-apache/024": "unsure",
+  "vikunja/2.9.1/027": [
+   65
+  ],
+  "ghost/5.105.0/018": [],
+  "nextcloud/29-apache/014": [
+   52
+  ],
+  "mealie/v3.10.0/004": [
+   10
+  ]
+ }
+}

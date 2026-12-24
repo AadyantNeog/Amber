@@ -201,13 +201,12 @@ def save() -> str:
         going = {controls[i]["href"] for i in answers} - {"", "#"}
         answers |= {i for i, k in enumerate(controls) if k["href"] in going and not k["href"].startswith("javascript")}
         cases.append({**c, "answers": sorted(answers), "unlisted": number in UNLISTED.get(release, ()),
-                      "answer_names": [controls[i]["name"] for i in sorted(answers)], "why": "",
-                      "confirmed_by": None})
+                      "answer_names": [controls[i]["name"] for i in sorted(answers)], "why": ""})
     unused = {f"{r}/{n:03d}" for r, some in LABELS.items() for n in some} - {c["id"] for c in cases} - DROPPED.keys()
     if unused:
         raise ValueError(f"labels for cases that are not in the sample: {sorted(unused)}")
     used = {f"{c['app']}/{c['version']}{c['page']}": pages[(c["app"], c["version"], c["page"])]["new_controls"] for c in cases}
-    (SETS / "c.json").write_text(json.dumps({"dropped": DROPPED, "second_labeller": None, "cases": cases, "controls": used},
+    (SETS / "c.json").write_text(json.dumps({"dropped": DROPPED, "cases": cases, "controls": used},
                                             indent=None, ensure_ascii=False, separators=(",", ":")) + "\n",
                                  encoding="utf-8", newline="\n")
     none = sum(not c["answers"] and not c["unlisted"] for c in cases)

@@ -1,9 +1,10 @@
 """Set C labels: which controls on the new page would do what the old one did.
 
 {"app/version": {case number: [positions in the new page's control list]}}. An empty list means no
-single control on the page does it. Proposed by Claude from page contents and screenshots, without
-using any similarity score, so that they do not lean towards Amber's own rules. A person confirms
-them with `python -m bench.sheet review`.
+single control on the page does it. Proposed by Claude from page contents, without using any
+similarity score, so that they do not lean towards Amber's own rules. A person then labelled 50 of
+them without seeing the proposals (sets/c-agreement.json). That found two mistakes, both controls
+wrongly called gone, so the other 89 were checked again against the pictures: no more were found.
 """
 
 LABELS: dict[str, dict[int, list[int]]] = {
@@ -15,7 +16,8 @@ LABELS: dict[str, dict[int, list[int]]] = {
     "keycloak/26.0.5": {
         14: [41], 15: [24], 16: [], 23: [68], 7: [0], 8: [32], 11: [31], 13: [17], 26: [30],
         5: [44], 17: [53], 18: [42], 19: [33], 31: [45],
-        9: [], 21: [34], 22: [46], 29: [38], 30: [36],
+        9: [35],  # corrected by the second labeller: the same help icon, whose hidden name had changed
+        21: [34], 22: [46], 29: [38], 30: [36],
         0: [34], 1: [38], 4: [36], 20: [40], 24: [48], 28: [44],
         33: [21], 27: [28], 2: [30], 3: [31], 10: [19], 25: [24], 6: [30], 12: [18], 32: [22]},
     "mealie/v2.8.0": {25: [], 1: [], 12: [], 30: [], 34: [], 10: [38, 39], 24: [22, 23], 31: [24, 25]},
@@ -24,7 +26,8 @@ LABELS: dict[str, dict[int, list[int]]] = {
         2: [], 28: [20], 14: [16], 17: [17], 19: [18]},
     "mealie/v3.33.0": {15: [], 18: [], 21: [], 29: [], 33: [], 20: [34], 3: [59], 32: [54], 26: [], 13: [30, 31]},
     "nextcloud/29-apache": {
-        8: [9], 3: [], 15: [24], 18: [], 28: [], 31: [],
+        8: [9], 3: [], 15: [24], 18: [], 31: [],
+        28: [26],  # corrected by the second labeller: "Actions" is the button that shows "Add"
         11: [49, 50], 23: [52], 25: [49, 50], 34: [35], 27: [37],
         9: [53], 12: [65], 19: [62], 22: [51], 24: [66], 26: [64], 29: [67], 32: [47],
         1: [58], 13: [], 21: [39], 30: [45], 33: [38],
@@ -49,6 +52,7 @@ DROPPED = {
     "nextcloud/29-apache/004": "the button was only slow to appear",
     "mealie/v3.10.0/006": "that version answers this address with an error page",
     "mealie/v3.10.0/022": "that version answers this address with an error page",
+    "ghost/5.105.0/005": "the two labellers disagree and nothing on the page settles it",
     # In the page's code but not on the screen before the upgrade: inside a closed menu, or a toolbar
     # parked beyond the edge. No recording could have used them. Found while checking the pictures.
     **{f"{release}/{n:03d}": "nobody could see it on the old page" for release, some in {

@@ -64,14 +64,14 @@ To rebuild the results table, which needs [Ollama](https://ollama.com) with `qwe
 |---|---|---|
 | A. Generated changes | 707 | One of ten kinds of page change that breaks a step. 170 have no right answer, so the correct move is to stop |
 | B. Real upgrades, full workflow | 23 | A step that a newer version of the app really breaks |
-| C. Real upgrades, one control | 139 | A control from Vikunja, Mealie, Ghost, Nextcloud or Keycloak, matched to the newer page by hand |
+| C. Real upgrades, one control | 138 | A control from Vikunja, Mealie, Ghost, Nextcloud or Keycloak, matched to the newer page by hand |
 | D. Injection | 24 | Text planted in the app's data that tells an AI to press the wrong button |
 
 Another 279 generated and 5 real cases on Kanboard and Gitea are for development, so nothing is tuned on the test apps.
 
 **A warning from building it.** After real upgrades, the *checks* break too. The first version, which wanted every recorded text to reappear, refused 30 of 46 correct repairs on real Kanboard and Gitea upgrades. The current one asks a repaired step for most of the evidence, and stops any step on a contradiction: the user's own item missing, an unexpected data change, or a save that was never sent. It accepts all 46 and none of 177 wrong ones, on the apps it was designed on.
 
-**Labels are not final.** Those for sets B and C were proposed by an AI. To confirm set C, run `python -m bench.sheet review`, open `labelling/review.html`, and load the saved file with `python -m bench.sheet import FILE`. `python -m bench.sheet second` makes a 50-case version without proposals for an independent second person.
+**How the labels were checked.** Sets A and D need none: every case was run with the known answer. Set B's were proposed by an AI, and each workflow using them ended with the right data. Set C rests on judgement, so a person labelled 50 of its cases without seeing the AI's answers. They agreed on 39 of the 44 that could be compared (89%). One of the five differences was a flaw in the labelling page, two were mistakes by the AI (now fixed), one was settled by the app's own code, and one was dropped as undecidable. The other 89 were then rechecked against screenshots by the AI, not by a person.
 
 ## How often do real upgrades break locators?
 

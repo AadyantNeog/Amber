@@ -118,12 +118,17 @@ def read_back(file: str) -> str:
     # A question that was only looked at is not an answer.
     done = {i: a for i, a in given["answers"].items() if i in by_id and (a["picked"] or a["none"] or a["unsure"])}
     if given["mode"] == "second":
-        sure = {i: a for i, a in done.items() if not a["unsure"]}
+        # Where the right control is on the page but cannot be picked there, the two cannot be compared.
+        apart = [i for i in done if by_id[i]["unlisted"]]
+        sure = {i: a for i, a in done.items() if not a["unsure"] and i not in apart}
         # Agreeing means both said "none", or their picks overlap.
-        agree = sum(bool(set(a["picked"]) & set(by_id[i]["answers"])) or not a["picked"] and not by_id[i]["answers"]
-                    for i, a in sure.items())
-        data["second_labeller"] = {"by": given["by"], "cases": len(done), "unsure": len(done) - len(sure), "agree": agree}
-        text = f"{given['by']} agrees on {agree} of {len(sure)} ({len(done) - len(sure)} not sure)"
+        differ = [i for i, a in sure.items() if not (set(a["picked"]) & set(by_id[i]["answers"])
+                                                     or not a["picked"] and not by_id[i]["answers"])]
+        result = {"by": given["by"], "cases": len(done), "unsure": sum(a["unsure"] for a in done.values()),
+                  "not_comparable": len(apart), "compared": len(sure), "agreed": len(sure) - len(differ), "differed": differ,
+                  "answers": {i: "unsure" if a["unsure"] else a["picked"] for i, a in done.items()}}
+        (SETS / "c-agreement.json").write_text(json.dumps(result, indent=1) + "\n", encoding="utf-8", newline="\n")
+        return f"{given['by']} agrees on {result['agreed']} of {len(sure)} compared; differs on {differ}"
     else:
         changed = 0
         for i, a in done.items():
