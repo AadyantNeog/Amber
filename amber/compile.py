@@ -7,7 +7,7 @@ from .workflow import Step, Workflow, fingerprint, parameterise
 
 RISKY = re.compile(r"\b(delete|remove|destroy|erase|discard|purge|drop|permission|role|share|invite|"
                    r"send|email|publish|transfer|pay)\b", re.I)
-MAX_EXPECTED = 3
+MAX_EXPECTED = 6
 
 
 def risk_of(element: dict, data_changes: list[str]) -> str:
@@ -29,7 +29,8 @@ def expected_text(before: list[str], after: list[str], inputs: dict[str, str], c
     Lines with digits or time words are skipped because ids, dates and counts differ between runs.
     Labels of controls are skipped too: rewording the next button does not mean this step failed.
     """
-    values = [v for v in inputs.values() if v in after]
+    # The user's own item often sits inside a longer line, such as "Order firewood #2".
+    values = [v for v in inputs.values() if any(v in l for l in after)]
     seen = set(before)
     labels = {c.lower() for c in controls}
     new = [l for l in dict.fromkeys(after)
@@ -57,6 +58,7 @@ def compile_recording(recording: dict, name: str, app: str, inputs: dict[str, st
             risk=risk_of(el, r["data_changes"]), expect_url=r["url_after"],
             expect_text=expected_text(r["lines_before"], r["lines_after"], inputs, r["controls_after"]),
             allow_requests=sorted(set(r["data_changes"])),
+            must_send=sorted(set(r["saves"]) & set(r["data_changes"])),
         ))
     for i, step in enumerate(steps):  # two clicks on "Create" still need different ids
         if n := sum(s.id == step.id for s in steps[:i]):
@@ -83,15 +85,13 @@ def prove(workflow: Workflow, recording: dict, session) -> list[str]:
     choices = {step.id: r["locators"][1:] for step, r in zip(workflow.steps[1:], recording["steps"])}
     while True:
         with session() as s:
-            result = run(workflow, s)
+            result = run(workflow, s, thorough=True)
+        for step in workflow.steps:
+            if gone := result.unseen.get(step.id):
+                step.expect_text = [t for t in step.expect_text if _fill(t, workflow.inputs) not in gone]
         if result.status == "completed":
             return moved
         step = next(x for x in workflow.steps if x.id == result.failed_step)
-        seen = re.match(r"text: expected text not shown: (.*)", result.reason)
-        if seen and len(step.expect_text) > 1:
-            step.expect_text = [t for t in step.expect_text if repr(_fill(t, workflow.inputs)) != seen[1]]
-            moved.append(step.id)
-            continue
         if not result.reason.startswith("locator matches") or not choices.get(step.id):
             raise ValueError(f"recording does not replay: {step.id}: {result.reason}")
         step.target["locator"] = choices[step.id].pop(0)

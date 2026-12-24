@@ -82,6 +82,9 @@ steps:
   - ${project}
   - ${task_title}
   - Description
+  - Comments
+  - Ask about Friday
+  - EditDelete
 version: 1
 background:
 - POST /api/v1/user/token

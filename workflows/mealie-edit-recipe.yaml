@@ -35,6 +35,9 @@ steps:
   - ${recipe}
   - Recipe steps as well as other fields in the recipe page support markdown syntax.
   - Last Made Never
+  - Ingredients
+  - Instructions
+  - Add a link
 - id: click-button
   action: click
   target:
@@ -60,6 +63,8 @@ steps:
   - ${recipe}
   - Required Tools
   - Attach images by dragging & dropping them into the editor
+  - Note
+  - API Extras
 - id: fill-description
   action: fill
   value: ${description}
@@ -112,7 +117,11 @@ steps:
   - ${recipe}
   - ${description}
   - Recipe steps as well as other fields in the recipe page support markdown syntax.
+  - Add a link
+  - Comments
   allow_requests:
+  - PUT /api/recipes/tomato-soup
+  must_send:
   - PUT /api/recipes/tomato-soup
 version: 1
 background: []

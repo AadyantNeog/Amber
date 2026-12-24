@@ -59,6 +59,9 @@ steps:
   - ${issue_title}
   - Label
   - Milestone
+  - Project
+  - Author
+  - Assignee
 - id: click-order-firewood
   action: click
   target:
@@ -84,9 +87,12 @@ steps:
   risk: write
   expect_url: /amber/notes/issues/{n}
   expect_text:
+  - ${issue_title}
   - Details to follow.
   - No due date set.
   - No dependencies set.
+  - Open
+  - amber commented
   allow_requests:
   - GET /amber/notes/issues/{n}/content-history/overview?_csrf={token}
 version: 1

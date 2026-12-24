@@ -20,7 +20,7 @@ steps:
       text: ${task_title}
       href: /task/2
       heading: KB Household
-      neighbours: '#2 ${task_title} 0% 1 Task age in days <1h Days in this column <1h Task priority P0'
+      neighbours: '#2 ${task_title} 0% 1 Task age in days ~4h Days in this column ~4h Task priority P0'
       css: '[id="board"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)
         > div:nth-of-type(2) > div:nth-of-type(3) > a'
       box:
@@ -34,6 +34,9 @@ steps:
   - ${task_title}
   - 'Status: open'
   - 'Swimlane: Default swimlane'
+  - 'Column: Backlog'
+  - 'Assignee: not assigned - Assign to me'
+  - 'Started: Start now'
 - id: click-activity-stream
   action: click
   target:
@@ -60,6 +63,7 @@ steps:
   - ${task_title}
   - 'Assignee: not assigned'
   - 'Started:'
+  - There is no activity yet.
 version: 1
 background: []
 reviewed_by: null

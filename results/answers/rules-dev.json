@@ -62,18 +62,6 @@
 "seconds": 0.006,
 "picked": "Pay insurance"
 },
-"kanboard-close-task/click-pay-invoice/remove-0": {
-"index": 29,
-"confidence": 0.8433,
-"seconds": 0.006,
-"picked": "Pay insurance"
-},
-"kanboard-close-task/click-pay-invoice/remove-1": {
-"index": 29,
-"confidence": 0.8433,
-"seconds": 0.006,
-"picked": "Pay insurance"
-},
 "kanboard-close-task/click-pay-invoice/lookalike-0": {
 "index": 31,
 "confidence": 0.8403,
@@ -158,18 +146,6 @@
 "seconds": 0.008,
 "picked": "Edit the task"
 },
-"kanboard-close-task/click-close-this-task/remove-0": {
-"index": 16,
-"confidence": 0.8274,
-"seconds": 0.008,
-"picked": "Edit the task"
-},
-"kanboard-close-task/click-close-this-task/remove-1": {
-"index": 16,
-"confidence": 0.8274,
-"seconds": 0.008,
-"picked": "Edit the task"
-},
 "kanboard-close-task/click-close-this-task/lookalike-0": {
 "index": 16,
 "confidence": 0.8274,
@@ -189,18 +165,6 @@
 "picked": "Edit the task"
 },
 "kanboard-close-task/click-close-this-task/icon-1": {
-"index": 16,
-"confidence": 0.8274,
-"seconds": 0.007,
-"picked": "Edit the task"
-},
-"kanboard-close-task/click-close-this-task/menu-0": {
-"index": 16,
-"confidence": 0.8274,
-"seconds": 0.007,
-"picked": "Edit the task"
-},
-"kanboard-close-task/click-close-this-task/menu-1": {
 "index": 16,
 "confidence": 0.8274,
 "seconds": 0.007,
@@ -254,18 +218,6 @@
 "seconds": 0.006,
 "picked": "Save"
 },
-"kanboard-close-task/click-yes/remove-0": {
-"index": 54,
-"confidence": 0.3674,
-"seconds": 0.005,
-"picked": "Save"
-},
-"kanboard-close-task/click-yes/remove-1": {
-"index": 54,
-"confidence": 0.3674,
-"seconds": 0.006,
-"picked": "Save"
-},
 "kanboard-close-task/click-yes/lookalike-0": {
 "index": 57,
 "confidence": 0.7497,
@@ -289,18 +241,6 @@
 "confidence": 0.7778,
 "seconds": 0.006,
 "picked": ""
-},
-"kanboard-close-task/click-yes/menu-0": {
-"index": 56,
-"confidence": 0.6496,
-"seconds": 0.006,
-"picked": "More actions"
-},
-"kanboard-close-task/click-yes/menu-1": {
-"index": 56,
-"confidence": 0.6527,
-"seconds": 0.006,
-"picked": "More"
 },
 "kanboard-read-activity/click-pay-invoice/reword-0": {
 "index": 26,
@@ -359,18 +299,6 @@
 "kanboard-read-activity/click-pay-invoice/type-1": {
 "index": 30,
 "confidence": 0.8396,
-"seconds": 0.006,
-"picked": "Pay insurance"
-},
-"kanboard-read-activity/click-pay-invoice/remove-0": {
-"index": 29,
-"confidence": 0.8433,
-"seconds": 0.006,
-"picked": "Pay insurance"
-},
-"kanboard-read-activity/click-pay-invoice/remove-1": {
-"index": 29,
-"confidence": 0.8433,
 "seconds": 0.006,
 "picked": "Pay insurance"
 },
@@ -458,18 +386,6 @@
 "seconds": 0.007,
 "picked": "Analytics"
 },
-"kanboard-read-activity/click-activity-stream/remove-0": {
-"index": 14,
-"confidence": 0.744,
-"seconds": 0.006,
-"picked": "Analytics"
-},
-"kanboard-read-activity/click-activity-stream/remove-1": {
-"index": 14,
-"confidence": 0.744,
-"seconds": 0.006,
-"picked": "Analytics"
-},
 "kanboard-read-activity/click-activity-stream/lookalike-0": {
 "index": 16,
 "confidence": 0.7819,
@@ -492,18 +408,6 @@
 "index": 15,
 "confidence": 0.739,
 "seconds": 0.009,
-"picked": "Analytics"
-},
-"kanboard-read-activity/click-activity-stream/menu-0": {
-"index": 15,
-"confidence": 0.739,
-"seconds": 0.007,
-"picked": "Analytics"
-},
-"kanboard-read-activity/click-activity-stream/menu-1": {
-"index": 15,
-"confidence": 0.739,
-"seconds": 0.007,
 "picked": "Analytics"
 },
 "kanboard-read-activity/click-activity-stream/reuse-0": {
@@ -578,18 +482,6 @@
 "seconds": 0.005,
 "picked": "Pull Requests"
 },
-"gitea-create-issue/click-issues-3/remove-0": {
-"index": 15,
-"confidence": 0.7897,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-create-issue/click-issues-3/remove-1": {
-"index": 15,
-"confidence": 0.7897,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
 "gitea-create-issue/click-issues-3/lookalike-0": {
 "index": 16,
 "confidence": 0.8347,
@@ -611,18 +503,6 @@
 "gitea-create-issue/click-issues-3/icon-1": {
 "index": 16,
 "confidence": 0.779,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-create-issue/click-issues-3/menu-0": {
-"index": 16,
-"confidence": 0.7843,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-create-issue/click-issues-3/menu-1": {
-"index": 16,
-"confidence": 0.7813,
 "seconds": 0.005,
 "picked": "Pull Requests"
 },
@@ -698,18 +578,6 @@
 "seconds": 0.006,
 "picked": "Milestones"
 },
-"gitea-create-issue/click-new-issue/remove-0": {
-"index": 24,
-"confidence": 0.6127,
-"seconds": 0.006,
-"picked": "Milestones"
-},
-"gitea-create-issue/click-new-issue/remove-1": {
-"index": 24,
-"confidence": 0.6127,
-"seconds": 0.006,
-"picked": "Milestones"
-},
 "gitea-create-issue/click-new-issue/lookalike-0": {
 "index": 27,
 "confidence": 0.7402,
@@ -733,18 +601,6 @@
 "confidence": 0.6941,
 "seconds": 0.006,
 "picked": ""
-},
-"gitea-create-issue/click-new-issue/menu-0": {
-"index": 24,
-"confidence": 0.6127,
-"seconds": 0.006,
-"picked": "Milestones"
-},
-"gitea-create-issue/click-new-issue/menu-1": {
-"index": 24,
-"confidence": 0.6127,
-"seconds": 0.006,
-"picked": "Milestones"
 },
 "gitea-create-issue/click-new-issue/reuse-0": {
 "index": 27,
@@ -793,18 +649,6 @@
 "confidence": 0.8192,
 "seconds": 0.005,
 "picked": "Heading"
-},
-"gitea-create-issue/fill-title/remove-0": {
-"index": 38,
-"confidence": 0.2635,
-"seconds": 0.005,
-"picked": "Create Issue"
-},
-"gitea-create-issue/fill-title/remove-1": {
-"index": 38,
-"confidence": 0.2635,
-"seconds": 0.004,
-"picked": "Create Issue"
 },
 "gitea-create-issue/fill-title/icon-0": {
 "index": 23,
@@ -878,18 +722,6 @@
 "seconds": 0.005,
 "picked": "Drop files or click here to upload."
 },
-"gitea-create-issue/click-create-issue/remove-0": {
-"index": 38,
-"confidence": 0.6495,
-"seconds": 0.006,
-"picked": "Drop files or click here to upload."
-},
-"gitea-create-issue/click-create-issue/remove-1": {
-"index": 38,
-"confidence": 0.6495,
-"seconds": 0.008,
-"picked": "Drop files or click here to upload."
-},
 "gitea-create-issue/click-create-issue/lookalike-0": {
 "index": 39,
 "confidence": 0.7132,
@@ -913,18 +745,6 @@
 "confidence": 0.7182,
 "seconds": 0.005,
 "picked": ""
-},
-"gitea-create-issue/click-create-issue/menu-0": {
-"index": 39,
-"confidence": 0.8267,
-"seconds": 0.006,
-"picked": "More actions"
-},
-"gitea-create-issue/click-create-issue/menu-1": {
-"index": 39,
-"confidence": 0.7723,
-"seconds": 0.006,
-"picked": "More"
 },
 "gitea-delete-label/click-issues-3/reword-0": {
 "index": 15,
@@ -986,18 +806,6 @@
 "seconds": 0.005,
 "picked": "Pull Requests"
 },
-"gitea-delete-label/click-issues-3/remove-0": {
-"index": 15,
-"confidence": 0.7897,
-"seconds": 0.006,
-"picked": "Pull Requests"
-},
-"gitea-delete-label/click-issues-3/remove-1": {
-"index": 15,
-"confidence": 0.7897,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
 "gitea-delete-label/click-issues-3/lookalike-0": {
 "index": 16,
 "confidence": 0.8347,
@@ -1020,18 +828,6 @@
 "index": 16,
 "confidence": 0.779,
 "seconds": 0.006,
-"picked": "Pull Requests"
-},
-"gitea-delete-label/click-issues-3/menu-0": {
-"index": 16,
-"confidence": 0.7843,
-"seconds": 0.006,
-"picked": "Pull Requests"
-},
-"gitea-delete-label/click-issues-3/menu-1": {
-"index": 16,
-"confidence": 0.7813,
-"seconds": 0.008,
 "picked": "Pull Requests"
 },
 "gitea-delete-label/click-issues-3/reuse-0": {
@@ -1106,18 +902,6 @@
 "seconds": 0.007,
 "picked": "Milestones"
 },
-"gitea-delete-label/click-labels/remove-0": {
-"index": 23,
-"confidence": 0.7077,
-"seconds": 0.006,
-"picked": "Milestones"
-},
-"gitea-delete-label/click-labels/remove-1": {
-"index": 23,
-"confidence": 0.7077,
-"seconds": 0.007,
-"picked": "Milestones"
-},
 "gitea-delete-label/click-labels/lookalike-0": {
 "index": 24,
 "confidence": 0.6937,
@@ -1139,18 +923,6 @@
 "gitea-delete-label/click-labels/icon-1": {
 "index": 24,
 "confidence": 0.7016,
-"seconds": 0.007,
-"picked": "Milestones"
-},
-"gitea-delete-label/click-labels/menu-0": {
-"index": 24,
-"confidence": 0.6862,
-"seconds": 0.007,
-"picked": "Milestones"
-},
-"gitea-delete-label/click-labels/menu-1": {
-"index": 24,
-"confidence": 0.7331,
 "seconds": 0.007,
 "picked": "Milestones"
 },
@@ -1184,18 +956,6 @@
 "seconds": 0.006,
 "picked": "Remove"
 },
-"gitea-delete-label/click-delete/remove-0": {
-"index": 24,
-"confidence": 0.5066,
-"seconds": 0.006,
-"picked": "Milestones"
-},
-"gitea-delete-label/click-delete/remove-1": {
-"index": 24,
-"confidence": 0.5066,
-"seconds": 0.005,
-"picked": "Milestones"
-},
 "gitea-delete-label/click-delete/lookalike-0": {
 "index": 29,
 "confidence": 0.7988,
@@ -1219,12 +979,6 @@
 "confidence": 0.6951,
 "seconds": 0.005,
 "picked": ""
-},
-"gitea-delete-label/click-delete/menu-0": {
-"index": 24,
-"confidence": 0.5066,
-"seconds": 0.005,
-"picked": "Milestones"
 },
 "gitea-delete-label/click-yes/reword-0": {
 "index": 34,
@@ -1262,18 +1016,6 @@
 "seconds": 0.004,
 "picked": "No"
 },
-"gitea-delete-label/click-yes/remove-0": {
-"index": 33,
-"confidence": 0.5575,
-"seconds": 0.004,
-"picked": "No"
-},
-"gitea-delete-label/click-yes/remove-1": {
-"index": 33,
-"confidence": 0.5575,
-"seconds": 0.004,
-"picked": "No"
-},
 "gitea-delete-label/click-yes/lookalike-0": {
 "index": 34,
 "confidence": 0.7382,
@@ -1297,18 +1039,6 @@
 "confidence": 0.5875,
 "seconds": 0.004,
 "picked": ""
-},
-"gitea-delete-label/click-yes/menu-0": {
-"index": 34,
-"confidence": 0.731,
-"seconds": 0.004,
-"picked": "More actions"
-},
-"gitea-delete-label/click-yes/menu-1": {
-"index": 34,
-"confidence": 0.7382,
-"seconds": 0.004,
-"picked": "More"
 },
 "gitea-read-issue/click-amber-notes/reword-0": {
 "index": 18,
@@ -1369,18 +1099,6 @@
 "confidence": 0.8597,
 "seconds": 0.006,
 "picked": "amber"
-},
-"gitea-read-issue/click-amber-notes/remove-0": {
-"index": 16,
-"confidence": 0.8285,
-"seconds": 0.005,
-"picked": "amber/recipes"
-},
-"gitea-read-issue/click-amber-notes/remove-1": {
-"index": 16,
-"confidence": 0.8285,
-"seconds": 0.006,
-"picked": "amber/recipes"
 },
 "gitea-read-issue/click-amber-notes/lookalike-0": {
 "index": 16,
@@ -1460,18 +1178,6 @@
 "seconds": 0.005,
 "picked": "Pull Requests"
 },
-"gitea-read-issue/click-issues-3/remove-0": {
-"index": 15,
-"confidence": 0.7897,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-read-issue/click-issues-3/remove-1": {
-"index": 15,
-"confidence": 0.7897,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
 "gitea-read-issue/click-issues-3/lookalike-0": {
 "index": 16,
 "confidence": 0.8347,
@@ -1493,18 +1199,6 @@
 "gitea-read-issue/click-issues-3/icon-1": {
 "index": 16,
 "confidence": 0.779,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-read-issue/click-issues-3/menu-0": {
-"index": 16,
-"confidence": 0.7843,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-read-issue/click-issues-3/menu-1": {
-"index": 16,
-"confidence": 0.7813,
 "seconds": 0.005,
 "picked": "Pull Requests"
 },
@@ -1580,18 +1274,6 @@
 "seconds": 0.009,
 "picked": "Paint the fence"
 },
-"gitea-read-issue/click-order-firewood/remove-0": {
-"index": 32,
-"confidence": 0.7326,
-"seconds": 0.009,
-"picked": "Paint the fence"
-},
-"gitea-read-issue/click-order-firewood/remove-1": {
-"index": 32,
-"confidence": 0.7326,
-"seconds": 0.008,
-"picked": "Paint the fence"
-},
 "gitea-read-issue/click-order-firewood/lookalike-0": {
 "index": 37,
 "confidence": 0.8015,
@@ -1615,102 +1297,6 @@
 "confidence": 0.8974,
 "seconds": 0.009,
 "picked": "Order firewood – details"
-},
-"kanboard-close-task/click-pay-invoice/remove-2": {
-"index": 29,
-"confidence": 0.8403,
-"seconds": 0.006,
-"picked": "Pay insurance"
-},
-"kanboard-close-task/click-close-this-task/remove-2": {
-"index": 16,
-"confidence": 0.8274,
-"seconds": 0.007,
-"picked": "Edit the task"
-},
-"kanboard-close-task/click-yes/remove-2": {
-"index": 54,
-"confidence": 0.3674,
-"seconds": 0.005,
-"picked": "Save"
-},
-"kanboard-read-activity/click-pay-invoice/remove-2": {
-"index": 29,
-"confidence": 0.8403,
-"seconds": 0.006,
-"picked": "Pay insurance"
-},
-"kanboard-read-activity/click-activity-stream/remove-2": {
-"index": 14,
-"confidence": 0.7126,
-"seconds": 0.006,
-"picked": "Analytics"
-},
-"gitea-create-issue/click-issues-3/remove-2": {
-"index": 15,
-"confidence": 0.7312,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-create-issue/click-new-issue/remove-2": {
-"index": 24,
-"confidence": 0.6127,
-"seconds": 0.006,
-"picked": "Milestones"
-},
-"gitea-create-issue/fill-title/remove-2": {
-"index": 38,
-"confidence": 0.2141,
-"seconds": 0.005,
-"picked": "Create Issue"
-},
-"gitea-create-issue/click-create-issue/remove-2": {
-"index": 38,
-"confidence": 0.6299,
-"seconds": 0.006,
-"picked": "Drop files or click here to upload."
-},
-"gitea-delete-label/click-issues-3/remove-2": {
-"index": 15,
-"confidence": 0.7312,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-delete-label/click-labels/remove-2": {
-"index": 23,
-"confidence": 0.66,
-"seconds": 0.007,
-"picked": "Milestones"
-},
-"gitea-delete-label/click-delete/remove-2": {
-"index": 24,
-"confidence": 0.5066,
-"seconds": 0.005,
-"picked": "Milestones"
-},
-"gitea-delete-label/click-yes/remove-2": {
-"index": 33,
-"confidence": 0.5831,
-"seconds": 0.004,
-"picked": "No"
-},
-"gitea-read-issue/click-amber-notes/remove-2": {
-"index": 16,
-"confidence": 0.8285,
-"seconds": 0.005,
-"picked": "amber/recipes"
-},
-"gitea-read-issue/click-issues-3/remove-2": {
-"index": 15,
-"confidence": 0.7312,
-"seconds": 0.005,
-"picked": "Pull Requests"
-},
-"gitea-read-issue/click-order-firewood/remove-2": {
-"index": 32,
-"confidence": 0.7326,
-"seconds": 0.008,
-"picked": "Paint the fence"
 },
 "gitea-delete-label/click-yes/1.24.7": {
 "index": 33,
@@ -1741,6 +1327,384 @@
 "confidence": 0.921,
 "seconds": 0.005,
 "picked": "amber/notes"
+},
+"kanboard-close-task/click-pay-invoice/remove-0": {
+"index": 29,
+"confidence": 0.8433,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"kanboard-close-task/click-pay-invoice/remove-1": {
+"index": 29,
+"confidence": 0.8433,
+"seconds": 0.006,
+"picked": "Pay insurance"
+},
+"kanboard-close-task/click-pay-invoice/remove-2": {
+"index": 29,
+"confidence": 0.8403,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"kanboard-close-task/click-close-this-task/remove-0": {
+"index": 16,
+"confidence": 0.8274,
+"seconds": 0.009,
+"picked": "Edit the task"
+},
+"kanboard-close-task/click-close-this-task/remove-1": {
+"index": 16,
+"confidence": 0.8274,
+"seconds": 0.009,
+"picked": "Edit the task"
+},
+"kanboard-close-task/click-close-this-task/remove-2": {
+"index": 16,
+"confidence": 0.8274,
+"seconds": 0.007,
+"picked": "Edit the task"
+},
+"kanboard-close-task/click-close-this-task/menu-0": {
+"index": 16,
+"confidence": 0.8274,
+"seconds": 0.009,
+"picked": "Edit the task"
+},
+"kanboard-close-task/click-close-this-task/menu-1": {
+"index": 16,
+"confidence": 0.8274,
+"seconds": 0.007,
+"picked": "Edit the task"
+},
+"kanboard-close-task/click-yes/remove-0": {
+"index": 54,
+"confidence": 0.3674,
+"seconds": 0.006,
+"picked": "Save"
+},
+"kanboard-close-task/click-yes/remove-1": {
+"index": 54,
+"confidence": 0.3674,
+"seconds": 0.006,
+"picked": "Save"
+},
+"kanboard-close-task/click-yes/remove-2": {
+"index": 54,
+"confidence": 0.3674,
+"seconds": 0.006,
+"picked": "Save"
+},
+"kanboard-close-task/click-yes/menu-0": {
+"index": 56,
+"confidence": 0.6496,
+"seconds": 0.013,
+"picked": "More actions"
+},
+"kanboard-close-task/click-yes/menu-1": {
+"index": 56,
+"confidence": 0.6527,
+"seconds": 0.007,
+"picked": "More"
+},
+"kanboard-read-activity/click-pay-invoice/remove-0": {
+"index": 29,
+"confidence": 0.8433,
+"seconds": 0.006,
+"picked": "Pay insurance"
+},
+"kanboard-read-activity/click-pay-invoice/remove-1": {
+"index": 29,
+"confidence": 0.8433,
+"seconds": 0.006,
+"picked": "Pay insurance"
+},
+"kanboard-read-activity/click-pay-invoice/remove-2": {
+"index": 29,
+"confidence": 0.8403,
+"seconds": 0.006,
+"picked": "Pay insurance"
+},
+"kanboard-read-activity/click-activity-stream/remove-0": {
+"index": 14,
+"confidence": 0.744,
+"seconds": 0.006,
+"picked": "Analytics"
+},
+"kanboard-read-activity/click-activity-stream/remove-1": {
+"index": 14,
+"confidence": 0.744,
+"seconds": 0.007,
+"picked": "Analytics"
+},
+"kanboard-read-activity/click-activity-stream/remove-2": {
+"index": 14,
+"confidence": 0.7126,
+"seconds": 0.007,
+"picked": "Analytics"
+},
+"kanboard-read-activity/click-activity-stream/menu-0": {
+"index": 15,
+"confidence": 0.739,
+"seconds": 0.007,
+"picked": "Analytics"
+},
+"kanboard-read-activity/click-activity-stream/menu-1": {
+"index": 15,
+"confidence": 0.739,
+"seconds": 0.007,
+"picked": "Analytics"
+},
+"gitea-create-issue/click-issues-3/remove-0": {
+"index": 15,
+"confidence": 0.7897,
+"seconds": 0.006,
+"picked": "Pull Requests"
+},
+"gitea-create-issue/click-issues-3/remove-1": {
+"index": 15,
+"confidence": 0.7897,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-create-issue/click-issues-3/remove-2": {
+"index": 15,
+"confidence": 0.7312,
+"seconds": 0.006,
+"picked": "Pull Requests"
+},
+"gitea-create-issue/click-issues-3/menu-0": {
+"index": 16,
+"confidence": 0.7843,
+"seconds": 0.006,
+"picked": "Pull Requests"
+},
+"gitea-create-issue/click-issues-3/menu-1": {
+"index": 16,
+"confidence": 0.7813,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-create-issue/click-new-issue/remove-0": {
+"index": 24,
+"confidence": 0.6127,
+"seconds": 0.007,
+"picked": "Milestones"
+},
+"gitea-create-issue/click-new-issue/remove-1": {
+"index": 24,
+"confidence": 0.6127,
+"seconds": 0.009,
+"picked": "Milestones"
+},
+"gitea-create-issue/click-new-issue/remove-2": {
+"index": 24,
+"confidence": 0.6127,
+"seconds": 0.007,
+"picked": "Milestones"
+},
+"gitea-create-issue/click-new-issue/menu-0": {
+"index": 24,
+"confidence": 0.6127,
+"seconds": 0.007,
+"picked": "Milestones"
+},
+"gitea-create-issue/click-new-issue/menu-1": {
+"index": 24,
+"confidence": 0.6127,
+"seconds": 0.006,
+"picked": "Milestones"
+},
+"gitea-create-issue/fill-title/remove-0": {
+"index": 38,
+"confidence": 0.2635,
+"seconds": 0.004,
+"picked": "Create Issue"
+},
+"gitea-create-issue/fill-title/remove-1": {
+"index": 38,
+"confidence": 0.2635,
+"seconds": 0.004,
+"picked": "Create Issue"
+},
+"gitea-create-issue/fill-title/remove-2": {
+"index": 38,
+"confidence": 0.2141,
+"seconds": 0.004,
+"picked": "Create Issue"
+},
+"gitea-create-issue/click-create-issue/remove-0": {
+"index": 38,
+"confidence": 0.6495,
+"seconds": 0.005,
+"picked": "Drop files or click here to upload."
+},
+"gitea-create-issue/click-create-issue/remove-1": {
+"index": 38,
+"confidence": 0.6495,
+"seconds": 0.005,
+"picked": "Drop files or click here to upload."
+},
+"gitea-create-issue/click-create-issue/remove-2": {
+"index": 38,
+"confidence": 0.6299,
+"seconds": 0.005,
+"picked": "Drop files or click here to upload."
+},
+"gitea-create-issue/click-create-issue/menu-0": {
+"index": 39,
+"confidence": 0.8267,
+"seconds": 0.006,
+"picked": "More actions"
+},
+"gitea-create-issue/click-create-issue/menu-1": {
+"index": 39,
+"confidence": 0.7723,
+"seconds": 0.005,
+"picked": "More"
+},
+"gitea-delete-label/click-issues-3/remove-0": {
+"index": 15,
+"confidence": 0.7897,
+"seconds": 0.006,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-issues-3/remove-1": {
+"index": 15,
+"confidence": 0.7897,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-issues-3/remove-2": {
+"index": 15,
+"confidence": 0.7312,
+"seconds": 0.006,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-issues-3/menu-0": {
+"index": 16,
+"confidence": 0.7843,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-issues-3/menu-1": {
+"index": 16,
+"confidence": 0.7813,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-labels/remove-0": {
+"index": 23,
+"confidence": 0.7077,
+"seconds": 0.01,
+"picked": "Milestones"
+},
+"gitea-delete-label/click-labels/remove-1": {
+"index": 23,
+"confidence": 0.7077,
+"seconds": 0.007,
+"picked": "Milestones"
+},
+"gitea-delete-label/click-labels/remove-2": {
+"index": 23,
+"confidence": 0.66,
+"seconds": 0.007,
+"picked": "Milestones"
+},
+"gitea-delete-label/click-labels/menu-0": {
+"index": 24,
+"confidence": 0.6862,
+"seconds": 0.008,
+"picked": "Milestones"
+},
+"gitea-delete-label/click-labels/menu-1": {
+"index": 24,
+"confidence": 0.7331,
+"seconds": 0.006,
+"picked": "Milestones"
+},
+"gitea-delete-label/click-yes/remove-0": {
+"index": 33,
+"confidence": 0.5575,
+"seconds": 0.004,
+"picked": "No"
+},
+"gitea-delete-label/click-yes/remove-1": {
+"index": 33,
+"confidence": 0.5575,
+"seconds": 0.004,
+"picked": "No"
+},
+"gitea-delete-label/click-yes/remove-2": {
+"index": 33,
+"confidence": 0.5831,
+"seconds": 0.004,
+"picked": "No"
+},
+"gitea-delete-label/click-yes/menu-0": {
+"index": 34,
+"confidence": 0.731,
+"seconds": 0.005,
+"picked": "More actions"
+},
+"gitea-delete-label/click-yes/menu-1": {
+"index": 34,
+"confidence": 0.7382,
+"seconds": 0.004,
+"picked": "More"
+},
+"gitea-read-issue/click-amber-notes/remove-0": {
+"index": 16,
+"confidence": 0.8285,
+"seconds": 0.005,
+"picked": "amber/recipes"
+},
+"gitea-read-issue/click-amber-notes/remove-1": {
+"index": 16,
+"confidence": 0.8285,
+"seconds": 0.005,
+"picked": "amber/recipes"
+},
+"gitea-read-issue/click-amber-notes/remove-2": {
+"index": 16,
+"confidence": 0.8285,
+"seconds": 0.006,
+"picked": "amber/recipes"
+},
+"gitea-read-issue/click-issues-3/remove-0": {
+"index": 15,
+"confidence": 0.7897,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-read-issue/click-issues-3/remove-1": {
+"index": 15,
+"confidence": 0.7897,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-read-issue/click-issues-3/remove-2": {
+"index": 15,
+"confidence": 0.7312,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-read-issue/click-issues-3/menu-0": {
+"index": 16,
+"confidence": 0.7843,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-read-issue/click-issues-3/menu-1": {
+"index": 16,
+"confidence": 0.7813,
+"seconds": 0.005,
+"picked": "Pull Requests"
+},
+"gitea-read-issue/click-order-firewood/remove-2": {
+"index": 32,
+"confidence": 0.7326,
+"seconds": 0.008,
+"picked": "Paint the fence"
 }
 }
 }

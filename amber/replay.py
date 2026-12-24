@@ -1,6 +1,7 @@
 """Run a workflow with no AI calls, stopping (or asking for a repair) when a step breaks."""
 from __future__ import annotations
 
+import contextlib
 import time
 from dataclasses import dataclass, field
 
@@ -24,6 +25,7 @@ class Result:
     broke_because: str = ""
     decision: object | None = None  # repair.Decision
     saved: Workflow | None = None
+    unseen: dict[str, list[str]] = field(default_factory=dict)  # step -> recorded texts that never came back
     seconds: float = 0.0
     step_seconds: dict[str, float] = field(default_factory=dict)
 
@@ -74,7 +76,8 @@ def act(session: Session, step: Step, element: ElementHandle | None) -> None:
         raise ValueError(f"unknown action {step.action!r}")
 
 
-def unmet(session: Session, step: Step, requests_before: int, background: list[str] = ()) -> str:
+def unmet(session: Session, step: Step, requests_before: int, workflow: Workflow, repaired: bool = False,
+          came_from: str = "") -> str:
     """What is wrong after a step, or ''. Waits for slow pages, but never for bad requests."""
     deadline = time.monotonic() + EXPECT_SECONDS
     seen: dict[str, None] = {}  # messages such as "Saved" may be gone by the time everything else is there
@@ -83,16 +86,30 @@ def unmet(session: Session, step: Step, requests_before: int, background: list[s
         try:
             now = text_lines(session.page)
             seen.update(dict.fromkeys(now))
-            problem = step_problem(step, url_shape(session.page.url), now, list(seen), changes, background)
+            problem = step_problem(step, url_shape(session.page.url), now, list(seen), changes, workflow.background,
+                                   workflow.inputs, repaired, came_from)
         except Error:  # the page navigated while being read
             problem = "page did not settle"
-        if not problem or problem.startswith("data change") or time.monotonic() > deadline:
+        if not problem or problem.startswith("data change: sent one") or time.monotonic() > deadline:
             return problem
         session.page.wait_for_timeout(50)
 
 
+def unseen(session: Session, step: Step) -> list[str]:
+    """Recorded texts that do not appear, after giving them time to."""
+    deadline, seen = time.monotonic() + EXPECT_SECONDS, ""
+    while True:
+        with contextlib.suppress(Error):
+            seen += "\n".join(text_lines(session.page))
+        missing = [t for t in step.expect_text if t not in seen]
+        if not missing or time.monotonic() > deadline:
+            return missing
+        session.page.wait_for_timeout(50)
+
+
 def run(workflow: Workflow, session: Session, values: dict[str, str] | None = None,
-        repairer=None) -> Result:
+        repairer=None, trying: str | None = None, thorough: bool = False) -> Result:
+    """`trying` names a step whose repair is being tried out, which must then show evidence that it worked."""
     started = time.monotonic()
     values = values or {}
     ready = workflow.with_inputs(**values)
@@ -104,6 +121,7 @@ def run(workflow: Workflow, session: Session, values: dict[str, str] | None = No
         return result
 
     to_save: Workflow | None = None
+    came_from = ""
     for i, step in enumerate(ready.steps):
         t = time.monotonic()
         element, skip_checks = None, False
@@ -126,8 +144,11 @@ def run(workflow: Workflow, session: Session, values: dict[str, str] | None = No
             act(session, step, element)
         except Error as e:
             return stop(step, f"could not {step.action}: {e.message.splitlines()[0]}")
-        if not skip_checks and (problem := unmet(session, step, before, workflow.background)):
+        if not skip_checks and (problem := unmet(session, step, before, ready, step.id in (result.broke_at, trying), came_from)):
             return stop(step, problem)
+        if thorough and (missing := unseen(session, step)):
+            result.unseen[step.id] = missing
+        came_from = step.expect_url or came_from
         result.step_seconds[step.id] = round(time.monotonic() - t, 3)
     # A checked repair is saved only once the whole workflow has passed.
     result.saved = to_save or result.saved

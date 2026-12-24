@@ -12,8 +12,11 @@
   const isAnswer = (e) => !spec.gone && !made.has(e) || answers.has(e)
     ? answers.has(e) || (e.tagName === 'A' && !!state?.href && e.href === state.href) : false;
   // Asked by the harness: "is this a right answer?", or with null, "is the change in place?"
-  Object.defineProperty(window, spec.probe, {enumerable: false, value: (e) =>
-    e === null ? !!(state && state.done && state.el.isConnected) : isAnswer(e)});
+  // A change that should leave no answer is not in place while another way to the same address shows.
+  // With nothing at all, stop watching the page.
+  Object.defineProperty(window, spec.probe, {enumerable: false, value: (e) => e === undefined ? observer.disconnect() :
+    e === null ? !!(state && state.done && state.el.isConnected &&
+      !(spec.gone && twins(state.el).some((a) => a.getClientRects().length))) : isAnswer(e)});
 
   const find = () => {
     let hits;
@@ -141,6 +144,8 @@
   const apply = () => {
     if (document.readyState === 'loading' || !page.test(location.pathname)) return;
     if (state?.el.isConnected) {
+      // Other links to the same place may be drawn later. They would be right answers, so hide them too.
+      if (spec.gone && !state.open) for (const e of twins(state.el)) hide(e);
       // Redraws can write the old text back into the same element.
       if (spec.rename !== null && !state.open && h.name(state.el) === spec.name) rename(state.shown || state.el, spec.rename, spec.data);
       return;

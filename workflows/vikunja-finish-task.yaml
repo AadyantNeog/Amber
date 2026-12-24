@@ -60,6 +60,9 @@ steps:
   - ${project}
   - ${task_title}
   - Description
+  - Comments
+  - ADD TO FAVORITESORGANIZATION
+  - SET COLORMANAGEMENT
 - id: click-mark-task-done
   action: click
   target:
@@ -88,7 +91,11 @@ steps:
   - ${project}
   - ${task_title}
   - The task was saved successfully.
+  - Done
+  - Success
   allow_requests:
+  - POST /api/v1/tasks/{n}
+  must_send:
   - POST /api/v1/tasks/{n}
 version: 1
 background:

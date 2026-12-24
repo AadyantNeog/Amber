@@ -41,6 +41,17 @@ def test_change(browser, site, kind, variant):
         assert s.page.locator("#done").inner_text() == "saved"
 
 
+def test_a_twin_link_drawn_later_is_hidden_too(browser, site):
+    site.pages["/"] = '<main><a href="/x">Save</a></main>'
+    gone = Case("c", "site", "t", "s", "remove", 0, "^/?$", {"tag": "a", "role": "link", "name": "Save"}, "Save", "link", None, None, None, False)
+    applied = Applied(gone)
+    with open_session(browser, site.url, init_script=applied.script) as s:
+        s.page.goto("/")
+        s.page.evaluate("document.querySelector('main').insertAdjacentHTML('beforeend', '<a href=\"/x\">Save</a>')")
+        s.settle()
+        assert applied.in_place(s) and candidates(s.page)[0] == []
+
+
 def test_change_is_reapplied_after_a_redraw(browser, site):
     site.pages["/"] = PAGE
     applied = Applied(case("reword", 0))

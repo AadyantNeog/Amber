@@ -109,7 +109,11 @@ steps:
   - Click on a label to edit it. You can edit all labels you created, you can use all labels which are associated
     with a task to whose project you have access.
   - The label was successfully created.
+  - Manage labels
+  - Success
   allow_requests:
+  - PUT /api/v1/labels
+  must_send:
   - PUT /api/v1/labels
 version: 1
 background:

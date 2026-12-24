@@ -35,6 +35,9 @@ steps:
   - ${task_title}
   - Description
   - Comments
+  - Ask about Friday
+  - EditDelete
+  - ADD TO FAVORITESORGANIZATION
 - id: click-set-priority
   action: click
   target:
@@ -63,6 +66,9 @@ steps:
   - ${task_title}
   - Priority
   - Unset
+  - Low
+  - Medium
+  - High
 - id: select-select
   action: select
   value: High
@@ -90,6 +96,8 @@ steps:
   - The task was saved successfully.
   - Success
   allow_requests:
+  - POST /api/v1/tasks/{n}
+  must_send:
   - POST /api/v1/tasks/{n}
 version: 1
 background:

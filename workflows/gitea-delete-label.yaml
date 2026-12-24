@@ -32,6 +32,9 @@ steps:
   - Label
   - Milestone
   - Project
+  - Author
+  - Assignee
+  - Type
 - id: click-labels
   action: click
   target:
@@ -111,7 +114,10 @@ steps:
   - The label has been deleted.
   - 'No labels exist yet. Create a label with ''New Label'' or use a predefined label set:'
   - Default
+  - (bug, duplicate, enhancement, help wanted, invalid, question, wontfix)
   allow_requests:
+  - POST /amber/notes/labels/delete
+  must_send:
   - POST /amber/notes/labels/delete
 version: 1
 background: []

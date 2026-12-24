@@ -20,7 +20,8 @@ class Step:
     risk: str = "read"  # read | write | risky
     expect_url: str | None = None
     expect_text: list[str] = field(default_factory=list)
-    allow_requests: list[str] = field(default_factory=list)
+    allow_requests: list[str] = field(default_factory=list)  # data changes this step may make
+    must_send: list[str] = field(default_factory=list)  # the one that does the saving; at least one is required
 
 
 @dataclass
@@ -42,6 +43,7 @@ class Workflow:
             raise ValueError(f"unknown inputs: {sorted(unknown)}")
         merged = {**self.inputs, **values}
         out = copy.deepcopy(self)
+        out.inputs = merged
         out.steps = [Step(**_swap(asdict(s), {f"${{{k}}}": v for k, v in merged.items()}))
                      for s in self.steps]
         return out

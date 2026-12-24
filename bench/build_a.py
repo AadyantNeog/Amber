@@ -68,6 +68,9 @@ def prove(browser, case: Case) -> dict:
     return {"case": case, "why": why, "because": r.broke_because}
 
 
+WORKERS = 3
+
+
 def main(which: str, *only: str) -> int:
     """With `only`, just those changes are run and the rest are kept from the saved file."""
     path = SETS / f"a-{which}.json"
@@ -81,7 +84,7 @@ def main(which: str, *only: str) -> int:
         rows = [{"case": c, "why": why[c.id][0], "because": why[c.id][1]} for c in cases if c.id in why]
         cases = [c for c in cases if c.id.rsplit("/", 1)[1] in only]
         rows = [r for r in rows if r["case"] not in cases]
-    rows += in_browsers(prove, cases)
+    rows += in_browsers(prove, cases, WORKERS)
     kept = [r for r in rows if not r["why"]]
     unseen = [r for r in rows if r["why"] == "break not noticed by replay"]
     dropped = [r for r in rows if r["why"] and r not in unseen]

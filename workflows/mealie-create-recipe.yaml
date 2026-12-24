@@ -33,6 +33,8 @@ steps:
   - Import
   - Import a recipe by URL
   - Create a recipe manually
+  - Cookbook
+  - Create a new cookbook
 - id: click-create-create-a-recipe-manually
   action: click
   target:
@@ -59,6 +61,7 @@ steps:
   - Create a recipe by providing the name. All recipes must have unique names.
   - Recipe Creation
   - Select one of the various ways to create a recipe
+  - New recipe names must be unique
 - id: fill-recipe-name
   action: fill
   value: ${recipe}
@@ -109,7 +112,12 @@ steps:
   - ${recipe}
   - Last Made Never
   - Ingredients
+  - Required Tools
+  - Instructions
+  - Attach images by dragging & dropping them into the editor
   allow_requests:
+  - POST /api/recipes
+  must_send:
   - POST /api/recipes
 version: 1
 background: []

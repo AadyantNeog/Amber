@@ -1,0 +1,6923 @@
+{
+"% Done": {
+"other": [
+"Total",
+"Remaining"
+],
+"same": [
+"Progress",
+"Task Completion",
+"Status"
+]
+},
+"+": {
+"other": [
+"Minus",
+"Subtract"
+],
+"same": [
+"Add",
+"Include"
+]
+},
+"0": {
+"other": [
+"One",
+"Two"
+],
+"same": [
+"Zero",
+"Null"
+]
+},
+"1": {
+"other": [
+"Ten",
+"Hundred"
+],
+"same": [
+"Unit",
+"Single"
+]
+},
+"2": {
+"other": [
+"Three",
+"Five"
+],
+"same": [
+"Double",
+"Pair"
+]
+},
+"2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop": {
+"other": [
+"History",
+"Logs"
+],
+"same": [
+"Report",
+"Forecast",
+"Analysis"
+]
+},
+"3": {
+"other": [
+"Total",
+"Average"
+],
+"same": [
+"Unit",
+"Single"
+]
+},
+"3 of 3": {
+"other": [
+"Total",
+"Remaining"
+],
+"same": [
+"Page",
+"Section",
+"Step"
+]
+},
+"@2.2.0": {
+"other": [
+"Patch",
+"Major"
+],
+"same": [
+"Version",
+"Build",
+"Release"
+]
+},
+"@2.5.0": {
+"other": [
+"API key",
+"API status"
+],
+"same": [
+"@1.2.0",
+"@3.0.0",
+"@4.5.0"
+]
+},
+"API": {
+"other": [
+"API docs",
+"API limit"
+],
+"same": [
+"REST",
+"GraphQL",
+"v2"
+]
+},
+"About": {
+"other": [
+"About us",
+"About page"
+],
+"same": [
+"Company",
+"History",
+"Team"
+]
+},
+"Accept cookies": {
+"other": [
+"Cookie consent",
+"Cookie settings"
+],
+"same": [
+"Agree terms",
+"Read policy",
+"Accept rules"
+]
+},
+"Access search box": {
+"other": [
+"Access data",
+"Access records"
+],
+"same": [
+"Find text",
+"Search here",
+"Lookup"
+]
+},
+"Access user queries": {
+"other": [
+"Query access",
+"Query permissions"
+],
+"same": [
+"View history",
+"See logs",
+"Check queries"
+]
+},
+"Actions": {
+"other": [
+"Action items",
+"Action log"
+],
+"same": [
+"Options",
+"Menu",
+"Tools"
+]
+},
+"Active last 30 days": {
+"other": [
+"Active users",
+"Active sessions"
+],
+"same": [
+"Recent activity",
+"Past week",
+"Last month"
+]
+},
+"Activity": {
+"other": [
+"Activity feed",
+"Activity log"
+],
+"same": [
+"Workload",
+"Events",
+"Status"
+]
+},
+"Add": {
+"other": [
+"Add user",
+"Add item"
+],
+"same": [
+"Insert",
+"Create",
+"New"
+]
+},
+"Add a category": {
+"other": [
+"Add filter",
+"Add category"
+],
+"same": [
+"Filter",
+"Group",
+"Section"
+]
+},
+"Add a feed or category": {
+"other": [
+"Add feed",
+"Add source"
+],
+"same": [
+"Source",
+"Stream",
+"Feed"
+]
+},
+"Add an RSS feed": {
+"other": [
+"Add RSS",
+"Add stream"
+],
+"same": [
+"Update",
+"Refresh",
+"Sync"
+]
+},
+"Add bookmark": {
+"other": [
+"Add save"
+],
+"same": [
+"Save",
+"Pin",
+"Bookmark"
+]
+},
+"Add data source": {
+"other": [
+"Add source",
+"Add data"
+],
+"same": [
+"Input",
+"Origin",
+"Stream"
+]
+},
+"Add filter": {
+"other": [
+"Add sort"
+],
+"same": [
+"Sort",
+"Filter",
+"Select"
+]
+},
+"Add library panel": {
+"other": [
+"Add library",
+"Add panel"
+],
+"same": [
+"Sidebar",
+"Dock",
+"View"
+]
+},
+"Add new panel": {
+"other": [
+"Add new",
+"Add panel"
+],
+"same": [
+"Insert",
+"Create",
+"New"
+]
+},
+"Add new panel from panel library": {
+"other": [
+"Add panel",
+"Add library"
+],
+"same": [
+"Clone",
+"Copy",
+"Import"
+]
+},
+"Add new row": {
+"other": [
+"Add new",
+"Add row"
+],
+"same": [
+"Insert",
+"Append",
+"Row"
+]
+},
+"Add visualization": {
+"other": [
+"Add alert",
+"Add notification"
+],
+"same": [
+"Graph",
+"Chart",
+"Visual"
+]
+},
+"Admin": {
+"other": [
+"Administration board",
+"Admin tools"
+],
+"same": [
+"Administrator",
+"Admin panel",
+"User settings"
+]
+},
+"Administration": {
+"other": [
+"Administrative action",
+"Administration log"
+],
+"same": [
+"Management",
+"Governance",
+"Controls"
+]
+},
+"Administrator": {
+"other": [
+"Advanced search",
+"Advanced filter"
+],
+"same": [
+"Expert mode",
+"Pro options",
+"Custom settings"
+]
+},
+"Advanced": {
+"other": [
+"Mark as alert",
+"New unread item"
+],
+"same": [
+"Post notification",
+"Next update",
+"Future read"
+]
+},
+"After “mark all as read”, jump to next unread sibling (feed or category)": {
+"other": [
+"Alert status",
+"Alert severity"
+],
+"same": [
+"Warning",
+"Notice",
+"Signal"
+]
+},
+"Alert": {
+"other": [
+"Alert source plugin",
+"Alert configuration panel"
+],
+"same": [
+"Notification list",
+"Alert feed",
+"Warning log"
+]
+},
+"Alert list By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Alerting rules",
+"Alerting strategy"
+],
+"same": [
+"Monitoring",
+"Notification system",
+"Warning engine"
+]
+},
+"Alerting": {
+"other": [
+"Alerting dashboard",
+"Alerting pipeline"
+],
+"same": [
+"Warning state",
+"Notification level",
+"Signal status"
+]
+},
+"Alertmanager By Prometheus alertmanager Core Installed datasource plugin": {
+"other": [
+"Alerting plugin",
+"Alerting data"
+],
+"same": [
+"Monitor list",
+"Warning panel",
+"Signal source"
+]
+},
+"All": {
+"other": [
+"All tags",
+"All filters"
+],
+"same": [
+"All items",
+"Everything",
+"Total"
+]
+},
+"All Messages": {
+"other": [
+"All drafts",
+"All spam"
+],
+"same": [
+"Every mail",
+"Complete inbox"
+]
+},
+"All bookmarks": {
+"other": [
+"All notes",
+"All tabs"
+],
+"same": [
+"Bookmarks",
+"Saved links",
+"Favorites"
+]
+},
+"All entries 0": {
+"other": [
+"All tasks",
+"All logs"
+],
+"same": [
+"Entries",
+"Records",
+"Items list"
+]
+},
+"All users": {
+"other": [
+"All groups",
+"All admins"
+],
+"same": [
+"Users",
+"Members",
+"Accounts"
+]
+},
+"Also notify me about issues with a priority of high or higher": {
+"other": [
+"Also email me",
+"And message me"
+],
+"same": [
+"Alert me",
+"Notify now",
+"Get warned"
+]
+},
+"And classify it!": {
+"other": [
+"And summarize it",
+"And tag it"
+],
+"same": [
+"Classify it",
+"Tag this",
+"Categorize now"
+]
+},
+"And so many other articles!": {
+"other": [
+"And more items",
+"And further links"
+],
+"same": [
+"So many articles",
+"Many posts",
+"Lots of news"
+]
+},
+"Annotate your article": {
+"other": [
+"Rate this piece",
+"Bookmark the page"
+],
+"same": [
+"Annotate article",
+"Mark your post",
+"Add comments here"
+]
+},
+"Annotations list By Grafana Labs Core Installed panel plugin": {
+"other": [
+"My bookmarks",
+"Saved drafts"
+],
+"same": [
+"Annotation list",
+"Notes collection",
+"Tags view"
+]
+},
+"Any thoughts...": {
+"other": [
+"search",
+"filter"
+],
+"same": [
+"opinions",
+"insights",
+"comments"
+]
+},
+"Application logo LINKDING": {
+"other": [
+"login",
+"logout"
+],
+"same": [
+"logo",
+"brand",
+"icon"
+]
+},
+"Application title": {
+"other": [
+"save",
+"delete"
+],
+"same": [
+"name",
+"heading",
+"header"
+]
+},
+"Apply": {
+"other": [
+"cancel",
+"reset"
+],
+"same": [
+"submit",
+"send",
+"go"
+]
+},
+"Archive": {
+"other": [
+"view",
+"edit"
+],
+"same": [
+"file",
+"folder",
+"box"
+]
+},
+"Archive 0": {
+"other": [
+"new",
+"old"
+],
+"same": [
+"0",
+"none",
+"zero"
+]
+},
+"Archived": {
+"other": [
+"active",
+"current"
+],
+"same": [
+"past",
+"history",
+"done"
+]
+},
+"Archiving": {
+"other": [
+"moving",
+"changing"
+],
+"same": [
+"storing",
+"saving",
+"keeping"
+]
+},
+"Articles repartition": {
+"other": [
+"list",
+"grid"
+],
+"same": [
+"split",
+"divide",
+"sort"
+]
+},
+"Articles to display": {
+"other": [
+"hide",
+"filter"
+],
+"same": [
+"show",
+"view",
+"see"
+]
+},
+"Assign to me": {
+"other": [
+"Assign Date",
+"Assign Project"
+],
+"same": [
+"My Assignee",
+"Assigned to Me",
+"Assign Me"
+]
+},
+"Assignee": {
+"other": [
+"Assign Priority",
+"Assign Status"
+],
+"same": [
+"Person In Charge",
+"Who Assigned",
+"The Assignee"
+]
+},
+"Atom": {
+"other": [
+"Atom Radius",
+"Atom Mass"
+],
+"same": [
+"Atomic Unit",
+"Single Atom",
+"Atom ID"
+]
+},
+"Authentication": {
+"other": [
+"App Authentication",
+"API Authentication"
+],
+"same": [
+"Login System",
+"Auth Mode",
+"Verify Credentials"
+]
+},
+"Authentication token": {
+"other": [
+"Access Token",
+"Refresh Token"
+],
+"same": [
+"Auth Key",
+"Token String",
+"My Auth Token"
+]
+},
+"Authors and date": {
+"other": [
+"Edit Date",
+"Set Timezone"
+],
+"same": [
+"Who & When",
+"Creator Timestamp",
+"Date by Author"
+]
+},
+"Auto Tagging": {
+"other": [
+"Add Tag",
+"Tag Items"
+],
+"same": [
+"Auto Tag On",
+"Self-Tagging",
+"Tag Automatically"
+]
+},
+"Auto refresh turned off. Choose refresh time interval": {
+"other": [
+"Set Refresh Rate",
+"Update Frequency"
+],
+"same": [
+"Refresh Interval Time",
+"Wait Duration",
+"Time Between Refreshes"
+]
+},
+"Automatic dark mode (beta)": {
+"other": [
+"Toggle Light Mode",
+"Switch Colors"
+],
+"same": [
+"Dark Mode Beta",
+"Night Mode (Beta)",
+"Enable Dark Theme"
+]
+},
+"Azure Monitor By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Remove Plugin",
+"Update Datasource"
+],
+"same": [
+"Azure Monitor Plugin",
+"Monitor Datasource",
+"Installed Grafana Core"
+]
+},
+"Backup": {
+"other": [
+"Batch export",
+"Bookmarked date"
+],
+"same": [
+"Restore",
+"Recover",
+"Backup copy"
+]
+},
+"Bar chart By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Backup plugin",
+"Bulk install"
+],
+"same": [
+"Column graph",
+"Barometer chart",
+"Vertical gauge"
+]
+},
+"Bar gauge By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Backup date",
+"Bookmarked items"
+],
+"same": [
+"Boilerplate",
+"Pot boiler",
+"Stove top"
+]
+},
+"Boiler": {
+"other": [
+"Backup bookmark",
+"Bulk edit"
+],
+"same": [
+"Save date format",
+"Date pattern",
+"Format picker"
+]
+},
+"Bookmark date format": {
+"other": [
+"Backup date",
+"Bulk export"
+],
+"same": [
+"Book description",
+"Save notes",
+"Add comment"
+]
+},
+"Bookmark description": {
+"other": [
+"Backup batch",
+"Bulk action"
+],
+"same": [
+"Saved pages",
+"My bookmarks",
+"Favorite list"
+]
+},
+"Bookmarks": {
+"other": [
+"Bulk backup",
+"Bookmarked dates"
+],
+"same": [
+"Issue tracker",
+"Defect log",
+"Bug report"
+]
+},
+"Bug": {
+"other": [
+"Backup plugin",
+"Bookmarked items"
+],
+"same": [
+"Edit in bulk",
+"Mass update",
+"Batch change"
+]
+},
+"Bulk edit": {
+"other": [
+"Backup date",
+"Bulk export"
+],
+"same": [
+"Mail to",
+"Send via email",
+"Email address"
+]
+},
+"By email": {
+"other": [
+"Backup bookmark",
+"Bulk edit"
+],
+"same": [
+"By mail",
+"Send by email",
+"Via email"
+]
+},
+"CSV": {
+"other": [
+"cache",
+"clear"
+],
+"same": [
+"file",
+"import",
+"data"
+]
+},
+"Cache formatted text": {
+"other": [
+"calendar",
+"date"
+],
+"same": [
+"format",
+"style",
+"edit"
+]
+},
+"Calendar": {
+"other": [
+"cancel",
+"close"
+],
+"same": [
+"schedule",
+"event",
+"time"
+]
+},
+"Cancel": {
+"other": [
+"calendar",
+"date"
+],
+"same": [
+"quit",
+"end",
+"stop"
+]
+},
+"Candlestick By Grafana Labs Core Installed panel plugin": {
+"other": [
+"candlestick",
+"chart"
+],
+"same": [
+"plugin",
+"component",
+"module"
+]
+},
+"Cannot revoke current session": {
+"other": [
+"cancel",
+"close"
+],
+"same": [
+"logout",
+"sign off",
+"terminate"
+]
+},
+"Canvas By Grafana Labs Core Installed panel plugin": {
+"other": [
+"canvas",
+"draw"
+],
+"same": [
+"plugin",
+"component",
+"module"
+]
+},
+"Categories to unfold": {
+"other": [
+"category",
+"tag"
+],
+"same": [
+"expand",
+"show",
+"open"
+]
+},
+"Category": {
+"other": [
+"calendar",
+"date"
+],
+"same": [
+"type",
+"class",
+"kind"
+]
+},
+"Category Category": {
+"other": [
+"category",
+"tag"
+],
+"same": [
+"group",
+"sort",
+"filter"
+]
+},
+"Change language and design": {
+"other": [
+"Change Skin",
+"Set Region"
+],
+"same": [
+"Select Language",
+"Switch Theme",
+"Change Locale"
+]
+},
+"Change language and interface": {
+"other": [
+"Modify UI",
+"Edit Format"
+],
+"same": [
+"Pick Language",
+"Swap Interface",
+"Alter Locale"
+]
+},
+"Change password": {
+"other": [
+"Change Login",
+"Switch Account"
+],
+"same": [
+"Update Password",
+"Reset Access Key",
+"Set New PIN"
+]
+},
+"Changelog": {
+"other": [
+"Read Annals",
+"View Updates"
+],
+"same": [
+"Update Log",
+"History Log",
+"Version Notes"
+]
+},
+"Check all / Uncheck all": {
+"other": [
+"Pick Items",
+"Choose Options"
+],
+"same": [
+"Select All",
+"Deselect All",
+"Toggle Selection"
+]
+},
+"Check all/Uncheck all": {
+"other": [
+"Grab All",
+"Clear List"
+],
+"same": [
+"Mark Everything",
+"Unmark Every",
+"Flip Choices"
+]
+},
+"Chrome": {
+"other": [
+"Use Edge",
+"Switch to Safari"
+],
+"same": [
+"Google Chrome",
+"Open in Chrome",
+"Launch Chrome"
+]
+},
+"Clear": {
+"other": [
+"Delete Content",
+"Blank Input"
+],
+"same": [
+"Wipe Data",
+"Reset Field",
+"Erase Entry"
+]
+},
+"Clicking outside of article text area closes the article — <strong>JavaScript must be enabled</strong>": {
+"other": [
+"Hide Text",
+"Dismiss Box"
+],
+"same": [
+"Exit Article Mode",
+"Leave Text Area",
+"Tap Away"
+]
+},
+"Close section navigation": {
+"other": [
+"Close Menu",
+"Exit Guide"
+],
+"same": [
+"End Section Nav",
+"Finish Navigation",
+"Stop Scrolling"
+]
+},
+"CloudWatch By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"CloudWatch",
+"Datasource"
+],
+"same": [
+"Core plugin",
+"Installed plugin",
+"Grafana Labs Core"
+]
+},
+"Code highlighting toolbar languages": {
+"other": [
+"Code block",
+"Language menu"
+],
+"same": [
+"Syntax highlighting languages",
+"Code language selector",
+"Highlighting options"
+]
+},
+"Collapse": {
+"other": [
+"Collapse section",
+"Fold panel"
+],
+"same": [
+"Minimize",
+"Hide details",
+"Reduce size"
+]
+},
+"Community": {
+"other": [
+"Contributors page",
+"User forum"
+],
+"same": [
+"Open source",
+"Public community",
+"Community hub"
+]
+},
+"Connections": {
+"other": [
+"Connection manager",
+"Link tree"
+],
+"same": [
+"Network links",
+"Data pipes",
+"Relationships"
+]
+},
+"Consumer key for Pocket to import contents": {
+"other": [
+"API credentials",
+"Sync settings"
+],
+"same": [
+"Pocket API key",
+"Import token",
+"Consumer identifier"
+]
+},
+"Content width": {
+"other": [
+"Content area",
+"Viewport width"
+],
+"same": [
+"Layout width",
+"Text span",
+"Column size"
+]
+},
+"Contributors": {
+"other": [
+"Contributor list",
+"Author credits"
+],
+"same": [
+"Project members",
+"Team leads",
+"Community staff"
+]
+},
+"Convert your articles into ePUB or PDF": {
+"other": [
+"ePUB creator",
+"PDF generator"
+],
+"same": [
+"Export format",
+"File type converter",
+"Output options"
+]
+},
+"Copy": {
+"other": [
+"Copy to file",
+"Text grabber"
+],
+"same": [
+"Duplicate text",
+"Paste into clipboard",
+"Save copy"
+]
+},
+"Copy to clipboard": {
+"other": [
+"Create",
+"Build"
+],
+"same": [
+"Copy",
+"Paste here",
+"Duplicate"
+]
+},
+"Create": {
+"other": [
+"Make",
+"Generate"
+],
+"same": [
+"New",
+"Start fresh",
+"Add one"
+]
+},
+"Create Application": {
+"other": [
+"Build",
+"Spawn"
+],
+"same": [
+"New app",
+"Launch program",
+"Set up software"
+]
+},
+"Create Client": {
+"other": [
+"Deploy",
+"Establish"
+],
+"same": [
+"New client",
+"Add account",
+"Initiate session"
+]
+},
+"Create User": {
+"other": [
+"Sign up",
+"Onboard"
+],
+"same": [
+"New user",
+"Register person",
+"Invite guest"
+]
+},
+"Create alert rule": {
+"other": [
+"Monitor",
+"Track"
+],
+"same": [
+"Alert warning",
+"Notify me",
+"Trigger beep"
+]
+},
+"Create and add another": {
+"other": [
+"Stack",
+"Layer"
+],
+"same": [
+"Add more",
+"Append another",
+"Include extra"
+]
+},
+"Create bookmarks as unread by default": {
+"other": [
+"Pin",
+"Flag"
+],
+"same": [
+"Save as read",
+"Mark starred",
+"Archive now"
+]
+},
+"Create dashboard": {
+"other": [
+"Sketch",
+"Draft"
+],
+"same": [
+"New board",
+"Make chart",
+"Open map"
+]
+},
+"Create your third-party application": {
+"other": [
+"Connect",
+"Sync"
+],
+"same": [
+"Third-party app",
+"External tool",
+"Remote plugin"
+]
+},
+"Created": {
+"other": [
+"Active",
+"Fresh"
+],
+"same": [
+"Established",
+"Started",
+"Founding"
+]
+},
+"Current": {
+"other": [
+"Existing",
+"Latest"
+],
+"same": [
+"Existing",
+"Present",
+"Latest"
+]
+},
+"Current user": {
+"other": [
+"Active session",
+"Current login"
+],
+"same": [
+"Logged in user",
+"Your account",
+"Authenticated person"
+]
+},
+"Custom CSS": {
+"other": [
+"Global styles",
+"System defaults"
+],
+"same": [
+"Personal styles",
+"Tailored CSS",
+"User styling"
+]
+},
+"Custom fields": {
+"other": [
+"Standard fields",
+"Core inputs"
+],
+"same": [
+"Additional data",
+"Extra fields",
+"Custom attributes"
+]
+},
+"Dark": {
+"other": [
+"Light mode",
+"Bright theme"
+],
+"same": [
+"Night mode",
+"Dark theme",
+"Low light"
+]
+},
+"Dashboard": {
+"other": [
+"Analytics view",
+"Stats center"
+],
+"same": [
+"Main board",
+"Control panel",
+"Overview hub"
+]
+},
+"Dashboard list By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Available add-ons",
+"Third-party modules"
+],
+"same": [
+"Installed plugins list",
+"Core plugin catalog",
+"Registered extensions"
+]
+},
+"Dashboard settings": {
+"other": [
+"Monitor layout",
+"System preferences"
+],
+"same": [
+"Board configuration",
+"Panel setup",
+"Interface options"
+]
+},
+"Dashboards": {
+"other": [
+"Reports",
+"Logs"
+],
+"same": [
+"Control panels",
+"Overviews",
+"Monitoring boards"
+]
+},
+"Datagrid By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Default view",
+"Delete"
+],
+"same": [
+"Core panel plugin",
+"Grafana Labs core installed",
+"Datagrid by Grafana Labs"
+]
+},
+"Days displayed on project activity": {
+"other": [
+"Default view",
+"Delete"
+],
+"same": [
+"Days shown in project activity",
+"Project activity days count",
+"Activity duration display"
+]
+},
+"Default": {
+"other": [
+"Default issue query",
+"Deploy"
+],
+"same": [
+"Standard",
+"As set",
+"Predefined"
+]
+},
+"Default issue query": {
+"other": [
+"Default view",
+"Delete"
+],
+"same": [
+"Standard issue lookup",
+"As configured for issues",
+"Predefined issue search"
+]
+},
+"Default project query": {
+"other": [
+"Default view",
+"Delete"
+],
+"same": [
+"Standard project lookup",
+"As configured for projects",
+"Predefined project search"
+]
+},
+"Default view": {
+"other": [
+"Default issue query",
+"Deploy"
+],
+"same": [
+"Standard look",
+"As set",
+"Predefined"
+]
+},
+"Delete": {
+"other": [
+"Delete All",
+"Deleted"
+],
+"same": [
+"Remove",
+"Eliminate",
+"Vacate"
+]
+},
+"Delete All": {
+"other": [
+"Default view",
+"Deploy"
+],
+"same": [
+"Remove Everything",
+"Vacate All",
+"Eliminate All"
+]
+},
+"Deleted": {
+"other": [
+"Delete All",
+"Deploy"
+],
+"same": [
+"Removed",
+"Gone",
+"Erased"
+]
+},
+"Deploy": {
+"other": [
+"Default view",
+"Delete"
+],
+"same": [
+"Launch",
+"Release",
+"Push"
+]
+},
+"Description": {
+"other": [
+"Desc"
+],
+"same": [
+"About",
+"Overview",
+"Info"
+]
+},
+"Details": {
+"other": [
+"Detail"
+],
+"same": [
+"Specs",
+"Information",
+"Data"
+]
+},
+"Display": {
+"other": [
+"Showcase"
+],
+"same": [
+"View",
+"Show",
+"Output"
+]
+},
+"Display a confirmation dialog on “mark all as read” actions — <strong>JavaScript must be enabled</strong>": {
+"other": [
+"Dialog",
+"Message"
+],
+"same": [
+"Alert",
+"Prompt",
+"Notify"
+]
+},
+"Display articles thumbnails (useful for slow connections).": {
+"other": [
+"Display",
+"Show"
+],
+"same": [
+"Preview",
+"Image",
+"Thumb"
+]
+},
+"Display comments": {
+"other": [
+"Display",
+"View"
+],
+"same": [
+"Comments",
+"Feedback",
+"Replies"
+]
+},
+"Display documentation": {
+"other": [
+"Documentation",
+"Doc"
+],
+"same": [
+"Help",
+"Guide",
+"Wiki"
+]
+},
+"Documentation": {
+"other": [
+"Docs"
+],
+"same": [
+"Reference",
+"Manual",
+"Lib"
+]
+},
+"Documents": {
+"other": [
+"Doc"
+],
+"same": [
+"Files",
+"Records",
+"Notes"
+]
+},
+"Doorbell": {
+"other": [
+"Chime"
+],
+"same": [
+"Bell",
+"Ring",
+"Alert"
+]
+},
+"Download (.html)": {
+"other": [
+"Upload",
+"Browse"
+],
+"same": [
+"Save as",
+"Export",
+"Get file"
+]
+},
+"Due date": {
+"other": [
+"Start date",
+"Time limit"
+],
+"same": [
+"Finish by",
+"Deadline",
+"Due on"
+]
+},
+"Edit": {
+"other": [
+"Delete",
+"Cancel"
+],
+"same": [
+"Modify",
+"Change",
+"Update"
+]
+},
+"Edit user": {
+"other": [
+"Ban user",
+"Lockout"
+],
+"same": [
+"Alter account",
+"Fix profile",
+"Tweak user"
+]
+},
+"Edit user's details": {
+"other": [
+"System settings",
+"Network config"
+],
+"same": [
+"User info",
+"Profile data",
+"Account details"
+]
+},
+"Elasticsearch By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"List all",
+"Browse plugins"
+],
+"same": [
+"Find using",
+"Search via",
+"Filter by"
+]
+},
+"Email": {
+"other": [
+"Phone number",
+"Street address"
+],
+"same": [
+"Mail box",
+"Sender address",
+"Contact info"
+]
+},
+"Email *": {
+"other": [
+"Password required",
+"PIN code mandatory"
+],
+"same": [
+"Required mail",
+"Must send email",
+"Email needed"
+]
+},
+"Email address": {
+"other": [
+"Phone contact",
+"Fax number"
+],
+"same": [
+"E-mail contact",
+"Sender ID",
+"Mail locator"
+]
+},
+"Email notifications": {
+"other": [
+"SMS alerts",
+"Push notifications"
+],
+"same": [
+"Send mail alerts",
+"Get email updates",
+"Notify via mail"
+]
+},
+"Emails": {
+"other": [
+"Favicons",
+"Bookmarks"
+],
+"same": [
+"Messages",
+"Correspondence",
+"Mail"
+]
+},
+"Enable Favicons": {
+"other": [
+"Emails",
+"Images"
+],
+"same": [
+"Show Favicons",
+"Display Icons",
+"Use Favicons"
+]
+},
+"Enable Preview Images": {
+"other": [
+"Favicons",
+"Feeds"
+],
+"same": [
+"Preview Images",
+"View Thumbnails",
+"Show Image Previews"
+]
+},
+"Enable authenticator app": {
+"other": [
+"Emails",
+"Feeds"
+],
+"same": [
+"Authenticator App",
+"Use Auth App",
+"Enable Two-Factor"
+]
+},
+"Enable bookmark sharing": {
+"other": [
+"Favicons",
+"Images"
+],
+"same": [
+"Share Bookmarks",
+"Publish Links",
+"Distribute Bookmarks"
+]
+},
+"Enable feeds": {
+"other": [
+"Emails",
+"Prefetching"
+],
+"same": [
+"Turn On Feeds",
+"Activate Feed Updates",
+"Enable RSS"
+]
+},
+"Enable prefetching links on hover": {
+"other": [
+"Feeds",
+"Bookmarks"
+],
+"same": [
+"Prefetch Links",
+"Preload Hovered Links",
+"Auto-load Hover Links"
+]
+},
+"Enable public bookmark sharing": {
+"other": [
+"Favicons",
+"Prefetching"
+],
+"same": [
+"Public Bookmark Sharing",
+"Share Bookmarks Publicly",
+"Enable Public Share"
+]
+},
+"Enumerations": {
+"other": [
+"Emails",
+"Errors"
+],
+"same": [
+"List Options",
+"View Enumerations",
+"Show Enumeration Details"
+]
+},
+"Error": {
+"other": [
+"Enum",
+"Favicons"
+],
+"same": [
+"Report Error",
+"Log Issue",
+"Fix Error"
+]
+},
+"Estimated time": {
+"other": [
+"Estimated age",
+"Budget range"
+],
+"same": [
+"Duration",
+"Time required",
+"How long"
+]
+},
+"Execute": {
+"other": [
+"Execute code",
+"Play audio"
+],
+"same": [
+"Start now",
+"Run it",
+"Go ahead"
+]
+},
+"Explore": {
+"other": [
+"Explore map",
+"Browse files"
+],
+"same": [
+"Discover",
+"Investigate",
+"Check out"
+]
+},
+"Extensions": {
+"other": [
+"Extensions market",
+"Themes gallery"
+],
+"same": [
+"Add-ons",
+"Plugins",
+"Extras"
+]
+},
+"Favourites (0)": {
+"other": [
+"Favorites page",
+"Starred notes"
+],
+"same": [
+"Saved items",
+"My list",
+"Quick pick"
+]
+},
+"Feature": {
+"other": [
+"Feature request",
+"Product specs"
+],
+"same": [
+"Capability",
+"Tool",
+"Functionality"
+]
+},
+"Feed URL": {
+"other": [
+"Feed generator",
+"API endpoint"
+],
+"same": [
+"RSS address",
+"Webhook link",
+"Stream source"
+]
+},
+"Feed title": {
+"other": [
+"Article headline",
+"Blog post topic"
+],
+"same": [
+"Stream name",
+"Content header",
+"Header title"
+]
+},
+"Feeds": {
+"other": [
+"Feed manager",
+"Channel hub"
+],
+"same": [
+"Sources",
+"Channels",
+"Feeds list"
+]
+},
+"Fence": {
+"other": [
+"Fence post",
+"Security zone"
+],
+"same": [
+"Boundary",
+"Perimeter",
+"Limit area"
+]
+},
+"Files": {
+"other": [
+"Filter",
+"Search"
+],
+"same": [
+"Documents",
+"Archive",
+"Storage"
+]
+},
+"Filters": {
+"other": [
+"Firefox",
+"Flame"
+],
+"same": [
+"Criteria",
+"Rules",
+"Selection"
+]
+},
+"Firefox": {
+"other": [
+"Firewood",
+"Firing"
+],
+"same": [
+"Browser",
+"Web Client",
+"App"
+]
+},
+"Firewood": {
+"other": [
+"Firefox",
+"First name"
+],
+"same": [
+"Logs",
+"Heatmap",
+"Data"
+]
+},
+"Firing": {
+"other": [
+"Files",
+"Flame Graph"
+],
+"same": [
+"Ignition",
+"Launch",
+"Start"
+]
+},
+"First name": {
+"other": [
+"Filters",
+"Focus next"
+],
+"same": [
+"Given Name",
+"Your Name",
+"Prefix"
+]
+},
+"First name *": {
+"other": [
+"Firefox",
+"Firewood"
+],
+"same": [
+"Required",
+"Mandatory",
+"Essential"
+]
+},
+"Flame Graph By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Files",
+"First name"
+],
+"same": [
+"Performance",
+"Profiler",
+"Metrics"
+]
+},
+"Flow 1": {
+"other": [
+"Filters",
+"Focus next"
+],
+"same": [
+"Sequence",
+"Step One",
+"Initial"
+]
+},
+"Focus next without opening": {
+"other": [
+"Files",
+"First name"
+],
+"same": [
+"Navigate",
+"Tab",
+"Advance"
+]
+},
+"Focus previous without opening": {
+"other": [
+"Focus text",
+"Focus chart"
+],
+"same": [
+"Keep last",
+"Last view",
+"Stay here"
+]
+},
+"Font used for text areas": {
+"other": [
+"Gauge font",
+"Map font"
+],
+"same": [
+"Text font",
+"Area style",
+"Display type"
+]
+},
+"FreshRSS": {
+"other": [
+"Gantt app",
+"Gauge app"
+],
+"same": [
+"FreshRSS app",
+"FreshRSS here",
+"The feed"
+]
+},
+"FreshRSS releases": {
+"other": [
+"Gantt news",
+"Gauge news"
+],
+"same": [
+"FreshRSS news",
+"FreshRSS info",
+"Version list"
+]
+},
+"From AI agents to fishing dashboards: The latest stories from Unprompted, the Grafana Labs engineering blog": {
+"other": [
+"FreshRSS tales",
+"Gantt tales"
+],
+"same": [
+"Latest tales",
+"New updates",
+"Recent stories"
+]
+},
+"Gantt": {
+"other": [
+"Gauge timeline",
+"Gantt chart"
+],
+"same": [
+"Timeline view",
+"Chart type",
+"Date plan"
+]
+},
+"Gauge By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Gauge settings",
+"Gantt config"
+],
+"same": [
+"Panel settings",
+"Widget config",
+"Core tools"
+]
+},
+"General": {
+"other": [
+"Gauge general",
+"Gantt general"
+],
+"same": [
+"All options",
+"Main menu",
+"System settings"
+]
+},
+"Geomap By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Gauge map",
+"Gantt map"
+],
+"same": [
+"Map tools",
+"Geo view",
+"Location app"
+]
+},
+"Getting Started By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Gauge tutorial",
+"Gantt tutorial"
+],
+"same": [
+"New user guide",
+"First steps",
+"Tutorial start"
+]
+},
+"Getting help": {
+"other": [
+"GitHub",
+"Google"
+],
+"same": [
+"Support",
+"FAQ",
+"Contact"
+]
+},
+"GitHub": {
+"other": [
+"Grafana",
+"Cloud"
+],
+"same": [
+"Repo",
+"Project",
+"Org"
+]
+},
+"Google Cloud Monitoring By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"GitHub",
+"Gotify"
+],
+"same": [
+"Monitor",
+"Metrics",
+"Watch"
+]
+},
+"Gotify": {
+"other": [
+"Grafana",
+"Google"
+],
+"same": [
+"Send",
+"Push",
+"Notify"
+]
+},
+"Grafana": {
+"other": [
+"GitHub",
+"Gotify"
+],
+"same": [
+"Platform",
+"Tool",
+"App"
+]
+},
+"Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more": {
+"other": [
+"GitHub",
+"Google"
+],
+"same": [
+"Update",
+"Patch",
+"Release"
+]
+},
+"Grafana Assistant's new built-in skills: reduce the context switching to better fit how you work": {
+"other": [
+"Grafana",
+"Gotify"
+],
+"same": [
+"Skills",
+"Features",
+"Tools"
+]
+},
+"Grafana Labs’ First Executive Briefing Center Coming to Ginza": {
+"other": [
+"GitHub",
+"Google"
+],
+"same": [
+"News",
+"Press",
+"Info"
+]
+},
+"Grafana Pyroscope By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Grafana",
+"Gotify"
+],
+"same": [
+"Trace",
+"Profiler",
+"Debug"
+]
+},
+"Graph (old) By Grafana Labs Core Installed panel plugin": {
+"other": [
+"GitHub",
+"Google"
+],
+"same": [
+"Chart",
+"Graph",
+"Plot"
+]
+},
+"Graphite By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Grouped Groups",
+"Guest Profile"
+],
+"same": [
+"Grafana Labs Graphite",
+"Core Grafana Graphite Plugin",
+"Installed Graphite Plugin"
+]
+},
+"Grouped": {
+"other": [
+"HTML5 Timeout",
+"HTTP Password"
+],
+"same": [
+"Groups",
+"Grouped Groups",
+"Grouping"
+]
+},
+"Groups": {
+"other": [
+"Notification Timeout",
+"Password HTTP"
+],
+"same": [
+"Guest Profiles",
+"User Guest Profiles",
+"Profile Guests"
+]
+},
+"Guest user profile": {
+"other": [
+"HTTP Password",
+"Username HTTP"
+],
+"same": [
+"HTML5 Timeouts",
+"Timeout HTML5",
+"5 Timeout HTML"
+]
+},
+"HTML5 notification timeout": {
+"other": [
+"HTML5 Timeout",
+"Groups Grouped"
+],
+"same": [
+"HTTP Passwords",
+"Password HTTP",
+"HTTP Pass"
+]
+},
+"HTTP password": {
+"other": [
+"HTML5 Timeout",
+"Hardbreaks"
+],
+"same": [
+"HTTP Usersnames",
+"Username HTTP",
+"User HTTP"
+]
+},
+"HTTP username": {
+"other": [
+"Heading 1",
+"Heading 2"
+],
+"same": [
+"Hard Breaks",
+"Break Hard",
+"Hard Break"
+]
+},
+"Hardbreaks": {
+"other": [
+"Groups Grouped"
+],
+"same": [
+"H1 Headings",
+"Headings H1",
+"Heading One"
+]
+},
+"Heading 1": {
+"other": [
+"Graphite Plugin",
+"Guest Profile"
+],
+"same": [
+"H2 Headings",
+"Headings H2",
+"Heading Two"
+]
+},
+"Heading 2": {
+"other": [
+"Hardbreaks",
+"Grouped Groups"
+],
+"same": [
+"Headings H2",
+"H2 Headings",
+"Two Headings"
+]
+},
+"Heading 3": {
+"other": [
+"]},{",
+"same:["
+],
+"same": [
+"Title",
+"Header",
+"Caption"
+]
+},
+"Heatmap By Grafana Labs Core Installed panel plugin": {
+"other": [
+"History",
+"Hazardous Materials"
+],
+"same": [
+"Heatmap",
+"Grafana Heatmap",
+"Installed Plugin"
+]
+},
+"Help": {
+"other": [
+"Helping Hand",
+"Heating"
+],
+"same": [
+"Support",
+"Assistance",
+"Guidance"
+]
+},
+"Helping wallabag": {
+"other": [
+"Wallaby",
+"Wally"
+],
+"same": [
+"Wallabag Assistance",
+"Wallabag Help",
+"Wallabag Support"
+]
+},
+"Hide articles after reading — <strong>JavaScript must be enabled</strong>": {
+"other": [
+"Hiding",
+"Hidden"
+],
+"same": [
+"Hide Content",
+"Privacy Settings",
+"Toggle Visibility"
+]
+},
+"Hide categories & feeds with no unread articles (does not work with “Show all articles” configuration)": {
+"other": [
+"Fifth",
+"Fit"
+],
+"same": [
+"Filter Feed",
+"Feed Filter",
+"Content Filter"
+]
+},
+"Hide my email address": {
+"other": [
+"Emery",
+"Emerald"
+],
+"same": [
+"Email Privacy",
+"Contact Masking",
+"Anonymize Email"
+]
+},
+"Highlighted code": {
+"other": [
+"Highlighter",
+"Hill"
+],
+"same": [
+"Code Highlighting",
+"Syntax Color",
+"Text Emphasis"
+]
+},
+"Histogram By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Histories",
+"Hazardous Materials"
+],
+"same": [
+"Histogram",
+"Grafana Histogram",
+"Installed Plugin"
+]
+},
+"Home": {
+"other": [
+"Homage",
+"Homey"
+],
+"same": [
+"Dashboard",
+"Main Page",
+"Landing Page"
+]
+},
+"Home Dashboard": {
+"other": [
+"Feed path",
+"Agent name"
+],
+"same": [
+"Dashboard",
+"Home page",
+"Main view"
+]
+},
+"Host name and path": {
+"other": [
+"Import URL",
+"Origin feed"
+],
+"same": [
+"Server address",
+"Location",
+"Domain and route"
+]
+},
+"Human review in Agent Observability: new functionality for when a judge isn't enough": {
+"other": [
+"Human feedback",
+"Judge status"
+],
+"same": [
+"Judgment review",
+"Agent audit",
+"Model evaluation"
+]
+},
+"I don't want to be notified of changes that I make myself": {
+"other": [
+"Ignore feeds",
+"Origin rules"
+],
+"same": [
+"Self-update alerts",
+"Personal changes",
+"My own updates"
+]
+},
+"Idle feeds": {
+"other": [
+"Import feeds",
+"Agent logs"
+],
+"same": [
+"Inactive sources",
+"Stopped streams",
+"Paused data"
+]
+},
+"Ignore origin rules": {
+"other": [
+"Ignore updates",
+"Feed settings"
+],
+"same": [
+"Skip origin checks",
+"Bypass rules",
+"Disable source filters"
+]
+},
+"Image": {
+"other": [
+"Import files",
+"Agent output"
+],
+"same": [
+"Picture",
+"Photo",
+"Visual asset"
+]
+},
+"Import / export": {
+"other": [
+"Import feeds",
+"Dashboard files"
+],
+"same": [
+"Transfer data",
+"Save/Load",
+"Export/Import"
+]
+},
+"Import contents": {
+"other": [
+"Export dashboard",
+"Import feeds"
+],
+"same": [
+"Bring in content",
+"Upload data",
+"Get material"
+]
+},
+"Import dashboard": {
+"other": [
+"Import content",
+"Agent data"
+],
+"same": [
+"Main control panel",
+"Overview hub",
+"Central view"
+]
+},
+"Import public bookmarks as shared": {
+"other": [
+"Inbox import",
+"Email subscription"
+],
+"same": [
+"Shared",
+"Public",
+"Import"
+]
+},
+"Inbox": {
+"other": [
+"Incoming mail",
+"New messages"
+],
+"same": [
+"Messages",
+"Mail",
+"Notifications"
+]
+},
+"Incoming emails": {
+"other": [
+"Sent items",
+"Drafts folder"
+],
+"same": [
+"Arriving emails",
+"Mail received",
+"Forwarded mail"
+]
+},
+"InfluxDB By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Database connection",
+"Graph query builder"
+],
+"same": [
+"Grafana Datasource",
+"Data source plugin",
+"Plugin status"
+]
+},
+"Information": {
+"other": [
+"Contact info",
+"Privacy policy"
+],
+"same": [
+"Details",
+"Data",
+"Overview"
+]
+},
+"Inline Code": {
+"other": [
+"HTML editor",
+"Markdown preview"
+],
+"same": [
+"Code snippet",
+"Inline text",
+"Script block"
+]
+},
+"Installation check": {
+"other": [
+"Security audit",
+"Performance metrics"
+],
+"same": [
+"System check",
+"Config test",
+"Setup verification"
+]
+},
+"Installed": {
+"other": [
+"Uninstalled software",
+"Pending updates"
+],
+"same": [
+"Completed",
+"Active",
+"Ready"
+]
+},
+"Integrations": {
+"other": [
+"Third-party tools",
+"API keys management"
+],
+"same": [
+"Connectors",
+"Add-ons",
+"Extensions"
+]
+},
+"Interface theme": {
+"other": [
+"Dark mode toggle",
+"Light settings"
+],
+"same": [
+"UI style",
+"Display mode",
+"Visual theme"
+]
+},
+"Internet Archive": {
+"other": [
+"Wikipedia Wayback Machine",
+"Bing Internet Explorer History"
+],
+"same": [
+"The Archive",
+"Archive"
+]
+},
+"Internet Archive Wayback Machine": {
+"other": [
+"Browser History Wayback",
+"Google Chrome Internet Explorer Timeline"
+],
+"same": [
+"Wayback Machine",
+"Internet Archive Time Machine",
+"Archive Time Traveler"
+]
+},
+"Internet Archive integration": {
+"other": [
+"Wikipedia Integration",
+"GitHub Integration"
+],
+"same": [
+"Integration",
+"Connected Services",
+"Partner Link"
+]
+},
+"Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond": {
+"other": [
+"Grafana O11y-1 Flash",
+"Model for OSS Observability"
+],
+"same": [
+"Grafana Gavel-1",
+"Decision Model for AI Agents",
+"Agent Observation Tool"
+]
+},
+"Introducing Grafana O11y-1 Flash: an open weight model for OSS observability": {
+"other": [
+"Grafana Gavel-1 Flash",
+"Weight Model for AI Observation"
+],
+"same": [
+"O11y-1 Flash",
+"Open Weight Model",
+"OSS Observability Tool"
+]
+},
+"Issue statuses": {
+"other": [
+"Project Statuses",
+"Server Statuses"
+],
+"same": [
+"Statuses",
+"Current States",
+"Issue States"
+]
+},
+"Issue tracking": {
+"other": [
+"Issue Tracking System",
+"Bug Tracking Tool"
+],
+"same": [
+"Tracking",
+"Monitoring",
+"Logging"
+]
+},
+"Issue's history default tab": {
+"other": [
+"Project History Archive",
+"Server Timeline View"
+],
+"same": [
+"History",
+"Timeline",
+"Past Record"
+]
+},
+"Issues": {
+"other": [
+"Bug Issues List",
+"Task Issues Board"
+],
+"same": [
+"Tickets",
+"Problems"
+]
+},
+"Issues I contributed to": {
+"other": [
+"GitHub Contributions Page",
+"GitLab Contribution Stats"
+],
+"same": [
+"Contributed",
+"My Work",
+"My Input"
+]
+},
+"Issues I created": {
+"other": [
+"Open tickets",
+"Bug reports"
+],
+"same": [
+"Created problems",
+"Problems I made",
+"My new issues"
+]
+},
+"Issues assigned to me": {
+"other": [
+"My tasks",
+"To-do list"
+],
+"same": [
+"Assigned to me",
+"Tasks for me",
+"My assigned work"
+]
+},
+"Italic (Ctrl+I)": {
+"other": [
+"Make bold",
+"Text formatting"
+],
+"same": [
+"Bold (Ctrl+B)",
+"Underline (Ctrl+U)",
+"Strikethrough (Ctrl+T)"
+]
+},
+"Items per page": {
+"other": [
+"Pagination",
+"Page size"
+],
+"same": [
+"Rows per page",
+"Records shown",
+"Items displayed"
+]
+},
+"Jaeger By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Installed apps",
+"Available plugins"
+],
+"same": [
+"Jaeger Plugin Installed",
+"Core Datasource Present",
+"Jaeger Core Active"
+]
+},
+"LDAP authentication": {
+"other": [
+"Network auth",
+"Directory login"
+],
+"same": [
+"Login via LDAP",
+"Use LDAP login",
+"LDAP Sign-in"
+]
+},
+"Label management": {
+"other": [
+"Data tagging",
+"Field editing"
+],
+"same": [
+"Tag management",
+"Metadata handling",
+"Label organization"
+]
+},
+"Landing page": {
+"other": [
+"Start here",
+"Welcome screen"
+],
+"same": [
+"Home page",
+"Dashboard",
+"Main landing"
+]
+},
+"Language": {
+"other": [
+"Translate site",
+"Language selection"
+],
+"same": [
+"Interface language",
+"Site language",
+"Display locale"
+]
+},
+"Language Beta": {
+"other": [
+"New features",
+"Pre-release mode"
+],
+"same": [
+"Beta translation",
+"Test language"
+]
+},
+"Language Time zone": {
+"other": [
+"Last login",
+"Current time"
+],
+"same": [
+"Locale",
+"Region",
+"Time zone"
+]
+},
+"Last active": {
+"other": [
+"First active",
+"Next login"
+],
+"same": [
+"Most recent activity",
+"Recent action",
+"Activity timestamp"
+]
+},
+"Last connection": {
+"other": [
+"Last visit",
+"First sign up"
+],
+"same": [
+"Final connection",
+"Most recent link",
+"Recent join"
+]
+},
+"Last name": {
+"other": [
+"Given name",
+"Middle name"
+],
+"same": [
+"Surname",
+"Family name",
+"Last name entry"
+]
+},
+"Last name *": {
+"other": [
+"Required first name",
+"Optional middle name"
+],
+"same": [
+"Required surname",
+"Mandatory family name",
+"Enter last name"
+]
+},
+"Last seen at < 1 minute. Follow to edit user's details.": {
+"other": [
+"Last heard from",
+"User status"
+],
+"same": [
+"Seen just now",
+"Active within a minute",
+"Recent sighting"
+]
+},
+"Last sign in": {
+"other": [
+"First login",
+"Next authentication"
+],
+"same": [
+"Recent authentication",
+"Most recent login",
+"Final sign in"
+]
+},
+"Learn how in the docs": {
+"other": [
+"Get started",
+"Learn basics"
+],
+"same": [
+"Read our docs",
+"See documentation",
+"Check the guide"
+]
+},
+"Learn more": {
+"other": [
+"Go deeper",
+"View summary"
+],
+"same": [
+"Read more details",
+"Find out further",
+"Discover additional info"
+]
+},
+"Leave blank to disable": {
+"other": [
+"Set to zero",
+"Clear field"
+],
+"same": [
+"Omit to turn off",
+"Skip if disabled",
+"Leave empty for disable"
+]
+},
+"Light": {
+"other": [
+"connectivity",
+"hyperlink"
+],
+"same": [
+"brightness",
+"illumination",
+"intensity"
+]
+},
+"Link to Connections": {
+"other": [
+"linking",
+"connection"
+],
+"same": [
+"go to connections",
+"navigate to connections",
+"open connections page"
+]
+},
+"Link to a Wiki page": {
+"other": [
+"connecting",
+"links"
+],
+"same": [
+"wiki reference",
+"article link",
+"wikilink"
+]
+},
+"List": {
+"other": [
+"linking",
+"connections"
+],
+"same": [
+"enumerate items",
+"show list",
+"display list"
+]
+},
+"Load default shortcuts": {
+"other": [
+"shortcut",
+"links"
+],
+"same": [
+"use default shortcuts",
+"apply shortcut defaults",
+"load shortcut presets"
+]
+},
+"Load more articles": {
+"other": [
+"linking",
+"connections"
+],
+"same": [
+"fetch more articles",
+"retrieve additional content",
+"display next articles"
+]
+},
+"Load more articles at the bottom of the page — <strong>JavaScript must be enabled</strong>": {
+"other": [
+"connecting",
+"links"
+],
+"same": [
+"enable javascript for loading",
+"turn on js to load",
+"activate js for more articles"
+]
+},
+"Log time": {
+"other": [
+"connection",
+"link"
+],
+"same": [
+"record duration",
+"log time spent",
+"measure elapsed time"
+]
+},
+"Login": {
+"other": [
+"connected",
+"link"
+],
+"same": [
+"sign in",
+"access account",
+"enter credentials"
+]
+},
+"Logout": {
+"other": [
+"connection",
+"link"
+],
+"same": [
+"sign out",
+"end session",
+"disconnect account"
+]
+},
+"Logout 🔓": {
+"other": [
+"Log out",
+"Exit"
+],
+"same": [
+"Sign out",
+"End session",
+"Disconnect"
+]
+},
+"Logs By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Panel plugins",
+"Plugin marketplace"
+],
+"same": [
+"Grafana Labs Core Installed panel plugin",
+"Core installed panel plugins by Grafana Labs",
+"Installed panel plugins from Grafana Labs Core"
+]
+},
+"Loki By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Datasource plugins",
+"Data sources"
+],
+"same": [
+"Core installed datasource plugins by Loki",
+"Installed datasource plugins from Grafana Labs Core"
+]
+},
+"MIT": {
+"other": [
+"Copyright",
+"License agreement"
+],
+"same": [
+"MIT License",
+"Open Source MIT"
+]
+},
+"Mail notification settings": {
+"other": [
+"Notifications",
+"Alert settings"
+],
+"same": [
+"Email alert configuration",
+"Notification email options"
+]
+},
+"Main statistics": {
+"other": [
+"Statistics",
+"Dashboard stats"
+],
+"same": [
+"Overview stats",
+"Key metrics summary"
+]
+},
+"Main stream": {
+"other": [
+"Streams",
+"Data streams"
+],
+"same": [
+"Primary data feed",
+"Core data stream"
+]
+},
+"Manage users": {
+"other": [
+"Users",
+"Account management"
+],
+"same": [
+"User administration",
+"Control user access"
+]
+},
+"Mark an article as read… if an identical title already exists in the top n newest articles": {
+"other": [
+"Read status",
+"Article tagging"
+],
+"same": [
+"Mark an article as read… if an identical title already exist",
+"Duplicate Title Check: Mark Read",
+"Identical Title Alert: Set as Read"
+]
+},
+"Mark an article as read… upon receiving the article": {
+"other": [
+"Receive notifications",
+"New article alerts"
+],
+"same": [
+"Mark an article as read… upon receiving",
+"Auto-mark Read on Arrival",
+"Incoming Article: Set Read Flag"
+]
+},
+"Mark an article as read… when it is no longer in the upstream news feed": {
+"other": [
+"Read count",
+"Unread limit"
+],
+"same": [
+"Finish reading",
+"Close feed loop",
+"Stop tracking"
+]
+},
+"Mark an article as read… when the article is opened on its original website": {
+"other": [
+"Source URL",
+"Origin address"
+],
+"same": [
+"Close source link",
+"End site session",
+"Exit origin page"
+]
+},
+"Mark an article as read… when the article is viewed": {
+"other": [
+"View duration",
+"Page views"
+],
+"same": [
+"Finish viewing",
+"Complete read time",
+"Stop watching"
+]
+},
+"Mark an article as read… while scrolling": {
+"other": [
+"Scroll speed",
+"Swipe distance"
+],
+"same": [
+"End scroll session",
+"Close swipe loop",
+"Stop tracking movement"
+]
+},
+"Mark as read": {
+"other": [
+"Read status",
+"Article state"
+],
+"same": [
+"Finish reading",
+"Close feed loop",
+"Mark done"
+]
+},
+"Mark as unread": {
+"other": [
+"Unread count",
+"New articles"
+],
+"same": [
+"Start reading again",
+"Open fresh copy",
+"Reset view"
+]
+},
+"Mark updated articles as unread": {
+"other": [
+"Update frequency",
+"Fresh content"
+],
+"same": [
+"Refresh unread list",
+"Reset update status",
+"Clear new items"
+]
+},
+"Max HTTP redirects": {
+"other": [
+"Redirect count",
+"Chain depth"
+],
+"same": [
+"Max redirect hops",
+"Limit chain length",
+"Stop forwarding"
+]
+},
+"Max number of articles to keep unread": {
+"other": [
+"Unread quota",
+"Pending articles"
+],
+"same": [
+"Hold unread batch",
+"Pause tracking list",
+"Freeze pending items"
+]
+},
+"Maximum number of items in Atom feeds": {
+"other": [
+"Atom entries",
+"Feed capacity"
+],
+"same": [
+"Limit feed size",
+"Max entry count",
+"Cap atom length"
+]
+},
+"Microsoft SQL Server By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Database",
+"Server"
+],
+"same": [
+"Plugin",
+"Module",
+"Add-on"
+]
+},
+"Migrate from Instapaper": {
+"other": [
+"Transfer",
+"Convert"
+],
+"same": [
+"Switch away from Instapaper",
+"Leave Instapaper",
+"Use another source instead of Instapaper"
+]
+},
+"Migrate from Pocket": {
+"other": [
+"Transfer",
+"Convert"
+],
+"same": [
+"Switch away from Pocket",
+"Leave Pocket",
+"Use another source instead of Pocket"
+]
+},
+"Migrate from Readability": {
+"other": [
+"Transfer",
+"Convert"
+],
+"same": [
+"Switch away from Readability",
+"Leave Readability",
+"Use another source instead of Readability"
+]
+},
+"More…": {
+"other": [
+"Others",
+"Plus"
+],
+"same": [
+"See more",
+"Additional options",
+"More details"
+]
+},
+"My account": {
+"other": [
+"Profile",
+"Settings"
+],
+"same": [
+"User profile",
+"Account settings",
+"Login info"
+]
+},
+"My labels": {
+"other": [
+"Tags",
+"Categories"
+],
+"same": [
+"Saved tags",
+"Bookmarks list",
+"Organized items"
+]
+},
+"My page": {
+"other": [
+"View",
+"Graph"
+],
+"same": [
+"Dashboard view",
+"Monitor page",
+"Stats screen"
+]
+},
+"MySQL By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Database",
+"Server"
+],
+"same": [
+"Plugin",
+"Module",
+"Add-on"
+]
+},
+"Name": {
+"other": [
+"Field",
+"Input"
+],
+"same": [
+"Title",
+"Caption",
+"Label"
+]
+},
+"Nevermind": {
+"other": [
+"New file",
+"New draft"
+],
+"same": [
+"Cancel",
+"Skip",
+"Back"
+]
+},
+"New": {
+"other": [
+"New item",
+"New ticket"
+],
+"same": [
+"Create",
+"Add",
+"Setup"
+]
+},
+"New Updates": {
+"other": [
+"New log",
+"New metric"
+],
+"same": [
+"Custom alert",
+"Monitor rule",
+"Trigger config"
+]
+},
+"New alert rule": {
+"other": [
+"New task",
+"New sprint"
+],
+"same": [
+"Report bug",
+"Open ticket",
+"Create problem"
+]
+},
+"New issue": {
+"other": [
+"New graph",
+"New dashboard"
+],
+"same": [
+"Recording rule",
+"Metric alert",
+"Data stream"
+]
+},
+"New recording rule": {
+"other": [
+"New member",
+"New role"
+],
+"same": [
+"Create team",
+"Add group",
+"Make squad"
+]
+},
+"New team": {
+"other": [
+"New admin",
+"New owner"
+],
+"same": [
+"Invite user",
+"Add person",
+"Register account"
+]
+},
+"New user": {
+"other": [
+"New story",
+"New backlog item"
+],
+"same": [
+"Cancel",
+"Close",
+"Dismiss"
+]
+},
+"News": {
+"other": [
+"New post",
+"New comment"
+],
+"same": [
+"Updates",
+"Feed",
+"Stream"
+]
+},
+"News By Grafana Labs Core Installed panel plugin": {
+"other": [
+"New widget",
+"New block"
+],
+"same": [
+"Installed panel",
+"Active plugin",
+"Core module"
+]
+},
+"Next month": {
+"other": [
+"Next time",
+"Later"
+],
+"same": [
+"In a month",
+"Next calendar month",
+"One month ahead"
+]
+},
+"Nicolas Lœuillet": {
+"other": [
+"Nickname",
+"Alias"
+],
+"same": [
+"Nicolas Lœuillet (Name)",
+"User: Nicolas Lœuillet",
+"By Nicolas Lœuillet"
+]
+},
+"No Data": {
+"other": [
+"Nothing here",
+"Blank"
+],
+"same": [
+"Not yet",
+"Missing info",
+"Empty results"
+]
+},
+"Node Graph By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Network Map",
+"Flow Chart"
+],
+"same": [
+"Grafana Graph Panel",
+"Core Node Visualizer",
+"Installed: Grafana Node Graph"
+]
+},
+"Normal": {
+"other": [
+"Typical",
+"Common"
+],
+"same": [
+"Standard mode",
+"Regular view",
+"Default setting"
+]
+},
+"Notes": {
+"other": [
+"Comments",
+"Memos"
+],
+"same": [
+"Remarks",
+"Additional info",
+"Annotations"
+]
+},
+"Number of articles per page": {
+"other": [
+"Page size",
+"Batch amount"
+],
+"same": [
+"Articles per page",
+"Items shown",
+"Row count"
+]
+},
+"Number of recently used projects in jump box": {
+"other": [
+"Active items",
+"Quick access"
+],
+"same": [
+"Recent projects",
+"Jump list",
+"Frequently used"
+]
+},
+"OPML URL": {
+"other": [
+"URL string",
+"Endpoint"
+],
+"same": [
+"OPML Address",
+"Location",
+"Web link"
+]
+},
+"OPML file": {
+"other": [
+"Upload file",
+"Source doc"
+],
+"same": [
+"OPML Document",
+"File path",
+"Archive name"
+]
+},
+"Objects per page options": {
+"other": [
+"Objects in URL",
+"Objects selected"
+],
+"same": [
+"Items per page",
+"Records per page",
+"Entries per page"
+]
+},
+"Ok": {
+"other": [
+"Okay"
+],
+"same": [
+"Confirm",
+"Done",
+"Accept"
+]
+},
+"On GitHub": {
+"other": [
+"In GitHub",
+"GitHub link"
+],
+"same": [
+"At GitHub",
+"Via GitHub"
+]
+},
+"On Gitter": {
+"other": [
+"In Gitter",
+"Gitter link"
+],
+"same": [
+"At Gitter",
+"Via Gitter"
+]
+},
+"Open as RSS feed": {
+"other": [
+"RSS export",
+"RSS output"
+],
+"same": [
+"RSS feed as",
+"Feed format",
+"Output as RSS"
+]
+},
+"Open bookmarks in": {
+"other": [
+"Bookmark folder",
+"Bookmarks path"
+],
+"same": [
+"Bookmark location",
+"Save bookmarks to"
+]
+},
+"Open menu": {
+"other": [
+"Menu access",
+"Main menu"
+],
+"same": [
+"Show menu",
+"Display menu"
+]
+},
+"Open the first article": {
+"other": [
+"First item",
+"Start post"
+],
+"same": [
+"Show first article",
+"Load initial post",
+"Jump to start"
+]
+},
+"Open the last article": {
+"other": [
+"Last item",
+"End post"
+],
+"same": [
+"Show last article",
+"Load final post",
+"Jump to end"
+]
+},
+"Open the next article": {
+"other": [
+"Next item",
+"Following post"
+],
+"same": [
+"Show next article",
+"Load following post",
+"Jump to next"
+]
+},
+"Open the next unread article": {
+"other": [
+"Open file",
+"Open link"
+],
+"same": [
+"Read more",
+"Load next",
+"View article"
+]
+},
+"Open the previous article": {
+"other": [
+"Close tab",
+"Exit mode"
+],
+"same": [
+"Read less",
+"Go back",
+"Prev article"
+]
+},
+"OpenTSDB By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Open menu",
+"Toggle view"
+],
+"same": [
+"Plugin details",
+"TSDB info",
+"Grafana TSDB"
+]
+},
+"Options": {
+"other": [
+"Save now",
+"Apply changes"
+],
+"same": [
+"Configure",
+"Settings",
+"Options here"
+]
+},
+"Ordered list": {
+"other": [
+"Create doc",
+"Edit page"
+],
+"same": [
+"List items",
+"Order list",
+"Numbered rows"
+]
+},
+"Organization name": {
+"other": [
+"Delete org",
+"Rename group"
+],
+"same": [
+"Org name",
+"Group title",
+"Team name"
+]
+},
+"Organization users": {
+"other": [
+"Add member",
+"Invite user"
+],
+"same": [
+"User list",
+"Team members",
+"Personnel"
+]
+},
+"Overview": {
+"other": [
+"Hide data",
+"Show details"
+],
+"same": [
+"Summary",
+"Stats view",
+"Main page"
+]
+},
+"PDF": {
+"other": [
+"Export CSV",
+"Open JPG"
+],
+"same": [
+"Download PDF",
+"Print file",
+"Save as PDF"
+]
+},
+"Parca By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Close panel",
+"Remove filter"
+],
+"same": [
+"Plugin info",
+"Parca details",
+"Grafana Parca"
+]
+},
+"Parent task": {
+"other": [
+"Parent ID",
+"Parent role"
+],
+"same": [
+"Parent assignment",
+"Parent job",
+"Parent work"
+]
+},
+"Password": {
+"other": [
+"Password reset",
+"Password policy"
+],
+"same": [
+"Password (required)",
+"Passphrase",
+"Access key"
+]
+},
+"Password(for the Web-form login method)": {
+"other": [
+"Login password",
+"Session password"
+],
+"same": [
+"Web login pass",
+"Form access code",
+"Browser PIN"
+]
+},
+"Pending": {
+"other": [
+"Pending approval",
+"Pending review"
+],
+"same": [
+"Awaiting action",
+"Not yet done",
+"Outstanding"
+]
+},
+"Pie chart By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Plugin usage chart",
+"Installation metrics"
+],
+"same": [
+"Grafana Core count",
+"Panel plugin stats",
+"Installed plugins graph"
+]
+},
+"Play/pause media": {
+"other": [
+"Play track",
+"Pause video"
+],
+"same": [
+"Media stop/start",
+"Audio toggle",
+"Video control"
+]
+},
+"Please add some feeds.": {
+"other": [
+"Feeds list",
+"Feed directory"
+],
+"same": [
+"Add feeds here",
+"Include data sources",
+"Import channels"
+]
+},
+"Plugin type filter": {
+"other": [
+"Plugin name filter",
+"Type selector"
+],
+"same": [
+"Filter by plugin kind",
+"Sort plugins by type",
+"Plugin category search"
+]
+},
+"Plugins": {
+"other": [
+"Plugin catalog",
+"Add plugins"
+],
+"same": [
+"Available tools",
+"Installed components",
+"Extension library"
+]
+},
+"Plugins and data": {
+"other": [
+"Plugin database",
+"Data plugin view"
+],
+"same": [
+"Tools and content",
+"Extensions and files",
+"Plugins plus data"
+]
+},
+"PostgreSQL By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Prometheus",
+"Grafana"
+],
+"same": [
+"Postgres",
+"PSQL",
+"PG"
+]
+},
+"Preformatted text": {
+"other": [
+"Preview",
+"Draft"
+],
+"same": [
+"Text",
+"Code",
+"Raw"
+]
+},
+"Preview": {
+"other": [
+"Next",
+"Upcoming"
+],
+"same": [
+"Last month",
+"Backward",
+"Prev"
+]
+},
+"Previous month": {
+"other": [
+"High",
+"Urgent"
+],
+"same": [
+"Level",
+"Rank",
+"Tier"
+]
+},
+"Priority": {
+"other": [
+"Critical",
+"Top"
+],
+"same": [
+"Priority *",
+"Weighted Rank",
+"Scored Level"
+]
+},
+"Priority *": {
+"other": [
+"Public",
+"Open"
+],
+"same": [
+"Secret",
+"Closed",
+"Hidden"
+]
+},
+"Private": {
+"other": [
+"Settings",
+"Config"
+],
+"same": [
+"Account",
+"Identity",
+"User"
+]
+},
+"Profile": {
+"other": [
+"Work",
+"Team"
+],
+"same": [
+"Personal",
+"My",
+"Home"
+]
+},
+"Projects": {
+"other": [
+"Files",
+"Docs"
+],
+"same": [
+"Workspaces",
+"Groups",
+"Squads"
+]
+},
+"Prometheus By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Postgres",
+"MySQL"
+],
+"same": [
+"Prometheus",
+"PROM",
+"Prom"
+]
+},
+"Protocol": {
+"other": [
+"Public",
+"Redmine"
+],
+"same": [
+"Method",
+"Standard",
+"Agreement"
+]
+},
+"Public Slack": {
+"other": [
+"Protocol",
+"Reading"
+],
+"same": [
+"Open Slack",
+"General Chat",
+"Team Talk"
+]
+},
+"Public shared bookmarks": {
+"other": [
+"Quote",
+"Recording"
+],
+"same": [
+"Public Links",
+"Shared Notes",
+"Common Bookmarks"
+]
+},
+"Quote": {
+"other": [
+"Public Slack",
+"Reading speed"
+],
+"same": [
+"Say",
+"Reply",
+"Cite"
+]
+},
+"Reading": {
+"other": [
+"Protocol",
+"Redmine"
+],
+"same": [
+"Book",
+"Study",
+"Learn"
+]
+},
+"Reading speed": {
+"other": [
+"Quote",
+"Recording"
+],
+"same": [
+"Fast read",
+"Read rate",
+"Quick scan"
+]
+},
+"Recording": {
+"other": [
+"Reading speed",
+"Redmine"
+],
+"same": [
+"Logging",
+"Casting",
+"Capturing"
+]
+},
+"Redmine": {
+"other": [
+"Protocol",
+"Reading"
+],
+"same": [
+"Project Mgr",
+"Issue Tracker",
+"DevHub"
+]
+},
+"Redmine Admin": {
+"other": [
+"Redmine",
+"Refresh"
+],
+"same": [
+"Admin Panel",
+"Control Center",
+"Sys Settings"
+]
+},
+"Refresh": {
+"other": [
+"Protocol",
+"Recording"
+],
+"same": [
+"Reload",
+"Update",
+"Retry"
+]
+},
+"Refresh dashboard": {
+"other": [
+"Retire account",
+"Recover files"
+],
+"same": [
+"Reload dashboard",
+"Update dashboard",
+"Refresh page"
+]
+},
+"Remove": {
+"other": [
+"Remove user",
+"Remove tag"
+],
+"same": [
+"Delete",
+"Unlist",
+"Take out"
+]
+},
+"Remove Quote": {
+"other": [
+"Remove comment",
+"Remove review"
+],
+"same": [
+"Delete Quote",
+"Get rid of quote",
+"Unquote"
+]
+},
+"Remove this panel": {
+"other": [
+"Hide sidebar",
+"Remove widget"
+],
+"same": [
+"Eliminate panel",
+"Close section",
+"Discard panel"
+]
+},
+"Report": {
+"other": [
+"Submit report",
+"File incident"
+],
+"same": [
+"Flag",
+"Notify admin",
+"Complain"
+]
+},
+"Reported issues": {
+"other": [
+"Unreported bugs",
+"Closed tickets"
+],
+"same": [
+"Issues filed",
+"Bugs logged",
+"Incidents raised"
+]
+},
+"Repositories": {
+"other": [
+"Repositories here",
+"Clone repos"
+],
+"same": [
+"My repos",
+"Code bases",
+"Storage units"
+]
+},
+"Request a new data source": {
+"other": [
+"Create dataset",
+"Link API"
+],
+"same": [
+"Ask for data",
+"Fetch new source",
+"Propose feed"
+]
+},
+"Reset": {
+"other": [
+"Reset password",
+"Wipe cache"
+],
+"same": [
+"Revert",
+"Clear all",
+"Undo changes"
+]
+},
+"Reset area": {
+"other": [
+"Reset layout",
+"Restore area"
+],
+"same": [
+"Reset zone",
+"Clear region",
+"Empty space"
+]
+},
+"Resources": {
+"other": [
+"Logout",
+"Unsubscribe"
+],
+"same": [
+"Data",
+"Content",
+"Assets"
+]
+},
+"Revoke user session": {
+"other": [
+"Revoke access",
+"Block user"
+],
+"same": [
+"Sign out",
+"Disconnect",
+"End session"
+]
+},
+"Roles and permissions": {
+"other": [
+"Assign roles",
+"Grant permission"
+],
+"same": [
+"Access levels",
+"User groups",
+"Privileges"
+]
+},
+"Save": {
+"other": [
+"Cancel save",
+"Discard changes"
+],
+"same": [
+"Store",
+"Save now",
+"Update"
+]
+},
+"Save custom query": {
+"other": [
+"Delete query",
+"Clear filters"
+],
+"same": [
+"Persist query",
+"Lock query",
+"Keep search"
+]
+},
+"Save dashboard": {
+"other": [
+"Reset dashboard",
+"Hide panel"
+],
+"same": [
+"Commit board",
+"Finalize view",
+"Update layout"
+]
+},
+"Save the date: GrafanaCON 2027 is coming to New York City in April!": {
+"other": [
+"Event reminder",
+"Calendar alert"
+],
+"same": [
+"Mark date",
+"Record event",
+"Log time"
+]
+},
+"Save your first article": {
+"other": [
+"Draft article",
+"Edit title"
+],
+"same": [
+"Save draft",
+"Keep post",
+"Store entry"
+]
+},
+"Search": {
+"other": [
+"Filter results",
+"Reset search"
+],
+"same": [
+"Find items",
+"Look up",
+"Browse"
+]
+},
+"Search Grafana plugins": {
+"other": [
+"Install plugin",
+"Remove extension"
+],
+"same": [
+"Discover extensions",
+"Browse modules",
+"Get plugins"
+]
+},
+"Search Search help": {
+"other": [
+"Filter by source",
+"Browse data"
+],
+"same": [
+"Search support",
+"Find help",
+"Search assistance"
+]
+},
+"Search by data sources": {
+"other": [
+"Find keywords",
+"Memorize terms"
+],
+"same": [
+"Search sources",
+"Look up sources",
+"Query sources"
+]
+},
+"Search by data sources Search by data sources help": {
+"other": [
+"Filter tags",
+"Find content"
+],
+"same": [
+"Locate flows",
+"View workflows",
+"Discover processes"
+]
+},
+"Search flows": {
+"other": [
+"Search keywords",
+"Memorize words"
+],
+"same": [
+"Locate dashboards",
+"View reports",
+"Discover charts"
+]
+},
+"Search for dashboards": {
+"other": [
+"Filter by tag",
+"Watch for changes"
+],
+"same": [
+"Find reports and folders",
+"Locate charts",
+"Browse collections"
+]
+},
+"Search for dashboards and folders": {
+"other": [
+"Search content",
+"Memorize terms"
+],
+"same": [
+"Locate monitors",
+"Find alerts",
+"Review signals"
+]
+},
+"Search for watchers to add": {
+"other": [
+"Search sources",
+"Locate flows"
+],
+"same": [
+"Find keywords",
+"Memorize words",
+"Query text"
+]
+},
+"Search for words or #tags": {
+"other": [
+"Filter tags",
+"Browse data"
+],
+"same": [
+"Locate notes",
+"View journals",
+"Discover logs"
+]
+},
+"Search memos": {
+"other": [
+"Search keywords",
+"Watch for changes"
+],
+"same": [
+"Find notes",
+"View journals",
+"Review logs"
+]
+},
+"Search memos...": {
+"other": [
+"Filter by source",
+"Locate flows"
+],
+"same": [
+"Complete search",
+"Refine query",
+"Enter text"
+]
+},
+"Search or jump to...": {
+"other": [
+"Filter",
+"Sort"
+],
+"same": [
+"Find by...",
+"Go to... (search)",
+"Jump to..."
+]
+},
+"Search results per page": {
+"other": [
+"Pagination",
+"Loading"
+],
+"same": [
+"Results per page:",
+"Rows on page",
+"Items shown"
+]
+},
+"Search user by login, email, or name.": {
+"other": [
+"Account",
+"Profile"
+],
+"same": [
+"Search by ID, email, or name",
+"Find user via login/email/name",
+"Look up user details"
+]
+},
+"Search words or #tags": {
+"other": [
+"Hashtags",
+"Keywords"
+],
+"same": [
+"Find terms or #hashtags",
+"Locate keywords or tags",
+"Query words and tags"
+]
+},
+"Search:": {
+"other": [
+"Filter by",
+"Category"
+],
+"same": [
+"Search for:",
+"Type here to search:"
+]
+},
+"See on original website": {
+"other": [
+"External",
+"Source"
+],
+"same": [
+"View original site",
+"Go to source website",
+"Check the live version"
+]
+},
+"Select folder": {
+"other": [
+"Browse",
+"Navigate"
+],
+"same": [
+"Choose folder",
+"Pick a directory",
+"Select location"
+]
+},
+"Set a proxy for fetching this feed": {
+"other": [
+"Network",
+"Connection"
+],
+"same": [
+"Configure proxy for this feed",
+"Set proxy settings here",
+"Define proxy for fetch"
+]
+},
+"Set the user agent for fetching this feed": {
+"other": [
+"Headers",
+"Request"
+],
+"same": [
+"Configure user agent for this feed",
+"Set UA header for fetch",
+"Define UA for request"
+]
+},
+"Settings": {
+"other": [
+"Preferences",
+"Options"
+],
+"same": [
+"System config",
+"Configuration menu",
+"Customize here"
+]
+},
+"Share": {
+"other": [
+"Shared tags",
+"Shared folder"
+],
+"same": [
+"Post to",
+"Export",
+"Distribute"
+]
+},
+"Shared bookmarks": {
+"other": [
+"Share list",
+"Public link"
+],
+"same": [
+"My collection",
+"Saved items",
+"Favorited content"
+]
+},
+"Sharing": {
+"other": [
+"Shared notes",
+"Bookmarks list"
+],
+"same": [
+"Send out",
+"Distribute",
+"Collaborate"
+]
+},
+"Shortcuts": {
+"other": [
+"Share menu",
+"Export file"
+],
+"same": [
+"Quick links",
+"Favorites",
+"Pin items"
+]
+},
+"Show all articles in favourites by default ℹ️ Applies also on labels": {
+"other": [
+"Shared folder",
+"Public archive"
+],
+"same": [
+"Default favorites",
+"Auto-save to favs",
+"Always favorite"
+]
+},
+"Show articles unfolded by default — <strong>JavaScript must be enabled</strong>": {
+"other": [
+"Share code",
+"Export draft"
+],
+"same": [
+"Expand articles by default",
+"Open items wide",
+"Show full text"
+]
+},
+"Show bookmark URL": {
+"other": [
+"Shared folder",
+"Private view"
+],
+"same": [
+"Reveal link",
+"Display URL",
+"Show address"
+]
+},
+"Show notes permanently": {
+"other": [
+"Shared tags",
+"Public link"
+],
+"same": [
+"Keep notes visible",
+"Persist notes",
+"Stay open"
+]
+},
+"Show the navigation buttons": {
+"other": [
+"Share menu",
+"Export file"
+],
+"same": [
+"Display nav buttons",
+"Show controls",
+"Enable navigation"
+]
+},
+"Sign out": {
+"other": [
+"Shared folder",
+"Public archive"
+],
+"same": [
+"Log out",
+"End session",
+"Disconnect"
+]
+},
+"Skip to main content": {
+"other": [
+"Sign out",
+"Search"
+],
+"same": [
+"Skip",
+"Go to",
+"Jump"
+]
+},
+"Sort": {
+"other": [
+"Sort by date",
+"Sort alphabetically"
+],
+"same": [
+"Arrange",
+"Order",
+"Filter"
+]
+},
+"Sort Plugins List": {
+"other": [
+"Sort ascending",
+"Sort descending"
+],
+"same": [
+"Direction",
+"Sequence",
+"Priority"
+]
+},
+"Sort order": {
+"other": [
+"Spending time",
+"Time spent"
+],
+"same": [
+"Elapsed",
+"Duration",
+"Time taken"
+]
+},
+"Spent time": {
+"other": [
+"Starred items",
+"Marked as star"
+],
+"same": [
+"Favorite",
+"Bookmarked",
+"Fav"
+]
+},
+"Starred": {
+"other": [
+"Star count",
+"Number of stars"
+],
+"same": [
+"Favorites",
+"Saved",
+"Bookmarks"
+]
+},
+"Starred 0": {
+"other": [
+"Start recording",
+"Start session"
+],
+"same": [
+"Launch",
+"Begin",
+"Initiate"
+]
+},
+"Start": {
+"other": [
+"Start date",
+"Begin date"
+],
+"same": [
+"Onset",
+"Beginning",
+"Date started"
+]
+},
+"Start date": {
+"other": [
+"Stat by user",
+"Stat by category"
+],
+"same": [
+"Statistics",
+"Stats",
+"Metrics"
+]
+},
+"Stat By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Grafana Labs Core",
+"Plugin installed count"
+],
+"same": [
+"Panel stats",
+"Installed plugins",
+"Core metrics"
+]
+},
+"State": {
+"other": [
+"Status line",
+"Subject field"
+],
+"same": [
+"State of",
+"Current state",
+"System status"
+]
+},
+"State timeline By Grafana Labs Core Installed panel plugin": {
+"other": [
+"State chart",
+"Status log"
+],
+"same": [
+"History of",
+"Timeline of",
+"Past states"
+]
+},
+"Status": {
+"other": [
+"State code",
+"Subject tag"
+],
+"same": [
+"Is status",
+"Current state",
+"System flag"
+]
+},
+"Status *": {
+"other": [
+"Status badge",
+"State pin"
+],
+"same": [
+"Marked as",
+"Flagged status",
+"Is active"
+]
+},
+"Status history By Grafana Labs Core Installed panel plugin": {
+"other": [
+"State records",
+"Status archive"
+],
+"same": [
+"Past states",
+"History log",
+"Previous status"
+]
+},
+"Status:": {
+"other": [
+"State value",
+"Subject label"
+],
+"same": [
+"Current state:",
+"System status:",
+"Is state:"
+]
+},
+"Stick the article to the top when opened — <strong>JavaScript must be enabled</strong>": {
+"other": [
+"Article pin",
+"State lock"
+],
+"same": [
+"Pin to top",
+"Sticky header",
+"Keep at top"
+]
+},
+"Sticky pagination": {
+"other": [
+"Page anchor",
+"State jump"
+],
+"same": [
+"Sticky page",
+"Fixed rows",
+"Stick pagination"
+]
+},
+"Strong (Ctrl+B)": {
+"other": [
+"Bold state",
+"Subject emphasis"
+],
+"same": [
+"Make bold",
+"Highlight text",
+"Strong font"
+]
+},
+"Subject": {
+"other": [
+"State title",
+"Status tag"
+],
+"same": [
+"Topic name",
+"Article subject",
+"Main topic"
+]
+},
+"Subject *": {
+"other": [
+"System",
+"Subject"
+],
+"same": [
+"Topic",
+"Theme",
+"Title"
+]
+},
+"Submit": {
+"other": [
+"Subject",
+"Summary"
+],
+"same": [
+"Send",
+"Go",
+"Confirm"
+]
+},
+"Subscription management": {
+"other": [
+"Support",
+"System"
+],
+"same": [
+"Manage subscriptions",
+"Handle sub",
+"Sub settings"
+]
+},
+"Subscription tools": {
+"other": [
+"Subject",
+"Summary"
+],
+"same": [
+"Overview",
+"Total",
+"Wrap-up"
+]
+},
+"Summary": {
+"other": [
+"System",
+"Subject"
+],
+"same": [
+"Help",
+"Assist",
+"Aid"
+]
+},
+"Support": {
+"other": [
+"Switch to reading view",
+"System"
+],
+"same": [
+"Use global",
+"View global",
+"Enable global"
+]
+},
+"Switch to global view": {
+"other": [
+"Subject",
+"Summary"
+],
+"same": [
+"Go normal",
+"Use standard",
+"View default"
+]
+},
+"Switch to normal view": {
+"other": [
+"Switch to global view",
+"System"
+],
+"same": [
+"Use reading",
+"View read",
+"Enable read mode"
+]
+},
+"Switch to reading view": {
+"other": [
+"Subject",
+"Support"
+],
+"same": [
+"OS",
+"Platform",
+"Framework"
+]
+},
+"System": {
+"other": [
+"Subject",
+"Summary"
+],
+"same": [
+"OS",
+"Platform"
+]
+},
+"System configuration": {
+"other": [
+"Admin profile",
+"User groups"
+],
+"same": [
+"System setup",
+"Configuration settings",
+"Global config"
+]
+},
+"Tab Admin": {
+"other": [
+"Alert triggers",
+"Dashboard widgets"
+],
+"same": [
+"Admin panel",
+"Administration menu",
+"Settings overview"
+]
+},
+"Tab Administration": {
+"other": [
+"User permissions",
+"System logs"
+],
+"same": [
+"Notification rules",
+"Rule manager",
+"Alert configuration"
+]
+},
+"Tab Alert rules": {
+"other": [
+"Data import",
+"Contact list"
+],
+"same": [
+"Notifications",
+"Alerting system",
+"Monitor settings"
+]
+},
+"Tab Alerting": {
+"other": [
+"Alert history",
+"System status"
+],
+"same": [
+"User directory",
+"All accounts",
+"Member list"
+]
+},
+"Tab All users": {
+"other": [
+"Rule editor",
+"User profile"
+],
+"same": [
+"New password",
+"Update login",
+"Change credentials"
+]
+},
+"Tab Change password": {
+"other": [
+"System config",
+"Dashboard views"
+],
+"same": [
+"Contact list",
+"Notification endpoints",
+"Alert destinations"
+]
+},
+"Tab Contact points": {
+"other": [
+"Alert settings",
+"User management"
+],
+"same": [
+"Main view",
+"Overview dashboard",
+"Analytics screen"
+]
+},
+"Tab Dashboards": {
+"other": [
+"Notification rules",
+"System preferences"
+],
+"same": [
+"External feeds",
+"API connections",
+"Data integrations"
+]
+},
+"Tab Data sources": {
+"other": [
+"Alert triggers",
+"User settings"
+],
+"same": [
+"Data pipelines",
+"Source managers",
+"Input feeds"
+]
+},
+"Tab Default preferences": {
+"other": [
+"Tab Favorites",
+"Tab Channels"
+],
+"same": [
+"Default options",
+"Basic settings",
+"Standard preferences"
+]
+},
+"Tab Groups": {
+"other": [
+"Tab Settings"
+],
+"same": [
+"Groups",
+"Collections",
+"Bundles"
+]
+},
+"Tab Library panels": {
+"other": [
+"Tab Media",
+"Tab Archive"
+],
+"same": [
+"Library views",
+"Panel layouts",
+"Workspace tabs"
+]
+},
+"Tab Notification history": {
+"other": [
+"Tab Push",
+"Tab Email"
+],
+"same": [
+"Alert logs",
+"Event records",
+"Message archives"
+]
+},
+"Tab Notification policies": {
+"other": [
+"Tab Webhooks",
+"Tap Inboxes"
+],
+"same": [
+"Alert rules",
+"Event filters",
+"Message triggers"
+]
+},
+"Tab Organization users": {
+"other": [
+"Tab Admin",
+"Tab Security"
+],
+"same": [
+"Org members",
+"Team profiles",
+"User lists"
+]
+},
+"Tab Organizations": {
+"other": [
+"Tab Billing",
+"Tab Projects"
+],
+"same": [
+"Organizations",
+"Teams",
+"Departments"
+]
+},
+"Tab Playlists": {
+"other": [
+"Tab Media",
+"Tab Queue"
+],
+"same": [
+"Playlists",
+"Lists",
+"Curations"
+]
+},
+"Tab Plugins": {
+"other": [
+"Tab Marketplace",
+"Tab Integrations"
+],
+"same": [
+"Extensions",
+"Add-ons",
+"Modules"
+]
+},
+"Tab Profile": {
+"other": [
+"Tab Dashboard",
+"Tab Settings"
+],
+"same": [
+"Profile",
+"Account",
+"Identity"
+]
+},
+"Tab Service accounts": {
+"other": [
+"Tab Services",
+"Tab Accounts"
+],
+"same": [
+"Account tabs",
+"Service Account management",
+"My Service accounts"
+]
+},
+"Tab Settings": {
+"other": [
+"Tab Options",
+"Tab Preferences"
+],
+"same": [
+"System settings",
+"Configuration",
+"App setup"
+]
+},
+"Tab Silences": {
+"other": [
+"Tab Quiet hours",
+"Tab Notifications"
+],
+"same": [
+"Muted items",
+"Silent notifications",
+"No alerts"
+]
+},
+"Tab Snapshots": {
+"other": [
+"Tab Checkpoints",
+"Tab History"
+],
+"same": [
+"Time points",
+"Saved states",
+"Instant captures"
+]
+},
+"Tab Stats and license": {
+"other": [
+"Tab Billing",
+"Tab Quotas"
+],
+"same": [
+"Metrics overview",
+"License details",
+"Usage report"
+]
+},
+"Tab Teams": {
+"other": [
+"Tab Departments",
+"Tab Groups"
+],
+"same": [
+"Work groups",
+"Collaboration units",
+"Team structures"
+]
+},
+"Tab Users": {
+"other": [
+"Tab Profiles",
+"Tab Employees"
+],
+"same": [
+"Member list",
+"User directory",
+"Staff roster"
+]
+},
+"Tab admin": {
+"other": [
+"Tab Management",
+"Tab Oversight"
+],
+"same": [
+"Admin controls",
+"Super user panel",
+"Root access"
+]
+},
+"Table": {
+"other": [
+"Tab Charts",
+"Tab Graphs"
+],
+"same": [
+"Data rows",
+"Grid view",
+"List display"
+]
+},
+"Table (old) By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Tab Deprecated",
+"Tab Old"
+],
+"same": [
+"Legacy table",
+"Old format",
+"Previous version"
+]
+},
+"Table By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Plugin tags",
+"Tagged items"
+],
+"same": [
+"Core installed",
+"Table panel",
+"Grafana plugins"
+]
+},
+"Tag filter": {
+"other": [
+"Tag groups",
+"Tagged data"
+],
+"same": [
+"Filter by tag",
+"Tag selector",
+"Tag picker"
+]
+},
+"Tag grouping": {
+"other": [
+"Filter tags",
+"Tagged items"
+],
+"same": [
+"Group tags",
+"Tag clusters",
+"Tag sets"
+]
+},
+"Tag search": {
+"other": [
+"Tag groups",
+"Tagged data"
+],
+"same": [
+"Search tags",
+"Find tag",
+"Query tag"
+]
+},
+"Tagging rules": {
+"other": [
+"Filter tags",
+"Group tags"
+],
+"same": [
+"Rule definitions",
+"Tag policies"
+]
+},
+"Tags": {
+"other": [
+"Tag filter",
+"Tag search"
+],
+"same": [
+"Manage tags",
+"Edit tags",
+"Tag inventory"
+]
+},
+"Tags 0": {
+"other": [
+"Tag groups",
+"Tagged data"
+],
+"same": [
+"Counted tags",
+"Tag statistics",
+"Tag metrics"
+]
+},
+"Task list": {
+"other": [
+"Tagging rules",
+"Task tags"
+],
+"same": [
+"Job queue",
+"Action log"
+]
+},
+"Tempo By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Plugin tags",
+"Tagged data"
+],
+"same": [
+"Datasource plugin",
+"Tempo installed",
+"Grafana Tempo"
+]
+},
+"TestData By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Test tags",
+"Tag filter"
+],
+"same": [
+"Test datasource",
+"Data source info",
+"Grafana testing"
+]
+},
+"Text By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Text by Theme",
+"Formatting Time"
+],
+"same": [
+"Grafana",
+"Panel Plugin",
+"Installed"
+]
+},
+"Text formatting": {
+"other": [
+"Theme Text",
+"Time Formatting"
+],
+"same": [
+"Format",
+"Style",
+"Layout"
+]
+},
+"Theme": {
+"other": [
+"Text Theme",
+"Time Zone"
+],
+"same": [
+"Appearance",
+"Design",
+"Color"
+]
+},
+"Third-party libraries": {
+"other": [
+"Time Library",
+"Theme Three"
+],
+"same": [
+"External",
+"Third",
+"Library"
+]
+},
+"Thumbnail": {
+"other": [
+"Time Thumbnail",
+"Text Zone"
+],
+"same": [
+"Preview",
+"Image",
+"Miniature"
+]
+},
+"Time range selected: Last 6 hours": {
+"other": [
+"Time Range",
+"Theme Last"
+],
+"same": [
+"Duration",
+"Period",
+"Selection"
+]
+},
+"Time series By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Text Time",
+"Time Series"
+],
+"same": [
+"Grafana",
+"Panel",
+"Plugin"
+]
+},
+"Time tracking": {
+"other": [
+"Theme Zone"
+],
+"same": [
+"Duration",
+"Watch",
+"Tracking"
+]
+},
+"Time zone": {
+"other": [
+"Text Third"
+],
+"same": [
+"Region",
+"Location",
+"Clock"
+]
+},
+"Time zone picker": {
+"other": [
+"Time Picker",
+"Theme Zone"
+],
+"same": [
+"Selector",
+"Picker",
+"Chooser"
+]
+},
+"Timeout in seconds": {
+"other": [
+"Trace ID",
+"Time zone"
+],
+"same": [
+"Seconds limit",
+"Timeout duration",
+"Wait time"
+]
+},
+"Title": {
+"other": [
+"To advanced tutorials",
+"Traces By Grafana Labs Core Installed panel plugin"
+],
+"same": [
+"Name",
+"Page title",
+"Heading"
+]
+},
+"To advanced tutorials": {
+"other": [
+"Title",
+"Toggle favourite"
+],
+"same": [
+"Advanced learning path",
+"Pro tutorials link",
+"Go deeper"
+]
+},
+"To basic tutorials": {
+"other": [
+"Timeout in seconds",
+"Toggle menu"
+],
+"same": [
+"Beginner guides",
+"Start here",
+"Basic tutorials link"
+]
+},
+"Toggle favourite": {
+"other": [
+"To advanced tutorials",
+"Traces By Grafana Labs Core Installed panel plugin"
+],
+"same": [
+"Mark as favorite",
+"Star this item",
+"Save to favorites"
+]
+},
+"Toggle menu": {
+"other": [
+"Title",
+"Toggle read"
+],
+"same": [
+"Open navigation",
+"Toggle sidebar",
+"Show menu"
+]
+},
+"Toggle read": {
+"other": [
+"To advanced tutorials",
+"Traces By Grafana Labs Core Installed panel plugin"
+],
+"same": [
+"Mark as unread",
+"Open article",
+"Read status"
+]
+},
+"Toggle top search bar": {
+"other": [
+"Title",
+"Tracker"
+],
+"same": [
+"Show search",
+"Open top bar",
+"Activate search"
+]
+},
+"Traces By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Timeout in seconds",
+"Toggle menu"
+],
+"same": [
+"Installed Plugins",
+"Panel plugins list",
+"Grafana Core Add-ons"
+]
+},
+"Tracker": {
+"other": [
+"Title",
+"Traces By Grafana Labs Core Installed panel plugin"
+],
+"same": [
+"Progress meter",
+"Tracking tool",
+"Activity log"
+]
+},
+"Tracker *": {
+"other": [
+"Tracking",
+"Monitoring"
+],
+"same": [
+"Status",
+"Active",
+"Running"
+]
+},
+"Trackers": {
+"other": [
+"Tracing",
+"Observing"
+],
+"same": [
+"Devices",
+"Assets",
+"Units"
+]
+},
+"Trend By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Analytics",
+"Metrics"
+],
+"same": [
+"Filter by",
+"Group By",
+"Sort By"
+]
+},
+"Tutorials": {
+"other": [
+"Learnings",
+"Studies"
+],
+"same": [
+"Docs",
+"Help",
+"Guide"
+]
+},
+"Two-factor authentication:": {
+"other": [
+"Security",
+"Auth"
+],
+"same": [
+"Enable",
+"Activate",
+"Turn on"
+]
+},
+"Type of feed source": {
+"other": [
+"Updates",
+"Streams"
+],
+"same": [
+"Feed type",
+"Source kind",
+"Data format"
+]
+},
+"URL": {
+"other": [
+"Paths",
+"Sites"
+],
+"same": [
+"Web address",
+"Link",
+"Address"
+]
+},
+"Uncategorized": {
+"other": [
+"Categories",
+"Tags"
+],
+"same": [
+"Other",
+"Misc",
+"Unassigned"
+]
+},
+"Underline (Ctrl+U)": {
+"other": [
+"Emphasis",
+"Highlight"
+],
+"same": [
+"Underline text",
+"Bottom line",
+"Bold line"
+]
+},
+"Unordered list": {
+"other": [
+"Ordering",
+"Numbering"
+],
+"same": [
+"Bullet points",
+"List style",
+"Checkmarks"
+]
+},
+"Unread 0": {
+"other": [
+"unseen items",
+"missed posts"
+],
+"same": [
+"new",
+"fresh",
+"pending"
+]
+},
+"Unread bookmarks": {
+"other": [
+"unread tabs",
+"unviewed links"
+],
+"same": [
+"missing",
+"new",
+"fresh"
+]
+},
+"Untagged entries (0)": {
+"other": [
+"unsorted files",
+"untitled docs"
+],
+"same": [
+"labeled",
+"tagged",
+"marked"
+]
+},
+"Unwatch": {
+"other": [
+"unfollow user",
+"untrack video"
+],
+"same": [
+"stop",
+"pause",
+"disable"
+]
+},
+"Update feeds": {
+"other": [
+"fetch updates",
+"load news"
+],
+"same": [
+"refresh",
+"sync",
+"reload"
+]
+},
+"Update organization name": {
+"other": [
+"set group name",
+"label company"
+],
+"same": [
+"edit",
+"change",
+"modify"
+]
+},
+"Updated": {
+"other": [
+"last seen",
+"just received"
+],
+"same": [
+"current",
+"fresh",
+"new"
+]
+},
+"Updated issues": {
+"other": [
+"fresh tasks",
+"latest tickets"
+],
+"same": [
+"recent",
+"new",
+"updated"
+]
+},
+"Upload": {
+"other": [
+"add file",
+"drop items"
+],
+"same": [
+"send",
+"post",
+"share"
+]
+},
+"Use Cookies when fetching the article content": {
+"other": [
+"accept tracking",
+"use history"
+],
+"same": [
+"allow",
+"enable",
+"permit"
+]
+},
+"Use Docker to install wallabag": {
+"other": [
+"Use Docker to build images",
+"Use Docker to manage containers"
+],
+"same": [
+"Docker setup",
+"Docker install",
+"Docker run"
+]
+},
+"Use lazy load mode to load pictures — <strong>JavaScript must be enabled</strong>": {
+"other": [
+"Enable lazy loading for text",
+"Disable lazy loading for audio"
+],
+"same": [
+"Lazy loading mode",
+"Lazy load setting",
+"Load on demand"
+]
+},
+"User information": {
+"other": [
+"Edit user preferences",
+"View user history"
+],
+"same": [
+"User data",
+"Profile info",
+"Account details"
+]
+},
+"User queries": {
+"other": [
+"Filter query results",
+"Export query logs"
+],
+"same": [
+"Search queries",
+"Input search",
+"Query list"
+]
+},
+"User:": {
+"other": [
+"Select user role",
+"Assign user status"
+],
+"same": [
+"I am",
+"My name is",
+"Hello"
+]
+},
+"Username": {
+"other": [
+"Update username",
+"Change display name"
+],
+"same": [
+"User ID",
+"Account name",
+"Login handle"
+]
+},
+"Users": {
+"other": [
+"Add new member",
+"Remove guest user"
+],
+"same": [
+"Member list",
+"Guest users",
+"Active accounts"
+]
+},
+"Users and access": {
+"other": [
+"Grant user access",
+"Revoke user permission"
+],
+"same": [
+"Users and permissions",
+"Access rights",
+"Role management"
+]
+},
+"Verify SSL security": {
+"other": [
+"Disable SSL check",
+"Force HTTPS only"
+],
+"same": [
+"Check SSL",
+"Verify security",
+"Validate certificate"
+]
+},
+"View": {
+"other": [
+"Save current view",
+"Clear history logs"
+],
+"same": [
+"Look at",
+"Review",
+"Inspect"
+]
+},
+"View all issues": {
+"other": [
+"View comments",
+"Check status"
+],
+"same": [
+"See all tickets",
+"List every bug",
+"Browse open items"
+]
+},
+"View as list": {
+"other": [
+"Sort by date",
+"Filter view"
+],
+"same": [
+"Show as list",
+"Display in table",
+"List format"
+]
+},
+"View by folders": {
+"other": [
+"Show flat list",
+"View hierarchy"
+],
+"same": [
+"Group by folder",
+"See folder groups",
+"Organize by folders"
+]
+},
+"View roadmap": {
+"other": [
+"Check schedule",
+"Review milestones"
+],
+"same": [
+"See roadmap",
+"View plan",
+"Look at timeline"
+]
+},
+"Warn me when leaving a page with unsaved text": {
+"other": [
+"Save draft now",
+"Clear changes"
+],
+"same": [
+"Alert on exit",
+"Notify if unsaved",
+"Prompt before leaving"
+]
+},
+"Watch": {
+"other": [
+"Star project",
+"Report bug"
+],
+"same": [
+"Subscribe",
+"Follow",
+"Track updates"
+]
+},
+"Watched issues": {
+"other": [
+"Unwatch now",
+"Manage feeds"
+],
+"same": [
+"Subscribed items",
+"My watch list",
+"Tracked issues"
+]
+},
+"Week start": {
+"other": [
+"Set calendar",
+"Pick timezone"
+],
+"same": [
+"Start date",
+"Week begins",
+"First day of week"
+]
+},
+"Welcome By Grafana Labs Core Installed panel plugin": {
+"other": [
+"View logs",
+"Check version"
+],
+"same": [
+"Plugin installed",
+"Grafana update",
+"New component added"
+]
+},
+"Welcome text": {
+"other": [
+"Edit header",
+"Save greeting"
+],
+"same": [
+"Custom message",
+"Intro text",
+"Say hello"
+]
+},
+"Who is behind wallabag": {
+"other": [
+"Support",
+"About Us"
+],
+"same": [
+"Creator",
+"Developer",
+"Author"
+]
+},
+"Wiki": {
+"other": [
+"Documentation",
+"Manuals"
+],
+"same": [
+"Reference",
+"Docs",
+"Knowledge Base"
+]
+},
+"Wiki history compression": {
+"other": [
+"Updates",
+"Modifications"
+],
+"same": [
+"Revision Log",
+"Change History",
+"Timeline"
+]
+},
+"With annotations 0": {
+"other": [
+"Comments",
+"Remarks"
+],
+"same": [
+"Noted",
+"Tagged",
+"Marked"
+]
+},
+"Workflow": {
+"other": [
+"Method",
+"Procedure"
+],
+"same": [
+"Process",
+"Pipeline",
+"Sequence"
+]
+},
+"XY Chart By Grafana Labs Core Installed panel plugin": {
+"other": [
+"Metrics",
+"Data Viz"
+],
+"same": [
+"Graph",
+"Plot",
+"Chart"
+]
+},
+"Zipkin By Grafana Labs Core Installed datasource plugin": {
+"other": [
+"Monitoring",
+"Observability"
+],
+"same": [
+"Trace",
+"Spans",
+"Distributed Logs"
+]
+},
+"Zoom out time range": {
+"other": [
+"Expand",
+"Widen"
+],
+"same": [
+"View Less",
+"Narrow Scope",
+"Reduce Range"
+]
+},
+"about": {
+"other": [
+"Help",
+"Contact"
+],
+"same": [
+"Info",
+"Details",
+"Overview"
+]
+},
+"account_circle": {
+"other": [
+"Settings",
+"Sign Out"
+],
+"same": [
+"User Profile",
+"My Account",
+"Login"
+]
+},
+"add": {
+"other": [
+"add a new item",
+"create entry"
+],
+"same": [
+"submit",
+"post",
+"save"
+]
+},
+"adding": {
+"other": [
+"adding a file",
+"appending text"
+],
+"same": [
+"inserting",
+"putting in",
+"including"
+]
+},
+"admin": {
+"other": [
+"admin rights",
+"guest access"
+],
+"same": [
+"administrator",
+"superuser",
+"chief"
+]
+},
+"admin panel": {
+"other": [
+"panel settings",
+"admin tools"
+],
+"same": [
+"control center",
+"dashboard",
+"hub"
+]
+},
+"admin@example.net": {
+"other": [
+"admin@domain.org",
+"support@example.com"
+],
+"same": [
+"contact us",
+"reach out",
+"email here"
+]
+},
+"agento11y: open source safety and observability for local coding agents, by Grafana Labs": {
+"other": [
+"agento security",
+"code agent guard"
+],
+"same": [
+"open safety suite",
+"local coding watch",
+"graf observability"
+]
+},
+"amber": {
+"other": [
+"amber status",
+"orange warning"
+],
+"same": [
+"yellow",
+"honey",
+"deep gold"
+]
+},
+"apps": {
+"other": [
+"web apps",
+"mobile apps"
+],
+"same": [
+"programs",
+"software",
+"tools"
+]
+},
+"bookmarklet": {
+"other": [
+"bookmark a site",
+"save favorite"
+],
+"same": [
+"link",
+"shortcut",
+"widget"
+]
+},
+"browser extension": {
+"other": [
+"install extension",
+"load plugin"
+],
+"same": [
+"browser plugin",
+"chrome extension",
+"addon"
+]
+},
+"clients": {
+"other": [
+"customers",
+"contacts"
+],
+"same": [
+"users",
+"accounts",
+"members"
+]
+},
+"dashboards Create your first dashboard": {
+"other": [
+"screenshots",
+"summaries"
+],
+"same": [
+"control panels",
+"views",
+"overviews"
+]
+},
+"data sources Add your first data source": {
+"other": [
+"analytics",
+"metrics"
+],
+"same": [
+"data feeds",
+"input streams",
+"connections"
+]
+},
+"filter nodes": {
+"other": [
+"sort nodes",
+"group nodes"
+],
+"same": [
+"node filters",
+"node filtering"
+]
+},
+"grafana.com": {
+"other": [
+"cloudflare.com",
+"nginx.org"
+],
+"same": [
+"grafana.io",
+"grafanainfo.com"
+]
+},
+"https://getpocket.com/developer/docs/authentication": {
+"other": [
+"https://example.com/login",
+"https://api.example.com/oauth"
+],
+"same": [
+"https://getpocket.com/dev/auth",
+"https://getpocket.com/api/token"
+]
+},
+"https://www.wallabag.org": {
+"other": [
+"github.com",
+"reddit.com"
+],
+"same": [
+"www.wallabag.org",
+"wallabag.io",
+"wallabag.net"
+]
+},
+"importing": {
+"other": [
+"exporting",
+"downloading"
+],
+"same": [
+"bringing in",
+"uploading"
+]
+},
+"info": {
+"other": [
+"settings",
+"profile"
+],
+"same": [
+"details",
+"help"
+]
+},
+"is administrator": {
+"other": [
+"is guest",
+"is editor"
+],
+"same": [
+"admin mode",
+"super user"
+]
+},
+"less than a minute": {
+"other": [
+"minutes ago",
+"time left"
+],
+"same": [
+"under 1 min",
+"fewer than a minute",
+"< 1 minute"
+]
+},
+"live_help": {
+"other": [
+"live chat",
+"user support"
+],
+"same": [
+"help now",
+"ask for help",
+"get assistance"
+]
+},
+"myreadspeed": {
+"other": [
+"typing speed",
+"run rate"
+],
+"same": [
+"my speed",
+"reading pace",
+"fast read"
+]
+},
+"on GitHub": {
+"other": [
+"open source code",
+"source control"
+],
+"same": [
+"GitHub account",
+"on GitHub profile",
+"visit GitHub"
+]
+},
+"open source": {
+"other": [
+"closed source",
+"proprietary code"
+],
+"same": [
+"open source software",
+"free software",
+"OS license"
+]
+},
+"options documentation": {
+"other": [
+"software specs",
+"technical guide"
+],
+"same": [
+"doc options",
+"help docs",
+"guide settings"
+]
+},
+"plugins": {
+"other": [
+"theme packs",
+"core modules"
+],
+"same": [
+"extensions",
+"add-ons",
+"mods"
+]
+},
+"search": {
+"other": [
+"filter list",
+"sort results"
+],
+"same": [
+"look up",
+"find content",
+"browse queries"
+]
+},
+"shared bookmarks page": {
+"other": [
+"private folder",
+"public pins"
+],
+"same": [
+"bookmark collection",
+"saved links",
+"shared saves"
+]
+},
+"tutorial Data source and dashboards Grafana fundamentals Set up and understand Grafana if you have no prior experience. ": {
+"other": [
+"learn Grafana",
+"dashboard guide"
+],
+"same": [
+"Grafana basics",
+"start with Grafana",
+"intro to dashboards"
+]
+},
+"users": {
+"other": [
+"wallabag app",
+"read later list"
+],
+"same": [
+"my profile",
+"account settings",
+"user details"
+]
+},
+"wallabag": {
+"other": [
+"wallabag logo",
+"website builder"
+],
+"same": [
+"the reader",
+"your library",
+"saved articles"
+]
+},
+"wallabag logo": {
+"other": [
+"wallabag reader",
+"website preview"
+],
+"same": [
+"brand icon",
+"app logo",
+"site emblem"
+]
+},
+"website": {
+"other": [
+"wallabag logo",
+"website map"
+],
+"same": [
+"older posts",
+"prior dates",
+"archived feed"
+]
+},
+"« Previous": {
+"other": [
+"wallabag logo",
+"website search"
+],
+"same": [
+"return home",
+"go forward",
+"skip ahead"
+]
+},
+"← Go back to your RSS feeds": {
+"other": [
+"wallabag logo",
+"website address"
+],
+"same": [
+"RSS feed",
+"subscription link",
+"feed output"
+]
+},
+"↗️": {
+"other": [
+"wallabag logo",
+"website footer"
+],
+"same": [
+"up arrow",
+"scroll up",
+"back to top"
+]
+},
+"☆": {
+"other": [
+"wallabag logo",
+"website stars"
+],
+"same": [
+"star rating",
+"bookmark this",
+"favorite item"
+]
+},
+"☑️": {
+"other": [
+"wallabag logo",
+"website box"
+],
+"same": [
+"check mark",
+"done status",
+"selected item"
+]
+},
+"⚙️": {
+"other": [
+"wallabag logo",
+"website config"
+],
+"same": [
+"settings menu",
+"options list",
+"configure tool"
+]
+},
+"➕": {
+"other": [
+"Decrease",
+"Minus"
+],
+"same": [
+"Increase",
+"More",
+"Plus"
+]
+},
+"⬆️": {
+"other": [
+"Down",
+"Lower"
+],
+"same": [
+"Up",
+"Higher",
+"Go up"
+]
+},
+"⭐": {
+"other": [
+"Unlike",
+"Unstar"
+],
+"same": [
+"Favorite",
+"Starred",
+"Like"
+]
+},
+"📎 Add bookmark": {
+"other": [
+"Bookmark this",
+"Remove bookmark"
+],
+"same": [
+"Save",
+"Mark",
+"Keep"
+]
+},
+"📑": {
+"other": [
+"Previous",
+"Backward"
+],
+"same": [
+"Next",
+"Forward",
+"Advance"
+]
+},
+"📖": {
+"other": [
+"Close",
+"Exit"
+],
+"same": [
+"Read",
+"Open",
+"View"
+]
+},
+"📜": {
+"other": [
+"Hide",
+"Collapse"
+],
+"same": [
+"Show",
+"Reveal",
+"Display"
+]
+},
+"📣": {
+"other": [
+"Silent",
+"Quiet"
+],
+"same": [
+"Alert",
+"Notify",
+"Warn"
+]
+},
+"📰": {
+"other": [
+"Archive",
+"Old post"
+],
+"same": [
+"News",
+"Feed",
+"Update"
+]
+},
+"🔃": {
+"other": [
+"Flatten",
+"Square"
+],
+"same": [
+"Rotate",
+"Turn",
+"Spin"
+]
+},
+"🔍": {
+"other": [
+"filter",
+"close"
+],
+"same": [
+"search",
+"find",
+"look"
+]
+},
+"🔑": {
+"other": [
+"open",
+"unlock"
+],
+"same": [
+"lock",
+"key",
+"access"
+]
+},
+"🔲": {
+"other": [
+"arrow",
+"menu"
+],
+"same": [
+"box",
+"square",
+"grid"
+]
+},
+"🔽": {
+"other": [
+"up",
+"next"
+],
+"same": [
+"down",
+"less",
+"minus"
+]
+}
+}

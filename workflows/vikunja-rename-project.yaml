@@ -57,6 +57,8 @@ steps:
   - ${project}
   - Edit This Project
   - Parent Project
+  - Description
+  - Color
 - id: fill-project-title
   action: fill
   value: ${new_title}
@@ -112,6 +114,8 @@ steps:
   - The project was successfully updated.
   - Success
   allow_requests:
+  - POST /api/v1/projects/{n}
+  must_send:
   - POST /api/v1/projects/{n}
 version: 1
 background:

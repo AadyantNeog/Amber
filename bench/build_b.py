@@ -76,7 +76,7 @@ def walk(browser, job) -> dict:
                 out["end"] = f"could not {step.action} {step.id}: {e.message.splitlines()[0]}"
                 break
             session.settle()
-            if step.action != "goto" and (problem := unmet(session, step, sent, made.background)):
+            if step.action != "goto" and (problem := unmet(session, step, sent, made.with_inputs())):
                 out["notes"].append(f"{step.id}: {problem}")
         session.settle()
         verdict = judge_data(inst, session, task, version)

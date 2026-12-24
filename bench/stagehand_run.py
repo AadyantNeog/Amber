@@ -15,6 +15,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.request
 from pathlib import Path
 
 from playwright.sync_api import Error, sync_playwright
@@ -117,6 +118,12 @@ def start_node():
                             stderr=subprocess.DEVNULL, text=True, encoding="utf-8")
 
 
+def unload(model: str = "qwen3.5:4b") -> None:
+    """The model server keeps every past prompt in memory; dropping the model gives it back."""
+    body = json.dumps({"model": model, "keep_alive": 0}).encode()
+    urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:11434/api/generate", body), timeout=30).read()
+
+
 def main(which: str = "dev", limit: str = "0") -> int:
     answers = stored("stagehand", which)
     todo = [c for c in load(which) if c.id not in answers]
@@ -131,6 +138,8 @@ def main(which: str = "dev", limit: str = "0") -> int:
                 print(f"{case.id}: {type(e).__name__}: {str(e)[:200]}", flush=True)
                 node.kill()
                 node = start_node()
+            if n % 30 == 29:
+                unload()
             if n % 20 == 19 or case is todo[-1]:
                 store("stagehand", which, answers, f"@browserbasehq/stagehand {VERSION}, selfHeal on, qwen3.5:4b")
     node.kill()

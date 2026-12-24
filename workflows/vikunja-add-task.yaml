@@ -106,6 +106,8 @@ steps:
   - ${task_title}
   allow_requests:
   - PUT /api/v1/projects/{n}/tasks
+  must_send:
+  - PUT /api/v1/projects/{n}/tasks
 version: 1
 background:
 - POST /api/v1/user/token

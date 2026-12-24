@@ -72,6 +72,11 @@ def rows(cases: list[Repair], answers: dict, checks: bool, cutoff: float = 0.0) 
         base = {"case": case, "confidence": a["confidence"], "seconds": a.get("seconds", 0),
                 "model_calls": a.get("model_calls", int("model" in a)),
                 "tokens": a.get("tokens", (a.get("model") or {}).get("tokens_in", 0) + (a.get("model") or {}).get("tokens_out", 0))}
+        if a["index"] is None and a.get("outside_list"):
+            # Stagehand acted on something that is not a control, such as a piece of plain text, and
+            # reported success. It saved a repair, and that repair cannot be right.
+            out.append(Row(choice=None, outcome=FALSE_HEAL, **base))
+            continue
         if a["index"] is None or a["confidence"] < cutoff:
             out.append(Row(choice=None, outcome=stopped(case), stopped_by="proposer", **base))
             continue

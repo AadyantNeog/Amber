@@ -78,5 +78,9 @@ class Recorder:
                 "controls_after": sorted({o["name"] for o in after["others"] if o["name"]}),
                 "data_changes": [f"{r['method']} {url_shape(r['url'])}" for r in sent
                                  if changes_data(r["method"], r["url"], r["kind"])],
+                # The ones that do the saving: anything but a GET, or a GET that opened a page. A token on
+                # a background GET is usually just how the page fetches one of its parts.
+                "saves": [f"{r['method']} {url_shape(r['url'])}" for r in sent
+                          if changes_data(r["method"], r["url"], r["kind"]) and (r["method"] != "GET" or r["kind"] == "document")],
             })
         return {"start": self.start_path, "steps": steps}

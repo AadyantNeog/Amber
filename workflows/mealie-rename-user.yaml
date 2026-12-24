@@ -84,6 +84,8 @@ steps:
   - User updated
   allow_requests:
   - PUT /api/users/8399d20c-9231-435a-ac56-d84fd0a65280
+  must_send:
+  - PUT /api/users/8399d20c-9231-435a-ac56-d84fd0a65280
 version: 1
 background: []
 reviewed_by: null

@@ -206,7 +206,9 @@ def log_in(browser: Browser, inst: Instance) -> dict:
         page.goto(inst.app.login_path)
         secret = page.locator("input[type=password]").first
         secret.wait_for(state="visible", timeout=30_000)
-        page.locator("input[type=text]:visible, input[type=email]:visible, input:not([type]):visible").first.fill(user)
+        # The name goes in the last text field before the password: a search box may come first.
+        page.locator("xpath=(//input[@type='password'])[1]/preceding::input[not(@type) or @type='text' or @type='email']"
+                     "[1]").fill(user)
         secret.fill(password)
         secret.press("Enter")
         page.wait_for_url(lambda url: "login" not in url and "signin" not in url, timeout=30_000)

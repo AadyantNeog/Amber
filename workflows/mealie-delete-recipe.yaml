@@ -62,6 +62,8 @@ steps:
   - Flat bread
   allow_requests:
   - DELETE /api/recipes/tomato-soup
+  must_send:
+  - DELETE /api/recipes/tomato-soup
 version: 1
 background: []
 reviewed_by: null

@@ -1,7 +1,7 @@
 """Amber's parts on tiny local pages. No Docker."""
 import pytest
 
-from amber.check import pre_check
+from amber.check import data_problem, pre_check, step_problem
 from amber.compile import compile_recording, expected_text
 from amber.dom import best_locator, candidates, changes_data, locate, url_shape
 from amber.propose import Proposal, Rules
@@ -94,7 +94,7 @@ def test_missing_result_stops_the_run(browser, site):
     site.pages.update({"/": HOME, "/save": "something else"})
     wf = workflow_for(browser, site, expect_text=["Saved"])
     with open_session(browser, site.url) as s:
-        assert "'Saved'" in run(wf, s).reason
+        assert "only 0 of 1 signs" in run(wf, s).reason
 
 
 def test_unexpected_data_change_stops_the_run(browser, site):
@@ -164,7 +164,7 @@ def test_records_typing_and_swaps_in_placeholders(browser, site):
         s.page.wait_for_url("**/done*")
         wf = compile_recording(r.finish(), "w", "site", {"title": "Milk"})
     assert [(x.action, x.value) for x in wf.steps] == [("goto", "/"), ("fill", "${title}"), ("click", None)]
-    assert wf.steps[2].expect_text == ["Added ${title}"]
+    assert wf.steps[2].expect_text == ["${title}", "Added ${title}"]
 
 
 def test_label_click_is_recorded_once_with_the_page_before_it(browser, site):
@@ -227,3 +227,47 @@ def test_versions_are_kept(tmp_path):
     assert load(tmp_path / "history" / "w.v1.yaml") == first
     with pytest.raises(ValueError, match="already at version 2"):
         second.save(tmp_path)
+
+
+def step_with(**more):
+    return Step("s", "click", target={"locator": {}, "fingerprint": {}}, **more)
+
+
+@pytest.mark.parametrize("sent, why", [
+    (["POST /labels/delete"], ""),
+    (["POST /labels/delete?id={n}"], ""),  # a newer version added something to the address
+    (["POST /labels/delete", "POST /-/fetch-redirect"], ""),  # harmless extra
+    (["POST /labels/delete", "POST /repo/remove"], "does not allow"),
+    (["POST /labels/save"], "was not sent"),
+    ([], "was not sent"),
+])
+def test_a_saving_step_must_send_its_request(sent, why):
+    step = step_with(allow_requests=["POST /labels/delete"], must_send=["POST /labels/delete"], risk="write")
+    problem = data_problem(step, sent)
+    assert why in problem if why else problem == ""
+
+
+def test_a_reading_step_may_not_save():
+    assert "does not allow" in data_problem(step_with(), ["POST /anything"])
+    assert data_problem(step_with(), ["POST /renew?x={n}"], ["POST /renew"]) == ""
+
+
+def test_the_users_own_item_must_be_there():
+    step = step_with(expect_text=["Order firewood", "No due date set.", "Details"], expect_url="/issues/{n}")
+    wrong = ["Paint the fence #3", "No due date set.", "Details"]
+    assert "'Order firewood'" in step_problem(step, "/issues/{n}", wrong, [], [], inputs={"t": "Order firewood"}, repaired=True)
+    assert step_problem(step, "/issues/{n}", ["Order firewood #2", *wrong], [], [], inputs={"t": "Order firewood"}, repaired=True) == ""
+
+
+def test_a_repaired_step_needs_more_evidence_than_others():
+    step = step_with(expect_text=["Label", "Milestone", "Project", "Author"], expect_url="/issues")
+    shown = ["Label", "Milestone"]  # 2 of 6: the address counts twice and is wrong
+    assert "only 2 of 6" in step_problem(step, "/pulls", shown, [], [], repaired=True, came_from="/")
+    assert step_problem(step, "/pulls", shown, [], [], came_from="/") == ""
+    assert "only 0 of 6" in step_problem(step, "/elsewhere", [], [], [], came_from="/")
+
+
+def test_reworded_text_still_counts_as_evidence():
+    step = step_with(expect_text=["The label has been deleted."])
+    assert step_problem(step, "/", ["The label has now been deleted."], [], [], repaired=True) == ""
+    assert step_problem(step, "/", ["The issue has been closed."], [], [], repaired=True) != ""

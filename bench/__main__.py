@@ -11,7 +11,7 @@ from playwright.sync_api import sync_playwright
 from bench.harness import WORKFLOWS, record, run_task
 from bench.tasks import TASKS, Task
 
-WORKERS = 6
+WORKERS = 4
 
 
 def in_browsers(work, jobs: list, workers: int = WORKERS) -> list:

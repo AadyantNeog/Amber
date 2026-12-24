@@ -51,6 +51,8 @@ def capture(browser, case: Repair) -> str:
             session.settle()
             found, handles = candidates(session.page)
             right = scene.right(session, handles)
+            if scene.applied and not scene.applied.in_place(session):
+                raise ValueError("the change is not in place")
             if bool(right) != case.answer_exists:
                 raise ValueError(f"right answers {right}, expected {'some' if case.answer_exists else 'none'}")
             FOLDER.mkdir(parents=True, exist_ok=True)
@@ -67,7 +69,7 @@ def capture(browser, case: Repair) -> str:
 
 if __name__ == "__main__":
     cases = load(sys.argv[1] if len(sys.argv) > 1 else "dev")
-    problems = [p for p in in_browsers(capture, cases) if p]
+    problems = [p for p in in_browsers(capture, cases, 3) if p]
     done = sum((FOLDER / f"{c.key}.json").exists() for c in cases)
     print(f"{done} of {len(cases)} pages captured")
     print("\n".join(problems))
