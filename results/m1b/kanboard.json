@@ -1,0 +1,3562 @@
+{
+ "app": "kanboard",
+ "base": "v1.2.30",
+ "saved": 203,
+ "dropped_as_noise": [],
+ "readings_disagreed": {
+  "v1.2.40": [],
+  "v1.2.50": [],
+  "v1.2.60": []
+ },
+ "pages": {
+  "base": {
+   "/dashboard": {
+    "status": 200,
+    "at": "/dashboard",
+    "opened": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true
+   },
+   "/project/create": {
+    "status": 200,
+    "at": "/project/create",
+    "opened": true
+   },
+   "/board/1": {
+    "status": 200,
+    "at": "/board/{n}",
+    "opened": true
+   },
+   "/list/1": {
+    "status": 200,
+    "at": "/list/{n}",
+    "opened": true
+   },
+   "/project/1": {
+    "status": 200,
+    "at": "/project/{n}",
+    "opened": true
+   },
+   "/project/1/edit": {
+    "status": 200,
+    "at": "/project/{n}/edit",
+    "opened": true
+   },
+   "/task/2": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true
+   },
+   "/task/2/edit": {
+    "status": 200,
+    "at": "/task/{n}/edit",
+    "opened": true
+   },
+   "/task/2 > Close this task": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true
+   },
+   "/task/2 > Remove": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true
+   },
+   "/task/2 > Add a comment": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true
+   },
+   "/?controller=TaskCreationController&action=show&project_id=1&swimlane_id=1&column_id=1": {
+    "status": 200,
+    "at": "/?action=show&column_id={n}&controller=TaskCreationController&project_id={n}&swimlane_id={n}",
+    "opened": true
+   },
+   "/user/show/1": {
+    "status": 200,
+    "at": "/user/show/{n}",
+    "opened": true
+   },
+   "/users": {
+    "status": 200,
+    "at": "/users",
+    "opened": true
+   },
+   "/settings": {
+    "status": 200,
+    "at": "/settings",
+    "opened": true
+   }
+  },
+  "v1.2.40": {
+   "/dashboard": {
+    "status": 200,
+    "at": "/dashboard",
+    "opened": true,
+    "reached": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true,
+    "reached": true
+   },
+   "/project/create": {
+    "status": 200,
+    "at": "/project/create",
+    "opened": true,
+    "reached": true
+   },
+   "/board/1": {
+    "status": 200,
+    "at": "/board/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/list/1": {
+    "status": 200,
+    "at": "/list/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/project/1": {
+    "status": 200,
+    "at": "/project/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/project/1/edit": {
+    "status": 200,
+    "at": "/project/{n}/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2/edit": {
+    "status": 200,
+    "at": "/task/{n}/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Close this task": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Remove": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Add a comment": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/?controller=TaskCreationController&action=show&project_id=1&swimlane_id=1&column_id=1": {
+    "status": 200,
+    "at": "/?action=show&column_id={n}&controller=TaskCreationController&project_id={n}&swimlane_id={n}",
+    "opened": true,
+    "reached": true
+   },
+   "/user/show/1": {
+    "status": 200,
+    "at": "/user/show/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/users": {
+    "status": 200,
+    "at": "/users",
+    "opened": true,
+    "reached": true
+   },
+   "/settings": {
+    "status": 200,
+    "at": "/settings",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "v1.2.50": {
+   "/dashboard": {
+    "status": 200,
+    "at": "/dashboard",
+    "opened": true,
+    "reached": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true,
+    "reached": true
+   },
+   "/project/create": {
+    "status": 200,
+    "at": "/project/create",
+    "opened": true,
+    "reached": true
+   },
+   "/board/1": {
+    "status": 200,
+    "at": "/board/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/list/1": {
+    "status": 200,
+    "at": "/list/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/project/1": {
+    "status": 200,
+    "at": "/project/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/project/1/edit": {
+    "status": 200,
+    "at": "/project/{n}/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2/edit": {
+    "status": 200,
+    "at": "/task/{n}/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Close this task": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Remove": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Add a comment": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/?controller=TaskCreationController&action=show&project_id=1&swimlane_id=1&column_id=1": {
+    "status": 200,
+    "at": "/?action=show&column_id={n}&controller=TaskCreationController&project_id={n}&swimlane_id={n}",
+    "opened": true,
+    "reached": true
+   },
+   "/user/show/1": {
+    "status": 200,
+    "at": "/user/show/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/users": {
+    "status": 200,
+    "at": "/users",
+    "opened": true,
+    "reached": true
+   },
+   "/settings": {
+    "status": 200,
+    "at": "/settings",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "v1.2.60": {
+   "/dashboard": {
+    "status": 200,
+    "at": "/dashboard",
+    "opened": true,
+    "reached": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true,
+    "reached": true
+   },
+   "/project/create": {
+    "status": 200,
+    "at": "/project/create",
+    "opened": true,
+    "reached": true
+   },
+   "/board/1": {
+    "status": 200,
+    "at": "/board/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/list/1": {
+    "status": 200,
+    "at": "/list/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/project/1": {
+    "status": 200,
+    "at": "/project/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/project/1/edit": {
+    "status": 200,
+    "at": "/project/{n}/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2/edit": {
+    "status": 200,
+    "at": "/task/{n}/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Close this task": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Remove": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/task/2 > Add a comment": {
+    "status": 200,
+    "at": "/task/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/?controller=TaskCreationController&action=show&project_id=1&swimlane_id=1&column_id=1": {
+    "status": 200,
+    "at": "/?action=show&column_id={n}&controller=TaskCreationController&project_id={n}&swimlane_id={n}",
+    "opened": true,
+    "reached": true
+   },
+   "/user/show/1": {
+    "status": 200,
+    "at": "/user/show/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/users": {
+    "status": 200,
+    "at": "/users",
+    "opened": true,
+    "reached": true
+   },
+   "/settings": {
+    "status": 200,
+    "at": "/settings",
+    "opened": true,
+    "reached": true
+   }
+  }
+ },
+ "locators": [
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "KB"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "KB",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "My notifications"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "My notifications",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "position",
+   "locator": {
+    "css": "body > header > div:nth-of-type(3) > div:nth-of-type(1) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "position",
+   "locator": {
+    "css": "body > header > div:nth-of-type(3) > div:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "admin",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New personal project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New personal project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Project management"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Project management",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "My activity stream"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "My activity stream",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Overview"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Overview",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "My projects"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "My projects",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "My tasks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "My tasks",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "My subtasks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "My subtasks",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Search"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Search",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/dashboard",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Default filters"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Default filters",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Users overview"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Users overview",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Sort",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#1",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Household"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/create",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Name"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Name",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/create",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Identifier"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Identifier",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/create",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Column task limits apply to each swimlane individually"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Column task limits apply to each swimlane individually",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/create",
+   "kind": "named",
+   "locator": {
+    "role": "spinbutton",
+    "name": "Task limit"
+   },
+   "planned": [],
+   "role": "spinbutton",
+   "name": "Task limit",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/create",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Save"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Save",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Configure this project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Configure this project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Board"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Board",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "List"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "List",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Filter"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Filter",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Custom filters"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Custom filters",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Category filters"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Category filters",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add a new task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Backlog",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > span > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(2) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add a new task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Ready",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(3) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add a new task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Work in progress",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(4) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add a new task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(4) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Done",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#1",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Book dentist"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Book dentist",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#2",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Pay invoice"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pay invoice",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1 comment1",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#3",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Pay insurance"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pay insurance",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#4",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/board/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Renew passport"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Renew passport",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Select All"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Select All",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Unselect All"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Unselect All",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Show subtasks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Show subtasks",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(4) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Sort",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#4",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#3",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#2",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1 comment1",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/list/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#1",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > div > div:nth-of-type(3) > div > form > div > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Custom filters",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Summary"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Summary",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(1) > ul > li:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Custom filters",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Edit project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Edit project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Predefined contents"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Predefined contents",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Public access"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Public access",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Notifications"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Notifications",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Integrations"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Integrations",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Columns"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Columns",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Swimlanes"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Swimlanes",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Categories"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Categories",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Tags"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tags",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Permissions"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Permissions",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Custom roles"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Custom roles",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Automatic actions"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Automatic actions",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Duplicate"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Duplicate",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Import Tasks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Import Tasks",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "gone",
+    "v1.2.60": "gone"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Close this project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Close this project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Remove"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Remove",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Email"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Email",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Preview",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Write your text in Markdown"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Write your text in Markdown",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Task limits apply to each swimlane individually"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Task limits apply to each swimlane individually",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Personal project"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Personal project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Project owner"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Project owner",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Start date"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Start date",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "End date"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "End date",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "spinbutton",
+    "name": "Default priority"
+   },
+   "planned": [],
+   "role": "spinbutton",
+   "name": "Default priority",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "spinbutton",
+    "name": "Lowest priority"
+   },
+   "planned": [],
+   "role": "spinbutton",
+   "name": "Lowest priority",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
+   "kind": "named",
+   "locator": {
+    "role": "spinbutton",
+    "name": "Highest priority"
+   },
+   "planned": [],
+   "role": "spinbutton",
+   "name": "Highest priority",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Activity stream"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Activity stream",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Transitions"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Transitions",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Analytics"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Analytics",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Edit the task"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Edit the task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Edit recurrence"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Edit recurrence",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Add a sub-task"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add a sub-task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Add internal link"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add internal link",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Add external link"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add external link",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Add a comment"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add a comment",
+   "results": {
+    "v1.2.40": "ambiguous",
+    "v1.2.50": "ambiguous",
+    "v1.2.60": "ambiguous"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Attach a document"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Attach a document",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Add a screenshot"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Add a screenshot",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Duplicate to project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Duplicate to project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Move to project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Move to project",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(12) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Send by email",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Move position"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Move position",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Close this task"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Close this task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Assign to me"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Assign to me",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Start now"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Start now",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(1) > summary"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Description",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(2) > summary"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Sub-Tasks",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Change subtask position"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Change subtask position",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(2) > div > table > tbody > tr > td:nth-of-type(1) > div > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(2) > div > table > tbody > tr > td:nth-of-type(1) > div > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Find the invoice number",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(3) > summary"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Internal links",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(4) > summary"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "External links",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(5) > summary"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Attachments",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > summary"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Comments",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Change sorting"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Change sorting",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > div:nth-of-type(1) > small > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Send by email",
+   "results": {
+    "v1.2.40": "now named 'Change sorting', recorded 'Send by email'",
+    "v1.2.50": "now named 'Change sorting', recorded 'Send by email'",
+    "v1.2.60": "now named 'Change sorting', recorded 'Send by email'"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(3) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Preview",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "New comment"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "New comment",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Title"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Title",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "attribute",
+   "locator": {
+    "css": "[id=\"form-tags\"]"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Color"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Color",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Assignee"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Assignee",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Category"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Category",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Priority"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Priority",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Due Date"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Due Date",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Start Date"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Start Date",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Original estimate"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Original estimate",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Time spent"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Time spent",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "spinbutton",
+    "name": "Complexity"
+   },
+   "planned": [],
+   "role": "spinbutton",
+   "name": "Complexity",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Reference"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Reference",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Close this task",
+   "kind": "attribute",
+   "locator": {
+    "css": "[id=\"modal-close-button\"]"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Close this task",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Yes"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Yes",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Close this task",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "cancel"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "cancel",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > textarea"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "New comment",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Save",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div > ul > li > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Send by email",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Preview",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > textarea"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "New comment",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/task/2 > Add a comment",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Save",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/?controller=TaskCreationController&action=show&project_id=1&swimlane_id=1&column_id=1",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Column"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Column",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/?controller=TaskCreationController&action=show&project_id=1&swimlane_id=1&column_id=1",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Create another task"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Create another task",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/?controller=TaskCreationController&action=show&project_id=1&swimlane_id=1&column_id=1",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Duplicate to multiple projects"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Duplicate to multiple projects",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "All users"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "All users",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New user"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New user",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Import"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Import",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "View all groups"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "View all groups",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "User dashboard"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "User dashboard",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Time tracking"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Time tracking",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Last logins"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Last logins",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Persistent connections"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Persistent connections",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Password reset history"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Password reset history",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Edit profile"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Edit profile",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Avatar"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Avatar",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Change password"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Change password",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Two factor authentication"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Two factor authentication",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "External accounts"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "External accounts",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "API"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "API",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/user/show/1",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Edit Authentication"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Edit Authentication",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/users",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Invite people"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Invite people",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/users",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "admin",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "About"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "About",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Application settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Application settings",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Email settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Email settings",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Project settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Project settings",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Board settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Board settings",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Tags management"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tags management",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Link labels"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Link labels",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Currency rates"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Currency rates",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Webhooks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Webhooks",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "https://kanboard.org/"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "https://kanboard.org/",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "contributors"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "contributors",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Download the database"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Download the database",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Upload the database"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Upload the database",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Optimize the database"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Optimize the database",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  }
+ ]
+}

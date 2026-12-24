@@ -1,0 +1,5097 @@
+{
+ "app": "gitea",
+ "base": "1.20.6",
+ "saved": 277,
+ "dropped_as_noise": [],
+ "readings_disagreed": {
+  "1.22.3": [],
+  "1.24.7": [],
+  "1.27.3": [],
+  "28.5.0": []
+ },
+ "pages": {
+  "base": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true
+   },
+   "/repo/create": {
+    "status": 200,
+    "at": "/repo/create",
+    "opened": true
+   },
+   "/amber/notes": {
+    "status": 200,
+    "at": "/amber/notes",
+    "opened": true
+   },
+   "/amber/notes/issues": {
+    "status": 200,
+    "at": "/amber/notes/issues",
+    "opened": true
+   },
+   "/amber/notes/issues/new": {
+    "status": 200,
+    "at": "/amber/notes/issues/new",
+    "opened": true
+   },
+   "/amber/notes/issues/1": {
+    "status": 200,
+    "at": "/amber/notes/issues/{n}",
+    "opened": true
+   },
+   "/amber/notes/labels": {
+    "status": 200,
+    "at": "/amber/notes/labels",
+    "opened": true
+   },
+   "/amber/notes/milestones": {
+    "status": 200,
+    "at": "/amber/notes/milestones",
+    "opened": true
+   },
+   "/amber/notes/milestones/new": {
+    "status": 200,
+    "at": "/amber/notes/milestones/new",
+    "opened": true
+   },
+   "/amber/notes/settings": {
+    "status": 200,
+    "at": "/amber/notes/settings",
+    "opened": true
+   },
+   "/amber/notes/_new/main/": {
+    "status": 200,
+    "at": "/amber/notes/_new/main/",
+    "opened": true
+   },
+   "/amber/notes/_edit/main/README.md": {
+    "status": 200,
+    "at": "/amber/notes/_edit/main/README.md",
+    "opened": true
+   },
+   "/amber/notes/wiki": {
+    "status": 200,
+    "at": "/amber/notes/wiki",
+    "opened": true
+   },
+   "/amber/notes/releases/new": {
+    "status": 200,
+    "at": "/amber/notes/releases/new",
+    "opened": true
+   },
+   "/user/settings": {
+    "status": 200,
+    "at": "/user/settings",
+    "opened": true
+   },
+   "/issues": {
+    "status": 200,
+    "at": "/issues",
+    "opened": true
+   }
+  },
+  "1.22.3": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/repo/create": {
+    "status": 200,
+    "at": "/repo/create",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes": {
+    "status": 200,
+    "at": "/amber/notes",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues": {
+    "status": 200,
+    "at": "/amber/notes/issues",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/new": {
+    "status": 200,
+    "at": "/amber/notes/issues/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/1": {
+    "status": 200,
+    "at": "/amber/notes/issues/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/labels": {
+    "status": 200,
+    "at": "/amber/notes/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones": {
+    "status": 200,
+    "at": "/amber/notes/milestones",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones/new": {
+    "status": 200,
+    "at": "/amber/notes/milestones/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/settings": {
+    "status": 200,
+    "at": "/amber/notes/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_new/main/": {
+    "status": 200,
+    "at": "/amber/notes/_new/main/",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_edit/main/README.md": {
+    "status": 200,
+    "at": "/amber/notes/_edit/main/README.md",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/wiki": {
+    "status": 200,
+    "at": "/amber/notes/wiki",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/releases/new": {
+    "status": 200,
+    "at": "/amber/notes/releases/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings": {
+    "status": 200,
+    "at": "/user/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/issues": {
+    "status": 200,
+    "at": "/issues",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "1.24.7": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/repo/create": {
+    "status": 200,
+    "at": "/repo/create",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes": {
+    "status": 200,
+    "at": "/amber/notes",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues": {
+    "status": 200,
+    "at": "/amber/notes/issues",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/new": {
+    "status": 200,
+    "at": "/amber/notes/issues/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/1": {
+    "status": 200,
+    "at": "/amber/notes/issues/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/labels": {
+    "status": 200,
+    "at": "/amber/notes/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones": {
+    "status": 200,
+    "at": "/amber/notes/milestones",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones/new": {
+    "status": 200,
+    "at": "/amber/notes/milestones/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/settings": {
+    "status": 200,
+    "at": "/amber/notes/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_new/main/": {
+    "status": 200,
+    "at": "/amber/notes/_new/main/",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_edit/main/README.md": {
+    "status": 200,
+    "at": "/amber/notes/_edit/main/README.md",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/wiki": {
+    "status": 200,
+    "at": "/amber/notes/wiki",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/releases/new": {
+    "status": 200,
+    "at": "/amber/notes/releases/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings": {
+    "status": 200,
+    "at": "/user/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/issues": {
+    "status": 200,
+    "at": "/issues",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "1.27.3": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/repo/create": {
+    "status": 200,
+    "at": "/repo/create",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes": {
+    "status": 200,
+    "at": "/amber/notes",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues": {
+    "status": 200,
+    "at": "/amber/notes/issues",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/new": {
+    "status": 200,
+    "at": "/amber/notes/issues/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/1": {
+    "status": 200,
+    "at": "/amber/notes/issues/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/labels": {
+    "status": 200,
+    "at": "/amber/notes/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones": {
+    "status": 200,
+    "at": "/amber/notes/milestones",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones/new": {
+    "status": 200,
+    "at": "/amber/notes/milestones/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/settings": {
+    "status": 200,
+    "at": "/amber/notes/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_new/main/": {
+    "status": 200,
+    "at": "/amber/notes/_new/main/",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_edit/main/README.md": {
+    "status": 200,
+    "at": "/amber/notes/_edit/main/README.md",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/wiki": {
+    "status": 200,
+    "at": "/amber/notes/wiki",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/releases/new": {
+    "status": 200,
+    "at": "/amber/notes/releases/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings": {
+    "status": 200,
+    "at": "/user/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/issues": {
+    "status": 200,
+    "at": "/issues",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "28.5.0": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/repo/create": {
+    "status": 200,
+    "at": "/repo/create",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes": {
+    "status": 200,
+    "at": "/amber/notes",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues": {
+    "status": 200,
+    "at": "/amber/notes/issues",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/new": {
+    "status": 200,
+    "at": "/amber/notes/issues/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/issues/1": {
+    "status": 200,
+    "at": "/amber/notes/issues/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/labels": {
+    "status": 200,
+    "at": "/amber/notes/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones": {
+    "status": 200,
+    "at": "/amber/notes/milestones",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/milestones/new": {
+    "status": 200,
+    "at": "/amber/notes/milestones/new",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/settings": {
+    "status": 200,
+    "at": "/amber/notes/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_new/main/": {
+    "status": 200,
+    "at": "/amber/notes/_new/main/",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/_edit/main/README.md": {
+    "status": 200,
+    "at": "/amber/notes/_edit/main/README.md",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/wiki": {
+    "status": 200,
+    "at": "/amber/notes/wiki",
+    "opened": true,
+    "reached": true
+   },
+   "/amber/notes/releases/new": {
+    "status": 200,
+    "at": "/amber/notes/releases/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings": {
+    "status": 200,
+    "at": "/user/settings",
+    "opened": true,
+    "reached": true
+   },
+   "/issues": {
+    "status": 200,
+    "at": "/issues",
+    "opened": true,
+    "reached": true
+   }
+  }
+ },
+ "locators": [
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Dashboard"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Dashboard",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Issues"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Issues",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Pull Requests"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pull Requests",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Milestones"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Milestones",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Explore"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Explore",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Notifications"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Notifications",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes#1",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Fix the boiler"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Fix the boiler",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "amber/notes#3"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes#3",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "amber/notes#2"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes#2",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes#1",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(7) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/recipes",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(8) > div:nth-of-type(2) > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New Repository"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New Repository",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Find a repository…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Find a repository…",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/recipes",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Powered by Gitea"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Powered by Gitea",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Licenses"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Licenses",
+   "results": {
+    "1.22.3": "link now goes to /assets/licenses.txt, recorded /assets/js/licenses.txt",
+    "1.24.7": "link now goes to /assets/licenses.txt, recorded /assets/js/licenses.txt",
+    "1.27.3": "link now goes to /assets/licenses.txt, recorded /assets/js/licenses.txt",
+    "28.5.0": "link now goes to /assets/licenses.txt, recorded /assets/js/licenses.txt"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "API"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "API",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Migrate repository."
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Migrate repository.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > form > div > div:nth-of-type(2) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Repository Name",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Make Repository Private"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Make Repository Private",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Description"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Description",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > form > div > div:nth-of-type(5) > div > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > form > div > div:nth-of-type(7) > div:nth-of-type(1) > div > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > form > div > div:nth-of-type(7) > div:nth-of-type(3) > div > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > form > div > div:nth-of-type(7) > div:nth-of-type(4) > div > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Choose a license."
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Choose a license.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Initialize Repository (Adds .gitignore, License and README)"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Initialize Repository (Adds .gitignore, License and README)",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Default Branch"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Default Branch",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Make repository a template"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Make repository a template",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/repo/create",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create Repository"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create Repository",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > nav > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pull Requests",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "notes"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "notes",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "RSS Feed"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "RSS Feed",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Unwatch"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Unwatch",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "found a <a>, recorded a <button>",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "1"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Star"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Star",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "found a <a>, recorded a <button>",
+    "28.5.0": "found a <a>, recorded a <button>"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ambiguous",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Code"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Code",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Issues 3"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Issues 3",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pull Requests",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Packages"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Packages",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Projects"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Projects",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Releases"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Releases",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Wiki"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Wiki",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Activity"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Activity",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Settings",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Manage Topics"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Manage Topics",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "1 Commit"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1 Commit",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "1 Branch"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1 Branch",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "0 Tags"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0 Tags",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "main"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "main",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "New Pull Request"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New Pull Request",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "link now goes to /amber/notes/compare/main...main?expand={n}, recorded /amber/notes/compare/main...main",
+    "1.27.3": "link now goes to /amber/notes/compare/main...main?expand={n}, recorded /amber/notes/compare/main...main",
+    "28.5.0": "link now goes to /amber/notes/compare/main...main?expand={n}, recorded /amber/notes/compare/main...main"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Go to file"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Go to file",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "menu",
+   "name": "Add File",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "HTTP"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "HTTP",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "SSH"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "SSH",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "attribute",
+   "locator": {
+    "css": "[id=\"repo-clone-url\"]"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Copy URL"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Copy URL",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "menu",
+    "name": "More Operations"
+   },
+   "planned": [],
+   "role": "menu",
+   "name": "More Operations",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > table > thead > tr > th:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "70bf0326a5"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "70bf0326a5",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > table > thead > tr > th:nth-of-type(1) > span > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Initial commit",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "README.md"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "README.md",
+   "results": {
+    "1.22.3": "ambiguous",
+    "1.24.7": "ambiguous",
+    "1.27.3": "ambiguous",
+    "28.5.0": "ambiguous"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Initial commit",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(6) > div > div > h1 > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > nav > a:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Milestones",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Labels"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Labels",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(1) > h2 > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Milestones",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Search..."
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Search...",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Search"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Search",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New Issue"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New Issue",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Check/Uncheck all items"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Check/Uncheck all items",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "3 Open"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "3 Open",
+   "results": {
+    "1.22.3": "link now goes to /amber/notes/issues?archived=false&assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=all&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=open&type=all",
+    "1.24.7": "link now goes to ?state=all&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=open&type=all",
+    "1.27.3": "link now goes to ?state=all&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=open&type=all",
+    "28.5.0": "link now goes to ?state=all&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=open&type=all"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "0 Closed"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0 Closed",
+   "results": {
+    "1.22.3": "link now goes to /amber/notes/issues?archived=false&assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=closed&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=closed&type=all",
+    "1.24.7": "link now goes to ?state=closed&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=closed&type=all",
+    "1.27.3": "link now goes to ?state=closed&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=closed&type=all",
+    "28.5.0": "link now goes to ?state=closed&type=all, recorded /amber/notes/issues?assignee={n}&labels=&milestone={n}&poster={n}&project={n}&q=&sort=&state=closed&type=all"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Check/Uncheck \"Paint the fence\""
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Paint the fence\"",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Paint the fence"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Paint the fence",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "#3"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#3",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Check/Uncheck \"Order firewood\""
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Order firewood\"",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Order firewood"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Order firewood",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "#2"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#2",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Check/Uncheck \"Fix the boiler\""
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Fix the boiler\"",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "#1"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "#1",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(3) > div:nth-of-type(3) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "amber"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Title"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Title",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add heading"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add heading",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ambiguous",
+    "1.27.3": "ambiguous",
+    "28.5.0": "ambiguous"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add bold text"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add bold text",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add italic text"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add italic text",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Quote text"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Quote text",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add code"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add code",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add a link"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add a link",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add a bullet list"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add a bullet list",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add a numbered list"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add a numbered list",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add a list of tasks"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add a list of tasks",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Mention a user or team"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Mention a user or team",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Reference an issue or pull request"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Reference an issue or pull request",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(5) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Use the legacy editor instead"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Use the legacy editor instead",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Leave a comment"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Leave a comment",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Drop files or click here to upload."
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Drop files or click here to upload.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create Issue"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create Issue",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Edit"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Edit",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "New Issue"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New Issue",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > span > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(1) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > span > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > span > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "2026-12-24 14:21:26 +00:00",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > span > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1) > span > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "2026-12-24 14:21:26 +00:00",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(3) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(3) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(5) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Close Issue"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Close Issue",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Comment"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Comment",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(15) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Unsubscribe"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Unsubscribe",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Start Time Tracking"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Start Time Tracking",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Manually Add Time"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Manually Add Time",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(21) > div:nth-of-type(2) > form > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "yyyy-mm-dd",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(21) > div:nth-of-type(2) > form > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(23) > div > form > div > div > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(23) > div > form > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(26) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Pin"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Pin",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Lock conversation"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Lock conversation",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/issues/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Delete"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Delete",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ambiguous",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pull Requests",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h2 > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Milestones",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "New Label"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New Label",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "0 open issues/pull requests"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0 open issues/pull requests",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Edit"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Edit",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/labels",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Delete"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Delete",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/milestones",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New Milestone"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New Milestone",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/milestones",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "1 Open"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "1 Open",
+   "results": {
+    "1.22.3": "link now goes to nowhere, recorded /amber/notes/milestones?q=&state=open",
+    "1.24.7": "link now goes to ?state=all, recorded /amber/notes/milestones?q=&state=open",
+    "1.27.3": "link now goes to ?state=all, recorded /amber/notes/milestones?q=&state=open",
+    "28.5.0": "link now goes to ?state=all, recorded /amber/notes/milestones?q=&state=open"
+   }
+  },
+  {
+   "page": "/amber/notes/milestones",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "January"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "January",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/milestones",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Close"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Close",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/milestones/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div:nth-of-type(2) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "yyyy-mm-dd",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/milestones/new",
+   "kind": "attribute",
+   "locator": {
+    "css": "textarea[name=\"content\"]"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "now named 'Description', recorded ''",
+    "1.27.3": "now named 'Description', recorded ''",
+    "28.5.0": "now named 'Description', recorded ''"
+   }
+  },
+  {
+   "page": "/amber/notes/milestones/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create Milestone"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create Milestone",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > nav > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pull Requests",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "0",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ambiguous",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pull Requests",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Repository"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Repository",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Collaborators"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Collaborators",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Branches"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Branches",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Tags"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tags",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Webhooks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Webhooks",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Deploy Keys"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Deploy Keys",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > form:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > form:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > form:nth-of-type(1) > div:nth-of-type(2) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Repository Name Repository Name Repository Name Repository Name",
+   "results": {
+    "1.22.3": "now named 'Repository Name', recorded 'Repository Name Repository Name Repository Name Repository Name'",
+    "1.24.7": "now named 'Repository Name', recorded 'Repository Name Repository Name Repository Name Repository Name'",
+    "1.27.3": "now named 'Repository Name', recorded 'Repository Name Repository Name Repository Name Repository Name'",
+    "28.5.0": "now named 'Repository Name', recorded 'Repository Name Repository Name Repository Name Repository Name'"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Website"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Website",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(1) > form:nth-of-type(1) > div:nth-of-type(8) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Update Settings",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "attribute",
+   "locator": {
+    "css": "input[name=\"avatar\"]"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "now named 'Choose new avatar', recorded ''",
+    "1.27.3": "now named 'Choose new avatar', recorded ''",
+    "28.5.0": "now named 'Choose new avatar', recorded ''"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Update Avatar"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Update Avatar",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "How do I mirror repositories?",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "How do I mirror repositories?",
+   "results": {
+    "1.22.3": "now named 'the \"Pulling from a remote repository\" section of the documentation.', recorded 'How do I mirror repositories?'",
+    "1.24.7": "now named 'the \"Pulling from a remote repository\" section of the documentation.', recorded 'How do I mirror repositories?'",
+    "1.27.3": "now named 'the \"Pulling from a remote repository\" section of the documentation.', recorded 'How do I mirror repositories?'",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td > form > div:nth-of-type(1) > input:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td > form > div:nth-of-type(1) > input:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Git Remote Repository URL"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Git Remote Repository URL",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td > form > details > summary"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Authorization",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Sync when commits are pushed"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Sync when commits are pushed",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Mirror Interval (valid time units are 'h', 'm', 's'). 0 to disable periodic sync. (Minimum interval: 10m0s)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Mirror Interval (valid time units are 'h', 'm', 's'). 0 to disable periodic sync. (Minimum interval: 10m0s)",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add Push Mirror"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add Push Mirror",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(1) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Access source code, files, commits and branches.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(2) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Repository Wiki",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Use Built-In Wiki"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Use Built-In Wiki",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Use External Wiki"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Use External Wiki",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "External Wiki URL"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "External Wiki URL",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(5) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Repository Issue Tracker",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Use Built-In Issue Tracker"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Use Built-In Issue Tracker",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(1) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Time Tracking",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Let Only Contributors Track Time",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(3) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Dependencies For Issues and Pull Requests",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Close an issue via a commit made in a non default branch"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Close an issue via a commit made in a non default branch",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Use External Issue Tracker"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Use External Issue Tracker",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "External Issue Tracker URL"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "External Issue Tracker URL",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "External Issue Tracker URL Format"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "External Issue Tracker URL Format",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Numeric #1234"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Numeric #1234",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Alphanumeric ABC-123 , DEFG-234"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Alphanumeric ABC-123 , DEFG-234",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Regular Expression (ISSUE-\\d+) , ISSUE-(\\d+)"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Regular Expression (ISSUE-\\d+) , ISSUE-(\\d+)",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Regular Expression Pattern"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Regular Expression Pattern",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(8) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Repository Projects",
+   "results": {
+    "1.22.3": "now named 'Enable Projects', recorded 'Enable Repository Projects'",
+    "1.24.7": "now named 'Enable Projects', recorded 'Enable Repository Projects'",
+    "1.27.3": "now named 'Enable Projects', recorded 'Enable Repository Projects'",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(9) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Repository Releases",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(10) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Repository Packages Registry",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "now named 'Enable Repository Releases', recorded 'Enable Repository Packages Registry'"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(12) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Repository Pull Requests",
+   "results": {
+    "1.22.3": "now named 'Enable Repository Packages Registry', recorded 'Enable Repository Pull Requests'",
+    "1.24.7": "now named 'Enable Repository Packages Registry', recorded 'Enable Repository Pull Requests'",
+    "1.27.3": "now named 'Enable Repository Packages Registry', recorded 'Enable Repository Pull Requests'",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(2) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Create merge commit",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(3) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Rebase then fast-forward",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(4) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Rebase then create merge commit",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(5) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Create squash commit",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Manually merged"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Manually merged",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Allow edits from maintainers by default"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Allow edits from maintainers by default",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(9) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable updating pull request branch by rebase",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Delete pull request branch after merge by default"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Delete pull request branch after merge by default",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Enable autodetect manual merge (Note: In some special cases, misjudgments can occur)"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable autodetect manual merge (Note: In some special cases, misjudgments can occur)",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Ignore Whitespace for Conflicts"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Ignore Whitespace for Conflicts",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(15) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Update Settings",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Default Trust Model"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Default Trust Model",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Collaborator: Trust signatures by collaborators"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Collaborator: Trust signatures by collaborators",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > form > div:nth-of-type(1) > div:nth-of-type(3) > div > input"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Committer: Trust signatures that match committers (This matches GitHub and will force Gitea signed commits to have Gitea",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "now named \"Committer: Trust signatures that match committers. This matches GitHub's behavior and will force commits signed by Gitea\", recorded 'Committer: Trust signatures that match committers (This matches GitHub and will force Gitea signed commits to have Gitea'",
+    "28.5.0": "now named \"Committer: Trust signatures that match committers. This matches GitHub's behavior and will force commits signed by Gitea\", recorded 'Committer: Trust signatures that match committers (This matches GitHub and will force Gitea signed commits to have Gitea'"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Collaborator+Committer: Trust signatures by collaborators which match the committer"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Collaborator+Committer: Trust signatures by collaborators which match the committer",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(4) > form > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Update Settings",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > form:nth-of-type(1) > div:nth-of-type(1) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Repository Health Checks (git fsck)",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(5) > form:nth-of-type(1) > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Update Settings",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add to Reindex Queue"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add to Reindex Queue",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Transfer Ownership"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Transfer Ownership",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Delete Wiki Data"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Delete Wiki Data",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Delete This Repository"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Delete This Repository",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Archive Repo"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Archive Repo",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "notes",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "notes",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Name your file…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Name your file…",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > span:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Cancel",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Editor content;Press Alt+F1 for Accessibility Options."
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Editor content;Press Alt+F1 for Accessibility Options.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Add '<filename>'"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Add '<filename>'",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Add an optional extended description…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Add an optional extended description…",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Add a Signed-off-by trailer by the committer at the end of the commit log message."
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Add a Signed-off-by trailer by the committer at the end of the commit log message.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Commit directly to the main branch."
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Commit directly to the main branch.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Create a new branch for this commit and start a pull request."
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Create a new branch for this commit and start a pull request.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Commit Changes"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Commit Changes",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/_new/main/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(3) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Cancel",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/_edit/main/README.md",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Update README.md"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Update README.md",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/wiki",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Create the First Page"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Create the First Page",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Tag name"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Tag name",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Release title"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Release title",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(5) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Describe this release"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Describe this release",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Use the title and content of release as tag message."
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Use the title and content of release as tag message.",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Mark as Pre-Release"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Mark as Pre-Release",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create Tag Only"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create Tag Only",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Save Draft"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Save Draft",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/amber/notes/releases/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Publish Release"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Publish Release",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Profile"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Profile",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Account"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Account",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Appearance"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Appearance",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Security"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Security",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Applications"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Applications",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "SSH / GPG Keys"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "SSH / GPG Keys",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Organizations"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Organizations",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Repositories"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Repositories",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > form > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Username",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Full Name"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Full Name",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > form > div:nth-of-type(4) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Hide Email Address",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Biography"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Biography",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Location"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Location",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > form > div:nth-of-type(11) > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Hide the activity from the profile page",
+   "results": {
+    "1.22.3": "now named 'Hide Activity from profile page', recorded 'Hide the activity from the profile page'",
+    "1.24.7": "now named 'Hide Activity from profile page', recorded 'Hide the activity from the profile page'",
+    "1.27.3": "now named 'Hide Activity from profile page', recorded 'Hide the activity from the profile page'",
+    "28.5.0": "now named 'Hide Activity from profile page', recorded 'Hide the activity from the profile page'"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Update Profile"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Update Profile",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "radio",
+    "name": "Use Custom Avatar"
+   },
+   "planned": [],
+   "role": "radio",
+   "name": "Use Custom Avatar",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/user/settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Delete Current Avatar"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Delete Current Avatar",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "In your repositories 3"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "In your repositories 3",
+   "results": {
+    "1.22.3": "link now goes to ?fuzzy=false&q=&sort=recentupdate&state=open&type=your_repositories, recorded /issues?repos=[]&sort=recentupdate&state=open&type=your_repositories",
+    "1.24.7": "link now goes to ?sort=recentupdate&state=open&type=your_repositories, recorded /issues?repos=[]&sort=recentupdate&state=open&type=your_repositories",
+    "1.27.3": "link now goes to ?sort=recentupdate&state=open&type=your_repositories, recorded /issues?repos=[]&sort=recentupdate&state=open&type=your_repositories",
+    "28.5.0": "link now goes to ?sort=recentupdate&state=open&type=your_repositories, recorded /issues?repos=[]&sort=recentupdate&state=open&type=your_repositories"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Assigned to you 0"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Assigned to you 0",
+   "results": {
+    "1.22.3": "link now goes to ?fuzzy=false&q=&sort=recentupdate&state=open&type=assigned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=assigned",
+    "1.24.7": "link now goes to ?sort=recentupdate&state=open&type=assigned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=assigned",
+    "1.27.3": "link now goes to ?sort=recentupdate&state=open&type=assigned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=assigned",
+    "28.5.0": "link now goes to ?sort=recentupdate&state=open&type=assigned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=assigned"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Created by you 3"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Created by you 3",
+   "results": {
+    "1.22.3": "link now goes to ?fuzzy=false&q=&sort=recentupdate&state=open&type=created_by, recorded /issues?repos=[]&sort=recentupdate&state=open&type=created_by",
+    "1.24.7": "link now goes to ?sort=recentupdate&state=open&type=created_by, recorded /issues?repos=[]&sort=recentupdate&state=open&type=created_by",
+    "1.27.3": "link now goes to ?sort=recentupdate&state=open&type=created_by, recorded /issues?repos=[]&sort=recentupdate&state=open&type=created_by",
+    "28.5.0": "link now goes to ?sort=recentupdate&state=open&type=created_by, recorded /issues?repos=[]&sort=recentupdate&state=open&type=created_by"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Mentioning you 0"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Mentioning you 0",
+   "results": {
+    "1.22.3": "link now goes to ?fuzzy=false&q=&sort=recentupdate&state=open&type=mentioned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=mentioned",
+    "1.24.7": "link now goes to ?sort=recentupdate&state=open&type=mentioned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=mentioned",
+    "1.27.3": "link now goes to ?sort=recentupdate&state=open&type=mentioned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=mentioned",
+    "28.5.0": "link now goes to ?sort=recentupdate&state=open&type=mentioned, recorded /issues?repos=[]&sort=recentupdate&state=open&type=mentioned"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "All 3"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "All 3",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "amber/notes 3"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes 3",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2) > li:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "amber/notes#1"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber/notes#1",
+   "results": {
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
+   }
+  },
+  {
+   "page": "/issues",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2) > li:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "amber",
+   "results": {
+    "1.22.3": "gone",
+    "1.24.7": "gone",
+    "1.27.3": "gone",
+    "28.5.0": "gone"
+   }
+  }
+ ]
+}

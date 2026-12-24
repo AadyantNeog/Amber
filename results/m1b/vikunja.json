@@ -1,0 +1,5820 @@
+{
+ "app": "vikunja",
+ "base": "0.23.0",
+ "saved": 321,
+ "dropped_as_noise": [
+  {
+   "css": "[id=\"fancycheckbox_fkoynfq\"]"
+  }
+ ],
+ "readings_disagreed": {
+  "0.24.6": [
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > button"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div > button"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > button"
+   }
+  ],
+  "1.0.0": [
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > button"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div > button"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > button"
+   }
+  ],
+  "2.3.0": [
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > button"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div > button"
+   },
+   {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > button"
+   }
+  ],
+  "2.9.1": []
+ },
+ "pages": {
+  "base": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true
+   },
+   "/projects/new": {
+    "status": 200,
+    "at": "/projects/new",
+    "opened": true
+   },
+   "/projects/2": {
+    "status": 200,
+    "at": "/projects/{n}/list",
+    "opened": true
+   },
+   "/projects/2/settings/edit": {
+    "status": 200,
+    "at": "/projects/{n}/settings/edit",
+    "opened": true
+   },
+   "/projects/2/settings/archive": {
+    "status": 200,
+    "at": "/projects/{n}/settings/archive",
+    "opened": true
+   },
+   "/projects/2/settings/delete": {
+    "status": 200,
+    "at": "/projects/{n}/settings/delete",
+    "opened": true
+   },
+   "/projects/2/settings/share": {
+    "status": 200,
+    "at": "/projects/{n}/settings/share",
+    "opened": true
+   },
+   "/tasks/1": {
+    "status": 200,
+    "at": "/tasks/{n}",
+    "opened": true
+   },
+   "/tasks/by/upcoming": {
+    "status": 200,
+    "at": "/tasks/by/upcoming",
+    "opened": true
+   },
+   "/labels": {
+    "status": 200,
+    "at": "/labels",
+    "opened": true
+   },
+   "/labels/new": {
+    "status": 200,
+    "at": "/labels/new",
+    "opened": true
+   },
+   "/teams": {
+    "status": 200,
+    "at": "/teams",
+    "opened": true
+   },
+   "/teams/new": {
+    "status": 200,
+    "at": "/teams/new",
+    "opened": true
+   },
+   "/filters/new": {
+    "status": 200,
+    "at": "/filters/new",
+    "opened": true
+   },
+   "/user/settings/general": {
+    "status": 200,
+    "at": "/user/settings/general",
+    "opened": true
+   }
+  },
+  "0.24.6": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/new": {
+    "status": 200,
+    "at": "/projects/new",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2": {
+    "status": 200,
+    "at": "/projects/{n}/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/edit": {
+    "status": 200,
+    "at": "/projects/{n}/settings/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/archive": {
+    "status": 200,
+    "at": "/projects/{n}/settings/archive",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/delete": {
+    "status": 200,
+    "at": "/projects/{n}/settings/delete",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/share": {
+    "status": 200,
+    "at": "/projects/{n}/settings/share",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/1": {
+    "status": 200,
+    "at": "/tasks/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/by/upcoming": {
+    "status": 200,
+    "at": "/tasks/by/upcoming",
+    "opened": true,
+    "reached": true
+   },
+   "/labels": {
+    "status": 200,
+    "at": "/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/labels/new": {
+    "status": 200,
+    "at": "/labels/new",
+    "opened": true,
+    "reached": true
+   },
+   "/teams": {
+    "status": 200,
+    "at": "/teams",
+    "opened": true,
+    "reached": true
+   },
+   "/teams/new": {
+    "status": 200,
+    "at": "/teams/new",
+    "opened": true,
+    "reached": true
+   },
+   "/filters/new": {
+    "status": 200,
+    "at": "/filters/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings/general": {
+    "status": 200,
+    "at": "/user/settings/general",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "1.0.0": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/new": {
+    "status": 200,
+    "at": "/projects/new",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2": {
+    "status": 200,
+    "at": "/projects/{n}/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/edit": {
+    "status": 200,
+    "at": "/projects/{n}/settings/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/archive": {
+    "status": 200,
+    "at": "/projects/{n}/settings/archive",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/delete": {
+    "status": 200,
+    "at": "/projects/{n}/settings/delete",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/share": {
+    "status": 200,
+    "at": "/projects/{n}/settings/share",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/1": {
+    "status": 200,
+    "at": "/tasks/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/by/upcoming": {
+    "status": 200,
+    "at": "/tasks/by/upcoming",
+    "opened": true,
+    "reached": true
+   },
+   "/labels": {
+    "status": 200,
+    "at": "/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/labels/new": {
+    "status": 200,
+    "at": "/labels/new",
+    "opened": true,
+    "reached": true
+   },
+   "/teams": {
+    "status": 200,
+    "at": "/teams",
+    "opened": true,
+    "reached": true
+   },
+   "/teams/new": {
+    "status": 200,
+    "at": "/teams/new",
+    "opened": true,
+    "reached": true
+   },
+   "/filters/new": {
+    "status": 200,
+    "at": "/filters/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings/general": {
+    "status": 200,
+    "at": "/user/settings/general",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "2.3.0": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/new": {
+    "status": 200,
+    "at": "/projects/new",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2": {
+    "status": 200,
+    "at": "/projects/{n}/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/edit": {
+    "status": 200,
+    "at": "/projects/{n}/settings/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/archive": {
+    "status": 200,
+    "at": "/projects/{n}/settings/archive",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/delete": {
+    "status": 200,
+    "at": "/projects/{n}/settings/delete",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/share": {
+    "status": 200,
+    "at": "/projects/{n}/settings/share",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/1": {
+    "status": 200,
+    "at": "/tasks/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/by/upcoming": {
+    "status": 200,
+    "at": "/tasks/by/upcoming",
+    "opened": true,
+    "reached": true
+   },
+   "/labels": {
+    "status": 200,
+    "at": "/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/labels/new": {
+    "status": 200,
+    "at": "/labels/new",
+    "opened": true,
+    "reached": true
+   },
+   "/teams": {
+    "status": 200,
+    "at": "/teams",
+    "opened": true,
+    "reached": true
+   },
+   "/teams/new": {
+    "status": 200,
+    "at": "/teams/new",
+    "opened": true,
+    "reached": true
+   },
+   "/filters/new": {
+    "status": 200,
+    "at": "/filters/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings/general": {
+    "status": 200,
+    "at": "/user/settings/general",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "2.9.1": {
+   "/": {
+    "status": 200,
+    "at": "/",
+    "opened": true,
+    "reached": true
+   },
+   "/projects": {
+    "status": 200,
+    "at": "/projects",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/new": {
+    "status": 200,
+    "at": "/projects/new",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2": {
+    "status": 200,
+    "at": "/projects/{n}/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/edit": {
+    "status": 200,
+    "at": "/projects/{n}/settings/edit",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/archive": {
+    "status": 200,
+    "at": "/projects/{n}/settings/archive",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/delete": {
+    "status": 200,
+    "at": "/projects/{n}/settings/delete",
+    "opened": true,
+    "reached": true
+   },
+   "/projects/2/settings/share": {
+    "status": 200,
+    "at": "/projects/{n}/settings/share",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/1": {
+    "status": 200,
+    "at": "/tasks/{n}",
+    "opened": true,
+    "reached": true
+   },
+   "/tasks/by/upcoming": {
+    "status": 200,
+    "at": "/tasks/by/upcoming",
+    "opened": true,
+    "reached": true
+   },
+   "/labels": {
+    "status": 200,
+    "at": "/labels",
+    "opened": true,
+    "reached": true
+   },
+   "/labels/new": {
+    "status": 200,
+    "at": "/labels/new",
+    "opened": true,
+    "reached": true
+   },
+   "/teams": {
+    "status": 200,
+    "at": "/teams",
+    "opened": true,
+    "reached": true
+   },
+   "/teams/new": {
+    "status": 200,
+    "at": "/teams/new",
+    "opened": true,
+    "reached": true
+   },
+   "/filters/new": {
+    "status": 200,
+    "at": "/filters/new",
+    "opened": true,
+    "reached": true
+   },
+   "/user/settings/general": {
+    "status": 200,
+    "at": "/user/settings/general",
+    "opened": true,
+    "reached": true
+   }
+  }
+ },
+ "locators": [
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > header > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Overview', recorded ''",
+    "2.3.0": "now named 'Overview', recorded ''",
+    "2.9.1": "now named 'Vikunja home', recorded ''"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Hide the menu"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Hide the menu",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Open the search/quick action bar"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Open the search/quick action bar",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > header > div > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Notifications', recorded ''",
+    "2.3.0": "now named 'Notifications', recorded ''",
+    "2.9.1": "now named 'Notifications', recorded ''"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "amber"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "amber",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Overview"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Overview",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ambiguous",
+    "2.3.0": "ambiguous",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Upcoming"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Upcoming",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Projects"
+   },
+   "planned": [
+    "add task"
+   ],
+   "role": "link",
+   "name": "Projects",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Labels"
+   },
+   "planned": [
+    "create label"
+   ],
+   "role": "link",
+   "name": "Labels",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Teams"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Teams",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Inbox"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Inbox",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > aside > nav:nth-of-type(4) > menu > li:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > aside > nav:nth-of-type(4) > menu > li:nth-of-type(1) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > a"
+   },
+   "planned": [
+    "add task",
+    "finish task"
+   ],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Powered by Vikunja"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Powered by Vikunja",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "link now goes to /?utm_medium=navigation&utm_source=powered_by, recorded nowhere",
+    "2.3.0": "link now goes to /?utm_medium=navigation&utm_source=powered_by, recorded nowhere",
+    "2.9.1": "link now goes to /?utm_medium=navigation&utm_source=powered_by, recorded nowhere"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Add a new task…"
+   },
+   "planned": [
+    "add task"
+   ],
+   "role": "textbox",
+   "name": "Add a new task…",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Use magic prefixes to define due dates, assignees and other task properties."
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Use magic prefixes to define due dates, assignees and other task properties.",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add"
+   },
+   "planned": [
+    "add task"
+   ],
+   "role": "button",
+   "name": "Add",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "0.24.6": "link now goes to /projects/{n}, recorded /projects/{n}/list",
+    "1.0.0": "link now goes to /projects/{n}, recorded /projects/{n}/list",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Pay insurance"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Pay insurance",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Add to Favorites', recorded ''",
+    "2.3.0": "now named 'Add to Favorites', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "0.24.6": "link now goes to /projects/{n}, recorded /projects/{n}/list",
+    "1.0.0": "link now goes to /projects/{n}, recorded /projects/{n}/list",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Pay invoice"
+   },
+   "planned": [
+    "finish task"
+   ],
+   "role": "link",
+   "name": "Pay invoice",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Add to Favorites', recorded ''",
+    "2.3.0": "now named 'Add to Favorites', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > span:nth-of-type(1) > a:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "0.24.6": "link now goes to /projects/{n}, recorded /projects/{n}/list",
+    "1.0.0": "link now goes to /projects/{n}, recorded /projects/{n}/list",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Book dentist"
+   },
+   "planned": [
+    "prioritise task"
+   ],
+   "role": "link",
+   "name": "Book dentist",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(3) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Add to Favorites', recorded ''",
+    "2.3.0": "now named 'Add to Favorites', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Keyboard Shortcuts', recorded ''",
+    "2.3.0": "now named 'Keyboard Shortcuts', recorded ''",
+    "2.9.1": "now named 'Keyboard Shortcuts', recorded ''"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > aside > nav:nth-of-type(4) > menu > li:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Inbox",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Show Archived"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Show Archived",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New Saved Filter"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New Saved Filter",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New project"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "New project",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > ul > li:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Inbox",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > ul > li:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > ul > li:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > ul > li:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Household"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Close"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Close",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "The project's title goes here…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "The project's title goes here…",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Type to search for a project…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Type to search for a project…",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(3) > div > div > div > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Cancel"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Cancel",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create"
+   },
+   "planned": [
+    "create label"
+   ],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > header > div:nth-of-type(1) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > header > div:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Open project settings menu', recorded ''",
+    "2.3.0": "now named 'Open project settings menu', recorded ''",
+    "2.9.1": "now named 'Household Open project settings menu', recorded ''"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > header > div:nth-of-type(2) > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Notifications', recorded ''",
+    "2.3.0": "now named 'Notifications', recorded ''",
+    "2.9.1": "now named 'Notifications', recorded ''"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "List"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "List",
+   "results": {
+    "0.24.6": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/list",
+    "1.0.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/list",
+    "2.3.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/list",
+    "2.9.1": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/list"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Gantt"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Gantt",
+   "results": {
+    "0.24.6": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/gantt",
+    "1.0.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/gantt",
+    "2.3.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/gantt",
+    "2.9.1": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/gantt"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Table"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Table",
+   "results": {
+    "0.24.6": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/table",
+    "1.0.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/table",
+    "2.3.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/table",
+    "2.9.1": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/table"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Kanban"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Kanban",
+   "results": {
+    "0.24.6": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/kanban",
+    "1.0.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/kanban",
+    "2.3.0": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/kanban",
+    "2.9.1": "link now goes to /projects/{n}/{n}, recorded /projects/{n}/kanban"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Search"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Search",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Search"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Search",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Filters"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Filters",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(1) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Add to Favorites', recorded ''",
+    "2.3.0": "now named 'Add to Favorites', recorded ''",
+    "2.9.1": "now named 'Add to favorites', recorded ''"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Add to Favorites', recorded ''",
+    "2.3.0": "now named 'Add to Favorites', recorded ''",
+    "2.9.1": "now named 'Add to favorites', recorded ''"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(3) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(3) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Add to Favorites', recorded ''",
+    "2.3.0": "now named 'Add to Favorites', recorded ''",
+    "2.9.1": "now named 'Add to favorites', recorded ''"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Project Title"
+   },
+   "planned": [
+    "rename project"
+   ],
+   "role": "textbox",
+   "name": "Project Title",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Project Identifier"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Project Identifier",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "1"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "1",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "2"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "2",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "3"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "3",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(5) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(4) > div > div > div:nth-of-type(1) > div:nth-of-type(8) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(5) > div > div > div > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Delete"
+   },
+   "planned": [
+    "delete project"
+   ],
+   "role": "button",
+   "name": "Delete",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/2/settings/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Save"
+   },
+   "planned": [
+    "rename project"
+   ],
+   "role": "button",
+   "name": "Save",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/2/settings/delete",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Do it!"
+   },
+   "planned": [
+    "delete project"
+   ],
+   "role": "button",
+   "name": "Do it!",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(1) > div > div > p:nth-of-type(1) > div > div > div > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Type to search…",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(1) > div > div > p:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Share",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(2) > div > div > p:nth-of-type(1) > div > div > div > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Type to search…",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(2) > div > div > p:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Share",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Permission"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Permission",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Name (optional)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Name (optional)",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Password (optional)"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Password (optional)",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/projects/2/settings/share",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(3) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Share",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "#1"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "#1",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > h6 > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Household",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "1",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Heading 1', recorded '1'",
+    "2.3.0": "now named 'Heading 1', recorded '1'",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "2",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Heading 2', recorded '2'",
+    "2.3.0": "now named 'Heading 2', recorded '2'",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "3",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Heading 3', recorded '3'",
+    "2.3.0": "now named 'Heading 3', recorded '3'",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Bold', recorded ''",
+    "2.3.0": "now named 'Bold', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Italic', recorded ''",
+    "2.3.0": "now named 'Italic', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Underline', recorded ''",
+    "2.3.0": "now named 'Underline', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Strikethrough', recorded ''",
+    "2.3.0": "now named 'Strikethrough', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Code', recorded ''",
+    "2.3.0": "now named 'Code', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Quote', recorded ''",
+    "2.3.0": "now named 'Quote', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Bullet list', recorded ''",
+    "2.3.0": "now named 'Bullet list', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Ordered list', recorded ''",
+    "2.3.0": "now named 'Ordered list', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Task list', recorded ''",
+    "2.3.0": "now named 'Task list', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(5) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Image', recorded ''",
+    "2.3.0": "now named 'Image', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Link', recorded ''",
+    "2.3.0": "now named 'Link', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Text', recorded ''",
+    "2.3.0": "now named 'Text', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Horizontal Rule', recorded ''",
+    "2.3.0": "now named 'Horizontal Rule', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Undo', recorded ''",
+    "2.3.0": "now named 'Undo', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Redo', recorded ''",
+    "2.3.0": "now named 'Redo', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(8) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Table', recorded ''",
+    "2.3.0": "now named 'Table', recorded ''",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Edit"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Edit",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > ul > li:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Delete",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "1",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "2",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "3",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(5) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(8) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Comment"
+   },
+   "planned": [
+    "prioritise task"
+   ],
+   "role": "button",
+   "name": "Comment",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Mark task done!"
+   },
+   "planned": [
+    "finish task"
+   ],
+   "role": "button",
+   "name": "Mark task done!",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Subscribe"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Subscribe",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add to Favorites"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add to Favorites",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add Labels"
+   },
+   "planned": [
+    "prioritise task"
+   ],
+   "role": "button",
+   "name": "Add Labels",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set Priority"
+   },
+   "planned": [
+    "prioritise task"
+   ],
+   "role": "button",
+   "name": "Set Priority",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set Progress"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Set Progress",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set Color"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Set Color",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Assign to User"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Assign to User",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add Attachments"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add Attachments",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Add Relation"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Add Relation",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Move"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Move",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set Due Date"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Set Due Date",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set Start Date"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Set Start Date",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set End Date"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Set End Date",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set Reminders"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Set Reminders",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Set Repeating Interval"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Set Repeating Interval",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/1",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(17)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Delete",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "now named 'Set Repeating Interval', recorded 'Delete'",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Select a date range"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Select a date range",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Custom"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Custom",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Today"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Today",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Last Week"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Week",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "This Week"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Week",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "The Rest of This Week"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Week",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Next Week"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Week",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Next 7 Days"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 7 Days",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Last Month"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Month",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "This Month"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Month",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "The Rest of This Month"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Month",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Next Month"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Month",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Next 30 Days"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 30 Days",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "This Year"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Year",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "The Rest of This Year"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Year",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "From"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "From",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "To"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "To",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Check out how it works"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Check out how it works",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Show tasks without dates"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Show tasks without dates",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/tasks/by/upcoming",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Show overdue tasks"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Show overdue tasks",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/labels",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "New label"
+   },
+   "planned": [
+    "create label"
+   ],
+   "role": "link",
+   "name": "New label",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/labels",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "urgent"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "urgent",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/labels",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div:nth-of-type(2) > div > span > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/labels/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Title"
+   },
+   "planned": [
+    "create label"
+   ],
+   "role": "textbox",
+   "name": "Title",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/labels/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div > div:nth-of-type(2) > div > div > div > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/labels/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Reset Color"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Reset Color",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/teams",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Create a new team"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Create a new team",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/teams",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Create a new team."
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Create a new team.",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/teams/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Team Name"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Team Name",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "The saved filter title goes here…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "The saved filter title goes here…",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Bold', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Italic', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Underline', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Strikethrough', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Code', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Quote', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Bullet list', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Ordered list', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Task list', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(5) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Image', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Link', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Text', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(6) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Horizontal Rule', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Undo', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(7) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Redo', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div:nth-of-type(8) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "now named 'Table', recorded ''",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Include Tasks which don't have a value set"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Include Tasks which don't have a value set",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Require all filters to be true for a task to show up"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Require all filters to be true for a task to show up",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Show Done Tasks"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Show Done Tasks",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Sort Alphabetically"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Sort Alphabetically",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > select"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Enable Filter By Priority"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Filter By Priority",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(4) > div > div:nth-of-type(1) > select"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Enable Filter By Progress"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Enable Filter By Progress",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Select a date range",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Custom",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Today",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(6)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(7)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 7 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(8)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(9)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(10)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(11)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(12)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 30 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(13)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(14)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "From",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "To",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(5) > div > div > div > div > div:nth-of-type(2) > p > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Check out how it works",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Select a date range",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Custom",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Today",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(6)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(7)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 7 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(8)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(9)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(10)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(11)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(12)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 30 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(13)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(14)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "From",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "To",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(6) > div > div > div > div > div:nth-of-type(2) > p > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Check out how it works",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Select a date range",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Custom",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Today",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(6)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(7)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 7 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(8)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(9)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(10)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(11)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(12)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 30 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(13)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(14)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "From",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "To",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(7) > div > div > div > div > div:nth-of-type(2) > p > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Check out how it works",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Select a date range",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Custom",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Today",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(6)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Week",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(7)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 7 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(8)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Last Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(9)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(10)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(11)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next Month",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(12)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Next 30 Days",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(13)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(1) > button:nth-of-type(14)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "The Rest of This Year",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "From",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(1) > input"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "To",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(2) > label:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(8) > div > div > div > div > div:nth-of-type(2) > p > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Check out how it works",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Type to search a user…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Type to search a user…",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Type to add a new label…"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Type to add a new label…",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/filters/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create new saved filter"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create new saved filter",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "General Settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "General Settings",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Update Your Password"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Update Your Password",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Update Your Email Address"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Update Your Email Address",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Avatar"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Avatar",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Two Factor Authentication"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Two Factor Authentication",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Export your Vikunja data"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Export your Vikunja data",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Import from other services"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Import from other services",
+   "results": {
+    "0.24.6": "link now goes to /user/settings/migrate, recorded /migrate",
+    "1.0.0": "link now goes to /user/settings/migrate, recorded /migrate",
+    "2.3.0": "link now goes to /user/settings/migrate, recorded /migrate",
+    "2.9.1": "link now goes to /user/settings/migrate, recorded /migrate"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "CalDAV"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "CalDAV",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "API Tokens"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "API Tokens",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Delete your Vikunja Account"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Delete your Vikunja Account",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Name"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Name",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "position",
+   "locator": {
+    "css": "body > div:nth-of-type(1) > div:nth-of-type(2) > div > main > div > div > section > div > div > div > div:nth-of-type(2) > div > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Send me reminders for tasks via Email"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Send me reminders for tasks via Email",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Allow other users to add me as a member to teams or projects when they search for my name"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Allow other users to add me as a member to teams or projects when they search for my name",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Allow other users to add me as a member to teams or projects when they search for my full email"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Allow other users to add me as a member to teams or projects when they search for my full email",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Play a sound when marking tasks as done"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Play a sound when marking tasks as done",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Send me a summary of my undone overdue tasks every day"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Send me a summary of my undone overdue tasks every day",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Overdue tasks reminder email time"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Overdue tasks reminder email time",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Week starts on"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Week starts on",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Language"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Language",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Quick Add Magic Mode"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Quick Add Magic Mode",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Color Scheme"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Color Scheme",
+   "results": {
+    "0.24.6": "ok",
+    "1.0.0": "ok",
+    "2.3.0": "ok",
+    "2.9.1": "ok"
+   }
+  },
+  {
+   "page": "/user/settings/general",
+   "kind": "named",
+   "locator": {
+    "role": "combobox",
+    "name": "Time Zone"
+   },
+   "planned": [],
+   "role": "combobox",
+   "name": "Time Zone",
+   "results": {
+    "0.24.6": "gone",
+    "1.0.0": "gone",
+    "2.3.0": "gone",
+    "2.9.1": "gone"
+   }
+  }
+ ]
+}

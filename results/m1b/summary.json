@@ -1,0 +1,163 @@
+{
+  "apps": {
+    "kanboard": {
+      "named": 126,
+      "distinct_named_broken": 2,
+      "planned": 0,
+      "distinct_planned_broken": 0,
+      "upgrades": {
+        "v1.2.40": {
+          "named_broken": 1,
+          "new_named": 1,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 1,
+          "to_label": 0
+        },
+        "v1.2.50": {
+          "named_broken": 2,
+          "new_named": 1,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 1,
+          "to_label": 0
+        },
+        "v1.2.60": {
+          "named_broken": 2,
+          "new_named": 0,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 1,
+          "to_label": 0
+        }
+      }
+    },
+    "gitea": {
+      "named": 175,
+      "distinct_named_broken": 27,
+      "planned": 0,
+      "distinct_planned_broken": 0,
+      "upgrades": {
+        "1.22.3": {
+          "named_broken": 9,
+          "new_named": 9,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 5,
+          "to_label": 8
+        },
+        "1.24.7": {
+          "named_broken": 17,
+          "new_named": 8,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 7,
+          "to_label": 9
+        },
+        "1.27.3": {
+          "named_broken": 22,
+          "new_named": 5,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 8,
+          "to_label": 11
+        },
+        "28.5.0": {
+          "named_broken": 27,
+          "new_named": 5,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 6,
+          "to_label": 10
+        }
+      }
+    },
+    "vikunja": {
+      "named": 121,
+      "distinct_named_broken": 65,
+      "planned": 18,
+      "distinct_planned_broken": 5,
+      "upgrades": {
+        "0.24.6": {
+          "named_broken": 17,
+          "new_named": 17,
+          "planned_broken": 1,
+          "new_planned": 1,
+          "wrong_control": 0,
+          "to_label": 8
+        },
+        "1.0.0": {
+          "named_broken": 32,
+          "new_named": 15,
+          "planned_broken": 3,
+          "new_planned": 2,
+          "wrong_control": 46,
+          "to_label": 9
+        },
+        "2.3.0": {
+          "named_broken": 32,
+          "new_named": 0,
+          "planned_broken": 3,
+          "new_planned": 0,
+          "wrong_control": 31,
+          "to_label": 6
+        },
+        "2.9.1": {
+          "named_broken": 61,
+          "new_named": 33,
+          "planned_broken": 5,
+          "new_planned": 2,
+          "wrong_control": 8,
+          "to_label": 6
+        }
+      }
+    },
+    "mealie": {
+      "named": 117,
+      "distinct_named_broken": 57,
+      "planned": 13,
+      "distinct_planned_broken": 6,
+      "upgrades": {
+        "v1.12.0": {
+          "named_broken": 9,
+          "new_named": 9,
+          "planned_broken": 0,
+          "new_planned": 0,
+          "wrong_control": 7,
+          "to_label": 0
+        },
+        "v2.8.0": {
+          "named_broken": 23,
+          "new_named": 14,
+          "planned_broken": 2,
+          "new_planned": 2,
+          "wrong_control": 0,
+          "to_label": 10
+        },
+        "v3.10.0": {
+          "named_broken": 52,
+          "new_named": 29,
+          "planned_broken": 6,
+          "new_planned": 4,
+          "wrong_control": 0,
+          "to_label": 6
+        },
+        "v3.33.0": {
+          "named_broken": 38,
+          "new_named": 5,
+          "planned_broken": 1,
+          "new_planned": 0,
+          "wrong_control": 0,
+          "to_label": 7
+        }
+      }
+    }
+  },
+  "set_b": {
+    "planned_steps_checked": 31,
+    "broken_cases": 21,
+    "distinct_controls": 11,
+    "estimated_cases_at_54_steps": 37,
+    "estimated_distinct_at_54_steps": 19
+  }
+}

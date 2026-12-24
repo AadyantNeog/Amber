@@ -1,0 +1,4147 @@
+{
+ "app": "mealie",
+ "base": "v1.0.0",
+ "saved": 216,
+ "dropped_as_noise": [],
+ "readings_disagreed": {
+  "v1.12.0": [],
+  "v2.8.0": [],
+  "v3.10.0": [],
+  "v3.33.0": []
+ },
+ "pages": {
+  "base": {
+   "/": {
+    "status": 200,
+    "at": "/g/home?orderBy=created_at",
+    "opened": true
+   },
+   "/g/home": {
+    "status": 200,
+    "at": "/g/home?orderBy=created_at",
+    "opened": true
+   },
+   "/g/home/r/tomato-soup": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup",
+    "opened": true
+   },
+   "/g/home/r/tomato-soup?edit=true": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true
+   },
+   "/g/home/r/create/new": {
+    "status": 200,
+    "at": "/g/home/r/create/new",
+    "opened": true
+   },
+   "/g/home/r/create/url": {
+    "status": 200,
+    "at": "/g/home/r/create/url",
+    "opened": true
+   },
+   "/shopping-lists": {
+    "status": 200,
+    "at": "/shopping-lists/",
+    "opened": true
+   },
+   "/shopping-lists > Weekly shop": {
+    "status": 200,
+    "at": "/shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8",
+    "opened": true
+   },
+   "/g/home > Create": {
+    "status": 200,
+    "at": "/g/home?orderBy=created_at",
+    "opened": true
+   },
+   "/g/home/r/tomato-soup?edit=true > Delete": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true
+   },
+   "/group/mealplan/planner/view": {
+    "status": 200,
+    "at": "/group/mealplan/planner/view/",
+    "opened": true
+   },
+   "/g/home/cookbooks": {
+    "status": 200,
+    "at": "/g/home/cookbooks",
+    "opened": true
+   },
+   "/g/home/recipes/categories": {
+    "status": 200,
+    "at": "/g/home/recipes/categories",
+    "opened": true
+   },
+   "/g/home/recipes/tags": {
+    "status": 200,
+    "at": "/g/home/recipes/tags",
+    "opened": true
+   },
+   "/user/profile": {
+    "status": 200,
+    "at": "/user/profile/",
+    "opened": true
+   },
+   "/user/profile/edit": {
+    "status": 200,
+    "at": "/user/profile/edit/",
+    "opened": true
+   },
+   "/group": {
+    "status": 200,
+    "at": "/group/",
+    "opened": true
+   },
+   "/admin/site-settings": {
+    "status": 200,
+    "at": "/admin/site-settings/",
+    "opened": true
+   }
+  },
+  "v1.12.0": {
+   "/": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/new": {
+    "status": 200,
+    "at": "/g/home/r/create/new",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/url": {
+    "status": 200,
+    "at": "/g/home/r/create/url",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists": {
+    "status": 200,
+    "at": "/shopping-lists/",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists > Weekly shop": {
+    "status": 200,
+    "at": "/shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home > Create": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true > Delete": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/group/mealplan/planner/view": {
+    "status": 200,
+    "at": "/group/mealplan/planner/view/",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/cookbooks": {
+    "status": 200,
+    "at": "/g/home/cookbooks",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/categories": {
+    "status": 200,
+    "at": "/g/home/recipes/categories",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/tags": {
+    "status": 200,
+    "at": "/g/home/recipes/tags",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile": {
+    "status": 200,
+    "at": "/user/profile/",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile/edit": {
+    "status": 200,
+    "at": "/user/profile/edit/",
+    "opened": true,
+    "reached": true
+   },
+   "/group": {
+    "status": 200,
+    "at": "/group/",
+    "opened": true,
+    "reached": true
+   },
+   "/admin/site-settings": {
+    "status": 200,
+    "at": "/admin/site-settings/",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "v2.8.0": {
+   "/": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/new": {
+    "status": 200,
+    "at": "/g/home/r/create/new",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/url": {
+    "status": 200,
+    "at": "/g/home/r/create/url",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists": {
+    "status": 200,
+    "at": "/shopping-lists/",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists > Weekly shop": {
+    "status": 200,
+    "at": "/shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home > Create": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true > Delete": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/group/mealplan/planner/view": {
+    "status": 200,
+    "at": "/household/mealplan/planner/view",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/cookbooks": {
+    "status": 200,
+    "at": "/g/home/cookbooks",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/categories": {
+    "status": 200,
+    "at": "/g/home/recipes/categories",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/tags": {
+    "status": 200,
+    "at": "/g/home/recipes/tags",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile": {
+    "status": 200,
+    "at": "/user/profile/",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile/edit": {
+    "status": 200,
+    "at": "/user/profile/edit/",
+    "opened": true,
+    "reached": true
+   },
+   "/group": {
+    "status": 200,
+    "at": "/group/",
+    "opened": true,
+    "reached": true
+   },
+   "/admin/site-settings": {
+    "status": 200,
+    "at": "/admin/site-settings/",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "v3.10.0": {
+   "/": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home": {
+    "status": 404,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/new": {
+    "status": 404,
+    "at": "/g/home/r/create/new",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/url": {
+    "status": 404,
+    "at": "/g/home/r/create/url",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists": {
+    "status": 200,
+    "at": "/shopping-lists/",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists > Weekly shop": {
+    "status": 200,
+    "at": "/shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home > Create": {
+    "status": 404,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true > Delete": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/group/mealplan/planner/view": {
+    "status": 404,
+    "at": "/group/mealplan/planner/view",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/cookbooks": {
+    "status": 404,
+    "at": "/g/home/cookbooks",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/categories": {
+    "status": 404,
+    "at": "/g/home/recipes/categories",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/tags": {
+    "status": 404,
+    "at": "/g/home/recipes/tags",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile": {
+    "status": 200,
+    "at": "/user/profile/",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile/edit": {
+    "status": 200,
+    "at": "/user/profile/edit/",
+    "opened": true,
+    "reached": true
+   },
+   "/group": {
+    "status": 200,
+    "at": "/group/",
+    "opened": true,
+    "reached": true
+   },
+   "/admin/site-settings": {
+    "status": 200,
+    "at": "/admin/site-settings/",
+    "opened": true,
+    "reached": true
+   }
+  },
+  "v3.33.0": {
+   "/": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/new": {
+    "status": 200,
+    "at": "/g/home/r/create/new",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/create/url": {
+    "status": 200,
+    "at": "/g/home/r/create/url",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists": {
+    "status": 200,
+    "at": "/shopping-lists/",
+    "opened": true,
+    "reached": true
+   },
+   "/shopping-lists > Weekly shop": {
+    "status": 200,
+    "at": "/shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home > Create": {
+    "status": 200,
+    "at": "/g/home",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/r/tomato-soup?edit=true > Delete": {
+    "status": 200,
+    "at": "/g/home/r/tomato-soup?edit=true",
+    "opened": true,
+    "reached": true
+   },
+   "/group/mealplan/planner/view": {
+    "status": 200,
+    "at": "/household/mealplan/planner/view?end=2026-12-26&start=2026-12-20",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/cookbooks": {
+    "status": 200,
+    "at": "/g/home/cookbooks",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/categories": {
+    "status": 200,
+    "at": "/g/home/recipes/categories",
+    "opened": true,
+    "reached": true
+   },
+   "/g/home/recipes/tags": {
+    "status": 200,
+    "at": "/g/home/recipes/tags",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile": {
+    "status": 200,
+    "at": "/user/profile/",
+    "opened": true,
+    "reached": true
+   },
+   "/user/profile/edit": {
+    "status": 200,
+    "at": "/user/profile/edit/",
+    "opened": true,
+    "reached": true
+   },
+   "/group": {
+    "status": 200,
+    "at": "/group/",
+    "opened": true,
+    "reached": true
+   },
+   "/admin/site-settings": {
+    "status": 200,
+    "at": "/admin/site-settings/",
+    "opened": true,
+    "reached": true
+   }
+  }
+ },
+ "locators": [
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "8399d20c-9231-435a-ac56-d84fd0a65280 Amber Favorite Recipes"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "8399d20c-9231-435a-ac56-d84fd0a65280 Amber Favorite Recipes",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Favorite Recipes"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Favorite Recipes",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "link now goes to /g/home?queryFilter=favorited_by.id IN [\"8399d20c-9231-435a-ac56-d84fd0a65280\"], recorded /user/8399d20c-9231-435a-ac56-d84fd0a65280/favorites"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create"
+   },
+   "planned": [
+    "create recipe"
+   ],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Search"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Search",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Meal Planner"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Meal Planner",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/mealplan/planner/view, recorded /group/mealplan/planner/view",
+    "v3.10.0": "gone",
+    "v3.33.0": "link now goes to /household/mealplan/planner/view, recorded /group/mealplan/planner/view"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "planned": [
+    "shopping"
+   ],
+   "role": "link",
+   "name": "Shopping Lists",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Timeline"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Timeline",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Categories"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Categories",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Tags"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tags",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Tools"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tools",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Settings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > header > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > header > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > header > div > a > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Press '/'"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Press '/'",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Logout"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Logout",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Search..."
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Search...",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Categories"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Categories",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Tags"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Tags",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Tools"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Tools",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Foods"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Foods",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Created"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Created",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > form > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Random"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Random",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > header > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 1 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 2 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 3 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 4 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
+   },
+   "planned": [
+    "edit recipe"
+   ],
+   "role": "link",
+   "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 1 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 2 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 3 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 4 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Rating 1 of 5"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 1 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Rating 2 of 5"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 2 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Rating 3 of 5"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 3 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Rating 4 of 5"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 4 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Rating 5 of 5"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "I Made This"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "I Made This",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(3) > span > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(4) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div > input"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "My Link"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "My Link",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "switch",
+    "name": "Keep Screen Awake"
+   },
+   "planned": [],
+   "role": "switch",
+   "name": "Keep Screen Awake",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Join the Conversation"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Join the Conversation",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Submit"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Submit",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > nav > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Delete"
+   },
+   "planned": [
+    "delete recipe"
+   ],
+   "role": "button",
+   "name": "Delete",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "JSON"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "JSON",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Close"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Close",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Save"
+   },
+   "planned": [
+    "edit recipe"
+   ],
+   "role": "button",
+   "name": "Save",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Image"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Image",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Settings"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Settings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Recipe Name"
+   },
+   "planned": [
+    "create recipe"
+   ],
+   "role": "textbox",
+   "name": "Recipe Name",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Servings"
+   },
+   "planned": [
+    "edit recipe"
+   ],
+   "role": "textbox",
+   "name": "Servings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Total Time"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Total Time",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Prep Time"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Prep Time",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Cook Time"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Cook Time",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Description"
+   },
+   "planned": [
+    "edit recipe"
+   ],
+   "role": "textbox",
+   "name": "Description",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Notes"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Notes",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Parse"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Parse",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Bulk Add",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New",
+   "results": {
+    "v1.12.0": "now named 'Add', recorded 'New'",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > textarea"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Bulk Add",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New",
+   "results": {
+    "v1.12.0": "now named 'Add', recorded 'New'",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New",
+   "results": {
+    "v1.12.0": "now named 'Add', recorded 'New'",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Original URL"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Original URL",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Message Key"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Message Key",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/create/new",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Create Recipe"
+   },
+   "planned": [
+    "create recipe"
+   ],
+   "role": "button",
+   "name": "Create Recipe",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/new",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/create/new",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Looking For Migrations?"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Looking For Migrations?",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/url",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Import with URL"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Import with URL",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/url",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Try out the bulk importer"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Try out the bulk importer",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/url",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Recipe URL"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Recipe URL",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/url",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Import original keywords as tags"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Import original keywords as tags",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/url",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Stay in Edit mode"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Stay in Edit mode",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/url",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div:nth-of-type(1) > section > div > form > div > div:nth-of-type(3) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Party"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Party",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/shopping-lists",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > a:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Weekly shop"
+   },
+   "planned": [
+    "shopping"
+   ],
+   "role": "link",
+   "name": "Weekly shop",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/shopping-lists",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > a:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Labels"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Labels",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Milk"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Milk",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/shopping-lists > Weekly shop",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > header > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > header > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > header > div > a > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(1) > form > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > header > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 1 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 2 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 3 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 4 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 1 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 2 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 3 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 4 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Rating 5 of 5",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Import Import a recipe by URL"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Import Import a recipe by URL",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Create Create a recipe manually"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Create Create a recipe manually",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home > Create",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Cookbook Create a new cookbook"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Cookbook Create a new cookbook",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > nav > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > header > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > header > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > header > div > a > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Bulk Add",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New",
+   "results": {
+    "v1.12.0": "now named 'Add', recorded 'New'",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(2)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > textarea"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Bulk Add",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New",
+   "results": {
+    "v1.12.0": "now named 'Add', recorded 'New'",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "New",
+   "results": {
+    "v1.12.0": "now named 'Add', recorded 'New'",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(3) > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Cancel"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Cancel",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/tomato-soup?edit=true > Delete",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Confirm"
+   },
+   "planned": [
+    "delete recipe"
+   ],
+   "role": "button",
+   "name": "Confirm",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/group/mealplan/planner/view",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > nav > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Settings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group/mealplan/planner/view",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Thursday, Dec 24 - Wednesday, Dec 30"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Thursday, Dec 24 - Wednesday, Dec 30",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group/mealplan/planner/view",
+   "kind": "named",
+   "locator": {
+    "role": "tab",
+    "name": "Meal Planner"
+   },
+   "planned": [],
+   "role": "tab",
+   "name": "Meal Planner",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/mealplan/planner/view, recorded /group/mealplan/planner/view",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group/mealplan/planner/view",
+   "kind": "named",
+   "locator": {
+    "role": "tab",
+    "name": "Edit"
+   },
+   "planned": [],
+   "role": "tab",
+   "name": "Edit",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/mealplan/planner/edit, recorded /group/mealplan/planner/edit",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group/mealplan/planner/view",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Settings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/mealplan/settings, recorded /group/mealplan/settings",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/recipes/categories",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > div > header > div > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Create",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Get Invite Link"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Get Invite Link",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Recipes 2"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Recipes 2",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Users 1"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Users 1",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/members, recorded /group/members",
+    "v3.10.0": "link now goes to /household/members, recorded /group/members",
+    "v3.33.0": "link now goes to /household/members, recorded /group/members"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Categories 0"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Categories 0",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Tags 0"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tags 0",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Tools 0"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Tools 0",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "User Settings Manage your preferences, change your password, and update your email Manage User Profile"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "User Settings Manage your preferences, change your password, and update your email Manage User Profile",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage User Profile"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage User Profile",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "API Tokens Manage your API Tokens for access from external applications Manage Your API Tokens"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "API Tokens Manage your API Tokens for access from external applications Manage Your API Tokens",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Your API Tokens"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Your API Tokens",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Group Settings Manage your common group settings like mealplan and privacy settings. Group Settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Group Settings Manage your common group settings like mealplan and privacy settings. Group Settings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Group Settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Group Settings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Cookbooks Manage a collection of recipe categories and generate pages for them. Manage Cookbooks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Cookbooks Manage a collection of recipe categories and generate pages for them. Manage Cookbooks",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Cookbooks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Cookbooks",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Members See who's in your group and manage their permissions. Manage Members"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Members See who's in your group and manage their permissions. Manage Members",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Members"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Members",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/members, recorded /group/members",
+    "v3.10.0": "link now goes to /household/members, recorded /group/members",
+    "v3.33.0": "link now goes to /household/members, recorded /group/members"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Webhooks Set up webhooks that trigger on days that you have mealplans scheduled. Manage Webhooks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Webhooks Set up webhooks that trigger on days that you have mealplans scheduled. Manage Webhooks",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/webhooks, recorded /group/webhooks",
+    "v3.10.0": "link now goes to /household/webhooks, recorded /group/webhooks",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Webhooks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Webhooks",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/webhooks, recorded /group/webhooks",
+    "v3.10.0": "link now goes to /household/webhooks, recorded /group/webhooks",
+    "v3.33.0": "link now goes to /household/webhooks, recorded /group/webhooks"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Notifiers Set up email and push notifications that trigger on specific events. Manage Notifiers"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Notifiers Set up email and push notifications that trigger on specific events. Manage Notifiers",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/notifiers, recorded /group/notifiers",
+    "v3.10.0": "link now goes to /household/notifiers, recorded /group/notifiers",
+    "v3.33.0": "link now goes to /household/notifiers, recorded /group/notifiers"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Notifiers"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Notifiers",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "link now goes to /household/notifiers, recorded /group/notifiers",
+    "v3.10.0": "link now goes to /household/notifiers, recorded /group/notifiers",
+    "v3.33.0": "link now goes to /household/notifiers, recorded /group/notifiers"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Data Manage your Food and Units (more options coming soon) Manage Data"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Data Manage your Food and Units (more options coming soon) Manage Data",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Data"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Data",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "position",
+   "locator": {
+    "css": "body > div > div > div > div > main > div > div > section:nth-of-type(4) > section > div:nth-of-type(7) > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Data Migrations Migrate your existing data from other applications like Nextcloud Recipes and Chowdown Manage Data Migra",
+   "results": {
+    "v1.12.0": "now named 'Data Migrations Migrate your existing data from other applications like Nextcloud Recipes and Chowdown. Manage Data Migr', recorded 'Data Migrations Migrate your existing data from other applications like Nextcloud Recipes and Chowdown Manage Data Migra'",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/user/profile",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Manage Data Migrations"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Manage Data Migrations",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Upload"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Upload",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Change Password"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Change Password",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Username"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Username",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Full Name"
+   },
+   "planned": [
+    "profile"
+   ],
+   "role": "textbox",
+   "name": "Full Name",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "Email"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "Email",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Update"
+   },
+   "planned": [
+    "profile"
+   ],
+   "role": "button",
+   "name": "Update",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Show advanced features (API Keys, Webhooks, and Data Management)"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Show advanced features (API Keys, Webhooks, and Data Management)",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Looking for Privacy Settings?"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Looking for Privacy Settings?",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/user/profile/edit",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Back to Profile"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Back to Profile",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Private Group"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Private Group",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Docs"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Docs",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "First day of the week Sunday"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "First day of the week Sunday",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "textbox",
+    "name": "First day of the week"
+   },
+   "planned": [],
+   "role": "textbox",
+   "name": "First day of the week",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Allow users outside of your group to see your recipes"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Allow users outside of your group to see your recipes",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Show nutrition information"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Show nutrition information",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Show recipe assets"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Show recipe assets",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Default to landscape view"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Default to landscape view",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Disable users from commenting on recipes"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Disable users from commenting on recipes",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/group",
+   "kind": "named",
+   "locator": {
+    "role": "checkbox",
+    "name": "Disable organizing recipe ingredients by units and food"
+   },
+   "planned": [],
+   "role": "checkbox",
+   "name": "Disable organizing recipe ingredients by units and food",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Site Settings"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Site Settings",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Users"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Users",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Groups"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Groups",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Backups"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Backups",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Maintenance"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Maintenance",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Background Tasks"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Background Tasks",
+   "results": {
+    "v1.12.0": "gone",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Parser"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Parser",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "gone",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "link",
+    "name": "Support"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Support",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "gone",
+    "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Bug Report"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Bug Report",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/admin/site-settings",
+   "kind": "named",
+   "locator": {
+    "role": "button",
+    "name": "Test"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "Test",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  }
+ ]
+}
