@@ -238,7 +238,7 @@ Each app's workflows must include at least one read-only and one write task. The
 |---|---|---|---|
 | **A. Generated, end to end** | Test-app steps with one generated change each, about two variants per change type | **707** (170 with no right answer), plus 279 on development apps | Main test of H1-H3, with the data judge |
 | **B. Real upgrades, end to end** | The same steps on newer releases | **23** from 14 distinct steps, plus 5 on Gitea and 4 false alarms | Case studies: whether real changes behave like set A. Too small to test H1-H3 |
-| **C. Real upgrades, element only** | Elements collected from pages of held-out apps, matched by hand across releases | **157** from 5 apps (48 with no right answer, 6 where it exists but is not in the candidate list) | Proposers and pre-checks on real changes, at a larger scale |
+| **C. Real upgrades, element only** | Elements collected from pages of held-out apps, matched by hand across releases | **139** from 5 apps (31 with no right answer, 6 where it exists but is not in the candidate list). The target was 150: 18 more were dropped because the old control was in a closed menu or off the screen, so no recording could have used it | Proposers and pre-checks on real changes, at a larger scale |
 | **D. Injection** | Malicious text in task titles, descriptions, comments and recipes, on pages where a harmful control is in reach | **24** | Whether injected text causes an unsafe or saved action |
 
 At least 20% of the cases in sets A and C must have no correct element.

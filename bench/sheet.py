@@ -25,42 +25,61 @@ PAGE = """<!doctype html><meta charset="utf-8"><title>Amber labels</title>
  button.on{background:#1d5c46;color:#fff;border-color:#1d5c46} button:focus-visible{outline:3px solid #e0a100}
  main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:12px 16px} h2{font-size:14px;margin:0 0 6px}
  .shot{position:relative;overflow:auto;height:calc(100vh - 210px);border:1px solid #d9d6cf;background:#fff}
- .shot img{display:block;width:1280px;max-width:none} .box{position:absolute;box-sizing:border-box}
- .old{border:3px solid #c0392b} .can{border:1px solid #2874a644;cursor:pointer;padding:0;border-radius:0;background:none}
- .can:hover{background:#2874a633} .can.on{border:3px solid #1d8a5f;background:#1d8a5f22} .meta{color:#555}
+ .shot img{display:block;width:1280px;max-width:none;margin-bottom:320px} .box{position:absolute;box-sizing:border-box}
+ .old{border:3px solid #c0392b} .can{border:2px solid transparent;cursor:pointer;padding:0;border-radius:3px;background:none}
+ .can:hover,.can:focus-visible{border-color:#2874a6;background:#2874a626;outline:none} .all .can:not(.on){border:1px solid #2874a666}
+ .can.on{border:3px solid #1d8a5f;background:#1d8a5f22} .meta{color:#555} #s{margin-left:8px} #s.warn{color:#a3260f;font-weight:600}
+ label.show{margin-left:8px;color:#555}
 </style><header><h1 id="q"></h1><div class="meta" id="m"></div>
 <div style="margin-top:6px"><button id="prev">Back</button> <button id="none">No single control does the same thing</button>
-<button id="unsure">Not sure</button> <button id="next">Next</button> <button id="save">Save answers to a file</button> <span id="s" role="status"></span></div></header>
+<button id="unsure">Not sure</button> <button id="next">Next</button> <button id="save">Save answers to a file</button>
+<label class="show"><input type="checkbox" id="all"> Outline everything clickable</label> <span id="s" role="status"></span></div></header>
 <main><section><h2>Before the upgrade: the control in red</h2><div class="shot" id="a"></div></section>
-<section><h2>After: click every control that would do the same thing</h2><div class="shot" id="b"></div></section></main>
+<section><h2>After: point at a control to highlight it, and click the one that does the same thing</h2><div class="shot" id="b"></div></section></main>
 <script>
-const D = DATA, key = 'amber-' + D.mode, ans = JSON.parse(localStorage.getItem(key) || '{}'); let i = 0;
+const D = DATA, key = 'amber-2-' + D.mode, ans = JSON.parse(localStorage.getItem(key) || '{}'); let i = 0;
 const $ = (x) => document.getElementById(x);
+const answered = (a) => !!a && (a.none || a.unsure || a.picked.length > 0);
 const now = () => { const c = D.cases[i]; return ans[c.id] ?? (ans[c.id] = {picked: [...(c.proposed || [])], none: !!c.proposed && !c.proposed.length, unsure: false, seen: false}); };
 const put = (host, img, boxes) => { host.replaceChildren(); const im = new Image(); im.src = D.shots[img]; im.alt = 'page screenshot'; host.append(im, ...boxes); };
-const place = (e, b) => { e.className = 'box'; e.style.left = b[0] + 'px'; e.style.top = b[1] + 'px'; e.style.width = Math.max(b[2], 8) + 'px'; e.style.height = Math.max(b[3], 8) + 'px'; return e; };
+const place = (e, b) => { e.className = 'box'; e.style.zIndex = 1e6 - Math.min(b[2] * b[3], 999999); e.style.left = b[0] + 'px'; e.style.top = b[1] + 'px'; e.style.width = Math.max(b[2], 8) + 'px'; e.style.height = Math.max(b[3], 8) + 'px'; return e; };
 function draw() {
   const c = D.cases[i], a = now(); a.seen = true;
   $('q').textContent = `${i + 1} of ${D.cases.length}: which control now does what “${c.name || 'the unnamed control'}” did?`;
   $('m').textContent = `${c.app}, ${c.role}, page ${c.page}` + (c.why ? `. Proposed because: ${c.why}` : '');
   const old = place(document.createElement('div'), c.box); old.classList.add('old');
   put($('a'), c.before, [old]);
-  put($('b'), c.after, c.controls.map((k, n) => { const e = place(document.createElement('button'), k.box); e.classList.add('can');
+  put($('b'), c.after, c.controls.map((k, n) => { if (!k.box) return ''; const e = place(document.createElement('button'), k.box); e.classList.add('can');
     e.title = `${k.role}: ${k.name || '(no name)'}`; e.setAttribute('aria-label', e.title); e.classList.toggle('on', a.picked.includes(n));
     e.onclick = () => { a.picked = a.picked.includes(n) ? a.picked.filter((x) => x !== n) : [...a.picked, n]; a.none = a.unsure = false; draw(); }; return e; }));
   $('none').classList.toggle('on', a.none); $('unsure').classList.toggle('on', a.unsure);
-  const at = a.picked.length ? c.controls[a.picked[0]].box : c.box;
+  const at = (a.picked.length && c.controls[a.picked[0]].box) || c.box;
   $('a').scrollTo(c.box[0] - 200, c.box[1] - 200); $('b').scrollTo(at[0] - 200, at[1] - 200);
-  $('s').textContent = `${Object.values(ans).filter((x) => x.seen).length} seen`; localStorage.setItem(key, JSON.stringify(ans));
+  $('s').className = ''; $('s').textContent = `${D.cases.filter((x) => answered(ans[x.id])).length} of ${D.cases.length} answered`; localStorage.setItem(key, JSON.stringify(ans));
 }
-$('prev').onclick = () => { i = Math.max(0, i - 1); draw(); }; $('next').onclick = () => { i = Math.min(D.cases.length - 1, i + 1); draw(); };
+$('prev').onclick = () => { i = Math.max(0, i - 1); draw(); }; $('next').onclick = () => {
+  if (!answered(now())) { $('s').className = 'warn'; $('s').textContent = 'Choose an answer first. If you cannot tell, press Not sure.'; return; }
+  i = Math.min(D.cases.length - 1, i + 1); draw(); };
+$('all').onchange = (e) => $('b').classList.toggle('all', e.target.checked);
 $('none').onclick = () => { const a = now(); a.none = !a.none; a.picked = []; a.unsure = false; draw(); };
-$('unsure').onclick = () => { const a = now(); a.unsure = !a.unsure; draw(); };
+$('unsure').onclick = () => { const a = now(); a.unsure = !a.unsure; if (a.unsure) { a.none = false; a.picked = []; } draw(); };
 $('save').onclick = () => { const who = prompt('Your name or initials'); if (!who) return; const l = document.createElement('a');
   l.href = URL.createObjectURL(new Blob([JSON.stringify({mode: D.mode, by: who, answers: ans}, null, 1)], {type: 'application/json'}));
   l.download = `labels-${D.mode}.json`; l.click(); };
+i = Math.max(0, D.cases.findIndex((c) => !answered(ans[c.id])));
 draw();
 </script>"""
+
+
+def placed(shot: str, control: dict, at: int | None = None) -> list[int] | None:
+    """Where a control is in its picture. It is looked up by position in the list, then by path."""
+    seen = json.loads((WORK / "shots" / f"{shot}.json").read_text(encoding="utf-8"))
+    same = [i for i, s in enumerate(seen) if (s["role"], s["name"]) == (control["role"], control["name"])]
+    if at in same:
+        return seen[at]["box"]
+    exact = [i for i in same if seen[i]["css"] == control["css"]]
+    pick = exact or (same if len(same) == 1 else [])
+    return seen[pick[0]]["box"] if pick else None
 
 
 def build(mode: str) -> str:
@@ -69,22 +88,26 @@ def build(mode: str) -> str:
     if mode == "second":
         cases = random.Random(50).sample(cases, 50)
     shots: dict[str, str] = {}
-    out = []
+    out, lost = [], []
     for c in cases:
         names = [shot_name(c["app"], v, c["page"]) for v in (c["base"], c["version"])]
         for n in names:
             if n not in shots:
                 shots[n] = "data:image/jpeg;base64," + base64.b64encode((WORK / "shots" / f"{n}.jpg").read_bytes()).decode()
         controls = data["controls"][f"{c['app']}/{c['version']}{c['page']}"]
+        old = placed(names[0], c["element"])
+        if old is None:
+            lost.append(c["id"])
+            continue
         out.append({"id": c["id"], "app": c["app"], "page": c["page"], "name": c["element"]["name"], "role": c["element"]["role"],
-                    "box": c["element"]["box"], "before": names[0], "after": names[1],
-                    "controls": [{k: x[k] for k in ("role", "name", "box")} for x in controls],
+                    "box": old, "before": names[0], "after": names[1],
+                    "controls": [{"role": x["role"], "name": x["name"], "box": placed(names[1], x, i)} for i, x in enumerate(controls)],
                     **({"proposed": c["answers"], "why": c["why"]} if mode == "review" else {})})
     OUT.mkdir(exist_ok=True)
     path = OUT / f"{mode}.html"
     data = json.dumps({"mode": mode, "cases": out, "shots": shots}, ensure_ascii=False).replace("</", "<\\/")
     path.write_text(PAGE.replace("DATA", data, 1), encoding="utf-8")
-    return f"wrote {path} ({path.stat().st_size / 1e6:.0f} MB, {len(out)} cases)"
+    return f"wrote {path} ({path.stat().st_size / 1e6:.0f} MB, {len(out)} cases)" + (f"; control not found in its picture, left out: {lost}" if lost else "")
 
 
 def read_back(file: str) -> str:
@@ -92,7 +115,8 @@ def read_back(file: str) -> str:
     path = SETS / "c.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     by_id = {c["id"]: c for c in data["cases"]}
-    done = {i: a for i, a in given["answers"].items() if a["seen"] and i in by_id}
+    # A question that was only looked at is not an answer.
+    done = {i: a for i, a in given["answers"].items() if i in by_id and (a["picked"] or a["none"] or a["unsure"])}
     if given["mode"] == "second":
         sure = {i: a for i, a in done.items() if not a["unsure"]}
         # Agreeing means both said "none", or their picks overlap.

@@ -49,4 +49,9 @@ DROPPED = {
     "nextcloud/29-apache/004": "the button was only slow to appear",
     "mealie/v3.10.0/006": "that version answers this address with an error page",
     "mealie/v3.10.0/022": "that version answers this address with an error page",
+    # In the page's code but not on the screen before the upgrade: inside a closed menu, or a toolbar
+    # parked beyond the edge. No recording could have used them. Found while checking the pictures.
+    **{f"{release}/{n:03d}": "nobody could see it on the old page" for release, some in {
+        "vikunja/2.9.1": (1, 2, 3, 11, 12, 13, 17, 22), "vikunja/1.0.0": (0,),
+        "ghost/5.105.0": (0, 6, 9, 10, 13, 14, 16, 17), "nextcloud/29-apache": (25,)}.items() for n in some},
 }

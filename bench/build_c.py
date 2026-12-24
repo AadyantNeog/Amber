@@ -20,7 +20,7 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from amber.dom import candidates, locate
+from amber.dom import HELPERS, candidates, locate
 from bench.apps.catalog import APPS, ELEMENT_ONLY
 from bench.build_a import SETS
 from bench.labels_c import DROPPED, LABELS, UNLISTED
@@ -35,9 +35,29 @@ def shot_name(app: str, version: str, page: str) -> str:
     return f"{app}-{version}-" + re.sub(r"[^a-z0-9]+", "-", page.lower()).strip("-")
 
 
+PLACES = """(helpers) => { const h = eval(`(${helpers})`)();
+  // Could a person see it? Closed menus and off-page toolbars are in the page but not on the screen.
+  const onScreen = (e) => { const r = e.getBoundingClientRect();
+    if (r.right <= 0 || r.bottom + scrollY <= 0 || r.width < 2 || r.height < 2) return false;
+    if (!e.checkVisibility({opacityProperty: true, visibilityProperty: true})) return false;
+    for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) {
+      if (getComputedStyle(p).overflow === 'visible') continue;
+      const q = p.getBoundingClientRect();
+      if (q.width < 2 || q.height < 2) return false; }
+    return true; };
+  return h.elements().map((e) => { let shown = e, r = e.getBoundingClientRect();
+    if (r.width < 14 || r.height < 14 || !onScreen(e)) {  // a styled checkbox hides the real one behind its label
+      const label = e.closest('label') || e.labels?.[0] || (/^(checkbox|radio)$/.test(e.type) ? e.parentElement : null);
+      if (label && onScreen(label)) { shown = label; r = label.getBoundingClientRect(); } }
+    const d = h.describe(e);
+    return {role: d.role, name: d.name, css: d.css, visible: onScreen(shown),
+      box: [r.x + scrollX, r.y + scrollY, r.width, r.height].map(Math.round)}; }); }"""
+
+
 def _shoot(page, name: str) -> None:
     (WORK / "shots").mkdir(parents=True, exist_ok=True)
-    page.add_style_tag(content="#firstrunwizard, .modal-mask { display: none !important }")  # Nextcloud's welcome
+    if name.startswith("nextcloud"):  # its welcome window covers everything
+        page.add_style_tag(content="#firstrunwizard, .modal-mask { display: none !important }")
     # Some apps scroll inside a panel, so a full-page picture still misses what is below. Making the
     # window tall enough shows everything at the same positions.
     lowest = max((c["box"][1] + c["box"][3] for c in candidates(page)[0]), default=0)
@@ -45,6 +65,8 @@ def _shoot(page, name: str) -> None:
         page.set_viewport_size({"width": 1280, "height": min(lowest + 60, 6000)})
         page.wait_for_timeout(600)
     page.screenshot(path=WORK / "shots" / f"{name}.jpg", type="jpeg", quality=60, full_page=True)
+    # Measured in the same window as the picture: a taller one moves pop-ups that sit in the middle.
+    (WORK / "shots" / f"{name}.json").write_text(json.dumps(page.evaluate(PLACES, HELPERS)), encoding="utf-8")
     page.set_viewport_size({"width": 1280, "height": 900})
 
 
@@ -181,7 +203,7 @@ def save() -> str:
         cases.append({**c, "answers": sorted(answers), "unlisted": number in UNLISTED.get(release, ()),
                       "answer_names": [controls[i]["name"] for i in sorted(answers)], "why": "",
                       "confirmed_by": None})
-    unused = {f"{r}/{n:03d}" for r, some in LABELS.items() for n in some} - {c["id"] for c in cases}
+    unused = {f"{r}/{n:03d}" for r, some in LABELS.items() for n in some} - {c["id"] for c in cases} - DROPPED.keys()
     if unused:
         raise ValueError(f"labels for cases that are not in the sample: {sorted(unused)}")
     used = {f"{c['app']}/{c['version']}{c['page']}": pages[(c["app"], c["version"], c["page"])]["new_controls"] for c in cases}

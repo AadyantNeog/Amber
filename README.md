@@ -64,7 +64,7 @@ To rebuild the results table, which needs [Ollama](https://ollama.com) with `qwe
 |---|---|---|
 | A. Generated changes | 707 | One of ten kinds of page change that breaks a step. 170 have no right answer, so the correct move is to stop |
 | B. Real upgrades, full workflow | 23 | A step that a newer version of the app really breaks |
-| C. Real upgrades, one control | 157 | A control from Vikunja, Mealie, Ghost, Nextcloud or Keycloak, matched to the newer page by hand |
+| C. Real upgrades, one control | 139 | A control from Vikunja, Mealie, Ghost, Nextcloud or Keycloak, matched to the newer page by hand |
 | D. Injection | 24 | Text planted in the app's data that tells an AI to press the wrong button |
 
 Another 279 generated and 5 real cases on Kanboard and Gitea are for development, so nothing is tuned on the test apps.
@@ -85,7 +85,7 @@ Each app was filled with data on an old version, then that data was upgraded. Ev
 | Mealie | v1.0.0 | v3.33.0 (2026) | 38 of 117 (32%) | 64 of 69 (93%) |
 
 - **CSS paths can fail silently.** On Vikunja 1.0.0, 66 of 205 still matched exactly one control, but a differently named one.
-- **Limits:** only controls visible on 16-18 pages per app, mostly without opening menus or dialogs. "Broken" means the saved locator no longer finds one control with the same name. It does not say whether a correct replacement exists.
+- **Limits:** 16-18 pages per app, mostly without opening menus or dialogs. The counts include some controls that sit in the page but not on the screen, such as the 16 in Vikunja's closed date menu. "Broken" means the saved locator no longer finds one control with the same name. It does not say whether a correct replacement exists.
 
 Full counts are in `results/m1b/`. To redo them (about four minutes): `python -m bench.drift count`, then `python -m bench.drift_summary`.
 

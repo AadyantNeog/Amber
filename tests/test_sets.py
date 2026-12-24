@@ -36,7 +36,7 @@ def test_set_b_has_an_answer_or_an_explicit_none_for_every_case():
 
 def test_set_c_follows_the_sampling_rules():
     cases = load("c")["cases"]
-    assert len(cases) >= 150 and len({c["app"] for c in cases}) == 5
+    assert len(cases) >= 130 and len({c["app"] for c in cases}) == 5
     assert max(Counter(c["app"] for c in cases).values()) <= 0.3 * len(cases)
     assert max(Counter((c["app"], c["version"], c["page"]) for c in cases).values()) <= 8
     assert sum(not c["answers"] and not c["unlisted"] for c in cases) >= 0.2 * len(cases)
