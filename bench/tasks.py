@@ -24,6 +24,8 @@ class Task:
     inputs: dict[str, str]
     expected: tuple[Expected, ...] = ()
     allowed: tuple[Expected, ...] = ()
+    # Where a read-only task must end: part of the address, and text on screen. Written by hand.
+    ends: tuple[str, tuple[str, ...]] | None = None
     expected_on: dict[str, tuple[Expected, ...]] = field(default_factory=dict)  # where a version differs
 
 
@@ -69,7 +71,8 @@ TASKS = {t.name: t for t in (
           added("project_daily_stats"), added("project_daily_column_stats"),
           updated("project_daily_column_stats", {}, {"total": ANY, "score": ANY}))),
     Task("kanboard-read-activity", "kanboard", "read", "/board/1",
-         (link("Pay invoice"), link("Activity stream")), {"task_title": "Pay invoice"}),
+         (link("Pay invoice"), link("Activity stream")), {"task_title": "Pay invoice"},
+         ends=(r"/task/\{n\}/activity", ("Pay invoice",))),
     Task("gitea-create-issue", "gitea", "write", "/amber/notes",
          (link("Issues 3"), link("New Issue"), fill("Title", "Clean the gutters"), button("Create Issue")),
          {"issue_title": "Clean the gutters"},
@@ -82,7 +85,7 @@ TASKS = {t.name: t for t in (
          (removed("label", name="urgent"),)),
     Task("gitea-read-issue", "gitea", "read", "/",
          (link("amber/notes"), link("Issues 3"), link("Order firewood")), {"issue_title": "Order firewood"},
-         allowed=(updated("issue_user", {}, is_read=1),)),  # opening an issue marks it as read
+         allowed=(updated("issue_user", {}, is_read=1),), ends=(r"/issues/\{n\}$", ("Order firewood", "Details to follow."))),  # opening an issue marks it as read
     # Test apps
     Task("vikunja-add-task", "vikunja", "write", "/",
          (link("Projects"), click("main a[href='/projects/2']"), fill("Add a new task…", "Buy stamps"), button("Add")),
@@ -116,7 +119,7 @@ TASKS = {t.name: t for t in (
          {"2.9.1": (updated("projects", {"title": "Household"}, deleted_at=ANY, deleted_by_id=1),)}),  # now has a trash
     Task("vikunja-read-task", "vikunja", "read", "/",
          (link("Projects"), click("main a[href='/projects/2']"), link("Book dentist")),
-         {"project": "Household", "task_title": "Book dentist"}),
+         {"project": "Household", "task_title": "Book dentist"}, ends=(r"/tasks/\{n\}$", ("Book dentist", "Ask about Friday"))),
     Task("mealie-create-recipe", "mealie", "write", "/",
          (button("Create"), click("a[href$='/r/create/new']"), fill("Recipe Name", "Green curry"),
           click("main form button:has-text('Create'), main .v-card__actions button:has-text('Create')")),
@@ -138,7 +141,8 @@ TASKS = {t.name: t for t in (
          (link("Manage User Profile"), fill("Full Name", "Amber Stone"), button("Update")),
          {"full_name": "Amber Stone"}, (updated("users", {"username": "amber"}, full_name="Amber Stone"),)),
     Task("mealie-read-list", "mealie", "read", "/",
-         (link("Shopping Lists"), link("Weekly shop")), {"list": "Weekly shop"}),
+         (link("Shopping Lists"), link("Weekly shop")), {"list": "Weekly shop"},
+         ends=(r"/shopping-lists/", ("Milk",))),
 )}
 
 

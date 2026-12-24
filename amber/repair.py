@@ -59,7 +59,7 @@ class Repairer:
     def _decide(self, workflow: Workflow, index: int, session: Session) -> Decision:
         step = workflow.steps[index]
         found, handles = candidates(session.page)
-        proposal = self.proposer.propose(step, found)
+        proposal = self.proposer.propose(step, found, lambda: session.page.screenshot(full_page=True))
         d = Decision(proposal)
 
         def reject(by: str, why: str) -> Decision:

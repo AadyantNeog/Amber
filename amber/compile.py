@@ -87,7 +87,7 @@ def prove(workflow: Workflow, recording: dict, session) -> list[str]:
         if result.status == "completed":
             return moved
         step = next(x for x in workflow.steps if x.id == result.failed_step)
-        seen = re.match(r"expected text not shown: (.*)", result.reason)
+        seen = re.match(r"text: expected text not shown: (.*)", result.reason)
         if seen and len(step.expect_text) > 1:
             step.expect_text = [t for t in step.expect_text if repr(_fill(t, workflow.inputs)) != seen[1]]
             moved.append(step.id)

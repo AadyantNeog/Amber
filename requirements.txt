@@ -2,3 +2,5 @@ playwright==1.66.1
 PyYAML==6.0.5
 pytest==9.2.0
 pytest-xdist==3.9.0
+Pillow==13.0.0
+scikit-learn==1.10.0

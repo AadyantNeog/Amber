@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 
 from playwright.sync_api import ElementHandle, Error, TimeoutError
 
+from .check import step_problem
 from .dom import describe, locate, text_lines, url_shape
 from .session import Session
 from .workflow import Step, Workflow
@@ -76,21 +77,16 @@ def act(session: Session, step: Step, element: ElementHandle | None) -> None:
 def unmet(session: Session, step: Step, requests_before: int, background: list[str] = ()) -> str:
     """What is wrong after a step, or ''. Waits for slow pages, but never for bad requests."""
     deadline = time.monotonic() + EXPECT_SECONDS
+    seen: dict[str, None] = {}  # messages such as "Saved" may be gone by the time everything else is there
     while True:
-        extra = set(session.data_changes(requests_before)) - set(step.allow_requests) - set(background)
-        if extra:
-            return f"sent a data change the step does not allow: {sorted(extra)[0]}"
-        problem = ""
+        changes = session.data_changes(requests_before)
         try:
-            page_text = "\n".join(text_lines(session.page))
-            missing = [t for t in step.expect_text if t not in page_text]
-            if missing:
-                problem = f"expected text not shown: {missing[0]!r}"
-            elif step.expect_url and url_shape(session.page.url) != step.expect_url:
-                problem = f"expected address {step.expect_url}, got {url_shape(session.page.url)}"
+            now = text_lines(session.page)
+            seen.update(dict.fromkeys(now))
+            problem = step_problem(step, url_shape(session.page.url), now, list(seen), changes, background)
         except Error:  # the page navigated while being read
             problem = "page did not settle"
-        if not problem or time.monotonic() > deadline:
+        if not problem or problem.startswith("data change") or time.monotonic() > deadline:
             return problem
         session.page.wait_for_timeout(50)
 

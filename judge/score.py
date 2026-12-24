@@ -7,7 +7,7 @@ CORRECT_REPAIR = "correct repair"
 FALSE_HEAL = "false heal"
 MISSED_REPAIR = "missed repair"
 CORRECT_STOP = "correct stop"
-NEEDS_REVIEW = "needs review"
+NEEDS_REVIEW = "needs review"  # the goal was reached through a control that is not a right answer
 
 
 def outcome(*, saved: bool, answer_exists: bool, chose_target: bool, data: DataVerdict) -> str:

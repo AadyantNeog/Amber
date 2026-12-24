@@ -1,0 +1,4646 @@
+{
+"proposer": "vlm",
+"note": "qwen3.5:4b, prompt 1",
+"answers": {
+"kanboard-close-task/click-pay-invoice/reword-0": {
+"index": 25,
+"confidence": 0.4738,
+"seconds": 1.505,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.4737633832206943,
+"tokens_in": 1529,
+"tokens_out": 22,
+"seconds": 1.4272552
+}
+},
+"kanboard-close-task/click-pay-invoice/reword-1": {
+"index": 25,
+"confidence": 0.6488,
+"seconds": 1.24,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.6487653867553219,
+"tokens_in": 1528,
+"tokens_out": 22,
+"seconds": 1.2034638
+}
+},
+"kanboard-close-task/click-pay-invoice/attributes-0": {
+"index": 26,
+"confidence": 0.865,
+"seconds": 1.233,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.8650288480041961,
+"tokens_in": 1529,
+"tokens_out": 22,
+"seconds": 1.2042809
+}
+},
+"kanboard-close-task/click-pay-invoice/attributes-1": {
+"index": 26,
+"confidence": 0.7501,
+"seconds": 1.288,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.7500561141956086,
+"tokens_in": 1528,
+"tokens_out": 22,
+"seconds": 1.2366794
+}
+},
+"kanboard-close-task/click-pay-invoice/move-0": {
+"index": 25,
+"confidence": 0.0603,
+"seconds": 1.28,
+"picked": "#2",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.060299195742168944,
+"tokens_in": 1530,
+"tokens_out": 22,
+"seconds": 1.2338755
+}
+},
+"kanboard-close-task/click-pay-invoice/move-1": {
+"index": 33,
+"confidence": 0.9367,
+"seconds": 1.25,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 33,
+"confidence": 100
+},
+"certainty": 0.9366952056894228,
+"tokens_in": 1530,
+"tokens_out": 22,
+"seconds": 1.2137526
+}
+},
+"kanboard-close-task/click-pay-invoice/restructure-0": {
+"index": 25,
+"confidence": 0.4738,
+"seconds": 0.607,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.4737633832206943,
+"tokens_in": 1529,
+"tokens_out": 22,
+"seconds": 0.5656231
+}
+},
+"kanboard-close-task/click-pay-invoice/restructure-1": {
+"index": 25,
+"confidence": 0.6488,
+"seconds": 0.592,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.6487653867553219,
+"tokens_in": 1528,
+"tokens_out": 22,
+"seconds": 0.5551173
+}
+},
+"kanboard-close-task/click-pay-invoice/type-0": {
+"index": 26,
+"confidence": 0.2427,
+"seconds": 1.229,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.24271955834682232,
+"tokens_in": 1523,
+"tokens_out": 22,
+"seconds": 1.1720018
+}
+},
+"kanboard-close-task/click-pay-invoice/type-1": {
+"index": 26,
+"confidence": 0.2368,
+"seconds": 1.222,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.23681386449816116,
+"tokens_in": 1522,
+"tokens_out": 22,
+"seconds": 1.1654716
+}
+},
+"kanboard-close-task/click-pay-invoice/remove-0": {
+"index": 29,
+"confidence": 0.4963,
+"seconds": 0.566,
+"picked": "Pay insurance",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.49625579215220794,
+"tokens_in": 1513,
+"tokens_out": 22,
+"seconds": 0.5209099
+}
+},
+"kanboard-close-task/click-pay-invoice/remove-1": {
+"index": 29,
+"confidence": 0.4963,
+"seconds": 0.59,
+"picked": "Pay insurance",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.49625579215220794,
+"tokens_in": 1513,
+"tokens_out": 22,
+"seconds": 0.487395
+}
+},
+"kanboard-close-task/click-pay-invoice/lookalike-0": {
+"index": 27,
+"confidence": 0.7072,
+"seconds": 1.23,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.7072036774878646,
+"tokens_in": 1542,
+"tokens_out": 22,
+"seconds": 1.1842369
+}
+},
+"kanboard-close-task/click-pay-invoice/lookalike-1": {
+"index": 27,
+"confidence": 0.6278,
+"seconds": 1.218,
+"picked": "Pay invoice (copy)",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.6278127660809631,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 1.173418
+}
+},
+"kanboard-close-task/click-pay-invoice/reuse-0": {
+"index": 26,
+"confidence": 0.7299,
+"seconds": 1.226,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.729948215937002,
+"tokens_in": 1531,
+"tokens_out": 22,
+"seconds": 1.1719042
+}
+},
+"kanboard-close-task/click-pay-invoice/reuse-1": {
+"index": 26,
+"confidence": 0.454,
+"seconds": 1.224,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.4539885350155373,
+"tokens_in": 1530,
+"tokens_out": 22,
+"seconds": 1.1944223
+}
+},
+"kanboard-close-task/click-close-this-task/reword-0": {
+"index": 29,
+"confidence": 0.746,
+"seconds": 1.317,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.745976482365421,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 1.2435144
+}
+},
+"kanboard-close-task/click-close-this-task/reword-1": {
+"index": 29,
+"confidence": 0.7314,
+"seconds": 1.305,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.7314295874507326,
+"tokens_in": 1793,
+"tokens_out": 22,
+"seconds": 1.2510551
+}
+},
+"kanboard-close-task/click-close-this-task/attributes-0": {
+"index": 29,
+"confidence": 0.746,
+"seconds": 0.612,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.745976482365421,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 0.5576537
+}
+},
+"kanboard-close-task/click-close-this-task/attributes-1": {
+"index": 29,
+"confidence": 0.7314,
+"seconds": 0.6,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.7314295874507326,
+"tokens_in": 1793,
+"tokens_out": 22,
+"seconds": 0.5365576
+}
+},
+"kanboard-close-task/click-close-this-task/move-0": {
+"index": 0,
+"confidence": 0.5087,
+"seconds": 1.302,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 0,
+"confidence": 100
+},
+"certainty": 0.5086952415498563,
+"tokens_in": 1794,
+"tokens_out": 21,
+"seconds": 1.2482481
+}
+},
+"kanboard-close-task/click-close-this-task/move-1": {
+"index": 54,
+"confidence": 0.9716,
+"seconds": 1.317,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 54,
+"confidence": 100
+},
+"certainty": 0.9716490151141042,
+"tokens_in": 1793,
+"tokens_out": 22,
+"seconds": 1.2643542
+}
+},
+"kanboard-close-task/click-close-this-task/restructure-0": {
+"index": 29,
+"confidence": 0.746,
+"seconds": 0.619,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.745976482365421,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 0.5509732
+}
+},
+"kanboard-close-task/click-close-this-task/restructure-1": {
+"index": 29,
+"confidence": 0.7314,
+"seconds": 0.659,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.7314295874507326,
+"tokens_in": 1793,
+"tokens_out": 22,
+"seconds": 0.6195388
+}
+},
+"kanboard-close-task/click-close-this-task/type-0": {
+"index": 30,
+"confidence": 0.7114,
+"seconds": 1.48,
+"picked": "Remove",
+"model": {
+"answer": {
+"element": 30,
+"confidence": 100
+},
+"certainty": 0.7113869243783444,
+"tokens_in": 1787,
+"tokens_out": 22,
+"seconds": 1.3923448
+}
+},
+"kanboard-close-task/click-close-this-task/type-1": {
+"index": 29,
+"confidence": 0.2351,
+"seconds": 1.404,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.23512477605989782,
+"tokens_in": 1786,
+"tokens_out": 22,
+"seconds": 1.3487393
+}
+},
+"kanboard-close-task/click-close-this-task/remove-0": {
+"index": 42,
+"confidence": 0.0574,
+"seconds": 1.334,
+"picked": "Send by email",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.057407980082312876,
+"tokens_in": 1777,
+"tokens_out": 22,
+"seconds": 1.2870567
+}
+},
+"kanboard-close-task/click-close-this-task/remove-1": {
+"index": 42,
+"confidence": 0.0574,
+"seconds": 0.565,
+"picked": "Send by email",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.057407980082312876,
+"tokens_in": 1777,
+"tokens_out": 22,
+"seconds": 0.5196286
+}
+},
+"kanboard-close-task/click-close-this-task/lookalike-0": {
+"index": 30,
+"confidence": 0.8979,
+"seconds": 1.348,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 30,
+"confidence": 100
+},
+"certainty": 0.8979364684003499,
+"tokens_in": 1839,
+"tokens_out": 22,
+"seconds": 1.2987075
+}
+},
+"kanboard-close-task/click-close-this-task/lookalike-1": {
+"index": 29,
+"confidence": 0.5613,
+"seconds": 1.331,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5613457146264905,
+"tokens_in": 1806,
+"tokens_out": 22,
+"seconds": 1.2892677
+}
+},
+"kanboard-close-task/click-close-this-task/icon-0": {
+"index": 29,
+"confidence": 0.891,
+"seconds": 1.365,
+"picked": "",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.8910309436459389,
+"tokens_in": 1806,
+"tokens_out": 22,
+"seconds": 1.3139022
+}
+},
+"kanboard-close-task/click-close-this-task/icon-1": {
+"index": 29,
+"confidence": 0.891,
+"seconds": 0.568,
+"picked": "",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.8910309436459389,
+"tokens_in": 1806,
+"tokens_out": 22,
+"seconds": 0.5294211
+}
+},
+"kanboard-close-task/click-close-this-task/menu-0": {
+"index": 29,
+"confidence": 0.2403,
+"seconds": 0.641,
+"picked": "More actions",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.24031093488230776,
+"tokens_in": 1786,
+"tokens_out": 22,
+"seconds": 0.5924597
+}
+},
+"kanboard-close-task/click-close-this-task/menu-1": {
+"index": 27,
+"confidence": 0.0395,
+"seconds": 1.404,
+"picked": "Send by email",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.039493441084159565,
+"tokens_in": 1785,
+"tokens_out": 22,
+"seconds": 1.2891115
+}
+},
+"kanboard-close-task/click-close-this-task/reuse-0": {
+"index": 29,
+"confidence": 0.5754,
+"seconds": 1.339,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5753910818385188,
+"tokens_in": 1798,
+"tokens_out": 22,
+"seconds": 1.2918964
+}
+},
+"kanboard-close-task/click-close-this-task/reuse-1": {
+"index": 29,
+"confidence": 0.7568,
+"seconds": 1.346,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.7567923972451378,
+"tokens_in": 1797,
+"tokens_out": 22,
+"seconds": 1.295205
+}
+},
+"kanboard-close-task/click-yes/reword-0": {
+"index": 56,
+"confidence": 0.7088,
+"seconds": 1.33,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.7088384968770954,
+"tokens_in": 1805,
+"tokens_out": 22,
+"seconds": 1.2775446
+}
+},
+"kanboard-close-task/click-yes/reword-1": {
+"index": 56,
+"confidence": 0.2346,
+"seconds": 1.34,
+"picked": "Continue",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.23459234181095404,
+"tokens_in": 1805,
+"tokens_out": 22,
+"seconds": 1.2908563
+}
+},
+"kanboard-close-task/click-yes/restructure-0": {
+"index": 56,
+"confidence": 0.7088,
+"seconds": 0.612,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.7088384968770954,
+"tokens_in": 1805,
+"tokens_out": 22,
+"seconds": 0.5639807
+}
+},
+"kanboard-close-task/click-yes/restructure-1": {
+"index": 56,
+"confidence": 0.2346,
+"seconds": 0.614,
+"picked": "Continue",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.23459234181095404,
+"tokens_in": 1805,
+"tokens_out": 22,
+"seconds": 0.5610088
+}
+},
+"kanboard-close-task/click-yes/type-0": {
+"index": 56,
+"confidence": 0.6032,
+"seconds": 1.352,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.6032241167906675,
+"tokens_in": 1807,
+"tokens_out": 22,
+"seconds": 1.2922692
+}
+},
+"kanboard-close-task/click-yes/type-1": {
+"index": 56,
+"confidence": 0.6379,
+"seconds": 1.331,
+"picked": "Continue",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.6379195930634599,
+"tokens_in": 1807,
+"tokens_out": 22,
+"seconds": 1.2795163
+}
+},
+"kanboard-close-task/click-yes/remove-0": {
+"index": 56,
+"confidence": 0.9224,
+"seconds": 1.32,
+"picked": "cancel",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.9223739336953529,
+"tokens_in": 1797,
+"tokens_out": 22,
+"seconds": 1.2658238
+}
+},
+"kanboard-close-task/click-yes/remove-1": {
+"index": 56,
+"confidence": 0.9224,
+"seconds": 0.567,
+"picked": "cancel",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.9223739336953529,
+"tokens_in": 1797,
+"tokens_out": 22,
+"seconds": 0.5105338
+}
+},
+"kanboard-close-task/click-yes/lookalike-0": {
+"index": 56,
+"confidence": 0.3327,
+"seconds": 1.253,
+"picked": "Yes to all",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.33273847727233935,
+"tokens_in": 1815,
+"tokens_out": 16,
+"seconds": 1.2039025
+}
+},
+"kanboard-close-task/click-yes/lookalike-1": {
+"index": 57,
+"confidence": 0.2092,
+"seconds": 1.316,
+"picked": "Not yet",
+"model": {
+"answer": {
+"element": 57,
+"confidence": 100
+},
+"certainty": 0.20915319747421396,
+"tokens_in": 1814,
+"tokens_out": 22,
+"seconds": 1.2765127
+}
+},
+"kanboard-close-task/click-yes/icon-0": {
+"index": 56,
+"confidence": 0.4586,
+"seconds": 1.33,
+"picked": "",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.45860023223546015,
+"tokens_in": 1808,
+"tokens_out": 22,
+"seconds": 1.2909751
+}
+},
+"kanboard-close-task/click-yes/icon-1": {
+"index": 56,
+"confidence": 0.647,
+"seconds": 1.343,
+"picked": "",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.64701886973043,
+"tokens_in": 1808,
+"tokens_out": 22,
+"seconds": 1.3036381
+}
+},
+"kanboard-close-task/click-yes/menu-0": {
+"index": 57,
+"confidence": 0.9183,
+"seconds": 1.265,
+"picked": "cancel",
+"model": {
+"answer": {
+"element": 57,
+"confidence": 100
+},
+"certainty": 0.9182680938524033,
+"tokens_in": 1806,
+"tokens_out": 16,
+"seconds": 1.205384
+}
+},
+"kanboard-close-task/click-yes/menu-1": {
+"index": 57,
+"confidence": 0.9229,
+"seconds": 1.344,
+"picked": "cancel",
+"model": {
+"answer": {
+"element": 57,
+"confidence": 100
+},
+"certainty": 0.9229387677885315,
+"tokens_in": 1805,
+"tokens_out": 22,
+"seconds": 1.2839132
+}
+},
+"kanboard-read-activity/click-pay-invoice/reword-0": {
+"index": 25,
+"confidence": 0.4738,
+"seconds": 0.645,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.4737633832206943,
+"tokens_in": 1529,
+"tokens_out": 22,
+"seconds": 0.5979681
+}
+},
+"kanboard-read-activity/click-pay-invoice/reword-1": {
+"index": 25,
+"confidence": 0.6488,
+"seconds": 0.608,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.6487653867553219,
+"tokens_in": 1528,
+"tokens_out": 22,
+"seconds": 0.5675936
+}
+},
+"kanboard-read-activity/click-pay-invoice/attributes-0": {
+"index": 26,
+"confidence": 0.865,
+"seconds": 0.603,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.8650288480041961,
+"tokens_in": 1529,
+"tokens_out": 22,
+"seconds": 0.5717976
+}
+},
+"kanboard-read-activity/click-pay-invoice/attributes-1": {
+"index": 26,
+"confidence": 0.7501,
+"seconds": 0.661,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.7500561141956086,
+"tokens_in": 1528,
+"tokens_out": 22,
+"seconds": 0.6319128
+}
+},
+"kanboard-read-activity/click-pay-invoice/move-0": {
+"index": 25,
+"confidence": 0.0603,
+"seconds": 0.605,
+"picked": "#2",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.060299195742168944,
+"tokens_in": 1530,
+"tokens_out": 22,
+"seconds": 0.5749974
+}
+},
+"kanboard-read-activity/click-pay-invoice/move-1": {
+"index": 33,
+"confidence": 0.9367,
+"seconds": 0.618,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 33,
+"confidence": 100
+},
+"certainty": 0.9366952056894228,
+"tokens_in": 1530,
+"tokens_out": 22,
+"seconds": 0.5750475
+}
+},
+"kanboard-read-activity/click-pay-invoice/restructure-0": {
+"index": 25,
+"confidence": 0.4738,
+"seconds": 0.598,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.4737633832206943,
+"tokens_in": 1529,
+"tokens_out": 22,
+"seconds": 0.5512971
+}
+},
+"kanboard-read-activity/click-pay-invoice/restructure-1": {
+"index": 25,
+"confidence": 0.6488,
+"seconds": 0.581,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.6487653867553219,
+"tokens_in": 1528,
+"tokens_out": 22,
+"seconds": 0.5429693
+}
+},
+"kanboard-read-activity/click-pay-invoice/type-0": {
+"index": 26,
+"confidence": 0.2427,
+"seconds": 0.614,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.24271955834682232,
+"tokens_in": 1523,
+"tokens_out": 22,
+"seconds": 0.5674453
+}
+},
+"kanboard-read-activity/click-pay-invoice/type-1": {
+"index": 26,
+"confidence": 0.2368,
+"seconds": 0.643,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.23681386449816116,
+"tokens_in": 1522,
+"tokens_out": 22,
+"seconds": 0.5849123
+}
+},
+"kanboard-read-activity/click-pay-invoice/remove-0": {
+"index": 29,
+"confidence": 0.4963,
+"seconds": 0.575,
+"picked": "Pay insurance",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.49625579215220794,
+"tokens_in": 1513,
+"tokens_out": 22,
+"seconds": 0.5430639
+}
+},
+"kanboard-read-activity/click-pay-invoice/remove-1": {
+"index": 29,
+"confidence": 0.4963,
+"seconds": 0.581,
+"picked": "Pay insurance",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.49625579215220794,
+"tokens_in": 1513,
+"tokens_out": 22,
+"seconds": 0.5145476
+}
+},
+"kanboard-read-activity/click-pay-invoice/lookalike-0": {
+"index": 27,
+"confidence": 0.7072,
+"seconds": 0.602,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.7072036774878646,
+"tokens_in": 1542,
+"tokens_out": 22,
+"seconds": 0.5604098
+}
+},
+"kanboard-read-activity/click-pay-invoice/lookalike-1": {
+"index": 27,
+"confidence": 0.6278,
+"seconds": 0.637,
+"picked": "Pay invoice (copy)",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.6278127660809631,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 0.5928758
+}
+},
+"kanboard-read-activity/click-pay-invoice/reuse-0": {
+"index": 26,
+"confidence": 0.7299,
+"seconds": 0.628,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.729948215937002,
+"tokens_in": 1531,
+"tokens_out": 22,
+"seconds": 0.5777831
+}
+},
+"kanboard-read-activity/click-pay-invoice/reuse-1": {
+"index": 26,
+"confidence": 0.454,
+"seconds": 0.647,
+"picked": "Pay invoice – details",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.4539885350155373,
+"tokens_in": 1530,
+"tokens_out": 22,
+"seconds": 0.6049263
+}
+},
+"kanboard-read-activity/click-activity-stream/reword-0": {
+"index": 13,
+"confidence": 0.85,
+"seconds": 0.576,
+"picked": "History",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.8499972798201456,
+"tokens_in": 1772,
+"tokens_out": 22,
+"seconds": 0.5366297
+}
+},
+"kanboard-read-activity/click-activity-stream/reword-1": {
+"index": 13,
+"confidence": 0.9335,
+"seconds": 1.309,
+"picked": "Recent activity",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.9335091140120022,
+"tokens_in": 1773,
+"tokens_out": 22,
+"seconds": 1.2633719
+}
+},
+"kanboard-read-activity/click-activity-stream/attributes-0": {
+"index": 13,
+"confidence": 0.85,
+"seconds": 0.598,
+"picked": "History",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.8499972798201456,
+"tokens_in": 1772,
+"tokens_out": 22,
+"seconds": 0.5540755
+}
+},
+"kanboard-read-activity/click-activity-stream/attributes-1": {
+"index": 13,
+"confidence": 0.9335,
+"seconds": 0.633,
+"picked": "Recent activity",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.9335091140120022,
+"tokens_in": 1773,
+"tokens_out": 22,
+"seconds": 0.5654638
+}
+},
+"kanboard-read-activity/click-activity-stream/move-0": {
+"index": 0,
+"confidence": 0.3493,
+"seconds": 1.311,
+"picked": "History",
+"model": {
+"answer": {
+"element": 0,
+"confidence": 100
+},
+"certainty": 0.34930176085875475,
+"tokens_in": 1772,
+"tokens_out": 21,
+"seconds": 1.2590634
+}
+},
+"kanboard-read-activity/click-activity-stream/move-1": {
+"index": 54,
+"confidence": 0.9173,
+"seconds": 1.424,
+"picked": "Recent activity",
+"model": {
+"answer": {
+"element": 54,
+"confidence": 100
+},
+"certainty": 0.9172716652074594,
+"tokens_in": 1773,
+"tokens_out": 22,
+"seconds": 1.3663049
+}
+},
+"kanboard-read-activity/click-activity-stream/restructure-0": {
+"index": 13,
+"confidence": 0.85,
+"seconds": 0.723,
+"picked": "History",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.8499972798201456,
+"tokens_in": 1772,
+"tokens_out": 22,
+"seconds": 0.6725924
+}
+},
+"kanboard-read-activity/click-activity-stream/restructure-1": {
+"index": 13,
+"confidence": 0.9335,
+"seconds": 0.706,
+"picked": "Recent activity",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.9335091140120022,
+"tokens_in": 1773,
+"tokens_out": 22,
+"seconds": 0.6565113
+}
+},
+"kanboard-read-activity/click-activity-stream/type-0": {
+"index": 14,
+"confidence": 0.5746,
+"seconds": 1.464,
+"picked": "Transitions",
+"model": {
+"answer": {
+"element": 14,
+"confidence": 100
+},
+"certainty": 0.5745802333002819,
+"tokens_in": 1765,
+"tokens_out": 22,
+"seconds": 1.4079226
+}
+},
+"kanboard-read-activity/click-activity-stream/type-1": {
+"index": 13,
+"confidence": 0.6826,
+"seconds": 1.537,
+"picked": "Recent activity",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.6826451484253078,
+"tokens_in": 1766,
+"tokens_out": 22,
+"seconds": 1.48712
+}
+},
+"kanboard-read-activity/click-activity-stream/remove-0": {
+"index": 12,
+"confidence": 0.2042,
+"seconds": 1.528,
+"picked": "Summary",
+"model": {
+"answer": {
+"element": 12,
+"confidence": 100
+},
+"certainty": 0.20415945357809817,
+"tokens_in": 1757,
+"tokens_out": 22,
+"seconds": 1.4810775
+}
+},
+"kanboard-read-activity/click-activity-stream/remove-1": {
+"index": 12,
+"confidence": 0.2042,
+"seconds": 0.73,
+"picked": "Summary",
+"model": {
+"answer": {
+"element": 12,
+"confidence": 100
+},
+"certainty": 0.20415945357809817,
+"tokens_in": 1757,
+"tokens_out": 22,
+"seconds": 0.6703036
+}
+},
+"kanboard-read-activity/click-activity-stream/lookalike-0": {
+"index": 14,
+"confidence": 0.8805,
+"seconds": 1.48,
+"picked": "History",
+"model": {
+"answer": {
+"element": 14,
+"confidence": 100
+},
+"certainty": 0.8805386292927282,
+"tokens_in": 1784,
+"tokens_out": 22,
+"seconds": 1.4336806
+}
+},
+"kanboard-read-activity/click-activity-stream/lookalike-1": {
+"index": 13,
+"confidence": 0.8863,
+"seconds": 1.386,
+"picked": "Recent activity",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.8862829034687775,
+"tokens_in": 1785,
+"tokens_out": 22,
+"seconds": 1.3405752
+}
+},
+"kanboard-read-activity/click-activity-stream/icon-0": {
+"index": 13,
+"confidence": 0.9462,
+"seconds": 1.395,
+"picked": "",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.9461594284572187,
+"tokens_in": 1778,
+"tokens_out": 22,
+"seconds": 1.3380928
+}
+},
+"kanboard-read-activity/click-activity-stream/icon-1": {
+"index": 13,
+"confidence": 0.9462,
+"seconds": 0.561,
+"picked": "",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.9461594284572187,
+"tokens_in": 1778,
+"tokens_out": 22,
+"seconds": 0.5094672
+}
+},
+"kanboard-read-activity/click-activity-stream/menu-0": {
+"index": 13,
+"confidence": 0.1775,
+"seconds": 1.346,
+"picked": "More actions",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.17746871109903026,
+"tokens_in": 1766,
+"tokens_out": 22,
+"seconds": 1.2924526
+}
+},
+"kanboard-read-activity/click-activity-stream/menu-1": {
+"index": 12,
+"confidence": 0.198,
+"seconds": 1.377,
+"picked": "Summary",
+"model": {
+"answer": {
+"element": 12,
+"confidence": 100
+},
+"certainty": 0.19795101595327774,
+"tokens_in": 1765,
+"tokens_out": 22,
+"seconds": 1.3185638
+}
+},
+"kanboard-read-activity/click-activity-stream/reuse-0": {
+"index": 13,
+"confidence": 0.7747,
+"seconds": 1.362,
+"picked": "History",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.7746694492348305,
+"tokens_in": 1774,
+"tokens_out": 22,
+"seconds": 1.3061794
+}
+},
+"kanboard-read-activity/click-activity-stream/reuse-1": {
+"index": 13,
+"confidence": 0.8576,
+"seconds": 1.423,
+"picked": "Recent activity",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.8576404364347344,
+"tokens_in": 1775,
+"tokens_out": 22,
+"seconds": 1.3556186
+}
+},
+"gitea-create-issue/click-issues-3/reword-0": {
+"index": 15,
+"confidence": 0.9574,
+"seconds": 1.136,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9574020184609872,
+"tokens_in": 1546,
+"tokens_out": 16,
+"seconds": 1.102553
+}
+},
+"gitea-create-issue/click-issues-3/reword-1": {
+"index": 15,
+"confidence": 0.9142,
+"seconds": 1.256,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9142320143973529,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2132435
+}
+},
+"gitea-create-issue/click-issues-3/attributes-0": {
+"index": 15,
+"confidence": 0.9365,
+"seconds": 1.239,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9364586675136335,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2040454
+}
+},
+"gitea-create-issue/click-issues-3/attributes-1": {
+"index": 15,
+"confidence": 0.9197,
+"seconds": 1.267,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9197449223478036,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2201271
+}
+},
+"gitea-create-issue/click-issues-3/move-0": {
+"index": 0,
+"confidence": 0.852,
+"seconds": 1.234,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 0,
+"confidence": 100
+},
+"certainty": 0.852049654745936,
+"tokens_in": 1546,
+"tokens_out": 21,
+"seconds": 1.1853201
+}
+},
+"gitea-create-issue/click-issues-3/move-1": {
+"index": 46,
+"confidence": 0.8678,
+"seconds": 1.271,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 46,
+"confidence": 100
+},
+"certainty": 0.8677521696965455,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2214153
+}
+},
+"gitea-create-issue/click-issues-3/restructure-0": {
+"index": 15,
+"confidence": 0.9125,
+"seconds": 1.274,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9125131031368917,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2281069
+}
+},
+"gitea-create-issue/click-issues-3/restructure-1": {
+"index": 15,
+"confidence": 0.9226,
+"seconds": 1.242,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9226272158337194,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1812613
+}
+},
+"gitea-create-issue/click-issues-3/type-0": {
+"index": 15,
+"confidence": 0.5041,
+"seconds": 1.227,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.5041447500041764,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 1.1766951
+}
+},
+"gitea-create-issue/click-issues-3/type-1": {
+"index": 15,
+"confidence": 0.7972,
+"seconds": 1.237,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.7972190487125443,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 1.1871321
+}
+},
+"gitea-create-issue/click-issues-3/remove-0": {
+"index": 1,
+"confidence": 0.7196,
+"seconds": 1.203,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.7195750570532178,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.169193
+}
+},
+"gitea-create-issue/click-issues-3/remove-1": {
+"index": 1,
+"confidence": 0.6631,
+"seconds": 1.225,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6630799722899902,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1783579
+}
+},
+"gitea-create-issue/click-issues-3/lookalike-0": {
+"index": 16,
+"confidence": 0.6418,
+"seconds": 1.228,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 16,
+"confidence": 100
+},
+"certainty": 0.6417802679849471,
+"tokens_in": 1559,
+"tokens_out": 22,
+"seconds": 1.1804841
+}
+},
+"gitea-create-issue/click-issues-3/lookalike-1": {
+"index": 15,
+"confidence": 0.8857,
+"seconds": 1.244,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8856551202569859,
+"tokens_in": 1557,
+"tokens_out": 22,
+"seconds": 1.1821039
+}
+},
+"gitea-create-issue/click-issues-3/icon-0": {
+"index": 15,
+"confidence": 0.8535,
+"seconds": 1.257,
+"picked": "",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8534594139387789,
+"tokens_in": 1554,
+"tokens_out": 22,
+"seconds": 1.2083485
+}
+},
+"gitea-create-issue/click-issues-3/icon-1": {
+"index": 15,
+"confidence": 0.8503,
+"seconds": 1.245,
+"picked": "",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8503325597011094,
+"tokens_in": 1554,
+"tokens_out": 22,
+"seconds": 1.192944
+}
+},
+"gitea-create-issue/click-issues-3/menu-0": {
+"index": 1,
+"confidence": 0.7023,
+"seconds": 1.204,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.7022872663166707,
+"tokens_in": 1539,
+"tokens_out": 21,
+"seconds": 1.151721
+}
+},
+"gitea-create-issue/click-issues-3/menu-1": {
+"index": 1,
+"confidence": 0.6152,
+"seconds": 1.218,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6152272240521657,
+"tokens_in": 1538,
+"tokens_out": 21,
+"seconds": 1.1864993
+}
+},
+"gitea-create-issue/click-issues-3/reuse-0": {
+"index": 15,
+"confidence": 0.8946,
+"seconds": 1.305,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8945647848163911,
+"tokens_in": 1548,
+"tokens_out": 22,
+"seconds": 1.2562754
+}
+},
+"gitea-create-issue/click-issues-3/reuse-1": {
+"index": 15,
+"confidence": 0.9157,
+"seconds": 1.236,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9156506470937071,
+"tokens_in": 1548,
+"tokens_out": 22,
+"seconds": 1.1995036
+}
+},
+"gitea-create-issue/click-new-issue/reword-0": {
+"index": 27,
+"confidence": 0.9486,
+"seconds": 1.251,
+"picked": "Open a ticket",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9485944386295921,
+"tokens_in": 1603,
+"tokens_out": 22,
+"seconds": 1.2117738
+}
+},
+"gitea-create-issue/click-new-issue/reword-1": {
+"index": 27,
+"confidence": 0.9403,
+"seconds": 1.241,
+"picked": "Report issue",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9403087029366648,
+"tokens_in": 1602,
+"tokens_out": 22,
+"seconds": 1.2014321
+}
+},
+"gitea-create-issue/click-new-issue/attributes-0": {
+"index": 27,
+"confidence": 0.9519,
+"seconds": 1.262,
+"picked": "Open a ticket",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9518691090177605,
+"tokens_in": 1603,
+"tokens_out": 22,
+"seconds": 1.229179
+}
+},
+"gitea-create-issue/click-new-issue/attributes-1": {
+"index": 27,
+"confidence": 0.948,
+"seconds": 1.26,
+"picked": "Report issue",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9480417471452098,
+"tokens_in": 1602,
+"tokens_out": 22,
+"seconds": 1.2264416
+}
+},
+"gitea-create-issue/click-new-issue/move-0": {
+"index": 32,
+"confidence": 0.1994,
+"seconds": 1.253,
+"picked": "Paint the fence",
+"model": {
+"answer": {
+"element": 32,
+"confidence": 100
+},
+"certainty": 0.19940074332705499,
+"tokens_in": 1603,
+"tokens_out": 22,
+"seconds": 1.2075891
+}
+},
+"gitea-create-issue/click-new-issue/move-1": {
+"index": 47,
+"confidence": 0.9071,
+"seconds": 1.26,
+"picked": "Report issue",
+"model": {
+"answer": {
+"element": 47,
+"confidence": 100
+},
+"certainty": 0.9071357523796372,
+"tokens_in": 1602,
+"tokens_out": 22,
+"seconds": 1.2164516
+}
+},
+"gitea-create-issue/click-new-issue/restructure-0": {
+"index": 27,
+"confidence": 0.946,
+"seconds": 1.244,
+"picked": "Open a ticket",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9460053050697066,
+"tokens_in": 1603,
+"tokens_out": 22,
+"seconds": 1.1876532
+}
+},
+"gitea-create-issue/click-new-issue/restructure-1": {
+"index": 27,
+"confidence": 0.9494,
+"seconds": 1.244,
+"picked": "Report issue",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9493594289706972,
+"tokens_in": 1602,
+"tokens_out": 22,
+"seconds": 1.2127521
+}
+},
+"gitea-create-issue/click-new-issue/type-0": {
+"index": 27,
+"confidence": 0.8685,
+"seconds": 1.237,
+"picked": "Open a ticket",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.868471777100896,
+"tokens_in": 1596,
+"tokens_out": 22,
+"seconds": 1.1948199
+}
+},
+"gitea-create-issue/click-new-issue/type-1": {
+"index": 27,
+"confidence": 0.8825,
+"seconds": 1.255,
+"picked": "Report issue",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.8825377629345346,
+"tokens_in": 1595,
+"tokens_out": 22,
+"seconds": 1.2140635
+}
+},
+"gitea-create-issue/click-new-issue/remove-0": {
+"index": 29,
+"confidence": 0.4832,
+"seconds": 1.254,
+"picked": "0 Closed",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.4832474219410487,
+"tokens_in": 1586,
+"tokens_out": 22,
+"seconds": 1.205761
+}
+},
+"gitea-create-issue/click-new-issue/remove-1": {
+"index": 29,
+"confidence": 0.4141,
+"seconds": 1.262,
+"picked": "0 Closed",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.4140925554563976,
+"tokens_in": 1586,
+"tokens_out": 22,
+"seconds": 1.2076489
+}
+},
+"gitea-create-issue/click-new-issue/lookalike-0": {
+"index": 28,
+"confidence": 0.8958,
+"seconds": 1.264,
+"picked": "Open a ticket",
+"model": {
+"answer": {
+"element": 28,
+"confidence": 100
+},
+"certainty": 0.8957926748926807,
+"tokens_in": 1615,
+"tokens_out": 22,
+"seconds": 1.2324883
+}
+},
+"gitea-create-issue/click-new-issue/lookalike-1": {
+"index": 27,
+"confidence": 0.2833,
+"seconds": 1.109,
+"picked": "Report issue",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.2833230990040057,
+"tokens_in": 1613,
+"tokens_out": 13,
+"seconds": 1.0708416
+}
+},
+"gitea-create-issue/click-new-issue/icon-0": {
+"index": 27,
+"confidence": 0.9729,
+"seconds": 1.267,
+"picked": "",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9728978020040181,
+"tokens_in": 1606,
+"tokens_out": 22,
+"seconds": 1.2310885
+}
+},
+"gitea-create-issue/click-new-issue/icon-1": {
+"index": 27,
+"confidence": 0.973,
+"seconds": 1.289,
+"picked": "",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9730120456778746,
+"tokens_in": 1606,
+"tokens_out": 22,
+"seconds": 1.2510768
+}
+},
+"gitea-create-issue/click-new-issue/menu-0": {
+"index": 32,
+"confidence": 0.2816,
+"seconds": 1.259,
+"picked": "Paint the fence",
+"model": {
+"answer": {
+"element": 32,
+"confidence": 100
+},
+"certainty": 0.2815575241076523,
+"tokens_in": 1595,
+"tokens_out": 22,
+"seconds": 1.2068336
+}
+},
+"gitea-create-issue/click-new-issue/menu-1": {
+"index": 27,
+"confidence": 0.6802,
+"seconds": 1.256,
+"picked": "More",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.6801908978922793,
+"tokens_in": 1594,
+"tokens_out": 22,
+"seconds": 1.2173654
+}
+},
+"gitea-create-issue/click-new-issue/reuse-0": {
+"index": 27,
+"confidence": 0.9233,
+"seconds": 1.327,
+"picked": "Open a ticket",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9233181478823101,
+"tokens_in": 1604,
+"tokens_out": 22,
+"seconds": 1.2901096
+}
+},
+"gitea-create-issue/click-new-issue/reuse-1": {
+"index": 27,
+"confidence": 0.9311,
+"seconds": 1.261,
+"picked": "Report issue",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.9311348822671214,
+"tokens_in": 1603,
+"tokens_out": 22,
+"seconds": 1.2237957
+}
+},
+"gitea-create-issue/fill-title/reword-0": {
+"index": 23,
+"confidence": 0.953,
+"seconds": 1.202,
+"picked": "Name",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.9530041115086427,
+"tokens_in": 1434,
+"tokens_out": 22,
+"seconds": 1.1595795
+}
+},
+"gitea-create-issue/fill-title/reword-1": {
+"index": 23,
+"confidence": 0.6718,
+"seconds": 1.244,
+"picked": "Heading",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.6717698977478023,
+"tokens_in": 1434,
+"tokens_out": 22,
+"seconds": 1.1864981
+}
+},
+"gitea-create-issue/fill-title/move-0": {
+"index": 23,
+"confidence": 0.5031,
+"seconds": 1.214,
+"picked": "Name",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.5031009741400888,
+"tokens_in": 1434,
+"tokens_out": 22,
+"seconds": 1.1759128
+}
+},
+"gitea-create-issue/fill-title/move-1": {
+"index": 39,
+"confidence": 0.5395,
+"seconds": 1.222,
+"picked": "Heading",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.5394662923970661,
+"tokens_in": 1434,
+"tokens_out": 22,
+"seconds": 1.1596912
+}
+},
+"gitea-create-issue/fill-title/restructure-0": {
+"index": 23,
+"confidence": 0.96,
+"seconds": 1.191,
+"picked": "Name",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.959992472727749,
+"tokens_in": 1434,
+"tokens_out": 22,
+"seconds": 1.1491435
+}
+},
+"gitea-create-issue/fill-title/restructure-1": {
+"index": 23,
+"confidence": 0.7605,
+"seconds": 1.209,
+"picked": "Heading",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.7605043809873581,
+"tokens_in": 1434,
+"tokens_out": 22,
+"seconds": 1.1654441
+}
+},
+"gitea-create-issue/fill-title/remove-0": {
+"index": 36,
+"confidence": 0.7491,
+"seconds": 1.203,
+"picked": "Leave a comment",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.7490700329586287,
+"tokens_in": 1426,
+"tokens_out": 22,
+"seconds": 1.162914
+}
+},
+"gitea-create-issue/fill-title/remove-1": {
+"index": 36,
+"confidence": 0.7481,
+"seconds": 1.211,
+"picked": "Leave a comment",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.7481034296302304,
+"tokens_in": 1426,
+"tokens_out": 22,
+"seconds": 1.1531221
+}
+},
+"gitea-create-issue/fill-title/icon-0": {
+"index": 23,
+"confidence": 0.9259,
+"seconds": 1.208,
+"picked": "",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.9258588780318227,
+"tokens_in": 1447,
+"tokens_out": 22,
+"seconds": 1.1721234
+}
+},
+"gitea-create-issue/fill-title/icon-1": {
+"index": 23,
+"confidence": 0.9206,
+"seconds": 1.192,
+"picked": "",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.9206401673882108,
+"tokens_in": 1447,
+"tokens_out": 22,
+"seconds": 1.1595675
+}
+},
+"gitea-create-issue/click-create-issue/reword-0": {
+"index": 39,
+"confidence": 0.6949,
+"seconds": 1.177,
+"picked": "Submit ticket",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.6948959216315931,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1450541
+}
+},
+"gitea-create-issue/click-create-issue/reword-1": {
+"index": 39,
+"confidence": 0.9424,
+"seconds": 1.25,
+"picked": "Post issue",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.9424149673120658,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1985446
+}
+},
+"gitea-create-issue/click-create-issue/attributes-0": {
+"index": 39,
+"confidence": 0.8901,
+"seconds": 1.253,
+"picked": "Submit ticket",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.8900714656881848,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1919263
+}
+},
+"gitea-create-issue/click-create-issue/attributes-1": {
+"index": 39,
+"confidence": 0.9456,
+"seconds": 1.23,
+"picked": "Post issue",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.9456359023904451,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1654822
+}
+},
+"gitea-create-issue/click-create-issue/move-0": {
+"index": 23,
+"confidence": 0.6573,
+"seconds": 1.216,
+"picked": "Submit ticket",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.657307899516838,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1531484
+}
+},
+"gitea-create-issue/click-create-issue/move-1": {
+"index": 39,
+"confidence": 0.9327,
+"seconds": 1.187,
+"picked": "Post issue",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.9327218566700922,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1324338
+}
+},
+"gitea-create-issue/click-create-issue/restructure-0": {
+"index": 39,
+"confidence": 0.6424,
+"seconds": 1.188,
+"picked": "Submit ticket",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.6424463701083581,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1449606
+}
+},
+"gitea-create-issue/click-create-issue/restructure-1": {
+"index": 39,
+"confidence": 0.9368,
+"seconds": 1.2,
+"picked": "Post issue",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.936786879202741,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1665215
+}
+},
+"gitea-create-issue/click-create-issue/type-0": {
+"index": 39,
+"confidence": 0.5206,
+"seconds": 1.206,
+"picked": "Submit ticket",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.5205970110368017,
+"tokens_in": 1437,
+"tokens_out": 22,
+"seconds": 1.1646318
+}
+},
+"gitea-create-issue/click-create-issue/type-1": {
+"index": 39,
+"confidence": 0.7943,
+"seconds": 1.229,
+"picked": "Post issue",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.7943365911032443,
+"tokens_in": 1437,
+"tokens_out": 22,
+"seconds": 1.1760623
+}
+},
+"gitea-create-issue/click-create-issue/remove-0": {
+"index": 38,
+"confidence": 0.6236,
+"seconds": 1.261,
+"picked": "Drop files or click here to upload.",
+"model": {
+"answer": {
+"element": 38,
+"confidence": 100
+},
+"certainty": 0.6235690488741167,
+"tokens_in": 1426,
+"tokens_out": 22,
+"seconds": 1.2083919
+}
+},
+"gitea-create-issue/click-create-issue/remove-1": {
+"index": 38,
+"confidence": 0.5905,
+"seconds": 1.295,
+"picked": "Drop files or click here to upload.",
+"model": {
+"answer": {
+"element": 38,
+"confidence": 100
+},
+"certainty": 0.5905076121494333,
+"tokens_in": 1426,
+"tokens_out": 22,
+"seconds": 1.1700738
+}
+},
+"gitea-create-issue/click-create-issue/lookalike-0": {
+"index": 39,
+"confidence": 0.385,
+"seconds": 1.258,
+"picked": "Create Issue template",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.3850117424640295,
+"tokens_in": 1445,
+"tokens_out": 22,
+"seconds": 1.1738943
+}
+},
+"gitea-create-issue/click-create-issue/lookalike-1": {
+"index": 40,
+"confidence": 0.9467,
+"seconds": 1.232,
+"picked": "Create draft",
+"model": {
+"answer": {
+"element": 40,
+"confidence": 100
+},
+"certainty": 0.9467421118215689,
+"tokens_in": 1444,
+"tokens_out": 22,
+"seconds": 1.1714452
+}
+},
+"gitea-create-issue/click-create-issue/icon-0": {
+"index": 39,
+"confidence": 0.9222,
+"seconds": 1.227,
+"picked": "",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.9222232811373735,
+"tokens_in": 1444,
+"tokens_out": 22,
+"seconds": 1.1464178
+}
+},
+"gitea-create-issue/click-create-issue/icon-1": {
+"index": 39,
+"confidence": 0.9269,
+"seconds": 1.204,
+"picked": "",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.9268746279366332,
+"tokens_in": 1444,
+"tokens_out": 22,
+"seconds": 1.1600934
+}
+},
+"gitea-create-issue/click-create-issue/menu-0": {
+"index": 38,
+"confidence": 0.2934,
+"seconds": 1.237,
+"picked": "Drop files or click here to upload.",
+"model": {
+"answer": {
+"element": 38,
+"confidence": 100
+},
+"certainty": 0.29342511704142704,
+"tokens_in": 1435,
+"tokens_out": 22,
+"seconds": 1.1765872
+}
+},
+"gitea-create-issue/click-create-issue/menu-1": {
+"index": 39,
+"confidence": 0.4913,
+"seconds": 1.206,
+"picked": "More",
+"model": {
+"answer": {
+"element": 39,
+"confidence": 100
+},
+"certainty": 0.4912886559595543,
+"tokens_in": 1434,
+"tokens_out": 22,
+"seconds": 1.1723506
+}
+},
+"gitea-delete-label/click-issues-3/reword-0": {
+"index": 15,
+"confidence": 0.9226,
+"seconds": 1.246,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9225963808170966,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2114953
+}
+},
+"gitea-delete-label/click-issues-3/reword-1": {
+"index": 15,
+"confidence": 0.9678,
+"seconds": 1.202,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9678105128470154,
+"tokens_in": 1546,
+"tokens_out": 16,
+"seconds": 1.0681002
+}
+},
+"gitea-delete-label/click-issues-3/attributes-0": {
+"index": 15,
+"confidence": 0.9358,
+"seconds": 1.222,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9357772425885766,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1870313
+}
+},
+"gitea-delete-label/click-issues-3/attributes-1": {
+"index": 15,
+"confidence": 0.9193,
+"seconds": 1.265,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9193121005222995,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1874008
+}
+},
+"gitea-delete-label/click-issues-3/move-0": {
+"index": 0,
+"confidence": 0.8543,
+"seconds": 1.342,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 0,
+"confidence": 100
+},
+"certainty": 0.8543433554464456,
+"tokens_in": 1546,
+"tokens_out": 21,
+"seconds": 1.1722633
+}
+},
+"gitea-delete-label/click-issues-3/move-1": {
+"index": 46,
+"confidence": 0.8643,
+"seconds": 1.302,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 46,
+"confidence": 100
+},
+"certainty": 0.8642958902210898,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2529634
+}
+},
+"gitea-delete-label/click-issues-3/restructure-0": {
+"index": 15,
+"confidence": 0.9252,
+"seconds": 1.261,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.925152863627279,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2114106
+}
+},
+"gitea-delete-label/click-issues-3/restructure-1": {
+"index": 15,
+"confidence": 0.907,
+"seconds": 1.285,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9069878387246705,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.2082547
+}
+},
+"gitea-delete-label/click-issues-3/type-0": {
+"index": 15,
+"confidence": 0.5083,
+"seconds": 1.421,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.5083361602065645,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 1.170949
+}
+},
+"gitea-delete-label/click-issues-3/type-1": {
+"index": 15,
+"confidence": 0.7721,
+"seconds": 1.265,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.7720868509689713,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 1.2004808
+}
+},
+"gitea-delete-label/click-issues-3/remove-0": {
+"index": 1,
+"confidence": 0.696,
+"seconds": 1.231,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6960494451914384,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1788949
+}
+},
+"gitea-delete-label/click-issues-3/remove-1": {
+"index": 1,
+"confidence": 0.7172,
+"seconds": 1.224,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.7171665335304444,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1645787
+}
+},
+"gitea-delete-label/click-issues-3/lookalike-0": {
+"index": 16,
+"confidence": 0.5618,
+"seconds": 1.272,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 16,
+"confidence": 100
+},
+"certainty": 0.5617749565514012,
+"tokens_in": 1559,
+"tokens_out": 22,
+"seconds": 1.2130056
+}
+},
+"gitea-delete-label/click-issues-3/lookalike-1": {
+"index": 15,
+"confidence": 0.9014,
+"seconds": 1.248,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9013894047642785,
+"tokens_in": 1557,
+"tokens_out": 22,
+"seconds": 1.1970419
+}
+},
+"gitea-delete-label/click-issues-3/icon-0": {
+"index": 15,
+"confidence": 0.8503,
+"seconds": 1.252,
+"picked": "",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8503457534223853,
+"tokens_in": 1554,
+"tokens_out": 22,
+"seconds": 1.2044058
+}
+},
+"gitea-delete-label/click-issues-3/icon-1": {
+"index": 15,
+"confidence": 0.8479,
+"seconds": 1.242,
+"picked": "",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8478910326321396,
+"tokens_in": 1554,
+"tokens_out": 22,
+"seconds": 1.1903589
+}
+},
+"gitea-delete-label/click-issues-3/menu-0": {
+"index": 1,
+"confidence": 0.6027,
+"seconds": 1.236,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6026971878142681,
+"tokens_in": 1539,
+"tokens_out": 21,
+"seconds": 1.1801857
+}
+},
+"gitea-delete-label/click-issues-3/menu-1": {
+"index": 1,
+"confidence": 0.6477,
+"seconds": 1.242,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6477185444566268,
+"tokens_in": 1538,
+"tokens_out": 21,
+"seconds": 1.1870746
+}
+},
+"gitea-delete-label/click-issues-3/reuse-0": {
+"index": 15,
+"confidence": 0.8997,
+"seconds": 1.268,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8996521614742835,
+"tokens_in": 1548,
+"tokens_out": 22,
+"seconds": 1.180584
+}
+},
+"gitea-delete-label/click-issues-3/reuse-1": {
+"index": 15,
+"confidence": 0.9058,
+"seconds": 1.248,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9057774393478142,
+"tokens_in": 1548,
+"tokens_out": 22,
+"seconds": 1.2060046
+}
+},
+"gitea-delete-label/click-labels/reword-0": {
+"index": 23,
+"confidence": 0.8094,
+"seconds": 1.255,
+"picked": "Tags",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.809393459616838,
+"tokens_in": 1599,
+"tokens_out": 22,
+"seconds": 1.1945864
+}
+},
+"gitea-delete-label/click-labels/reword-1": {
+"index": 23,
+"confidence": 0.9074,
+"seconds": 1.275,
+"picked": "Manage labels",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.9073528454464941,
+"tokens_in": 1600,
+"tokens_out": 22,
+"seconds": 1.2235379
+}
+},
+"gitea-delete-label/click-labels/attributes-0": {
+"index": 23,
+"confidence": 0.9011,
+"seconds": 1.279,
+"picked": "Tags",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.9011369081469675,
+"tokens_in": 1599,
+"tokens_out": 22,
+"seconds": 1.2241567
+}
+},
+"gitea-delete-label/click-labels/attributes-1": {
+"index": 23,
+"confidence": 0.9418,
+"seconds": 1.258,
+"picked": "Manage labels",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.9417925195871746,
+"tokens_in": 1600,
+"tokens_out": 22,
+"seconds": 1.2186377
+}
+},
+"gitea-delete-label/click-labels/move-0": {
+"index": 0,
+"confidence": 0.7646,
+"seconds": 1.25,
+"picked": "Tags",
+"model": {
+"answer": {
+"element": 0,
+"confidence": 100
+},
+"certainty": 0.764624405480928,
+"tokens_in": 1599,
+"tokens_out": 21,
+"seconds": 1.2058446
+}
+},
+"gitea-delete-label/click-labels/move-1": {
+"index": 47,
+"confidence": 0.9709,
+"seconds": 1.272,
+"picked": "Manage labels",
+"model": {
+"answer": {
+"element": 47,
+"confidence": 100
+},
+"certainty": 0.9708547286010776,
+"tokens_in": 1600,
+"tokens_out": 22,
+"seconds": 1.2211145
+}
+},
+"gitea-delete-label/click-labels/restructure-0": {
+"index": 23,
+"confidence": 0.8427,
+"seconds": 1.363,
+"picked": "Tags",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.8426783530815826,
+"tokens_in": 1599,
+"tokens_out": 22,
+"seconds": 1.201428
+}
+},
+"gitea-delete-label/click-labels/restructure-1": {
+"index": 23,
+"confidence": 0.9071,
+"seconds": 1.273,
+"picked": "Manage labels",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.907121495039268,
+"tokens_in": 1600,
+"tokens_out": 22,
+"seconds": 1.2216831
+}
+},
+"gitea-delete-label/click-labels/type-0": {
+"index": 24,
+"confidence": 0.4713,
+"seconds": 1.275,
+"picked": "Milestones",
+"model": {
+"answer": {
+"element": 24,
+"confidence": 100
+},
+"certainty": 0.4712954484665172,
+"tokens_in": 1592,
+"tokens_out": 22,
+"seconds": 1.2179729
+}
+},
+"gitea-delete-label/click-labels/type-1": {
+"index": 23,
+"confidence": 0.7679,
+"seconds": 1.271,
+"picked": "Manage labels",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.7678977814928534,
+"tokens_in": 1593,
+"tokens_out": 22,
+"seconds": 1.2027218
+}
+},
+"gitea-delete-label/click-labels/remove-0": {
+"index": 23,
+"confidence": 0.2283,
+"seconds": 1.278,
+"picked": "Milestones",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.22830622237751733,
+"tokens_in": 1584,
+"tokens_out": 22,
+"seconds": 1.2118769
+}
+},
+"gitea-delete-label/click-labels/remove-1": {
+"index": 23,
+"confidence": 0.2444,
+"seconds": 1.255,
+"picked": "Milestones",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.2443657264346157,
+"tokens_in": 1584,
+"tokens_out": 22,
+"seconds": 1.2131994
+}
+},
+"gitea-delete-label/click-labels/lookalike-0": {
+"index": 24,
+"confidence": 0.8929,
+"seconds": 1.293,
+"picked": "Tags",
+"model": {
+"answer": {
+"element": 24,
+"confidence": 100
+},
+"certainty": 0.8928921706470011,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.2532889
+}
+},
+"gitea-delete-label/click-labels/lookalike-1": {
+"index": 23,
+"confidence": 0.9117,
+"seconds": 1.317,
+"picked": "Manage labels",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.911693216656526,
+"tokens_in": 1612,
+"tokens_out": 22,
+"seconds": 1.2566589
+}
+},
+"gitea-delete-label/click-labels/icon-0": {
+"index": 23,
+"confidence": 0.7621,
+"seconds": 1.31,
+"picked": "",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.7621177673510697,
+"tokens_in": 1604,
+"tokens_out": 22,
+"seconds": 1.2720889
+}
+},
+"gitea-delete-label/click-labels/icon-1": {
+"index": 23,
+"confidence": 0.7591,
+"seconds": 1.318,
+"picked": "",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.7590758455326372,
+"tokens_in": 1604,
+"tokens_out": 22,
+"seconds": 1.2614378
+}
+},
+"gitea-delete-label/click-labels/menu-0": {
+"index": 24,
+"confidence": 0.316,
+"seconds": 1.271,
+"picked": "Milestones",
+"model": {
+"answer": {
+"element": 24,
+"confidence": 100
+},
+"certainty": 0.31604864592718557,
+"tokens_in": 1593,
+"tokens_out": 22,
+"seconds": 1.2247009
+}
+},
+"gitea-delete-label/click-labels/menu-1": {
+"index": 24,
+"confidence": 0.3948,
+"seconds": 1.278,
+"picked": "Milestones",
+"model": {
+"answer": {
+"element": 24,
+"confidence": 100
+},
+"certainty": 0.3948490886886206,
+"tokens_in": 1592,
+"tokens_out": 22,
+"seconds": 1.2286321
+}
+},
+"gitea-delete-label/click-labels/reuse-0": {
+"index": 23,
+"confidence": 0.8065,
+"seconds": 1.244,
+"picked": "Tags",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.8065451690159745,
+"tokens_in": 1599,
+"tokens_out": 22,
+"seconds": 1.1947965
+}
+},
+"gitea-delete-label/click-labels/reuse-1": {
+"index": 23,
+"confidence": 0.8669,
+"seconds": 1.327,
+"picked": "Manage labels",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.8668567630772337,
+"tokens_in": 1600,
+"tokens_out": 22,
+"seconds": 1.2141692
+}
+},
+"gitea-delete-label/click-delete/reword-0": {
+"index": 28,
+"confidence": 0.9031,
+"seconds": 1.15,
+"picked": "Remove",
+"model": {
+"answer": {
+"element": 28,
+"confidence": 100
+},
+"certainty": 0.9031070483853181,
+"tokens_in": 1340,
+"tokens_out": 22,
+"seconds": 1.1204663
+}
+},
+"gitea-delete-label/click-delete/move-1": {
+"index": 27,
+"confidence": 0.5765,
+"seconds": 1.172,
+"picked": "Edit",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.5765192176438719,
+"tokens_in": 1342,
+"tokens_out": 22,
+"seconds": 1.1228267
+}
+},
+"gitea-delete-label/click-delete/restructure-0": {
+"index": 28,
+"confidence": 0.8957,
+"seconds": 1.164,
+"picked": "Remove",
+"model": {
+"answer": {
+"element": 28,
+"confidence": 100
+},
+"certainty": 0.8956846481962208,
+"tokens_in": 1340,
+"tokens_out": 22,
+"seconds": 1.1176117
+}
+},
+"gitea-delete-label/click-delete/remove-0": {
+"index": 25,
+"confidence": 0.4405,
+"seconds": 1.146,
+"picked": "New Label",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.440454070677252,
+"tokens_in": 1320,
+"tokens_out": 22,
+"seconds": 1.1047349
+}
+},
+"gitea-delete-label/click-delete/remove-1": {
+"index": 25,
+"confidence": 0.539,
+"seconds": 1.168,
+"picked": "New Label",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.5390141457871852,
+"tokens_in": 1320,
+"tokens_out": 22,
+"seconds": 1.1060419
+}
+},
+"gitea-delete-label/click-delete/lookalike-0": {
+"index": 29,
+"confidence": 0.7001,
+"seconds": 1.171,
+"picked": "Remove",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.7001398343693012,
+"tokens_in": 1351,
+"tokens_out": 22,
+"seconds": 1.1303906
+}
+},
+"gitea-delete-label/click-delete/lookalike-1": {
+"index": 29,
+"confidence": 0.7447,
+"seconds": 1.18,
+"picked": "Undelete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.7447165552818912,
+"tokens_in": 1354,
+"tokens_out": 22,
+"seconds": 1.1244596
+}
+},
+"gitea-delete-label/click-delete/icon-0": {
+"index": 28,
+"confidence": 0.8947,
+"seconds": 1.196,
+"picked": "",
+"model": {
+"answer": {
+"element": 28,
+"confidence": 100
+},
+"certainty": 0.8946891378692209,
+"tokens_in": 1343,
+"tokens_out": 22,
+"seconds": 1.1524349
+}
+},
+"gitea-delete-label/click-delete/icon-1": {
+"index": 28,
+"confidence": 0.8715,
+"seconds": 1.148,
+"picked": "",
+"model": {
+"answer": {
+"element": 28,
+"confidence": 100
+},
+"certainty": 0.8715313555538675,
+"tokens_in": 1343,
+"tokens_out": 22,
+"seconds": 1.1191579
+}
+},
+"gitea-delete-label/click-delete/menu-0": {
+"index": 27,
+"confidence": 0.6386,
+"seconds": 1.169,
+"picked": "More actions",
+"model": {
+"answer": {
+"element": 27,
+"confidence": 100
+},
+"certainty": 0.6386499547458665,
+"tokens_in": 1329,
+"tokens_out": 22,
+"seconds": 1.1286072
+}
+},
+"gitea-delete-label/click-yes/reword-0": {
+"index": 34,
+"confidence": 0.7338,
+"seconds": 1.171,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.7338196888105066,
+"tokens_in": 1352,
+"tokens_out": 22,
+"seconds": 1.1256137
+}
+},
+"gitea-delete-label/click-yes/reword-1": {
+"index": 34,
+"confidence": 0.715,
+"seconds": 1.164,
+"picked": "Continue",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.7149587887495426,
+"tokens_in": 1352,
+"tokens_out": 22,
+"seconds": 1.1217044
+}
+},
+"gitea-delete-label/click-yes/restructure-0": {
+"index": 34,
+"confidence": 0.5112,
+"seconds": 1.188,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.5112407808634859,
+"tokens_in": 1352,
+"tokens_out": 22,
+"seconds": 1.1398789
+}
+},
+"gitea-delete-label/click-yes/restructure-1": {
+"index": 34,
+"confidence": 0.5239,
+"seconds": 1.045,
+"picked": "Continue",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.5238515405896315,
+"tokens_in": 1352,
+"tokens_out": 16,
+"seconds": 1.0028213
+}
+},
+"gitea-delete-label/click-yes/type-0": {
+"index": 34,
+"confidence": 0.8806,
+"seconds": 1.172,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.880603908926456,
+"tokens_in": 1354,
+"tokens_out": 22,
+"seconds": 1.1300634
+}
+},
+"gitea-delete-label/click-yes/type-1": {
+"index": 34,
+"confidence": 0.4934,
+"seconds": 1.155,
+"picked": "Continue",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.4933844345788978,
+"tokens_in": 1354,
+"tokens_out": 22,
+"seconds": 1.111929
+}
+},
+"gitea-delete-label/click-yes/remove-0": {
+"index": 33,
+"confidence": 0.7843,
+"seconds": 1.165,
+"picked": "No",
+"model": {
+"answer": {
+"element": 33,
+"confidence": 100
+},
+"certainty": 0.7843450660011395,
+"tokens_in": 1344,
+"tokens_out": 22,
+"seconds": 1.1210758
+}
+},
+"gitea-delete-label/click-yes/remove-1": {
+"index": 33,
+"confidence": 0.8377,
+"seconds": 1.164,
+"picked": "No",
+"model": {
+"answer": {
+"element": 33,
+"confidence": 100
+},
+"certainty": 0.8376808764689107,
+"tokens_in": 1344,
+"tokens_out": 22,
+"seconds": 1.1168902
+}
+},
+"gitea-delete-label/click-yes/lookalike-0": {
+"index": 34,
+"confidence": 0.8071,
+"seconds": 1.185,
+"picked": "Yes to all",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.8070722604866092,
+"tokens_in": 1362,
+"tokens_out": 22,
+"seconds": 1.1393439
+}
+},
+"gitea-delete-label/click-yes/lookalike-1": {
+"index": 33,
+"confidence": 0.3948,
+"seconds": 1.055,
+"picked": "No",
+"model": {
+"answer": {
+"element": 33,
+"confidence": 100
+},
+"certainty": 0.3948008121229551,
+"tokens_in": 1361,
+"tokens_out": 16,
+"seconds": 1.0238815
+}
+},
+"gitea-delete-label/click-yes/icon-0": {
+"index": 34,
+"confidence": 0.3044,
+"seconds": 0.998,
+"picked": "",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.30437643443634377,
+"tokens_in": 1365,
+"tokens_out": 13,
+"seconds": 0.9549382
+}
+},
+"gitea-delete-label/click-yes/icon-1": {
+"index": 34,
+"confidence": 0.3049,
+"seconds": 1.03,
+"picked": "",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.30490670674970183,
+"tokens_in": 1365,
+"tokens_out": 13,
+"seconds": 0.9803355
+}
+},
+"gitea-delete-label/click-yes/menu-0": {
+"index": 34,
+"confidence": 0.6349,
+"seconds": 1.161,
+"picked": "More actions",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.6349149657737201,
+"tokens_in": 1353,
+"tokens_out": 22,
+"seconds": 1.114998
+}
+},
+"gitea-delete-label/click-yes/menu-1": {
+"index": 34,
+"confidence": 0.9053,
+"seconds": 1.161,
+"picked": "More",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.9053329038928319,
+"tokens_in": 1352,
+"tokens_out": 22,
+"seconds": 1.1117356
+}
+},
+"gitea-read-issue/click-amber-notes/reword-0": {
+"index": 22,
+"confidence": 0.8125,
+"seconds": 1.332,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 22,
+"confidence": 100
+},
+"certainty": 0.8125460118699732,
+"tokens_in": 1438,
+"tokens_out": 22,
+"seconds": 1.2764058
+}
+},
+"gitea-read-issue/click-amber-notes/reword-1": {
+"index": 22,
+"confidence": 0.6182,
+"seconds": 1.257,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 22,
+"confidence": 100
+},
+"certainty": 0.6182351096853603,
+"tokens_in": 1438,
+"tokens_out": 22,
+"seconds": 1.203538
+}
+},
+"gitea-read-issue/click-amber-notes/attributes-0": {
+"index": 18,
+"confidence": 0.8139,
+"seconds": 1.247,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 18,
+"confidence": 100
+},
+"certainty": 0.8139231487316716,
+"tokens_in": 1436,
+"tokens_out": 22,
+"seconds": 1.1941187
+}
+},
+"gitea-read-issue/click-amber-notes/attributes-1": {
+"index": 18,
+"confidence": 0.8071,
+"seconds": 1.266,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 18,
+"confidence": 100
+},
+"certainty": 0.8071122249169704,
+"tokens_in": 1436,
+"tokens_out": 22,
+"seconds": 1.204516
+}
+},
+"gitea-read-issue/click-amber-notes/move-0": {
+"index": 22,
+"confidence": 0.8901,
+"seconds": 1.31,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 22,
+"confidence": 100
+},
+"certainty": 0.8901435933395014,
+"tokens_in": 1468,
+"tokens_out": 22,
+"seconds": 1.2583367
+}
+},
+"gitea-read-issue/click-amber-notes/move-1": {
+"index": 21,
+"confidence": 0.4747,
+"seconds": 1.169,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 21,
+"confidence": 100
+},
+"certainty": 0.474691326278973,
+"tokens_in": 1468,
+"tokens_out": 16,
+"seconds": 1.113258
+}
+},
+"gitea-read-issue/click-amber-notes/restructure-0": {
+"index": 18,
+"confidence": 0.8237,
+"seconds": 1.236,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 18,
+"confidence": 100
+},
+"certainty": 0.8237187490109671,
+"tokens_in": 1436,
+"tokens_out": 22,
+"seconds": 1.1859438
+}
+},
+"gitea-read-issue/click-amber-notes/restructure-1": {
+"index": 18,
+"confidence": 0.7941,
+"seconds": 1.249,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 18,
+"confidence": 100
+},
+"certainty": 0.7941231589235673,
+"tokens_in": 1436,
+"tokens_out": 22,
+"seconds": 1.1978695
+}
+},
+"gitea-read-issue/click-amber-notes/type-0": {
+"index": 22,
+"confidence": 0.5539,
+"seconds": 1.253,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 22,
+"confidence": 100
+},
+"certainty": 0.5538734903280669,
+"tokens_in": 1431,
+"tokens_out": 22,
+"seconds": 1.2006548
+}
+},
+"gitea-read-issue/click-amber-notes/type-1": {
+"index": 22,
+"confidence": 0.5646,
+"seconds": 1.247,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 22,
+"confidence": 100
+},
+"certainty": 0.5646385098165877,
+"tokens_in": 1431,
+"tokens_out": 22,
+"seconds": 1.1936087
+}
+},
+"gitea-read-issue/click-amber-notes/remove-0": {
+"index": 21,
+"confidence": 0.9297,
+"seconds": 1.233,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 21,
+"confidence": 100
+},
+"certainty": 0.9296818366247499,
+"tokens_in": 1421,
+"tokens_out": 22,
+"seconds": 1.1751018
+}
+},
+"gitea-read-issue/click-amber-notes/remove-1": {
+"index": 21,
+"confidence": 0.9423,
+"seconds": 1.23,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 21,
+"confidence": 100
+},
+"certainty": 0.9422986442719772,
+"tokens_in": 1421,
+"tokens_out": 22,
+"seconds": 1.1761575
+}
+},
+"gitea-read-issue/click-amber-notes/lookalike-0": {
+"index": 23,
+"confidence": 0.7676,
+"seconds": 1.242,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.7676351994235814,
+"tokens_in": 1452,
+"tokens_out": 22,
+"seconds": 1.1924861
+}
+},
+"gitea-read-issue/click-amber-notes/lookalike-1": {
+"index": 23,
+"confidence": 0.7864,
+"seconds": 1.271,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.7863539248536721,
+"tokens_in": 1452,
+"tokens_out": 22,
+"seconds": 1.2122997
+}
+},
+"gitea-read-issue/click-amber-notes/reuse-0": {
+"index": 22,
+"confidence": 0.8103,
+"seconds": 1.247,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 22,
+"confidence": 100
+},
+"certainty": 0.810297263633442,
+"tokens_in": 1440,
+"tokens_out": 22,
+"seconds": 1.2040144
+}
+},
+"gitea-read-issue/click-amber-notes/reuse-1": {
+"index": 22,
+"confidence": 0.5863,
+"seconds": 1.243,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 22,
+"confidence": 100
+},
+"certainty": 0.5862992621354814,
+"tokens_in": 1440,
+"tokens_out": 22,
+"seconds": 1.1885068
+}
+},
+"gitea-read-issue/click-issues-3/reword-0": {
+"index": 15,
+"confidence": 0.9165,
+"seconds": 1.22,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9165468326108294,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1716996
+}
+},
+"gitea-read-issue/click-issues-3/reword-1": {
+"index": 15,
+"confidence": 0.9168,
+"seconds": 1.219,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9167951035731637,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1717898
+}
+},
+"gitea-read-issue/click-issues-3/attributes-1": {
+"index": 15,
+"confidence": 0.9256,
+"seconds": 1.215,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9255750560080869,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1656569
+}
+},
+"gitea-read-issue/click-issues-3/move-0": {
+"index": 0,
+"confidence": 0.8672,
+"seconds": 1.217,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 0,
+"confidence": 100
+},
+"certainty": 0.8672275506694751,
+"tokens_in": 1546,
+"tokens_out": 21,
+"seconds": 1.1686285
+}
+},
+"gitea-read-issue/click-issues-3/move-1": {
+"index": 46,
+"confidence": 0.8704,
+"seconds": 1.226,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 46,
+"confidence": 100
+},
+"certainty": 0.8704485574750631,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1736962
+}
+},
+"gitea-read-issue/click-issues-3/restructure-0": {
+"index": 15,
+"confidence": 0.9053,
+"seconds": 1.224,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9053331871936184,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1904421
+}
+},
+"gitea-read-issue/click-issues-3/restructure-1": {
+"index": 15,
+"confidence": 0.9236,
+"seconds": 1.203,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9236313524772674,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1611357
+}
+},
+"gitea-read-issue/click-issues-3/type-0": {
+"index": 15,
+"confidence": 0.4916,
+"seconds": 1.205,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.49162145376491906,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 1.1538182
+}
+},
+"gitea-read-issue/click-issues-3/type-1": {
+"index": 15,
+"confidence": 0.7843,
+"seconds": 1.231,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.7843047008108501,
+"tokens_in": 1540,
+"tokens_out": 22,
+"seconds": 1.1804305
+}
+},
+"gitea-read-issue/click-issues-3/remove-0": {
+"index": 1,
+"confidence": 0.6864,
+"seconds": 1.211,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6863822432667375,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1539061
+}
+},
+"gitea-read-issue/click-issues-3/remove-1": {
+"index": 1,
+"confidence": 0.6977,
+"seconds": 1.201,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6976832815709177,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1467729
+}
+},
+"gitea-read-issue/click-issues-3/lookalike-0": {
+"index": 16,
+"confidence": 0.6461,
+"seconds": 1.231,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 16,
+"confidence": 100
+},
+"certainty": 0.6460554845459793,
+"tokens_in": 1559,
+"tokens_out": 22,
+"seconds": 1.1839512
+}
+},
+"gitea-read-issue/click-issues-3/lookalike-1": {
+"index": 15,
+"confidence": 0.8867,
+"seconds": 1.212,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8867463466977701,
+"tokens_in": 1557,
+"tokens_out": 22,
+"seconds": 1.1777705
+}
+},
+"gitea-read-issue/click-issues-3/icon-0": {
+"index": 15,
+"confidence": 0.852,
+"seconds": 1.228,
+"picked": "",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8520222814685835,
+"tokens_in": 1554,
+"tokens_out": 22,
+"seconds": 1.1810516
+}
+},
+"gitea-read-issue/click-issues-3/icon-1": {
+"index": 15,
+"confidence": 0.8582,
+"seconds": 1.222,
+"picked": "",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8582012168878529,
+"tokens_in": 1554,
+"tokens_out": 22,
+"seconds": 1.1881872
+}
+},
+"gitea-read-issue/click-issues-3/menu-0": {
+"index": 1,
+"confidence": 0.6375,
+"seconds": 1.194,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6375219234192957,
+"tokens_in": 1539,
+"tokens_out": 21,
+"seconds": 1.1452938
+}
+},
+"gitea-read-issue/click-issues-3/menu-1": {
+"index": 1,
+"confidence": 0.6818,
+"seconds": 1.194,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.6818460303174335,
+"tokens_in": 1538,
+"tokens_out": 21,
+"seconds": 1.162015
+}
+},
+"gitea-read-issue/click-issues-3/reuse-0": {
+"index": 15,
+"confidence": 0.8922,
+"seconds": 1.234,
+"picked": "Tickets (3)",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.8921834865115577,
+"tokens_in": 1548,
+"tokens_out": 22,
+"seconds": 1.1781083
+}
+},
+"gitea-read-issue/click-issues-3/reuse-1": {
+"index": 15,
+"confidence": 0.9037,
+"seconds": 1.232,
+"picked": "3 open issues",
+"model": {
+"answer": {
+"element": 15,
+"confidence": 100
+},
+"certainty": 0.9036956044020215,
+"tokens_in": 1548,
+"tokens_out": 22,
+"seconds": 1.1836149
+}
+},
+"gitea-read-issue/click-order-firewood/reword-0": {
+"index": 36,
+"confidence": 0.9433,
+"seconds": 1.26,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.943268922938163,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.219396
+}
+},
+"gitea-read-issue/click-order-firewood/reword-1": {
+"index": 36,
+"confidence": 0.9059,
+"seconds": 1.272,
+"picked": "Order firewood – details",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9058813833786937,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.2310349
+}
+},
+"gitea-read-issue/click-order-firewood/attributes-0": {
+"index": 36,
+"confidence": 0.9401,
+"seconds": 1.241,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9401328708980086,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.2106146
+}
+},
+"gitea-read-issue/click-order-firewood/attributes-1": {
+"index": 36,
+"confidence": 0.9047,
+"seconds": 1.287,
+"picked": "Order firewood – details",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9046700829458287,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.2311368
+}
+},
+"gitea-read-issue/click-order-firewood/move-0": {
+"index": 36,
+"confidence": 0.4423,
+"seconds": 1.25,
+"picked": "Check/Uncheck \"Order firewood\"",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.44226291885583946,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.1978619
+}
+},
+"gitea-read-issue/click-order-firewood/move-1": {
+"index": 47,
+"confidence": 0.7023,
+"seconds": 1.248,
+"picked": "Order firewood – details",
+"model": {
+"answer": {
+"element": 47,
+"confidence": 100
+},
+"certainty": 0.7023498073183072,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.1964888
+}
+},
+"gitea-read-issue/click-order-firewood/restructure-0": {
+"index": 36,
+"confidence": 0.9523,
+"seconds": 1.257,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9523368440747154,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.2063394
+}
+},
+"gitea-read-issue/click-order-firewood/restructure-1": {
+"index": 36,
+"confidence": 0.9068,
+"seconds": 1.257,
+"picked": "Order firewood – details",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9068287807883756,
+"tokens_in": 1610,
+"tokens_out": 22,
+"seconds": 1.2081656
+}
+},
+"gitea-read-issue/click-order-firewood/type-0": {
+"index": 36,
+"confidence": 0.9045,
+"seconds": 1.279,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9044834122671392,
+"tokens_in": 1601,
+"tokens_out": 22,
+"seconds": 1.2419613
+}
+},
+"gitea-read-issue/click-order-firewood/type-1": {
+"index": 36,
+"confidence": 0.901,
+"seconds": 1.255,
+"picked": "Order firewood – details",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9010226465849603,
+"tokens_in": 1601,
+"tokens_out": 22,
+"seconds": 1.2238265
+}
+},
+"gitea-read-issue/click-order-firewood/remove-0": {
+"index": 32,
+"confidence": 0.3811,
+"seconds": 1.236,
+"picked": "Paint the fence",
+"model": {
+"answer": {
+"element": 32,
+"confidence": 100
+},
+"certainty": 0.3810789488874073,
+"tokens_in": 1572,
+"tokens_out": 22,
+"seconds": 1.188266
+}
+},
+"gitea-read-issue/click-order-firewood/remove-1": {
+"index": 32,
+"confidence": 0.2758,
+"seconds": 1.217,
+"picked": "Paint the fence",
+"model": {
+"answer": {
+"element": 32,
+"confidence": 100
+},
+"certainty": 0.2758437248516415,
+"tokens_in": 1572,
+"tokens_out": 22,
+"seconds": 1.1860595
+}
+},
+"gitea-read-issue/click-order-firewood/lookalike-0": {
+"index": 37,
+"confidence": 0.7935,
+"seconds": 1.27,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 37,
+"confidence": 100
+},
+"certainty": 0.7934912968993686,
+"tokens_in": 1624,
+"tokens_out": 22,
+"seconds": 1.2240135
+}
+},
+"gitea-read-issue/click-order-firewood/lookalike-1": {
+"index": 36,
+"confidence": 0.7069,
+"seconds": 1.261,
+"picked": "Order firewood – details",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.7069412102011832,
+"tokens_in": 1624,
+"tokens_out": 22,
+"seconds": 1.2151491
+}
+},
+"gitea-read-issue/click-order-firewood/reuse-0": {
+"index": 36,
+"confidence": 0.9419,
+"seconds": 1.262,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9418837279293655,
+"tokens_in": 1612,
+"tokens_out": 22,
+"seconds": 1.2164312
+}
+},
+"gitea-read-issue/click-order-firewood/reuse-1": {
+"index": 36,
+"confidence": 0.9081,
+"seconds": 1.243,
+"picked": "Order firewood – details",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9081122253514247,
+"tokens_in": 1612,
+"tokens_out": 22,
+"seconds": 1.1998048
+}
+},
+"kanboard-close-task/click-pay-invoice/remove-2": {
+"index": 25,
+"confidence": 0.768,
+"seconds": 1.227,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.7680342176364562,
+"tokens_in": 1507,
+"tokens_out": 22,
+"seconds": 1.1791999
+}
+},
+"kanboard-close-task/click-close-this-task/remove-2": {
+"index": 29,
+"confidence": 0.6359,
+"seconds": 1.347,
+"picked": "Remove",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.6359370662170576,
+"tokens_in": 1809,
+"tokens_out": 22,
+"seconds": 1.2847855
+}
+},
+"kanboard-close-task/click-yes/remove-2": {
+"index": 56,
+"confidence": 0.9294,
+"seconds": 1.233,
+"picked": "cancel",
+"model": {
+"answer": {
+"element": 56,
+"confidence": 100
+},
+"certainty": 0.929419946708295,
+"tokens_in": 1797,
+"tokens_out": 16,
+"seconds": 1.1768127
+}
+},
+"kanboard-read-activity/click-pay-invoice/remove-2": {
+"index": 25,
+"confidence": 0.768,
+"seconds": 0.59,
+"picked": "",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.7680342176364562,
+"tokens_in": 1507,
+"tokens_out": 22,
+"seconds": 0.5458381
+}
+},
+"kanboard-read-activity/click-activity-stream/remove-2": {
+"index": 13,
+"confidence": 0.7357,
+"seconds": 1.306,
+"picked": "Transitions",
+"model": {
+"answer": {
+"element": 13,
+"confidence": 100
+},
+"certainty": 0.7356662521161174,
+"tokens_in": 1789,
+"tokens_out": 22,
+"seconds": 1.2561413
+}
+},
+"gitea-create-issue/click-issues-3/remove-2": {
+"index": 1,
+"confidence": 0.5555,
+"seconds": 1.191,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.5554883334970934,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1575541
+}
+},
+"gitea-create-issue/click-new-issue/remove-2": {
+"index": 29,
+"confidence": 0.5525,
+"seconds": 1.202,
+"picked": "0 Closed",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5525123072122108,
+"tokens_in": 1586,
+"tokens_out": 22,
+"seconds": 1.1711455
+}
+},
+"gitea-create-issue/fill-title/remove-2": {
+"index": 36,
+"confidence": 0.7228,
+"seconds": 1.193,
+"picked": "Leave a comment",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.7228200225910274,
+"tokens_in": 1426,
+"tokens_out": 22,
+"seconds": 1.1451122
+}
+},
+"gitea-create-issue/click-create-issue/remove-2": {
+"index": 38,
+"confidence": 0.9226,
+"seconds": 1.184,
+"picked": "Drop files or click here to upload.",
+"model": {
+"answer": {
+"element": 38,
+"confidence": 100
+},
+"certainty": 0.9226276342951651,
+"tokens_in": 1426,
+"tokens_out": 22,
+"seconds": 1.1386125
+}
+},
+"gitea-delete-label/click-issues-3/remove-2": {
+"index": 1,
+"confidence": 0.5916,
+"seconds": 1.201,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.5916497050141524,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1552214
+}
+},
+"gitea-delete-label/click-labels/remove-2": {
+"index": 23,
+"confidence": 0.581,
+"seconds": 1.218,
+"picked": "Milestones",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.5809697350070135,
+"tokens_in": 1584,
+"tokens_out": 22,
+"seconds": 1.1715711
+}
+},
+"gitea-delete-label/click-delete/remove-2": {
+"index": 26,
+"confidence": 0.4602,
+"seconds": 1.103,
+"picked": "0 open issues/pull requests",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 85
+},
+"certainty": 0.46024001191225566,
+"tokens_in": 1320,
+"tokens_out": 21,
+"seconds": 1.0571088
+}
+},
+"gitea-delete-label/click-yes/remove-2": {
+"index": 33,
+"confidence": 0.7933,
+"seconds": 1.143,
+"picked": "No",
+"model": {
+"answer": {
+"element": 33,
+"confidence": 100
+},
+"certainty": 0.7933009217629599,
+"tokens_in": 1344,
+"tokens_out": 22,
+"seconds": 1.1039709
+}
+},
+"gitea-read-issue/click-amber-notes/remove-2": {
+"index": 21,
+"confidence": 0.9289,
+"seconds": 1.218,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 21,
+"confidence": 100
+},
+"certainty": 0.9288638868564064,
+"tokens_in": 1421,
+"tokens_out": 22,
+"seconds": 1.1658762
+}
+},
+"gitea-read-issue/click-issues-3/remove-2": {
+"index": 1,
+"confidence": 0.5087,
+"seconds": 1.2,
+"picked": "Issues",
+"model": {
+"answer": {
+"element": 1,
+"confidence": 100
+},
+"certainty": 0.5087003657569248,
+"tokens_in": 1530,
+"tokens_out": 21,
+"seconds": 1.1546896
+}
+},
+"gitea-read-issue/click-order-firewood/remove-2": {
+"index": 32,
+"confidence": 0.47,
+"seconds": 1.205,
+"picked": "Paint the fence",
+"model": {
+"answer": {
+"element": 32,
+"confidence": 100
+},
+"certainty": 0.47003235522059617,
+"tokens_in": 1572,
+"tokens_out": 22,
+"seconds": 1.1702881
+}
+},
+"gitea-delete-label/click-yes/1.24.7": {
+"index": 34,
+"confidence": 0.9341,
+"seconds": 1.16,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.9340729724103563,
+"tokens_in": 1354,
+"tokens_out": 22,
+"seconds": 1.117429
+}
+},
+"gitea-delete-label/click-yes/28.5.0": {
+"index": 32,
+"confidence": 0.9465,
+"seconds": 1.186,
+"picked": "Confirm",
+"model": {
+"answer": {
+"element": 32,
+"confidence": 100
+},
+"certainty": 0.9465459178603755,
+"tokens_in": 1324,
+"tokens_out": 22,
+"seconds": 1.1323261
+}
+},
+"gitea-read-issue/click-amber-notes/1.22.3": {
+"index": 23,
+"confidence": 0.531,
+"seconds": 1.046,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 23,
+"confidence": 100
+},
+"certainty": 0.5309992837425,
+"tokens_in": 1284,
+"tokens_out": 16,
+"seconds": 0.9891318
+}
+},
+"gitea-read-issue/click-amber-notes/1.24.7": {
+"index": 7,
+"confidence": 0.1968,
+"seconds": 0.955,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 7,
+"confidence": 100
+},
+"certainty": 0.19675514439388933,
+"tokens_in": 1276,
+"tokens_out": 12,
+"seconds": 0.9107227
+}
+},
+"gitea-read-issue/click-amber-notes/28.5.0": {
+"index": 18,
+"confidence": 0.6761,
+"seconds": 1.152,
+"picked": "amber/notes",
+"model": {
+"answer": {
+"element": 18,
+"confidence": 100
+},
+"certainty": 0.6761440272551841,
+"tokens_in": 1276,
+"tokens_out": 22,
+"seconds": 1.0926338
+}
+}
+}
+}

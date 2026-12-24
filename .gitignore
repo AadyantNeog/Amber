@@ -6,3 +6,4 @@ results/*/traces/
 results/m1b/screens/
 .cache/
 labelling/
+node_modules/

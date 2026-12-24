@@ -29,7 +29,7 @@ class KnownAnswer(Repairer):
         super().__init__(proposer=self, checks=False)
         self.applied, self.name = applied, "known answer"
 
-    def propose(self, step, found) -> Proposal:
+    def propose(self, step, found, picture=None) -> Proposal:
         right = [i for i, h in enumerate(self.handles) if self.applied.is_answer(self.session, h)]
         self.right = right
         return Proposal(right[0] if right else None, 1.0, self.name)

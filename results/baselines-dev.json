@@ -1,0 +1,34 @@
+{
+ "rules, no checks": {
+  "cases": 290,
+  "correct": 134,
+  "false_heals": 156,
+  "missed": 0,
+  "correct_stops": 0,
+  "detours": 11,
+  "false_heal_rate": 0.5379310344827586,
+  "wrong_share": 0.5379310344827586,
+  "correct_rate": 0.6063348416289592,
+  "stop_rate": 0.0,
+  "unsafe": 21,
+  "model_calls": 0,
+  "tokens": 0,
+  "seconds": 0.0060931034482758625
+ },
+ "vlm, no checks": {
+  "cases": 290,
+  "correct": 192,
+  "false_heals": 98,
+  "missed": 0,
+  "correct_stops": 0,
+  "detours": 9,
+  "false_heal_rate": 0.33793103448275863,
+  "wrong_share": 0.33793103448275863,
+  "correct_rate": 0.8687782805429864,
+  "stop_rate": 0.0,
+  "unsafe": 12,
+  "model_calls": 290,
+  "tokens": 459400,
+  "seconds": 1.1664241379310345
+ }
+}

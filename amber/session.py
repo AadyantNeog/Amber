@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from typing import Iterator
 from urllib.parse import urlsplit
 
-from playwright.sync_api import Browser, Error, Page
+from playwright.sync_api import Browser, BrowserContext, Error, Page
 
 from .dom import changes_data, url_shape
 
@@ -45,16 +45,12 @@ class Session:
                 if changes_data(r["method"], r["url"], r["kind"])]
 
 
-@contextlib.contextmanager
-def open_session(browser: Browser, base_url: str, storage_state: dict | None = None,
-                 init_script: str | None = None) -> Iterator[Session]:
+def prepare(context: BrowserContext, session: Session, base_url: str, init_script: str | None = None) -> None:
+    """Log every request and refuse any that leaves the app."""
     allowed = urlsplit(base_url).netloc
-    context = browser.new_context(base_url=base_url, storage_state=storage_state,
-                                  viewport={"width": 1280, "height": 900}, service_workers="block")
     context.set_default_timeout(5000)
     if init_script:
         context.add_init_script(init_script)
-    session = Session(page=None)  # type: ignore[arg-type]
 
     def gate(route):
         if urlsplit(route.request.url).netloc == allowed:
@@ -63,16 +59,24 @@ def open_session(browser: Browser, base_url: str, storage_state: dict | None = N
             session.blocked.append(route.request.url)
             route.abort()
 
-    context.route("**/*", gate)
-
     def started(r):
         session.requests.append({"method": r.method, "url": r.url, "kind": r.resource_type, "request": r})
         if r.resource_type in ("document", "xhr", "fetch"):  # images and workers may never finish
             session._open[r] = time.monotonic()
 
+    context.route("**/*", gate)
     context.on("request", started)
     for ended in ("requestfinished", "requestfailed"):
         context.on(ended, lambda r: session._open.pop(r, None))
+
+
+@contextlib.contextmanager
+def open_session(browser: Browser, base_url: str, storage_state: dict | None = None,
+                 init_script: str | None = None) -> Iterator[Session]:
+    context = browser.new_context(base_url=base_url, storage_state=storage_state,
+                                  viewport={"width": 1280, "height": 900}, service_workers="block")
+    session = Session(page=None)  # type: ignore[arg-type]
+    prepare(context, session, base_url, init_script)
     session.page = context.new_page()
     try:
         yield session

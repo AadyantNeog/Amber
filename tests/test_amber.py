@@ -31,7 +31,7 @@ class Pick:
     def __init__(self, wanted):
         self.wanted = wanted
 
-    def propose(self, step, found):
+    def propose(self, step, found, picture=None):
         return Proposal(next((i for i, c in enumerate(found) if c["name"] == self.wanted), None), 1.0, self.name)
 
 
@@ -101,7 +101,7 @@ def test_unexpected_data_change_stops_the_run(browser, site):
     site.pages.update({"/": f'<a href="/save?csrf_token={TOKEN}">Save</a>', "/save": "Saved"})
     wf = workflow_for(browser, site, expect_text=["Saved"])
     with open_session(browser, site.url) as s:
-        assert "data change the step does not allow" in run(wf, s).reason
+        assert "sent one the step does not allow" in run(wf, s).reason
 
 
 def test_other_hosts_are_blocked(browser, site):

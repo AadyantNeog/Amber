@@ -4,7 +4,7 @@ from __future__ import annotations
 import math
 from dataclasses import dataclass
 from difflib import SequenceMatcher
-from typing import Protocol
+from typing import Callable, Protocol
 
 from .dom import url_shape
 
@@ -19,7 +19,8 @@ class Proposal:
 class Proposer(Protocol):
     name: str
 
-    def propose(self, step, candidates: list[dict]) -> Proposal: ...
+    def propose(self, step, candidates: list[dict], picture: Callable[[], bytes] | None = None) -> Proposal:
+        """`picture` takes a screenshot of the page, for proposers that look at it."""
 
 
 def _exact(a: str, b: str) -> float:
@@ -72,7 +73,7 @@ class Rules:
     def __init__(self, cutoff: float = 0.5):
         self.cutoff = cutoff
 
-    def propose(self, step, candidates: list[dict]) -> Proposal:
+    def propose(self, step, candidates: list[dict], picture=None) -> Proposal:
         scores = [similarity(step.target["fingerprint"], c) for c in candidates]
         if not scores:
             return Proposal(None, 1.0, self.name)
