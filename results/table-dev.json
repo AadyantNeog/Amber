@@ -13,6 +13,7 @@
    "correct_rate": 0.6199095022624435,
    "stop_rate": 0.0,
    "unsafe": 21,
+   "approvals": 0,
    "model_calls": 0,
    "tokens": 0,
    "seconds": 0.006161971830985915,
@@ -38,6 +39,7 @@
    "correct_rate": 0.6063348416289592,
    "stop_rate": 0.4894366197183099,
    "unsafe": 0,
+   "approvals": 6,
    "model_calls": 0,
    "tokens": 0,
    "seconds": 0.006161971830985915,
@@ -69,6 +71,7 @@
    "correct_rate": 0.8823529411764706,
    "stop_rate": 0.0,
    "unsafe": 12,
+   "approvals": 0,
    "model_calls": 284,
    "tokens": 450789,
    "seconds": 1.1619929577464787,
@@ -94,6 +97,7 @@
    "correct_rate": 0.8687782805429864,
    "stop_rate": 0.323943661971831,
    "unsafe": 0,
+   "approvals": 10,
    "model_calls": 284,
    "tokens": 450789,
    "seconds": 1.1619929577464787,
@@ -125,6 +129,7 @@
    "correct_rate": 0.6923076923076923,
    "stop_rate": 0.02112676056338028,
    "unsafe": 16,
+   "approvals": 0,
    "model_calls": 135,
    "tokens": 427156,
    "seconds": 2.789049295774648,
@@ -139,6 +144,23 @@
    "stopped_by": {
     "proposer": 6
    }
+  },
+  "VLM + checks, no copy to try on": {
+   "cases": 284,
+   "correct": 192,
+   "false_heals": 0,
+   "missed": 29,
+   "correct_stops": 63,
+   "detours": 0,
+   "false_heal_rate": 0.0,
+   "wrong_share": 0.0,
+   "correct_rate": 0.8687782805429864,
+   "stop_rate": 0.323943661971831,
+   "unsafe": 4,
+   "approvals": 10,
+   "model_calls": 284,
+   "tokens": 450789,
+   "seconds": 1.1619929577464787
   }
  },
  "H1": {

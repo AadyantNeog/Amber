@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass
 from functools import lru_cache
+from pathlib import Path
 
 from amber.check import accept_run, data_problem, pre_check
 from amber.workflow import Workflow
@@ -40,8 +41,12 @@ def _ready(task: str) -> Workflow:
 
 
 @lru_cache(maxsize=4096)
+def _read(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
 def read_log(case: Repair, choice: int) -> dict:
-    return json.loads(log_path(case, choice).read_text(encoding="utf-8"))
+    return _read(log_path(case, choice))
 
 
 def effect(case: Repair, choice: int) -> tuple[str, bool, bool]:
