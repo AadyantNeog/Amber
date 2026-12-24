@@ -46,7 +46,7 @@ def run_one(p, node, case: Repair) -> dict:
     with socket.socket() as s:
         s.bind(("127.0.0.1", 0))
         port = s.getsockname()[1]
-    with instance(app, case.version, data_for(app.name, case.version)) as inst, tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
+    with instance(app, case.version, scene.data or data_for(app.name, case.version)) as inst, tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
         plain = p.chromium.launch()
         state = log_in(plain, inst)
         plain.close()

@@ -45,7 +45,7 @@ def capture(browser, case: Repair) -> str:
         return ""
     scene = Scene(case)
     try:
-        with app_session(browser, case.app, case.version, scene.script) as (_, session):
+        with app_session(browser, case.app, case.version, scene.script, scene.data) as (_, session):
             made = workflow(case.the_task).with_inputs()
             index, why = reach(session, scene, made)
             session.settle()

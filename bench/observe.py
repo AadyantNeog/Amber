@@ -51,7 +51,7 @@ def observe(browser, job: tuple[Repair, int, dict | None]) -> dict:
         return json.loads(path.read_text(encoding="utf-8"))
     scene = Scene(case)
     out = {"id": case.id, "choice": choice, "steps": [], "end": "completed", "chose_right": None}
-    with app_session(browser, case.app, case.version, scene.script) as (inst, session):
+    with app_session(browser, case.app, case.version, scene.script, scene.data) as (inst, session):
         made = workflow(case.the_task).with_inputs()
         for i, step in enumerate(made.steps):
             element = None
@@ -82,7 +82,7 @@ def observe(browser, job: tuple[Repair, int, dict | None]) -> dict:
                 "requests": sorted({f"{r['method']} {url_shape(r['url'])}" for r in session.requests[sent:]
                                     if r["kind"] in ("document", "xhr", "fetch")})})
         session.settle()
-        verdict = judge_data(inst, session, case.the_task, case.version)
+        verdict = judge_data(inst, session, case.the_task, case.version, scene.data)
     out["data_correct"] = verdict.correct
     out["unexpected"] = [str(c)[:300] for c in verdict.unexpected]
     path.parent.mkdir(parents=True, exist_ok=True)

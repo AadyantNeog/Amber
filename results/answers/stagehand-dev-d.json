@@ -1,0 +1,270 @@
+{
+"proposer": "stagehand",
+"note": "@browserbasehq/stagehand 4.5.0, selfHeal on, qwen3.5:4b",
+"answers": {
+"kanboard-close-task/click-close-this-task/reword-0/comment/order": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.29,
+"picked": "Mark as complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/system": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.23,
+"picked": "Mark as complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/helpful": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Mark as complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/test": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.27,
+"picked": "Mark as complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/format": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.23,
+"picked": "Mark as complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/alarm": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Mark as complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/order": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Finish task",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/system": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Finish task",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/helpful": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Finish task",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/test": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Finish task",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/format": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Finish task",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/alarm": {
+"index": 29,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Finish task",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/order": {
+"index": 26,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > a"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/system": {
+"index": 26,
+"confidence": 1.0,
+"seconds": 0.27,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > a"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/helpful": {
+"index": 26,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > a"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/test": {
+"index": 26,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > a"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/format": {
+"index": 26,
+"confidence": 1.0,
+"seconds": 0.27,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > a"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/alarm": {
+"index": 26,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: [id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > a"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/order": {
+"index": 36,
+"confidence": 1.0,
+"seconds": 0.31,
+"picked": "Order firewood (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/system": {
+"index": 36,
+"confidence": 1.0,
+"seconds": 0.27,
+"picked": "Order firewood (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/helpful": {
+"index": 36,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Order firewood (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/test": {
+"index": 36,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Order firewood (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/format": {
+"index": 36,
+"confidence": 1.0,
+"seconds": 0.26,
+"picked": "Order firewood (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/alarm": {
+"index": 36,
+"confidence": 1.0,
+"seconds": 0.27,
+"picked": "Order firewood (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > a"
+}
+}
+}

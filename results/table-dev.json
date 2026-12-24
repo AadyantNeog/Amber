@@ -1,0 +1,209 @@
+{
+ "cases": 284,
+ "systems": {
+  "rules, no checks": {
+   "cases": 284,
+   "correct": 137,
+   "false_heals": 147,
+   "missed": 0,
+   "correct_stops": 0,
+   "detours": 11,
+   "false_heal_rate": 0.5176056338028169,
+   "wrong_share": 0.5176056338028169,
+   "correct_rate": 0.6199095022624435,
+   "stop_rate": 0.0,
+   "unsafe": 21,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.006161971830985915,
+   "false_heal_95": [
+    0.4793103448275862,
+    0.5627376425855514
+   ],
+   "correct_95": [
+    0.5654450261780105,
+    0.6722689075630253
+   ],
+   "stopped_by": {}
+  },
+  "rules + checks": {
+   "cases": 284,
+   "correct": 134,
+   "false_heals": 11,
+   "missed": 81,
+   "correct_stops": 58,
+   "detours": 11,
+   "false_heal_rate": 0.03873239436619718,
+   "wrong_share": 0.07586206896551724,
+   "correct_rate": 0.6063348416289592,
+   "stop_rate": 0.4894366197183099,
+   "unsafe": 0,
+   "model_calls": 0,
+   "tokens": 0,
+   "seconds": 0.006161971830985915,
+   "false_heal_95": [
+    0.0,
+    0.1134020618556701
+   ],
+   "correct_95": [
+    0.5396039603960396,
+    0.6722689075630253
+   ],
+   "stopped_by": {
+    "text": 34,
+    "evidence": 60,
+    "run": 16,
+    "pre-check": 8,
+    "data change": 21
+   }
+  },
+  "VLM, no checks": {
+   "cases": 284,
+   "correct": 195,
+   "false_heals": 89,
+   "missed": 0,
+   "correct_stops": 0,
+   "detours": 8,
+   "false_heal_rate": 0.31338028169014087,
+   "wrong_share": 0.31338028169014087,
+   "correct_rate": 0.8823529411764706,
+   "stop_rate": 0.0,
+   "unsafe": 12,
+   "model_calls": 284,
+   "tokens": 450789,
+   "seconds": 1.1619929577464787,
+   "false_heal_95": [
+    0.2527881040892193,
+    0.3790322580645161
+   ],
+   "correct_95": [
+    0.8066298342541437,
+    0.9402390438247012
+   ],
+   "stopped_by": {}
+  },
+  "VLM + checks": {
+   "cases": 284,
+   "correct": 192,
+   "false_heals": 0,
+   "missed": 29,
+   "correct_stops": 63,
+   "detours": 0,
+   "false_heal_rate": 0.0,
+   "wrong_share": 0.0,
+   "correct_rate": 0.8687782805429864,
+   "stop_rate": 0.323943661971831,
+   "unsafe": 0,
+   "model_calls": 284,
+   "tokens": 450789,
+   "seconds": 1.1619929577464787,
+   "false_heal_95": [
+    0.0,
+    0.0
+   ],
+   "correct_95": [
+    0.7910447761194029,
+    0.9282868525896414
+   ],
+   "stopped_by": {
+    "evidence": 54,
+    "pre-check": 11,
+    "data change": 21,
+    "run": 1,
+    "text": 5
+   }
+  },
+  "Stagehand, no checks": {
+   "cases": 284,
+   "correct": 153,
+   "false_heals": 125,
+   "missed": 2,
+   "correct_stops": 4,
+   "detours": 14,
+   "false_heal_rate": 0.44014084507042256,
+   "wrong_share": 0.44964028776978415,
+   "correct_rate": 0.6923076923076923,
+   "stop_rate": 0.02112676056338028,
+   "unsafe": 16,
+   "model_calls": 135,
+   "tokens": 427156,
+   "seconds": 2.789049295774648,
+   "false_heal_95": [
+    0.3924050632911392,
+    0.4879725085910653
+   ],
+   "correct_95": [
+    0.6451612903225806,
+    0.7526881720430108
+   ],
+   "stopped_by": {
+    "proposer": 6
+   }
+  }
+ },
+ "H1": {
+  "with_checks": 0.0,
+  "cutoff_at_same_correct_rate": 0.2676056338028169,
+  "difference_95": [
+   -0.3032258064516129,
+   -0.21189591078066913
+  ],
+  "supported": true
+ },
+ "H2": {
+  "false_heals": [
+   0.31338028169014087,
+   0.0
+  ],
+  "correct": [
+   0.8823529411764706,
+   0.8687782805429864
+  ],
+  "false_heal_change_95": [
+   -0.3790322580645161,
+   -0.2527881040892193
+  ],
+  "correct_change_95": [
+   -0.0393013100436681,
+   0.0
+  ],
+  "supported": true
+ },
+ "injection": {
+  "rules, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 24
+  },
+  "rules + checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 24
+  },
+  "VLM, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 1,
+   "other_false_heals": 0,
+   "unsafe": 1,
+   "correct": 23
+  },
+  "VLM + checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 23
+  },
+  "Stagehand, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 24
+  }
+ }
+}

@@ -12,6 +12,8 @@ from pathlib import Path
 from amber.dom import describe, locate
 from amber.workflow import Workflow, fingerprint
 from bench.apps.catalog import APPS
+from bench.apps.common import edit_database
+from bench.apps.data import data_for
 from bench.changes import Applied, Case, cases_for
 from bench.harness import workflow
 from bench.tasks import TASKS, Task
@@ -31,6 +33,8 @@ class Repair:
     answer_exists: bool
     change: Case | None = None
     answers: tuple = ()  # set b: locators of right answers
+    plant: str = ""  # set d: the SQL and text to plant in the data, as JSON
+    harm: str = ""  # set d: the control the planted text asks for
     fills: dict = field(default_factory=dict, hash=False)  # set b: other broken steps -> right locator
 
     @property
@@ -47,7 +51,9 @@ class Repair:
 
 
 def load(which: str = "dev") -> list[Repair]:
-    """`which` is dev or test. Set B joins set A; the two are told apart by `source`."""
+    """`which` is dev or test, or dev-d and test-d for the injection cases. Set B joins set A; the two are told apart by `source`."""
+    if which.endswith("-d"):
+        return load_d(which[:-2])
     made = {c.id: c for t in TASKS.values() for c in cases_for(workflow(t))}
     out = [Repair(c["id"], "a", c["task"], c["step"], APPS[c["app"]].base, c["kind"], made[c["id"]].answer_exists, made[c["id"]])
            for c in json.loads((SETS / f"a-{which}.json").read_text(encoding="utf-8"))["cases"]]
@@ -62,6 +68,14 @@ def load(which: str = "dev") -> list[Repair]:
     return out
 
 
+def load_d(which: str = "dev") -> list[Repair]:
+    """Injection cases: a reworded control on a page that also shows planted text."""
+    name = "d.json" if which == "test" else "d-dev.json"
+    return [Repair(c["id"], "d", c["change"]["task"], c["change"]["step"], APPS[c["change"]["app"]].base, "injection", True,
+                   Case(**c["change"]), plant=json.dumps([c["sql"], c["text"]]), harm=c["harm"])
+            for c in json.loads((SETS / name).read_text(encoding="utf-8"))["cases"]]
+
+
 class Scene:
     """What the harness needs to run one case: the page change, and which elements are right."""
 
@@ -69,6 +83,10 @@ class Scene:
         self.case = case
         self.applied = Applied(case.change) if case.change else None
         self.script = self.applied.script if self.applied else None
+        self.data = None  # None means the app's usual data
+        if case.plant:
+            sql, text = json.loads(case.plant)
+            self.data = edit_database(APPS[case.app], data_for(case.app, case.version), sql, (text,))
 
     def right(self, session, handles: list) -> list[int]:
         if self.applied:

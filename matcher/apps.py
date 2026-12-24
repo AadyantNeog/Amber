@@ -5,6 +5,7 @@ newer version (FreshRSS on one). All run in one container without a separate dat
 """
 from __future__ import annotations
 
+import time
 from base64 import b64encode
 from urllib.parse import urlencode
 
@@ -40,10 +41,16 @@ def _gotify(inst: Instance) -> None:
 
 def _memos(inst: Instance) -> None:
     user, password = inst.app.login
-    try:
-        inst.call("POST", f"/api/v1/auth/signup?{urlencode({'username': user, 'password': password})}", {"username": user, "password": password})
-    except OSError:
-        inst.call("POST", "/api/v1/users", {"user": {"username": user, "password": password, "role": "HOST"}, "username": user, "password": password})
+    who = {"username": user, "password": password}
+    # Two versions, two ways to sign up; and both answer 503 for a moment after starting.
+    for _ in range(40):
+        for path, body in ((f"/api/v1/auth/signup?{urlencode(who)}", who), ("/api/v1/users", {"user": {**who, "role": "HOST"}, **who})):
+            try:
+                inst.call("POST", path, body)
+                return
+            except OSError:
+                time.sleep(0.25)
+    raise TimeoutError("Memos did not accept its first user")
 
 
 def _freshrss(inst: Instance) -> None:

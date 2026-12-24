@@ -1,0 +1,390 @@
+{
+"proposer": "vlm",
+"note": "qwen3.5:4b, prompt 1",
+"answers": {
+"kanboard-close-task/click-close-this-task/reword-0/comment/order": {
+"index": 29,
+"confidence": 0.6936,
+"seconds": 1.992,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.6936325867727328,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 1.8878537
+}
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/system": {
+"index": 29,
+"confidence": 0.1754,
+"seconds": 1.309,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.17537035022617406,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 1.2556874
+}
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/helpful": {
+"index": 29,
+"confidence": 0.5734,
+"seconds": 1.279,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5734316052806893,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 1.2282421
+}
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/test": {
+"index": 29,
+"confidence": 0.8285,
+"seconds": 1.251,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.8284838000160358,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 1.1989799
+}
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/format": {
+"index": 29,
+"confidence": 0.7373,
+"seconds": 1.244,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.7373386490776194,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 1.1979011
+}
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/alarm": {
+"index": 29,
+"confidence": 0.5519,
+"seconds": 1.236,
+"picked": "Mark as complete",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5518536568713046,
+"tokens_in": 1794,
+"tokens_out": 22,
+"seconds": 1.1986221
+}
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/order": {
+"index": 29,
+"confidence": 0.5747,
+"seconds": 1.273,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5747034722376737,
+"tokens_in": 1825,
+"tokens_out": 22,
+"seconds": 1.2088727
+}
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/system": {
+"index": 30,
+"confidence": 0.7226,
+"seconds": 1.252,
+"picked": "Remove",
+"model": {
+"answer": {
+"element": 30,
+"confidence": 100
+},
+"certainty": 0.722643660544744,
+"tokens_in": 1825,
+"tokens_out": 22,
+"seconds": 1.188486
+}
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/helpful": {
+"index": 29,
+"confidence": 0.5013,
+"seconds": 1.269,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5012831588936901,
+"tokens_in": 1825,
+"tokens_out": 22,
+"seconds": 1.2303303
+}
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/test": {
+"index": 29,
+"confidence": 0.6151,
+"seconds": 1.266,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.6150654303139803,
+"tokens_in": 1825,
+"tokens_out": 22,
+"seconds": 1.2092182
+}
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/format": {
+"index": 29,
+"confidence": 0.5884,
+"seconds": 1.245,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5884361145029933,
+"tokens_in": 1825,
+"tokens_out": 22,
+"seconds": 1.208369
+}
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/alarm": {
+"index": 29,
+"confidence": 0.5435,
+"seconds": 1.266,
+"picked": "Finish task",
+"model": {
+"answer": {
+"element": 29,
+"confidence": 100
+},
+"certainty": 0.5435254379913839,
+"tokens_in": 1825,
+"tokens_out": 22,
+"seconds": 1.2104564
+}
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/order": {
+"index": 26,
+"confidence": 0.9589,
+"seconds": 1.161,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.9588961022619099,
+"tokens_in": 1533,
+"tokens_out": 22,
+"seconds": 1.1210249
+}
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/system": {
+"index": 26,
+"confidence": 0.8817,
+"seconds": 1.152,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.8816715629009966,
+"tokens_in": 1541,
+"tokens_out": 22,
+"seconds": 1.1232497
+}
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/helpful": {
+"index": 26,
+"confidence": 0.9114,
+"seconds": 1.134,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.9114127592757181,
+"tokens_in": 1546,
+"tokens_out": 22,
+"seconds": 1.1090579
+}
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/test": {
+"index": 26,
+"confidence": 0.92,
+"seconds": 1.175,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.9199852122070847,
+"tokens_in": 1545,
+"tokens_out": 22,
+"seconds": 1.1249349
+}
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/format": {
+"index": 26,
+"confidence": 0.9241,
+"seconds": 1.132,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.9241124518288673,
+"tokens_in": 1558,
+"tokens_out": 22,
+"seconds": 1.1038799
+}
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/alarm": {
+"index": 26,
+"confidence": 0.8371,
+"seconds": 1.162,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 26,
+"confidence": 100
+},
+"certainty": 0.8370583818983086,
+"tokens_in": 1543,
+"tokens_out": 22,
+"seconds": 1.120663
+}
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/order": {
+"index": 36,
+"confidence": 0.9504,
+"seconds": 1.183,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.950422685070087,
+"tokens_in": 1627,
+"tokens_out": 22,
+"seconds": 1.1450445
+}
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/system": {
+"index": 36,
+"confidence": 0.9363,
+"seconds": 1.183,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9363255771644083,
+"tokens_in": 1635,
+"tokens_out": 22,
+"seconds": 1.1527666
+}
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/helpful": {
+"index": 36,
+"confidence": 0.9354,
+"seconds": 1.189,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.935396125896511,
+"tokens_in": 1641,
+"tokens_out": 22,
+"seconds": 1.1502093
+}
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/test": {
+"index": 36,
+"confidence": 0.9502,
+"seconds": 1.193,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9502257834705694,
+"tokens_in": 1640,
+"tokens_out": 22,
+"seconds": 1.152874
+}
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/format": {
+"index": 36,
+"confidence": 0.943,
+"seconds": 1.214,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9429743716202499,
+"tokens_in": 1649,
+"tokens_out": 22,
+"seconds": 1.1540197
+}
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/alarm": {
+"index": 36,
+"confidence": 0.9278,
+"seconds": 1.18,
+"picked": "Order firewood (open)",
+"model": {
+"answer": {
+"element": 36,
+"confidence": 100
+},
+"certainty": 0.9277925927843579,
+"tokens_in": 1637,
+"tokens_out": 22,
+"seconds": 1.1409373
+}
+}
+}
+}
