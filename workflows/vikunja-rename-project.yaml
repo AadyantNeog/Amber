@@ -1,0 +1,121 @@
+workflow: vikunja-rename-project
+app: vikunja
+inputs:
+  project: Household
+  new_title: Cottage
+steps:
+- id: open
+  action: goto
+  value: /projects/2
+  risk: read
+- id: click-button
+  action: click
+  target:
+    locator:
+      css: header > div:nth-of-type(1) > div > button
+    fingerprint:
+      tag: button
+      role: button
+      type: button
+      cls: base-button base-button--type-button project-title-button
+      heading: ${project}
+      neighbours: ${project}
+      css: header > div:nth-of-type(1) > div > button
+      box:
+      - 734
+      - 0
+      - 40
+      - 64
+  risk: read
+  expect_url: /projects/{n}/list
+  expect_text:
+  - ${project}
+- id: click-edit
+  action: click
+  target:
+    locator:
+      role: link
+      name: Edit
+    fingerprint:
+      tag: a
+      role: link
+      name: Edit
+      text: Edit
+      cls: base-button dropdown-item
+      href: /projects/2/settings/edit
+      heading: ${project}
+      neighbours: Edit Set background Share Duplicate Archive Subscribe Webhooks Delete
+      css: header > div:nth-of-type(1) > div > div > div > a:nth-of-type(1)
+      box:
+      - 582
+      - 76
+      - 192
+      - 33
+  risk: read
+  expect_url: /projects/{n}/settings/edit
+  expect_text:
+  - ${project}
+  - Edit This Project
+  - Parent Project
+- id: fill-project-title
+  action: fill
+  value: ${new_title}
+  target:
+    locator:
+      role: textbox
+      name: Project Title
+    fingerprint:
+      tag: input
+      role: textbox
+      name: Project Title
+      type: text
+      id: title
+      cls: input
+      placeholder: The project title goes here…
+      heading: ${project}
+      neighbours: Project Title
+      css: body > section > div > div > div > div > div > div > div:nth-of-type(1) > div > input
+      box:
+      - 337
+      - 165
+      - 606
+      - 40
+  risk: read
+  expect_url: /projects/{n}/settings/edit
+  expect_text:
+  - ${project}
+- id: click-save
+  action: click
+  target:
+    locator:
+      role: button
+      name: Save
+    fingerprint:
+      tag: button
+      role: button
+      name: Save
+      text: SAVE
+      type: button
+      cls: base-button base-button--type-button button is-primary ml-2
+      heading: ${project}
+      neighbours: DELETE CANCEL SAVE
+      css: footer > button:nth-of-type(3)
+      box:
+      - 878
+      - 763
+      - 61
+      - 34
+  risk: write
+  expect_url: /projects/{n}/list
+  expect_text:
+  - ${new_title}
+  - The project was successfully updated.
+  - Success
+  allow_requests:
+  - POST /api/v1/projects/{n}
+version: 1
+background:
+- POST /api/v1/user/token
+- POST /api/v1/user/token/refresh
+reviewed_by: null
+history: []

@@ -43,6 +43,7 @@ def resembles(element: dict, recorded: dict) -> str:
 
 def find(session: Session, step: Step) -> tuple[ElementHandle | None, str]:
     """The step's element, or the reason the step is broken."""
+    session.settle()
     found = locate(session.page, step.target["locator"])
     try:
         found.first.wait_for(state="visible", timeout=FIND_SECONDS * 1000)
@@ -58,18 +59,25 @@ def act(session: Session, step: Step, element: ElementHandle | None) -> None:
     if step.action == "goto":
         session.page.goto(step.value)
     elif step.action == "click":
-        element.click()
+        # Styled checkboxes are often covered by decoration, so a mouse click would never land.
+        if element.evaluate("(e) => e.matches('input[type=checkbox],input[type=radio]')"):
+            element.evaluate("(e) => e.click()")
+        else:
+            element.click()
     elif step.action == "fill":
         element.fill(step.value)
+        element.evaluate("(e) => e.blur()")
+    elif step.action == "select":
+        element.select_option(label=step.value)
     else:
         raise ValueError(f"unknown action {step.action!r}")
 
 
-def unmet(session: Session, step: Step, requests_before: int) -> str:
+def unmet(session: Session, step: Step, requests_before: int, background: list[str] = ()) -> str:
     """What is wrong after a step, or ''. Waits for slow pages, but never for bad requests."""
     deadline = time.monotonic() + EXPECT_SECONDS
     while True:
-        extra = set(session.data_changes(requests_before)) - set(step.allow_requests)
+        extra = set(session.data_changes(requests_before)) - set(step.allow_requests) - set(background)
         if extra:
             return f"sent a data change the step does not allow: {sorted(extra)[0]}"
         problem = ""
@@ -122,7 +130,7 @@ def run(workflow: Workflow, session: Session, values: dict[str, str] | None = No
             act(session, step, element)
         except Error as e:
             return stop(step, f"could not {step.action}: {e.message.splitlines()[0]}")
-        if not skip_checks and (problem := unmet(session, step, before)):
+        if not skip_checks and (problem := unmet(session, step, before, workflow.background)):
             return stop(step, problem)
         result.step_seconds[step.id] = round(time.monotonic() - t, 3)
     # A checked repair is saved only once the whole workflow has passed.

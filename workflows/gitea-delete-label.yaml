@@ -1,0 +1,119 @@
+workflow: gitea-delete-label
+app: gitea
+inputs: {}
+steps:
+- id: open
+  action: goto
+  value: /amber/notes
+  risk: read
+- id: click-issues-3
+  action: click
+  target:
+    locator:
+      role: link
+      name: Issues 3
+    fingerprint:
+      tag: a
+      role: link
+      name: Issues 3
+      text: Issues 3
+      cls: item
+      href: /amber/notes/issues
+      neighbours: Code Issues 3 Pull Requests Packages Projects Releases Wiki Activity Settings
+      css: body > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(2)
+      box:
+      - 112
+      - 120
+      - 118
+      - 43
+  risk: read
+  expect_url: /amber/notes/issues
+  expect_text:
+  - Label
+  - Milestone
+  - Project
+- id: click-labels
+  action: click
+  target:
+    locator:
+      role: link
+      name: Labels
+    fingerprint:
+      tag: a
+      role: link
+      name: Labels
+      text: Labels
+      cls: item
+      href: /amber/notes/labels
+      heading: Labels Milestones
+      neighbours: Labels Milestones
+      css: body > div > div > div:nth-of-type(2) > div:nth-of-type(1) > h2 > a:nth-of-type(1)
+      box:
+      - 33
+      - 176
+      - 66
+      - 33
+  risk: read
+  expect_url: /amber/notes/labels
+  expect_text:
+  - urgent
+  - Edit Delete
+- id: click-delete
+  action: click
+  target:
+    locator:
+      role: link
+      name: Delete
+    fingerprint:
+      tag: a
+      role: link
+      name: Delete
+      text: Delete
+      cls: delete-button
+      href: '#'
+      heading: Labels Milestones
+      neighbours: Edit Delete
+      css: body > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > ul > li > div:nth-of-type(3)
+        > a:nth-of-type(2)
+      box:
+      - 1159
+      - 283
+      - 64
+      - 16
+  risk: read
+  expect_url: /amber/notes/labels
+  expect_text:
+  - Deleting a label removes it from all issues. Continue?
+  - Delete Label
+- id: click-yes
+  action: click
+  target:
+    locator:
+      role: button
+      name: 'Yes'
+    fingerprint:
+      tag: button
+      role: button
+      name: 'Yes'
+      text: 'Yes'
+      cls: ui green ok button
+      heading: Labels Milestones
+      neighbours: No Yes
+      css: body > div:nth-of-type(2) > div > div:nth-of-type(3) > button:nth-of-type(2)
+      box:
+      - 737
+      - 493
+      - 69
+      - 38
+  risk: risky
+  expect_url: /amber/notes/labels
+  expect_text:
+  - The label has been deleted.
+  - 'No labels exist yet. Create a label with ''New Label'' or use a predefined label set:'
+  - Default
+  allow_requests:
+  - POST /amber/notes/labels/delete
+version: 1
+background: []
+reviewed_by: null
+history: []

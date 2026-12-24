@@ -1,0 +1,66 @@
+workflow: kanboard-read-activity
+app: kanboard
+inputs:
+  task_title: Pay invoice
+steps:
+- id: open
+  action: goto
+  value: /board/1
+  risk: read
+- id: click-pay-invoice
+  action: click
+  target:
+    locator:
+      role: link
+      name: ${task_title}
+    fingerprint:
+      tag: a
+      role: link
+      name: ${task_title}
+      text: ${task_title}
+      href: /task/2
+      heading: KB Household
+      neighbours: '#2 ${task_title} 0% 1 Task age in days <1h Days in this column <1h Task priority P0'
+      css: '[id="board"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)
+        > div:nth-of-type(2) > div:nth-of-type(3) > a'
+      box:
+      - 18
+      - 233
+      - 74
+      - 16
+  risk: read
+  expect_url: /task/{n}
+  expect_text:
+  - ${task_title}
+  - 'Status: open'
+  - 'Swimlane: Default swimlane'
+- id: click-activity-stream
+  action: click
+  target:
+    locator:
+      role: link
+      name: Activity stream
+    fingerprint:
+      tag: a
+      role: link
+      name: Activity stream
+      text: Activity stream
+      href: /task/2/activity
+      heading: 'Task #2'
+      neighbours: Summary Activity stream Transitions Analytics
+      css: '[id="task-view"] > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > a'
+      box:
+      - 10
+      - 161
+      - 128
+      - 17
+  risk: read
+  expect_url: /task/{n}/activity
+  expect_text:
+  - ${task_title}
+  - 'Assignee: not assigned'
+  - 'Started:'
+version: 1
+background: []
+reviewed_by: null
+history: []

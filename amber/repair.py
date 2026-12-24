@@ -88,7 +88,7 @@ class Repairer:
         if any(s.risk != "read" for s in workflow.steps[index:]):
             if self.copy is None:
                 return reject("trial", "no copy of the app to try the repair on")
-            attempt = Workflow(workflow.workflow, workflow.app, {}, list(workflow.steps))
+            attempt = Workflow(workflow.workflow, workflow.app, {}, list(workflow.steps), background=workflow.background)
             attempt.steps[index] = Step(**{**vars(step), "target": d.target})
             with self.copy() as trial:
                 outcome = run(attempt, trial)

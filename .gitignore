@@ -4,3 +4,5 @@ __pycache__/
 .env
 results/*/traces/
 results/m1b/screens/
+.cache/
+labelling/

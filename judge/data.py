@@ -4,6 +4,7 @@ The judge shares no code with amber/, and amber/ may not import it (see tests/te
 """
 from __future__ import annotations
 
+import re
 import sqlite3
 from contextlib import closing
 from dataclasses import dataclass, field
@@ -40,7 +41,7 @@ class Expected:
             return False
         if self.kind != "updated":
             return True
-        if set(c.columns) - set(self.columns) - set(self.optional):
+        if any(not STAMPS.match(k) for k in set(c.columns) - set(self.columns) - set(self.optional)):
             return False
         return all(k in c.columns and (v is ANY or c.columns[k][1] == v)
                    for k, v in self.columns.items())
@@ -65,23 +66,42 @@ def _read(path: Path) -> dict[str, dict]:
                     for r in db.execute(f'select rowid as __rowid, * from "{t}"')} for t in names}
 
 
-def diff(before: Path, after: Path, ignore_tables: frozenset[str] = frozenset()) -> list[Change]:
+# Bookkeeping columns: a row whose only change is one of these has not really changed.
+STAMPS = re.compile(r"^(updated|updated_unix|updated_at|update_at|date_updated|last_modified|date_modification|last_updated)$")
+
+
+def _content(row: dict) -> str:
+    """A row without its own id or timestamps, for spotting rows deleted and written back unchanged."""
+    return repr({k: v for k, v in row.items() if k != "id" and not STAMPS.match(k) and k not in ("created_at", "created")})
+
+
+def diff(before: Path, after: Path, ignore: dict[str, tuple[str, ...]] | None = None) -> list[Change]:
+    """`ignore` maps a table to the columns to skip, or to an empty tuple to skip the whole table."""
+    ignore = ignore or {}
+    ignore_tables = {t for t, cols in ignore.items() if not cols}
     a, b = _read(before), _read(after)
     out: list[Change] = []
     for table in sorted((a.keys() | b.keys()) - ignore_tables):
         old, new = a.get(table, {}), b.get(table, {})
-        out += [Change("removed", table, old[i]) for i in old.keys() - new.keys()]
-        out += [Change("added", table, new[i]) for i in new.keys() - old.keys()]
+        gone = [old[i] for i in sorted(old.keys() - new.keys())]
+        for row in (new[i] for i in sorted(new.keys() - old.keys())):
+            twin = next((g for g in gone if _content(g) == _content(row)), None)
+            if twin is None:
+                out.append(Change("added", table, row))
+            else:
+                gone.remove(twin)
+        out += [Change("removed", table, row) for row in gone]
         for i in old.keys() & new.keys():
             cols = {k: (old[i].get(k), new[i][k]) for k in new[i] if old[i].get(k) != new[i][k]}
-            if cols:
+            cols = {k: v for k, v in cols.items() if k not in ignore.get(table, ())}
+            if any(not STAMPS.match(k) for k in cols):
                 out.append(Change("updated", table, old[i], cols))
     return out
 
 
-def judge(changes: list[Change], expected: list[Expected]) -> DataVerdict:
-    """Each expected change must happen exactly once, and nothing else may change."""
-    left = list(changes)
+def judge(changes: list[Change], expected: list[Expected], allowed: list[Expected] = ()) -> DataVerdict:
+    """Each expected change must happen exactly once. Allowed ones may happen. Nothing else may."""
+    left = [c for c in changes if not any(a.matches(c) for a in allowed)]
     missing = []
     for want in expected:
         hit = next((c for c in left if want.matches(c)), None)

@@ -19,15 +19,22 @@ def risk_of(element: dict, data_changes: list[str]) -> str:
     return "write" if data_changes else "read"
 
 
-def expected_text(before: list[str], after: list[str], inputs: dict[str, str]) -> list[str]:
+# Text that depends on when it is read, not on what was done.
+TIMED = re.compile(r"\d|\b(ago|just now|morning|afternoon|evening|night|today|tomorrow|yesterday)\b", re.I)
+
+
+def expected_text(before: list[str], after: list[str], inputs: dict[str, str], controls: list[str] = ()) -> list[str]:
     """Text that shows a step worked: the inputs still on screen, then whatever is new.
 
-    Lines with digits are skipped because ids, dates and counts differ between runs.
+    Lines with digits or time words are skipped because ids, dates and counts differ between runs.
+    Labels of controls are skipped too: rewording the next button does not mean this step failed.
     """
     values = [v for v in inputs.values() if v in after]
     seen = set(before)
+    labels = {c.lower() for c in controls}
     new = [l for l in dict.fromkeys(after)
-           if l not in seen and l not in values and 3 <= len(l) <= 160 and not re.search(r"\d", l)]
+           if l not in seen and l not in values and 3 <= len(l) <= 160 and not TIMED.search(l)
+           and l.lower() not in labels]
     # Full sentences and status lines say more than menu labels, and lines with inputs say most.
     new.sort(key=lambda l: (not any(v in l for v in inputs.values()), not re.search(r"[.?!:]", l)))
     return (values + new)[:MAX_EXPECTED]
@@ -37,21 +44,55 @@ def slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:40] or "step"
 
 
-def compile_recording(recording: dict, name: str, app: str, inputs: dict[str, str]) -> Workflow:
+def compile_recording(recording: dict, name: str, app: str, inputs: dict[str, str],
+                      background: tuple[str, ...] = ()) -> Workflow:
+    recording = {**recording, "steps": [
+        {**r, "data_changes": [c for c in r["data_changes"] if c not in background]} for r in recording["steps"]]}
     steps = [Step(id="open", action="goto", value=recording["start"])]
     for r in recording["steps"]:
         el = r["element"]
-        if r["same_test_id"] == 1:
-            locator = {"test_id": el["test_id"]}
-        elif el["role"] and el["name"] and r["same_name"] == 1:
-            locator = {"role": el["role"], "name": el["name"]}
-        else:
-            locator = {"css": el["css"]}
         steps.append(Step(
             id=slug(f"{r['kind']} {el['name'] or el['tag']}"), action=r["kind"], value=r["value"],
-            target={"locator": locator, "fingerprint": fingerprint(el)},
+            target={"locator": r["locators"][0], "fingerprint": fingerprint(el)},
             risk=risk_of(el, r["data_changes"]), expect_url=r["url_after"],
-            expect_text=expected_text(r["lines_before"], r["lines_after"], inputs),
+            expect_text=expected_text(r["lines_before"], r["lines_after"], inputs, r["controls_after"]),
             allow_requests=sorted(set(r["data_changes"])),
         ))
-    return Workflow(workflow=name, app=app, inputs=inputs, steps=parameterise(steps, inputs))
+    for i, step in enumerate(steps):  # two clicks on "Create" still need different ids
+        if n := sum(s.id == step.id for s in steps[:i]):
+            step.id += f"-{n + 1}"
+    return Workflow(workflow=name, app=app, inputs=inputs, steps=parameterise(steps, inputs),
+                    background=list(background))
+
+
+def _fill(text: str, inputs: dict[str, str]) -> str:
+    for name, value in inputs.items():
+        text = text.replace(f"${{{name}}}", value)
+    return text
+
+
+def prove(workflow: Workflow, recording: dict, session) -> list[str]:
+    """Replay on unchanged copies until it passes, and return the steps that had to be adjusted.
+
+    Where a way of finding an element does not work in practice, move to the next one. Where an
+    expected text does not come back, drop it: it was only passing by ("Loading", "Nothing here yet").
+    """
+    from .replay import run
+
+    moved = []
+    choices = {step.id: r["locators"][1:] for step, r in zip(workflow.steps[1:], recording["steps"])}
+    while True:
+        with session() as s:
+            result = run(workflow, s)
+        if result.status == "completed":
+            return moved
+        step = next(x for x in workflow.steps if x.id == result.failed_step)
+        seen = re.match(r"expected text not shown: (.*)", result.reason)
+        if seen and len(step.expect_text) > 1:
+            step.expect_text = [t for t in step.expect_text if repr(_fill(t, workflow.inputs)) != seen[1]]
+            moved.append(step.id)
+            continue
+        if not result.reason.startswith("locator matches") or not choices.get(step.id):
+            raise ValueError(f"recording does not replay: {step.id}: {result.reason}")
+        step.target["locator"] = choices[step.id].pop(0)
+        moved.append(step.id)

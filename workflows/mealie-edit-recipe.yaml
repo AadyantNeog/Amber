@@ -1,0 +1,120 @@
+workflow: mealie-edit-recipe
+app: mealie
+inputs:
+  recipe: Tomato soup
+  description: Good on cold days
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-tomato-soup-rating-1-of-5rating-2-
+  action: click
+  target:
+    locator:
+      css: main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div
+        > div > a
+    fingerprint:
+      tag: a
+      role: link
+      name: ${recipe} Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5
+      text: ${recipe}
+      cls: v-card v-card--link v-sheet theme--light elevation-2
+      href: /g/home/r/tomato-soup
+      neighbours: Flat bread ${recipe}
+      css: main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div
+        > div > a
+      box:
+      - 603
+      - 325
+      - 315
+      - 280
+  risk: read
+  expect_url: /g/home/r/tomato-soup
+  expect_text:
+  - ${recipe}
+  - Recipe steps as well as other fields in the recipe page support markdown syntax.
+  - Last Made Never
+- id: click-button
+  action: click
+  target:
+    locator:
+      css: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3)
+        > div:nth-of-type(2) > button
+    fingerprint:
+      tag: button
+      role: button
+      type: button
+      cls: mx-1 v-btn v-btn--is-elevated v-btn--fab v-btn--has-bg v-btn--round theme--light v-size--small info
+      neighbours: ${recipe} I Made This Last Made Never
+      css: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3)
+        > div:nth-of-type(2) > button
+      box:
+      - 1120
+      - 243
+      - 40
+      - 40
+  risk: read
+  expect_url: /g/home/r/tomato-soup
+  expect_text:
+  - ${recipe}
+  - Required Tools
+  - Attach images by dragging & dropping them into the editor
+- id: fill-description
+  action: fill
+  value: ${description}
+  target:
+    locator:
+      role: textbox
+      name: Description
+    fingerprint:
+      tag: textarea
+      role: textbox
+      name: Description
+      id: input-426
+      neighbours: Description
+      css: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4)
+        > div > div:nth-of-type(1) > div > textarea
+      box:
+      - 268
+      - 593
+      - 984
+      - 120
+  risk: read
+  expect_url: /g/home/r/tomato-soup
+  expect_text:
+  - ${recipe}
+  - ${description}
+- id: click-save
+  action: click
+  target:
+    locator:
+      role: button
+      name: Save
+    fingerprint:
+      tag: button
+      role: button
+      name: Save
+      text: Save
+      type: button
+      cls: v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default success
+      neighbours: Delete JSON Close Save
+      css: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3)
+        > button:nth-of-type(4)
+      box:
+      - 1161
+      - 283
+      - 91
+      - 36
+  risk: write
+  expect_url: /g/home/r/tomato-soup
+  expect_text:
+  - ${recipe}
+  - ${description}
+  - Recipe steps as well as other fields in the recipe page support markdown syntax.
+  allow_requests:
+  - PUT /api/recipes/tomato-soup
+version: 1
+background: []
+reviewed_by: null
+history: []

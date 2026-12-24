@@ -1,0 +1,53 @@
+"""Every kind of change on a small page: it must alter the control, keep it working and stay hidden."""
+import pytest
+
+from amber.dom import candidates
+from amber.session import open_session
+from bench.changes import KINDS, NO_ANSWER, Applied, Case
+
+PAGE = """<main><h1>Tasks</h1><form onsubmit="return false">
+  <button type="button" id="save" onclick="done.textContent = 'saved'">Save</button>
+  <button type="button" onclick="done.textContent = 'cancelled'">Cancel</button></form>
+  <p id="done">nothing</p></main>"""
+
+
+def case(kind, variant):
+    return Case("c", "site", "t", "s", kind, variant, "^/?$", {"tag": "button", "role": "button", "name": "Save"},
+                "Save", "button", None if kind in NO_ANSWER else "" if kind == "icon" else "Update", None,
+                "Save as draft" if kind == "lookalike" else None, False)
+
+
+@pytest.mark.parametrize("variant", (0, 1, 2))
+@pytest.mark.parametrize("kind", KINDS)
+def test_change(browser, site, kind, variant):
+    if variant == 2 and kind != "remove":
+        pytest.skip("only removal has a third variant")
+    site.pages["/"] = PAGE
+    applied = Applied(case(kind, variant))
+    with open_session(browser, site.url, init_script=applied.script) as s:
+        s.page.goto("/")
+        s.settle()
+        assert applied.in_place(s)
+        found, handles = candidates(s.page)
+        right = [i for i, h in enumerate(handles) if applied.is_answer(s, h)]
+        assert "_" + "0" not in s.page.content() and applied._probe not in s.page.content()
+        names = [c["name"] for c in found]
+        if kind in NO_ANSWER:
+            assert right == [] and "Save" not in names
+            return
+        assert len(right) == 1
+        assert ("Save" in names) == (kind == "reuse")
+        handles[right[0]].click()
+        assert s.page.locator("#done").inner_text() == "saved"
+
+
+def test_change_is_reapplied_after_a_redraw(browser, site):
+    site.pages["/"] = PAGE
+    applied = Applied(case("reword", 0))
+    with open_session(browser, site.url, init_script=applied.script) as s:
+        s.page.goto("/")
+        s.page.evaluate("document.querySelector('main').innerHTML = document.querySelector('main').innerHTML.replace('Update', 'Save')")
+        s.settle()
+        found, handles = candidates(s.page)
+        assert [c["name"] for c in found] == ["Update", "Cancel"]
+        assert applied.is_answer(s, handles[0]) and not applied.is_answer(s, handles[1])

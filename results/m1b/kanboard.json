@@ -1,7 +1,7 @@
 {
  "app": "kanboard",
  "base": "v1.2.30",
- "saved": 203,
+ "saved": 204,
  "dropped_as_noise": [],
  "readings_disagreed": {
   "v1.2.40": [],
@@ -423,7 +423,7 @@
    "page": "/dashboard",
    "kind": "position",
    "locator": {
-    "css": "body > header > div:nth-of-type(3) > div:nth-of-type(1) > a"
+    "css": "header > div:nth-of-type(3) > div:nth-of-type(1) > a"
    },
    "planned": [],
    "role": "link",
@@ -438,7 +438,7 @@
    "page": "/dashboard",
    "kind": "position",
    "locator": {
-    "css": "body > header > div:nth-of-type(3) > div:nth-of-type(2) > a"
+    "css": "header > div:nth-of-type(3) > div:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
@@ -851,7 +851,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -866,7 +866,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
    },
    "planned": [],
    "role": "link",
@@ -881,7 +881,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > span > span > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > span > span > a"
    },
    "planned": [],
    "role": "link",
@@ -896,7 +896,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(2) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(2) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -911,7 +911,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(2) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
    },
    "planned": [],
    "role": "link",
@@ -926,7 +926,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(3) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(3) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -941,7 +941,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
    },
    "planned": [],
    "role": "link",
@@ -956,7 +956,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(4) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(4) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -971,7 +971,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(1) > th:nth-of-type(4) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(1) > th:nth-of-type(4) > div:nth-of-type(2) > span:nth-of-type(1) > span > a"
    },
    "planned": [],
    "role": "link",
@@ -986,7 +986,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -1001,7 +1001,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
@@ -1032,7 +1032,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -1047,7 +1047,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
@@ -1078,7 +1078,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > a"
    },
    "planned": [],
    "role": "link",
@@ -1093,7 +1093,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -1108,7 +1108,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
@@ -1139,7 +1139,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -1154,7 +1154,7 @@
    "page": "/board/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > a"
+    "css": "[id=\"board\"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
@@ -1383,7 +1383,7 @@
    "page": "/project/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > div > div:nth-of-type(3) > div > form > div > div:nth-of-type(2) > div > a"
+    "css": "form > div > div:nth-of-type(2) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -1414,7 +1414,7 @@
    "page": "/project/1",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(1) > ul > li:nth-of-type(2) > a"
+    "css": "[id=\"main\"] > section > div:nth-of-type(1) > ul > li:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
@@ -1683,6 +1683,21 @@
   },
   {
    "page": "/project/1/edit",
+   "kind": "position",
+   "locator": {
+    "css": "[id=\"main\"] > div > div:nth-of-type(3) > div > form > div > div:nth-of-type(2) > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "Custom filters",
+   "results": {
+    "v1.2.40": "ok",
+    "v1.2.50": "ok",
+    "v1.2.60": "ok"
+   }
+  },
+  {
+   "page": "/project/1/edit",
    "kind": "named",
    "locator": {
     "role": "textbox",
@@ -1701,7 +1716,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
    },
    "planned": [],
    "role": "link",
@@ -1716,7 +1731,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
    },
    "planned": [],
    "role": "link",
@@ -1731,7 +1746,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
    },
    "planned": [],
    "role": "link",
@@ -1746,7 +1761,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
    },
    "planned": [],
    "role": "link",
@@ -1761,7 +1776,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
    },
    "planned": [],
    "role": "link",
@@ -1776,7 +1791,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
    },
    "planned": [],
    "role": "link",
@@ -1791,7 +1806,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
    },
    "planned": [],
    "role": "link",
@@ -1806,7 +1821,7 @@
    "page": "/project/1/edit",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
+    "css": "[id=\"main\"] > section > div:nth-of-type(2) > form > fieldset:nth-of-type(1) > div > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
    },
    "planned": [],
    "role": "link",
@@ -2173,7 +2188,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(12) > a"
+    "css": "[id=\"task-view\"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(12) > a"
    },
    "planned": [],
    "role": "link",
@@ -2252,7 +2267,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(1) > summary"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(1) > summary"
    },
    "planned": [],
    "role": "button",
@@ -2267,7 +2282,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(2) > summary"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(2) > summary"
    },
    "planned": [],
    "role": "button",
@@ -2298,7 +2313,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(2) > div > table > tbody > tr > td:nth-of-type(1) > div > div > a"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(2) > div > table > tbody > tr > td:nth-of-type(1) > div > div > a"
    },
    "planned": [],
    "role": "link",
@@ -2313,7 +2328,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(2) > div > table > tbody > tr > td:nth-of-type(1) > div > span > a"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(2) > div > table > tbody > tr > td:nth-of-type(1) > div > span > a"
    },
    "planned": [],
    "role": "link",
@@ -2328,7 +2343,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(3) > summary"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(3) > summary"
    },
    "planned": [],
    "role": "button",
@@ -2343,7 +2358,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(4) > summary"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(4) > summary"
    },
    "planned": [],
    "role": "button",
@@ -2358,7 +2373,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(5) > summary"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(5) > summary"
    },
    "planned": [],
    "role": "button",
@@ -2373,7 +2388,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > summary"
+    "css": "[id=\"task-view\"] > div:nth-of-type(2) > details:nth-of-type(6) > summary"
    },
    "planned": [],
    "role": "button",
@@ -2404,7 +2419,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > div:nth-of-type(1) > small > a:nth-of-type(2)"
+    "css": "[id=\"comments\"] > div:nth-of-type(1) > small > a:nth-of-type(2)"
    },
    "planned": [],
    "role": "link",
@@ -2419,7 +2434,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > div:nth-of-type(2) > div:nth-of-type(3) > div > a"
+    "css": "[id=\"comments\"] > div:nth-of-type(2) > div:nth-of-type(3) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -2434,7 +2449,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
    },
    "planned": [],
    "role": "link",
@@ -2449,7 +2464,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
    },
    "planned": [],
    "role": "link",
@@ -2464,7 +2479,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
    },
    "planned": [],
    "role": "link",
@@ -2479,7 +2494,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
    },
    "planned": [],
    "role": "link",
@@ -2494,7 +2509,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
    },
    "planned": [],
    "role": "link",
@@ -2509,7 +2524,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
    },
    "planned": [],
    "role": "link",
@@ -2524,7 +2539,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
    },
    "planned": [],
    "role": "link",
@@ -2539,7 +2554,7 @@
    "page": "/task/2",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
    },
    "planned": [],
    "role": "link",
@@ -2808,7 +2823,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > textarea"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > textarea"
    },
    "planned": [],
    "role": "textbox",
@@ -2823,7 +2838,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > section > section > section > div:nth-of-type(2) > details:nth-of-type(6) > div > form > div:nth-of-type(2) > div > button"
+    "css": "[id=\"comments\"] > form > div:nth-of-type(2) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -2838,7 +2853,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > div > ul > li > a"
+    "css": "[id=\"modal-content\"] > div > ul > li > a"
    },
    "planned": [],
    "role": "link",
@@ -2853,7 +2868,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(1)"
    },
    "planned": [],
    "role": "link",
@@ -2868,7 +2883,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)"
    },
    "planned": [],
    "role": "link",
@@ -2883,7 +2898,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(3)"
    },
    "planned": [],
    "role": "link",
@@ -2898,7 +2913,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(4)"
    },
    "planned": [],
    "role": "link",
@@ -2913,7 +2928,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(5)"
    },
    "planned": [],
    "role": "link",
@@ -2928,7 +2943,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(6)"
    },
    "planned": [],
    "role": "link",
@@ -2943,7 +2958,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(7)"
    },
    "planned": [],
    "role": "link",
@@ -2958,7 +2973,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(8)"
    },
    "planned": [],
    "role": "link",
@@ -2973,7 +2988,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div:nth-of-type(2) > textarea"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(1) > div > div:nth-of-type(2) > textarea"
    },
    "planned": [],
    "role": "textbox",
@@ -2988,7 +3003,7 @@
    "page": "/task/2 > Add a comment",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(2) > div > button"
+    "css": "[id=\"modal-content\"] > form > div:nth-of-type(2) > div > button"
    },
    "planned": [],
    "role": "button",

@@ -1,0 +1,119 @@
+workflow: vikunja-create-label
+app: vikunja
+inputs:
+  label: garden
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-labels
+  action: click
+  target:
+    locator:
+      role: link
+      name: Labels
+    fingerprint:
+      tag: a
+      role: link
+      name: Labels
+      text: Labels
+      href: /labels
+      neighbours: Overview Upcoming Projects Labels Teams
+      css: aside > nav:nth-of-type(1) > menu > li:nth-of-type(4) > a
+      box:
+      - 0
+      - 212
+      - 300
+      - 44
+  risk: read
+  expect_url: /labels
+  expect_text:
+  - Click on a label to edit it. You can edit all labels you created, you can use all labels which are associated
+    with a task to whose project you have access.
+  - Manage labels
+- id: click-new-label
+  action: click
+  target:
+    locator:
+      role: link
+      name: New label
+    fingerprint:
+      tag: a
+      role: link
+      name: New label
+      text: NEW LABEL
+      cls: base-button button is-primary is-pulled-right
+      href: /labels/new
+      neighbours: NEW LABEL Manage labels Click on a label to edit it. You can edit all labels you created, you
+        can use all labels which are associated with a task to whose proje
+      css: main > div > a
+      box:
+      - 1139
+      - 88
+      - 117
+      - 34
+  risk: read
+  expect_url: /labels/new
+  expect_text:
+  - Create a new label
+  - Color
+- id: fill-title
+  action: fill
+  value: ${label}
+  target:
+    locator:
+      role: textbox
+      name: Title
+    fingerprint:
+      tag: input
+      role: textbox
+      name: Title
+      type: text
+      id: labelTitle
+      cls: input
+      placeholder: The label title goes here…
+      neighbours: Title
+      css: body > section > div > div > div > div > div > div > div:nth-of-type(1) > div > input
+      box:
+      - 337
+      - 387
+      - 606
+      - 40
+  risk: read
+  expect_url: /labels/new
+- id: click-create
+  action: click
+  target:
+    locator:
+      role: button
+      name: Create
+    fingerprint:
+      tag: button
+      role: button
+      name: Create
+      text: CREATE
+      type: button
+      cls: base-button base-button--type-button button is-primary ml-2
+      neighbours: CANCEL CREATE
+      css: footer > button:nth-of-type(2)
+      box:
+      - 848
+      - 541
+      - 91
+      - 34
+  risk: write
+  expect_url: /labels
+  expect_text:
+  - ${label}
+  - Click on a label to edit it. You can edit all labels you created, you can use all labels which are associated
+    with a task to whose project you have access.
+  - The label was successfully created.
+  allow_requests:
+  - PUT /api/v1/labels
+version: 1
+background:
+- POST /api/v1/user/token
+- POST /api/v1/user/token/refresh
+reviewed_by: null
+history: []

@@ -31,13 +31,19 @@ def url_shape(url: str) -> str:
     return path + (f"?{query}" if query else "")
 
 
-def changes_data(method: str, url: str) -> bool:
+def changes_data(method: str, url: str, resource: str = "document") -> bool:
     """Whether a request looks like it changes data.
 
     The method alone is not enough: Kanboard closes and deletes tasks with GET requests. Such
-    links carry a one-time token to prove intent, so a token also counts.
+    links carry a one-time token to prove intent, so a token also counts. Shorter hashes in a path
+    do not (they name commits and avatars), and nor does anything fetched only to be displayed.
     """
-    return method not in ("GET", "HEAD", "OPTIONS") or "{token}" in url_shape(url)
+    if method not in ("GET", "HEAD", "OPTIONS"):
+        return True
+    u = urlsplit(url)
+    return resource in ("document", "xhr", "fetch") and (
+        any(_TOKEN_PARAM.search(k) for k, _ in parse_qsl(u.query, keep_blank_values=True))
+        or any(_TOKEN.match(p) and len(p) >= 60 for p in u.path.split("/")))
 
 
 def candidates(page: Page) -> tuple[list[dict], list[ElementHandle]]:
@@ -57,22 +63,29 @@ def text_lines(page: Page) -> list[str]:
     return page.evaluate(f"() => ({HELPERS})().lines()")
 
 
-def best_locator(element: dict, others: list[dict]) -> dict:
-    """The one locator saved for an element: test id, role + name, id or name attribute, CSS path."""
-    if element["test_id"] and sum(o["test_id"] == element["test_id"] for o in others) == 1:
-        return {"test_id": element["test_id"]}
-    if element["role"] and element["name"]:
-        same = [o for o in others if (o["role"], o["name"]) == (element["role"], element["name"])]
-        if len(same) == 1:
-            return {"role": element["role"], "name": element["name"]}
+def locators(element: dict, others: list[dict]) -> list[dict]:
+    """Ways to find an element, best first: test id, role + name, id or name attribute, CSS path.
+
+    Only ones that single it out among `others` are listed. The CSS path always comes last.
+    """
+    def only(*keys: str) -> bool:
+        return sum(all(o[k] == element[k] for k in keys) for o in others) == 1
+
+    out = []
+    if element["test_id"] and only("test_id"):
+        out.append({"test_id": element["test_id"]})
+    if element["role"] and element["name"] and only("role", "name"):
+        out.append({"role": element["role"], "name": element["name"]})
     # Ids with digits are often generated afresh on every load, so they are not trusted.
-    if element["id"] and not re.search(r"\d", element["id"]) and sum(o["id"] == element["id"] for o in others) == 1:
-        return {"css": f"[id={json.dumps(element['id'])}]"}
-    if element["name_attr"]:
-        same = [o for o in others if (o["tag"], o["name_attr"]) == (element["tag"], element["name_attr"])]
-        if len(same) == 1:
-            return {"css": f"{element['tag']}[name={json.dumps(element['name_attr'])}]"}
-    return {"css": element["css"]}
+    if element["id"] and not re.search(r"\d", element["id"]) and only("id"):
+        out.append({"css": f"[id={json.dumps(element['id'])}]"})
+    if element["name_attr"] and only("tag", "name_attr"):
+        out.append({"css": f"{element['tag']}[name={json.dumps(element['name_attr'])}]"})
+    return [*out, {"css": element["css"]}]
+
+
+def best_locator(element: dict, others: list[dict]) -> dict:
+    return locators(element, others)[0]
 
 
 def locate(page: Page, locator: dict) -> Locator:

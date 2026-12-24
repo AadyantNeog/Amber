@@ -2,11 +2,12 @@
 from __future__ import annotations
 
 import contextlib
+import time
 from dataclasses import dataclass, field
 from typing import Iterator
 from urllib.parse import urlsplit
 
-from playwright.sync_api import Browser, Page
+from playwright.sync_api import Browser, Error, Page
 
 from .dom import changes_data, url_shape
 
@@ -16,11 +17,32 @@ class Session:
     page: Page
     requests: list[dict] = field(default_factory=list)
     blocked: list[str] = field(default_factory=list)
+    _open: dict = field(default_factory=dict)  # request -> when it started
+
+    def settle(self, seconds: float = 10.0) -> None:
+        """Wait until the page is ready to use: nothing is loading and nothing is being drawn.
+
+        A page can look finished while its data is still on the way, and a click made then is lost.
+        Requests open for over three seconds are taken to be live connections, which never finish.
+        """
+        deadline = time.monotonic() + seconds
+        last, same = None, 0
+        while time.monotonic() < deadline and same < 3:
+            busy = any(time.monotonic() - t < 3 for t in list(self._open.values()))
+            try:
+                now = None if busy else self.page.evaluate(
+                    "document.readyState === 'complete' && document.body.innerText.trim() && "
+                    "document.querySelectorAll('*').length + '|' + document.body.innerText + location.href")
+            except Error:  # navigated while being read
+                now = None
+            same = same + 1 if now and now == last else 0
+            last = now
+            self.page.wait_for_timeout(80)
 
     def data_changes(self, since: int = 0) -> list[str]:
         """Data-changing requests, as 'METHOD /shape', from a position in the request log."""
         return [f"{r['method']} {url_shape(r['url'])}" for r in self.requests[since:]
-                if changes_data(r["method"], r["url"])]
+                if changes_data(r["method"], r["url"], r["kind"])]
 
 
 @contextlib.contextmanager
@@ -42,7 +64,15 @@ def open_session(browser: Browser, base_url: str, storage_state: dict | None = N
             route.abort()
 
     context.route("**/*", gate)
-    context.on("request", lambda r: session.requests.append({"method": r.method, "url": r.url, "request": r}))
+
+    def started(r):
+        session.requests.append({"method": r.method, "url": r.url, "kind": r.resource_type, "request": r})
+        if r.resource_type in ("document", "xhr", "fetch"):  # images and workers may never finish
+            session._open[r] = time.monotonic()
+
+    context.on("request", started)
+    for ended in ("requestfinished", "requestfailed"):
+        context.on(ended, lambda r: session._open.pop(r, None))
     session.page = context.new_page()
     try:
         yield session

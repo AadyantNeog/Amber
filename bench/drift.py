@@ -10,7 +10,6 @@ version migrates it as a real upgrade would.
 from __future__ import annotations
 
 import contextlib
-import gzip
 import json
 import re
 import sys
@@ -24,30 +23,19 @@ from amber.dom import best_locator, candidates, describe, locate, url_shape
 from amber.replay import resembles
 from amber.session import open_session
 from bench.apps.catalog import APPS
-from bench.apps.common import App, instance, log_in, settle, without_secrets
+from bench.apps.common import App, log_in, settle
+from bench.apps.data import running, seed
 
-SEEDS = Path(__file__).with_name("seeds")
 RESULTS = Path(__file__).resolve().parents[1] / "results" / "m1b"
 RUNNING = threading.Semaphore(5)  # app copies at once, across all apps
 VERSION_TEXT = re.compile(r"\d+\.\d+\.\d+|\b[0-9a-f]{40}\b")  # footers naming the build always "break"
 
 
-def seed(app: App) -> str:
-    with instance(app, app.base) as inst:
-        app.seed(inst)
-        data = gzip.compress(without_secrets(app, inst.save_data()), mtime=0)
-    SEEDS.mkdir(exist_ok=True)
-    (SEEDS / f"{app.name}.tar.gz").write_bytes(data)
-    return f"{app.name:<9} {app.base:<8} seeded, {len(data) / 1024:.0f} KB"
-
-
-def load_seed(app: App) -> bytes:
-    return gzip.decompress((SEEDS / f"{app.name}.tar.gz").read_bytes())
-
-
 def visit(page: Page, spec: str) -> dict:
     """Open one page and say where it led. Redirects and error pages must not be counted as breaks."""
     path, _, then = spec.partition(" > ")
+    if "#" in path:
+        page.goto("about:blank")  # otherwise only the part after # changes and the old page stays
     reply = page.goto(path)
     settle(page)
     opened = True
@@ -61,7 +49,7 @@ def visit(page: Page, spec: str) -> dict:
 
 @contextlib.contextmanager
 def app_page(app: App, version: str):
-    with RUNNING, sync_playwright() as p, instance(app, version, load_seed(app)) as inst:
+    with RUNNING, sync_playwright() as p, running(app, version) as inst:
         browser = p.chromium.launch()
         with open_session(browser, inst.base_url, log_in(browser, inst)) as session:
             session.page.set_default_timeout(15_000)

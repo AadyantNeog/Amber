@@ -20,9 +20,9 @@ steps:
       text: ${task_title}
       href: /task/2
       heading: KB Household
-      neighbours: '#2 ${task_title} Task age in days <15m Days in this column <15m Task priority P0'
-      css: body > section > section > div:nth-of-type(2) > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1)
-        > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > a
+      neighbours: '#2 ${task_title} 0% 1 Task age in days <1h Days in this column <1h Task priority P0'
+      css: '[id="board"] > tbody > tr:nth-of-type(2) > td:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)
+        > div:nth-of-type(2) > div:nth-of-type(3) > a'
       box:
       - 18
       - 233
@@ -50,7 +50,7 @@ steps:
       heading: Actions
       neighbours: Edit the task Edit recurrence Add a sub-task Add internal link Add external link Add a comment
         Attach a document Add a screenshot Duplicate Duplicate to project
-      css: body > section > section > section > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a
+      css: '[id="task-view"] > div:nth-of-type(1) > ul:nth-of-type(2) > li:nth-of-type(14) > a'
       box:
       - 10
       - 788
@@ -78,7 +78,7 @@ steps:
       cls: btn btn-red
       heading: Close a task
       neighbours: Yes or cancel
-      css: body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div > button
+      css: '[id="modal-content"] > div:nth-of-type(2) > div > div > button'
       box:
       - 245
       - 144
@@ -93,5 +93,6 @@ steps:
   allow_requests:
   - GET /?action=close&confirmation=yes&controller=TaskStatusController&csrf_token={token}&task_id={n}
 version: 1
-reviewed_by: Aadyant
+background: []
+reviewed_by: null
 history: []

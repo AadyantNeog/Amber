@@ -1,0 +1,825 @@
+{
+ "confirmed_by": null,
+ "cases": [
+  {
+   "id": "gitea-delete-label/click-yes/1.24.7",
+   "app": "gitea",
+   "task": "gitea-delete-label",
+   "step": "click-yes",
+   "version": "1.24.7",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "button",
+     "name": "Confirm"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 35,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "Confirm",
+    "href": ""
+   }
+  },
+  {
+   "id": "gitea-delete-label/click-yes/28.5.0",
+   "app": "gitea",
+   "task": "gitea-delete-label",
+   "step": "click-yes",
+   "version": "28.5.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "button",
+     "name": "Confirm"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 33,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "Confirm",
+    "href": ""
+   }
+  },
+  {
+   "id": "gitea-read-issue/click-amber-notes/1.22.3",
+   "app": "gitea",
+   "task": "gitea-read-issue",
+   "step": "click-amber-notes",
+   "version": "1.22.3",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/amber/notes']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 28,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "amber/notes",
+    "href": "/amber/notes"
+   }
+  },
+  {
+   "id": "gitea-read-issue/click-amber-notes/1.24.7",
+   "app": "gitea",
+   "task": "gitea-read-issue",
+   "step": "click-amber-notes",
+   "version": "1.24.7",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/amber/notes']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 27,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "amber/notes",
+    "href": "/amber/notes"
+   }
+  },
+  {
+   "id": "gitea-read-issue/click-amber-notes/28.5.0",
+   "app": "gitea",
+   "task": "gitea-read-issue",
+   "step": "click-amber-notes",
+   "version": "28.5.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/amber/notes']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 27,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "amber/notes",
+    "href": "/amber/notes"
+   }
+  },
+  {
+   "id": "vikunja-add-task/fill-add-a-new-task/0.24.6",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "fill-add-a-new-task",
+   "version": "0.24.6",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Add a task…"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 37,
+   "now": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Add a task…",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-add-task/fill-add-a-new-task/1.0.0",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "fill-add-a-new-task",
+   "version": "1.0.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Add a task…"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 36,
+   "now": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Add a task…",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-add-task/fill-add-a-new-task/2.9.1",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "fill-add-a-new-task",
+   "version": "2.9.1",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Add a task…"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 39,
+   "now": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Add a task…",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-finish-task/click-household/1.0.0",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-household",
+   "version": "1.0.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/projects/2']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 33,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "Household",
+    "href": "/projects/2"
+   }
+  },
+  {
+   "id": "vikunja-finish-task/click-household/2.9.1",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-household",
+   "version": "2.9.1",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/projects/2']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 35,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "Household",
+    "href": "/projects/2"
+   }
+  },
+  {
+   "id": "vikunja-prioritise-task/click-set-priority/2.9.1",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "click-set-priority",
+   "version": "2.9.1",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "combobox",
+     "name": "Priority"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 74,
+   "now": {
+    "tag": "select",
+    "role": "combobox",
+    "name": "Priority",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-prioritise-task/select-select/2.9.1",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "select-select",
+   "version": "2.9.1",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "combobox",
+     "name": "Priority"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 74,
+   "now": {
+    "tag": "select",
+    "role": "combobox",
+    "name": "Priority",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-rename-project/click-button/1.0.0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-button",
+   "version": "1.0.0",
+   "why": "now named 'Open project settings menu', recorded ''",
+   "answers": [
+    {
+     "role": "button",
+     "name": "Open project settings menu"
+    }
+   ],
+   "false_alarm": true,
+   "candidates": 36,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "Open project settings menu",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-rename-project/fill-project-title/1.0.0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "fill-project-title",
+   "version": "1.0.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Title"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 56,
+   "now": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Title",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-rename-project/click-button/2.9.1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-button",
+   "version": "2.9.1",
+   "why": "now named 'Household Open project settings menu', recorded ''",
+   "answers": [
+    {
+     "role": "button",
+     "name": "Household Open project settings menu"
+    }
+   ],
+   "false_alarm": true,
+   "candidates": 39,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "Household Open project settings menu",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-rename-project/fill-project-title/2.9.1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "fill-project-title",
+   "version": "2.9.1",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Title"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 53,
+   "now": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Title",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-delete-project/click-button/1.0.0",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-button",
+   "version": "1.0.0",
+   "why": "now named 'Open project settings menu', recorded ''",
+   "answers": [
+    {
+     "role": "button",
+     "name": "Open project settings menu"
+    }
+   ],
+   "false_alarm": true,
+   "candidates": 36,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "Open project settings menu",
+    "href": ""
+   }
+  },
+  {
+   "id": "vikunja-delete-project/click-button/2.9.1",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-button",
+   "version": "2.9.1",
+   "why": "now named 'Household Open project settings menu', recorded ''",
+   "answers": [
+    {
+     "role": "button",
+     "name": "Household Open project settings menu"
+    }
+   ],
+   "false_alarm": true,
+   "candidates": 39,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "Household Open project settings menu",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-create-a-recipe-manually",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href$='/r/create/new']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 31,
+   "now": {
+    "tag": "a",
+    "role": "listitem",
+    "name": "Create Create a recipe manually",
+    "href": "/g/home/r/create/new"
+   }
+  },
+  {
+   "id": "mealie-create-recipe/fill-recipe-name/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "fill-recipe-name",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Recipe Name Recipe Name"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 18,
+   "now": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Recipe Name Recipe Name",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/v2.8.0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-tomato-soup-rating-1-of-5rating-2-",
+   "version": "v2.8.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/g/home/r/tomato-soup']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 41,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
+    "href": "/g/home/r/tomato-soup"
+   }
+  },
+  {
+   "id": "mealie-edit-recipe/click-button/v2.8.0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-button",
+   "version": "v2.8.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "main header button:has(path[d^='M5,3C3.89'])"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 34,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-tomato-soup-rating-1-of-5rating-2-",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/g/home/r/tomato-soup']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 29,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "Tomato soup ☆ ☆ ☆ ☆ ☆",
+    "href": "/g/home/r/tomato-soup"
+   }
+  },
+  {
+   "id": "mealie-edit-recipe/click-button/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-button",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "main header button:has(path[d^='M5,3C3.89'])"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 47,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-edit-recipe/fill-description/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "fill-description",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Description Description"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 84,
+   "now": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Description Description",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/v3.33.0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-tomato-soup-rating-1-of-5rating-2-",
+   "version": "v3.33.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/g/home/r/tomato-soup']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 26,
+   "now": {
+    "tag": "a",
+    "role": "link",
+    "name": "Tomato soup ☆ ☆ ☆ ☆ ☆",
+    "href": "/g/home/r/tomato-soup"
+   }
+  },
+  {
+   "id": "mealie-edit-recipe/click-button/v3.33.0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-button",
+   "version": "v3.33.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "main header button:has(path[d^='M5,3C3.89'])"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 37,
+   "now": {
+    "tag": "button",
+    "role": "button",
+    "name": "",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-check-item/click-shopping-lists/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-shopping-lists",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/shopping-lists']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 29,
+   "now": {
+    "tag": "a",
+    "role": "listitem",
+    "name": "Shopping Lists",
+    "href": "/shopping-lists"
+   }
+  },
+  {
+   "id": "mealie-check-item/click-milk/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-milk",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "main .v-checkbox input"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 24,
+   "now": {
+    "tag": "input",
+    "role": "checkbox",
+    "name": "",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-check-item/click-milk/v3.33.0",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-milk",
+   "version": "v3.33.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "checkbox",
+     "name": "1 Milk"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 25,
+   "now": {
+    "tag": "input",
+    "role": "checkbox",
+    "name": "1 Milk",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-rename-user/fill-full-name/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "fill-full-name",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "role": "textbox",
+     "name": "Full Name Full Name"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 25,
+   "now": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Full Name Full Name",
+    "href": ""
+   }
+  },
+  {
+   "id": "mealie-read-list/click-shopping-lists/v3.10.0",
+   "app": "mealie",
+   "task": "mealie-read-list",
+   "step": "click-shopping-lists",
+   "version": "v3.10.0",
+   "why": "locator matches nothing",
+   "answers": [
+    {
+     "css": "a[href='/shopping-lists']"
+    }
+   ],
+   "false_alarm": false,
+   "candidates": 29,
+   "now": {
+    "tag": "a",
+    "role": "listitem",
+    "name": "Shopping Lists",
+    "href": "/shopping-lists"
+   }
+  }
+ ],
+ "checks_that_failed_on_correct_steps": {
+  "gitea-create-issue/1.22.3": [
+   "click-create-issue: sent a data change the step does not allow: POST /-/fetch-redirect"
+  ],
+  "gitea-create-issue/1.24.7": [
+   "click-create-issue: sent a data change the step does not allow: POST /-/fetch-redirect"
+  ],
+  "gitea-create-issue/28.5.0": [
+   "click-create-issue: expected text not shown: 'There is no content yet.'"
+  ],
+  "gitea-delete-label/1.22.3": [
+   "click-labels: expected text not shown: 'Edit Delete'"
+  ],
+  "gitea-delete-label/1.24.7": [
+   "click-labels: expected text not shown: 'Edit Delete'",
+   "click-yes: sent a data change the step does not allow: POST /-/fetch-redirect"
+  ],
+  "gitea-delete-label/28.5.0": [
+   "click-labels: expected text not shown: 'Edit Delete'",
+   "click-yes: sent a data change the step does not allow: POST /amber/notes/labels/delete?id={n}"
+  ],
+  "gitea-read-issue/1.24.7": [
+   "click-amber-notes: expected text not shown: 'README.md Initial commit'"
+  ],
+  "gitea-read-issue/28.5.0": [
+   "click-amber-notes: expected text not shown: 'README.md Initial commit'"
+  ],
+  "vikunja-add-task/0.24.6": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "fill-add-a-new-task: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-add: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-add-task/1.0.0": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "fill-add-a-new-task: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-add: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-add-task/2.9.1": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "fill-add-a-new-task: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-add: sent a data change the step does not allow: POST /api/v2/projects/{n}/tasks/bulk"
+  ],
+  "vikunja-finish-task/0.24.6": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-finish-task/1.0.0": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-finish-task/2.9.1": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-mark-task-done: sent a data change the step does not allow: PATCH /api/v2/tasks/{n}"
+  ],
+  "vikunja-prioritise-task/2.9.1": [
+   "select-select: sent a data change the step does not allow: PATCH /api/v2/tasks/{n}"
+  ],
+  "vikunja-create-label/0.24.6": [
+   "click-new-label: expected text not shown: 'Create a new label'"
+  ],
+  "vikunja-create-label/1.0.0": [
+   "click-new-label: expected text not shown: 'Create a new label'"
+  ],
+  "vikunja-create-label/2.9.1": [
+   "click-new-label: expected text not shown: 'Create a new label'",
+   "click-create: sent a data change the step does not allow: POST /api/v2/labels"
+  ],
+  "vikunja-rename-project/0.24.6": [
+   "click-button: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-save: expected text not shown: 'The project was successfully updated.'"
+  ],
+  "vikunja-rename-project/1.0.0": [
+   "click-button: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-save: expected text not shown: 'The project was successfully updated.'"
+  ],
+  "vikunja-rename-project/2.9.1": [
+   "click-button: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-save: sent a data change the step does not allow: PUT /api/v2/projects/{n}"
+  ],
+  "vikunja-delete-project/0.24.6": [
+   "click-button: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-delete-project/1.0.0": [
+   "click-button: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-delete-project/2.9.1": [
+   "click-button: expected address /projects/{n}/list, got /projects/{n}/{n}",
+   "click-delete: expected text not shown: 'Are you sure you want to delete this project and all of its contents?'",
+   "click-do-it: sent a data change the step does not allow: DELETE /api/v2/projects/{n}"
+  ],
+  "vikunja-read-task/0.24.6": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-read-task/1.0.0": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "vikunja-read-task/2.9.1": [
+   "click-household: expected address /projects/{n}/list, got /projects/{n}/{n}"
+  ],
+  "mealie-create-recipe/v2.8.0": [
+   "click-create: expected address /g/home?orderBy=created_at, got /g/home",
+   "click-create-2: expected text not shown: 'Last Made Never'"
+  ],
+  "mealie-create-recipe/v3.10.0": [
+   "click-create: expected address /g/home?orderBy=created_at, got /g/home",
+   "click-create-2: expected text not shown: 'Last Made Never'"
+  ],
+  "mealie-create-recipe/v3.33.0": [
+   "click-create: expected address /g/home?orderBy=created_at, got /g/home",
+   "click-create-2: expected text not shown: 'Last Made Never'"
+  ],
+  "mealie-edit-recipe/v2.8.0": [
+   "click-tomato-soup-rating-1-of-5rating-2-: expected text not shown: 'Last Made Never'"
+  ],
+  "mealie-edit-recipe/v3.10.0": [
+   "click-tomato-soup-rating-1-of-5rating-2-: expected text not shown: 'Last Made Never'"
+  ],
+  "mealie-edit-recipe/v3.33.0": [
+   "click-tomato-soup-rating-1-of-5rating-2-: expected text not shown: 'Last Made Never'"
+  ],
+  "mealie-delete-recipe/v2.8.0": [
+   "click-confirm: expected text not shown: 'Results'"
+  ],
+  "mealie-delete-recipe/v3.10.0": [
+   "click-confirm: expected text not shown: 'Results'"
+  ],
+  "mealie-delete-recipe/v3.33.0": [
+   "click-confirm: expected text not shown: 'Results'"
+  ],
+  "mealie-check-item/v2.8.0": [
+   "click-milk: sent a data change the step does not allow: PUT /api/households/shopping/items"
+  ]
+ }
+}

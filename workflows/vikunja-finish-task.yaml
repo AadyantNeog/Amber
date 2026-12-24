@@ -1,0 +1,98 @@
+workflow: vikunja-finish-task
+app: vikunja
+inputs:
+  project: Household
+  task_title: Pay invoice
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-household
+  action: click
+  target:
+    locator:
+      css: aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > a
+    fingerprint:
+      tag: a
+      role: link
+      name: ${project}
+      text: ${project}
+      cls: base-button list-menu-link
+      href: /projects/2
+      neighbours: Inbox ${project}
+      css: aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > a
+      box:
+      - 0
+      - 392
+      - 242
+      - 44
+  risk: read
+  expect_url: /projects/{n}/list
+  expect_text:
+  - ${project}
+  - ${task_title}
+- id: click-pay-invoice
+  action: click
+  target:
+    locator:
+      role: link
+      name: ${task_title}
+    fingerprint:
+      tag: a
+      role: link
+      name: ${task_title}
+      text: ${task_title}
+      cls: task-link
+      href: /tasks/2
+      heading: ${project}
+      neighbours: Book dentist ${task_title} Pay insurance
+      css: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(2)
+        > span:nth-of-type(1) > a
+      box:
+      - 367
+      - 262
+      - 83
+      - 22
+  risk: read
+  expect_url: /tasks/{n}
+  expect_text:
+  - ${project}
+  - ${task_title}
+  - Description
+- id: click-mark-task-done
+  action: click
+  target:
+    locator:
+      role: button
+      name: Mark task done!
+    fingerprint:
+      tag: button
+      role: button
+      name: Mark task done!
+      text: MARK TASK DONE!
+      type: button
+      cls: base-button base-button--type-button button is-outlined has-no-shadow is-success is-outlined has-no-border
+      heading: Comments
+      neighbours: MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET
+        COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE
+      css: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)
+      box:
+      - 956
+      - 206
+      - 284
+      - 34
+  risk: write
+  expect_url: /tasks/{n}
+  expect_text:
+  - ${project}
+  - ${task_title}
+  - The task was saved successfully.
+  allow_requests:
+  - POST /api/v1/tasks/{n}
+version: 1
+background:
+- POST /api/v1/user/token
+- POST /api/v1/user/token/refresh
+reviewed_by: null
+history: []

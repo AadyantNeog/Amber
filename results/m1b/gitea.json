@@ -1,10 +1,17 @@
 {
  "app": "gitea",
  "base": "1.20.6",
- "saved": 277,
+ "saved": 276,
  "dropped_as_noise": [],
  "readings_disagreed": {
-  "1.22.3": [],
+  "1.22.3": [
+   {
+    "css": "[id=\"dashboard-repo-list\"] > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+   },
+   {
+    "css": "[id=\"dashboard-repo-list\"] > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+   }
+  ],
   "1.24.7": [],
   "1.27.3": [],
   "28.5.0": []
@@ -837,32 +844,32 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
+    "css": "[id=\"dashboard-repo-list\"] > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a"
    },
    "planned": [],
    "role": "link",
    "name": "amber/recipes",
    "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
+    "css": "[id=\"dashboard-repo-list\"] > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
    "name": "amber/notes",
    "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
@@ -937,7 +944,7 @@
    "page": "/repo/create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > form > div > div:nth-of-type(2) > input"
+    "css": "form > div > div:nth-of-type(2) > input"
    },
    "planned": [],
    "role": "textbox",
@@ -987,64 +994,64 @@
    "page": "/repo/create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > form > div > div:nth-of-type(5) > div > input:nth-of-type(2)"
+    "css": "[id=\"repo_template_search\"] > input:nth-of-type(2)"
    },
    "planned": [],
    "role": "combobox",
    "name": "",
    "results": {
     "1.22.3": "ok",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/repo/create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > form > div > div:nth-of-type(7) > div:nth-of-type(1) > div > input:nth-of-type(2)"
+    "css": "[id=\"non_template\"] > div:nth-of-type(1) > div > input:nth-of-type(2)"
    },
    "planned": [],
    "role": "combobox",
    "name": "",
    "results": {
     "1.22.3": "ok",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/repo/create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > form > div > div:nth-of-type(7) > div:nth-of-type(3) > div > input:nth-of-type(2)"
+    "css": "[id=\"non_template\"] > div:nth-of-type(3) > div > input:nth-of-type(2)"
    },
    "planned": [],
    "role": "combobox",
    "name": "",
    "results": {
     "1.22.3": "ok",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/repo/create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > form > div > div:nth-of-type(7) > div:nth-of-type(4) > div > input:nth-of-type(2)"
+    "css": "[id=\"non_template\"] > div:nth-of-type(4) > div > input:nth-of-type(2)"
    },
    "planned": [],
    "role": "combobox",
    "name": "",
    "results": {
     "1.22.3": "ok",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
@@ -1136,7 +1143,7 @@
    "page": "/amber/notes",
    "kind": "position",
    "locator": {
-    "css": "body > div > nav > a:nth-of-type(2)"
+    "css": "[id=\"navbar\"] > a:nth-of-type(2)"
    },
    "planned": [],
    "role": "link",
@@ -1656,7 +1663,7 @@
    "page": "/amber/notes",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > table > thead > tr > th:nth-of-type(1) > a:nth-of-type(1)"
+    "css": "[id=\"repo-files-table\"] > thead > tr > th:nth-of-type(1) > a:nth-of-type(1)"
    },
    "planned": [],
    "role": "link",
@@ -1689,7 +1696,7 @@
    "page": "/amber/notes",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > table > thead > tr > th:nth-of-type(1) > span > span > a"
+    "css": "[id=\"repo-files-table\"] > thead > tr > th:nth-of-type(1) > span > span > a"
    },
    "planned": [],
    "role": "link",
@@ -1722,7 +1729,7 @@
    "page": "/amber/notes",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > table > tbody > tr > td:nth-of-type(2) > span > a"
+    "css": "[id=\"repo-files-table\"] > tbody > tr > td:nth-of-type(2) > span > a"
    },
    "planned": [],
    "role": "link",
@@ -1738,23 +1745,23 @@
    "page": "/amber/notes",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(6) > div > div > h1 > a"
+    "css": "[id=\"user-content-notes\"] > a"
    },
    "planned": [],
    "role": "link",
    "name": "",
    "results": {
     "1.22.3": "ok",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/amber/notes/issues",
    "kind": "position",
    "locator": {
-    "css": "body > div > nav > a:nth-of-type(3)"
+    "css": "[id=\"navbar\"] > a:nth-of-type(3)"
    },
    "planned": [],
    "role": "link",
@@ -2342,7 +2349,7 @@
    "page": "/amber/notes/issues/new",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > form > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(5) > button:nth-of-type(1)"
+    "css": "[id=\"new-issue\"] > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(5) > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -2588,13 +2595,13 @@
    "page": "/amber/notes/issues/1",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(3) > div > form > div:nth-of-type(1) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(5) > button:nth-of-type(1)"
+    "css": "[id=\"comment-form\"] > div:nth-of-type(1) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(5) > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
    "name": "",
    "results": {
-    "1.22.3": "gone",
+    "1.22.3": "ok",
     "1.24.7": "gone",
     "1.27.3": "gone",
     "28.5.0": "gone"
@@ -2705,7 +2712,7 @@
    "page": "/amber/notes/issues/1",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(21) > div:nth-of-type(2) > form > input:nth-of-type(2)"
+    "css": "[id=\"update-issue-deadline-form\"] > input:nth-of-type(2)"
    },
    "planned": [],
    "role": "textbox",
@@ -2721,7 +2728,7 @@
    "page": "/amber/notes/issues/1",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(21) > div:nth-of-type(2) > form > button"
+    "css": "[id=\"update-issue-deadline-form\"] > button"
    },
    "planned": [],
    "role": "button",
@@ -2737,32 +2744,32 @@
    "page": "/amber/notes/issues/1",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(23) > div > form > div > div > input:nth-of-type(2)"
+    "css": "[id=\"new-dependency-drop-list\"] > input:nth-of-type(2)"
    },
    "planned": [],
    "role": "combobox",
    "name": "",
    "results": {
     "1.22.3": "ok",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/amber/notes/issues/1",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(23) > div > form > div > button"
+    "css": "[id=\"addDependencyForm\"] > div > button"
    },
    "planned": [],
    "role": "button",
    "name": "",
    "results": {
     "1.22.3": "ok",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
@@ -3079,22 +3086,6 @@
     "1.24.7": "ok",
     "1.27.3": "ok",
     "28.5.0": "ok"
-   }
-  },
-  {
-   "page": "/amber/notes/settings",
-   "kind": "position",
-   "locator": {
-    "css": "body > div:nth-of-type(1) > nav > a:nth-of-type(2)"
-   },
-   "planned": [],
-   "role": "link",
-   "name": "Pull Requests",
-   "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
    }
   },
   {
@@ -3629,7 +3620,7 @@
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(1) > div > input"
+    "css": "[id=\"internal_issue_box\"] > div:nth-of-type(1) > div > input"
    },
    "planned": [],
    "role": "checkbox",
@@ -3638,14 +3629,14 @@
     "1.22.3": "ok",
     "1.24.7": "ok",
     "1.27.3": "ok",
-    "28.5.0": "gone"
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(2) > div > input"
+    "css": "[id=\"only_contributors\"] > div > input"
    },
    "planned": [],
    "role": "checkbox",
@@ -3654,14 +3645,14 @@
     "1.22.3": "ok",
     "1.24.7": "ok",
     "1.27.3": "ok",
-    "28.5.0": "gone"
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(3) > div > input"
+    "css": "[id=\"internal_issue_box\"] > div:nth-of-type(3) > div > input"
    },
    "planned": [],
    "role": "checkbox",
@@ -3670,7 +3661,7 @@
     "1.22.3": "ok",
     "1.24.7": "ok",
     "1.27.3": "ok",
-    "28.5.0": "gone"
+    "28.5.0": "ok"
    }
   },
   {
@@ -3877,64 +3868,64 @@
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(2) > div > input"
+    "css": "[id=\"pull_box\"] > div:nth-of-type(2) > div > input"
    },
    "planned": [],
    "role": "checkbox",
    "name": "Create merge commit",
    "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(3) > div > input"
+    "css": "[id=\"pull_box\"] > div:nth-of-type(3) > div > input"
    },
    "planned": [],
    "role": "checkbox",
    "name": "Rebase then fast-forward",
    "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "now named 'Rebase, then fast-forward', recorded 'Rebase then fast-forward'",
+    "28.5.0": "now named 'Rebase, then fast-forward', recorded 'Rebase then fast-forward'"
    }
   },
   {
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(4) > div > input"
+    "css": "[id=\"pull_box\"] > div:nth-of-type(4) > div > input"
    },
    "planned": [],
    "role": "checkbox",
    "name": "Rebase then create merge commit",
    "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "now named 'Rebase, then create merge commit', recorded 'Rebase then create merge commit'",
+    "28.5.0": "now named 'Rebase, then create merge commit', recorded 'Rebase then create merge commit'"
    }
   },
   {
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(5) > div > input"
+    "css": "[id=\"pull_box\"] > div:nth-of-type(5) > div > input"
    },
    "planned": [],
    "role": "checkbox",
    "name": "Create squash commit",
    "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.22.3": "ok",
+    "1.24.7": "ok",
+    "1.27.3": "ok",
+    "28.5.0": "ok"
    }
   },
   {
@@ -3975,16 +3966,16 @@
    "page": "/amber/notes/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(3) > form > div:nth-of-type(13) > div:nth-of-type(9) > div > input"
+    "css": "[id=\"pull_box\"] > div:nth-of-type(9) > div > input"
    },
    "planned": [],
    "role": "checkbox",
    "name": "Enable updating pull request branch by rebase",
    "results": {
-    "1.22.3": "gone",
-    "1.24.7": "gone",
-    "1.27.3": "gone",
-    "28.5.0": "gone"
+    "1.22.3": "now named 'Allow edits from maintainers by default', recorded 'Enable updating pull request branch by rebase'",
+    "1.24.7": "now named 'Allow edits from maintainers by default', recorded 'Enable updating pull request branch by rebase'",
+    "1.27.3": "now named '', recorded 'Enable updating pull request branch by rebase'",
+    "28.5.0": "now named '', recorded 'Enable updating pull request branch by rebase'"
    }
   },
   {
@@ -4813,7 +4804,7 @@
    "page": "/user/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > form > div:nth-of-type(4) > div > input"
+    "css": "[id=\"keep-email-private\"] > input"
    },
    "planned": [],
    "role": "checkbox",
@@ -4863,7 +4854,7 @@
    "page": "/user/settings",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > form > div:nth-of-type(11) > div > input"
+    "css": "[id=\"keep-activity-private\"] > input"
    },
    "planned": [],
    "role": "checkbox",

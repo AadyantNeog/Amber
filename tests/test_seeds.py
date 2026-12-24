@@ -6,7 +6,7 @@ import tarfile
 import pytest
 
 from bench.apps.catalog import APPS
-from bench.drift import load_seed
+from bench.apps.data import load_seed
 
 
 @pytest.mark.parametrize("name", APPS)

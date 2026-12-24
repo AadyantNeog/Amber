@@ -1,0 +1,90 @@
+workflow: mealie-rename-user
+app: mealie
+inputs:
+  full_name: Amber Stone
+steps:
+- id: open
+  action: goto
+  value: /user/profile
+  risk: read
+- id: click-manage-user-profile
+  action: click
+  target:
+    locator:
+      role: link
+      name: Manage User Profile
+    fingerprint:
+      tag: a
+      role: link
+      name: Manage User Profile
+      text: Manage User Profile
+      cls: v-btn v-btn--router v-btn--text theme--light v-size--default info--text
+      href: /user/profile/edit
+      heading: Personal
+      neighbours: User Settings Manage your preferences, change your password, and update your email Manage User
+        Profile
+      css: main > div > div > section:nth-of-type(3) > section > div:nth-of-type(1) > a > div:nth-of-type(2) > a
+      box:
+      - 261
+      - 847
+      - 169
+      - 36
+  risk: read
+  expect_url: /user/profile/edit
+  expect_text:
+  - Personal Information
+  - Preferences
+- id: fill-full-name
+  action: fill
+  value: ${full_name}
+  target:
+    locator:
+      role: textbox
+      name: Full Name
+    fingerprint:
+      tag: input
+      role: textbox
+      name: Full Name
+      type: text
+      id: input-252
+      neighbours: Full Name
+      css: main > div > div > section:nth-of-type(1) > article > div > article > div:nth-of-type(1) > form > div:nth-of-type(2)
+        > div > div:nth-of-type(1) > div > input
+      box:
+      - 389
+      - 513
+      - 742
+      - 32
+  risk: read
+  expect_url: /user/profile/edit
+- id: click-update
+  action: click
+  target:
+    locator:
+      role: button
+      name: Update
+    fingerprint:
+      tag: button
+      role: button
+      name: Update
+      text: Update
+      type: button
+      cls: v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default success
+      neighbours: Username Full Name Email Update
+      css: main > div > div > section:nth-of-type(1) > article > div > article > div:nth-of-type(2) > button
+      box:
+      - 1040
+      - 645
+      - 99
+      - 36
+  risk: write
+  expect_url: /user/profile/edit
+  expect_text:
+  - ${full_name}
+  - User updated
+  allow_requests:
+  - PUT /api/users/8399d20c-9231-435a-ac56-d84fd0a65280
+version: 1
+background: []
+reviewed_by: null
+history: []

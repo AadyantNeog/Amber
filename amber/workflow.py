@@ -14,8 +14,8 @@ FINGERPRINT = ("tag", "role", "name", "text", "type", "id", "name_attr", "cls", 
 @dataclass
 class Step:
     id: str
-    action: str  # goto | click | fill. A repair never changes this.
-    value: str | None = None  # path for goto, text for fill
+    action: str  # goto | click | fill | select. A repair never changes this.
+    value: str | None = None  # path for goto, text for fill, option label for select
     target: dict | None = None  # {"locator": ..., "fingerprint": ...}
     risk: str = "read"  # read | write | risky
     expect_url: str | None = None
@@ -30,6 +30,8 @@ class Workflow:
     inputs: dict[str, str]
     steps: list[Step]
     version: int = 1
+    # Data-changing requests the app makes by itself at any moment, such as renewing a login.
+    background: list[str] = field(default_factory=list)
     reviewed_by: str | None = None
     history: list[dict] = field(default_factory=list)
 

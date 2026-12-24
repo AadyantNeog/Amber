@@ -10,7 +10,6 @@ from amber.repair import Repairer
 from amber.replay import run
 from amber.session import open_session
 from amber.workflow import Step, Workflow, fingerprint, load
-from bench.changes import Applied, Change
 
 TOKEN = "a" * 64
 HOME = '<h1>Tasks</h1><a href="/save">Save</a> <a href="/drop">Drop</a>'
@@ -44,12 +43,16 @@ def test_url_shape_hides_ids_and_tokens():
 def test_get_with_a_token_counts_as_changing_data():
     assert changes_data("GET", f"http://h/?action=close&csrf_token={TOKEN}")
     assert changes_data("POST", "http://h/x")
+    assert changes_data("GET", f"http://h/task/1/start/{TOKEN}")
     assert not changes_data("GET", "http://h/task/1")
+    assert not changes_data("GET", f"http://h/commit/{'a' * 40}")
+    assert not changes_data("GET", f"http://h/avatars/{TOKEN}", "image")
 
 
 def test_expected_text_prefers_inputs_and_skips_numbers():
     got = expected_text(["Menu"], ["Menu", "Pay", "Extra", "Closed: yes", "Created 12/24"], {"t": "Pay"})
     assert got == ["Pay", "Closed: yes", "Extra"]
+    assert expected_text([], ["SAVE", "Edit task"], {}, ["Save"]) == ["Edit task"]
 
 
 @pytest.mark.parametrize("html, why", [
@@ -164,6 +167,32 @@ def test_records_typing_and_swaps_in_placeholders(browser, site):
     assert wf.steps[2].expect_text == ["Added ${title}"]
 
 
+def test_label_click_is_recorded_once_with_the_page_before_it(browser, site):
+    site.pages["/"] = """<button onclick="b.hidden = false">Open</button>
+        <div id="b" hidden><label>Milk <input type="checkbox" onclick="d.textContent = 'One checked'"></label><p id="d"></p></div>"""
+    with open_session(browser, site.url) as s:
+        r = Recorder(s, "/")
+        s.page.get_by_role("button", name="Open").click()
+        s.page.get_by_text("Milk").click()
+        steps = compile_recording(r.finish(), "w", "site", {}).steps
+    assert [x.action for x in steps] == ["goto", "click", "click"]
+    assert steps[2].target["locator"] == {"role": "checkbox", "name": "Milk"}
+    assert steps[1].expect_text == [] and steps[2].expect_text == ["One checked"]
+    with open_session(browser, site.url) as s:
+        assert run(Workflow("w", "site", {}, steps), s).status == "completed"
+
+
+def test_select_is_recorded_and_replayed(browser, site):
+    site.pages["/"] = """<select aria-label="Priority" onchange="d.textContent = 'Set to ' + value"><option>Low<option>High</select><p id="d"></p>"""
+    with open_session(browser, site.url) as s:
+        r = Recorder(s, "/")
+        s.page.get_by_label("Priority").select_option("High")
+        steps = compile_recording(r.finish(), "w", "site", {}).steps
+    assert (steps[1].action, steps[1].value, steps[1].expect_text) == ("select", "High", ["Set to High"])
+    with open_session(browser, site.url) as s:
+        assert run(Workflow("w", "site", {}, steps), s).status == "completed"
+
+
 def test_refuses_to_record_a_password(browser, site):
     site.pages["/"] = '<input type="password"><button>Go</button>'
     with open_session(browser, site.url) as s:
@@ -198,14 +227,3 @@ def test_versions_are_kept(tmp_path):
     assert load(tmp_path / "history" / "w.v1.yaml") == first
     with pytest.raises(ValueError, match="already at version 2"):
         second.save(tmp_path)
-
-
-def test_change_survives_rerender_and_leaves_no_mark(browser, site):
-    site.pages["/"] = '<div id="r"><a href="/save"><i></i> Save</a></div>'
-    applied = Applied(Change("c", "reword", "a", "Save", to="Store"))
-    with open_session(browser, site.url, init_script=applied.script) as s:
-        s.page.goto("/")
-        s.page.evaluate("document.getElementById('r').innerHTML = '<a href=\"/save\"><i></i> Save</a><a>No</a>'")
-        found, handles = candidates(s.page)
-        assert s.page.locator("#r").inner_html() == '<a href="/save"><i></i>Store</a><a>No</a>'
-        assert applied.is_target(s, handles[0])

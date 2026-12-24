@@ -1,0 +1,117 @@
+workflow: mealie-create-recipe
+app: mealie
+inputs:
+  recipe: Green curry
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-create
+  action: click
+  target:
+    locator:
+      role: button
+      name: Create
+    fingerprint:
+      tag: button
+      role: button
+      name: Create
+      text: Create
+      type: button
+      cls: ml-2 mt-3 v-btn v-btn--is-elevated v-btn--has-bg v-btn--rounded theme--light v-size--large
+      neighbours: Amber Favorite Recipes Create Search Meal Planner Shopping Lists Timeline Categories Tags Tools
+      css: nav > div:nth-of-type(1) > button
+      box:
+      - 8
+      - 134
+      - 129
+      - 44
+  risk: read
+  expect_url: /g/home?orderBy=created_at
+  expect_text:
+  - Import
+  - Import a recipe by URL
+  - Create a recipe manually
+- id: click-create-create-a-recipe-manually
+  action: click
+  target:
+    locator:
+      role: link
+      name: Create Create a recipe manually
+    fingerprint:
+      tag: a
+      role: link
+      name: Create Create a recipe manually
+      text: Create Create a recipe manually
+      cls: v-list-item v-list-item--link theme--light
+      href: /g/home/r/create/new
+      neighbours: Import Import a recipe by URL Create Create a recipe manually Cookbook Create a new cookbook
+      css: '[id="app"] > div:nth-of-type(2) > div > a:nth-of-type(2)'
+      box:
+      - 23
+      - 240
+      - 283
+      - 56
+  risk: read
+  expect_url: /g/home/r/create/new
+  expect_text:
+  - Create a recipe by providing the name. All recipes must have unique names.
+  - Recipe Creation
+  - Select one of the various ways to create a recipe
+- id: fill-recipe-name
+  action: fill
+  value: ${recipe}
+  target:
+    locator:
+      role: textbox
+      name: Recipe Name
+    fingerprint:
+      tag: input
+      role: textbox
+      name: Recipe Name
+      type: text
+      id: input-268
+      heading: Select one of the various ways to create a recipe
+      neighbours: Recipe Name
+      css: form > div > div > div:nth-of-type(1) > div:nth-of-type(2) > input
+      box:
+      - 320
+      - 439
+      - 880
+      - 32
+  risk: read
+  expect_url: /g/home/r/create/new
+- id: click-create-2
+  action: click
+  target:
+    locator:
+      css: main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button
+    fingerprint:
+      tag: button
+      role: button
+      name: Create
+      text: Create
+      type: button
+      cls: v-btn v-btn--block v-btn--is-elevated v-btn--has-bg v-btn--rounded theme--light v-size--default success
+      heading: Select one of the various ways to create a recipe
+      neighbours: Create Recipe Create a recipe by providing the name. All recipes must have unique names. Recipe
+        Name New recipe names must be unique Create
+      css: main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button
+      box:
+      - 635
+      - 527
+      - 250
+      - 36
+  risk: write
+  expect_url: /g/home/r/green-curry?edit=true
+  expect_text:
+  - ${recipe}
+  - Last Made Never
+  - Ingredients
+  allow_requests:
+  - POST /api/recipes
+version: 1
+background: []
+reviewed_by: null
+history: []

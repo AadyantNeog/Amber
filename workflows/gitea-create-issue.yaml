@@ -1,0 +1,120 @@
+workflow: gitea-create-issue
+app: gitea
+inputs:
+  issue_title: Clean the gutters
+steps:
+- id: open
+  action: goto
+  value: /amber/notes
+  risk: read
+- id: click-issues-3
+  action: click
+  target:
+    locator:
+      role: link
+      name: Issues 3
+    fingerprint:
+      tag: a
+      role: link
+      name: Issues 3
+      text: Issues 3
+      cls: item
+      href: /amber/notes/issues
+      neighbours: Code Issues 3 Pull Requests Packages Projects Releases Wiki Activity Settings
+      css: body > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(2)
+      box:
+      - 112
+      - 120
+      - 118
+      - 43
+  risk: read
+  expect_url: /amber/notes/issues
+  expect_text:
+  - Label
+  - Milestone
+  - Project
+- id: click-new-issue
+  action: click
+  target:
+    locator:
+      role: link
+      name: New Issue
+    fingerprint:
+      tag: a
+      role: link
+      name: New Issue
+      text: New Issue
+      cls: ui small green button issue-list-new
+      href: /amber/notes/issues/new
+      heading: Labels Milestones
+      neighbours: Labels Milestones New Issue
+      css: body > div > div > div:nth-of-type(2) > div:nth-of-type(1) > a
+      box:
+      - 1144
+      - 175
+      - 101
+      - 35
+  risk: read
+  expect_url: /amber/notes/issues/new
+  expect_text:
+  - Write
+  - Preview
+- id: fill-title
+  action: fill
+  value: ${issue_title}
+  target:
+    locator:
+      role: textbox
+      name: Title
+    fingerprint:
+      tag: input
+      role: textbox
+      name: Title
+      id: issue_title
+      name_attr: title
+      placeholder: Title
+      neighbours: Write Preview Drop files or click here to upload. Create Issue
+      css: '[id="new-issue"] > div:nth-of-type(1) > div > div > div > div:nth-of-type(1) > input'
+      box:
+      - 103
+      - 190
+      - 814
+      - 38
+  risk: read
+  expect_url: /amber/notes/issues/new
+  expect_text:
+  - 'Version:'
+  - 'Page:'
+  - 'Template:'
+- id: click-create-issue
+  action: click
+  target:
+    locator:
+      role: button
+      name: Create Issue
+    fingerprint:
+      tag: button
+      role: button
+      name: Create Issue
+      text: Create Issue
+      cls: ui green button loading-button
+      neighbours: Write Preview Drop files or click here to upload. Create Issue
+      css: '[id="new-issue"] > div:nth-of-type(1) > div > div > div > div:nth-of-type(4) > button'
+      box:
+      - 798
+      - 607
+      - 119
+      - 38
+  risk: write
+  expect_url: /amber/notes/issues/{n}
+  expect_text:
+  - There is no content yet.
+  - No due date set.
+  - No dependencies set.
+  allow_requests:
+  - GET /amber/notes/issues/{n}/content-history/overview?_csrf={token}
+  - POST /amber/notes/issues/new
+version: 1
+background: []
+reviewed_by: null
+history: []

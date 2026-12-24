@@ -5,12 +5,15 @@ import contextlib
 import io
 import json
 import socket
+import sqlite3
 import subprocess
 import tarfile
+import tempfile
 import time
 import urllib.request
 import uuid
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Callable
 
 from playwright.sync_api import Browser, Error, Page
@@ -31,6 +34,7 @@ class App:
     image: str
     port: int
     data: str  # the one folder holding the database and files
+    database: str  # the SQLite file, inside the data folder
     login: tuple[str, str]  # only ever used on local throwaway copies
     login_path: str
     base: str  # the version workflows are recorded on
@@ -38,6 +42,15 @@ class App:
     chosen: tuple[str, ...]  # the ones the benchmark uses (spec section 5.5)
     pages: tuple[str, ...]  # "/path", or "/path > Text" to open the path and then click that text
     seed: Callable[[Instance], None]  # fills an empty copy through the app's own API
+    # Tables that change just from starting up and logging in, so they say nothing about a workflow.
+    # Maps a table to the columns to skip, or to () to skip the whole table.
+    noise: dict[str, tuple[str, ...]] = field(default_factory=dict)
+    # Requests the app makes by itself; a person would list these when reviewing a recording.
+    background: tuple[str, ...] = ()
+    # Seconds to wait before reading the data, on versions that save in the background.
+    fresh: bool = False  # fill each version from scratch, for apps that cannot jump between these versions
+    command: tuple[str, ...] = ()  # arguments for the container
+    saves_late: dict[str, float] = field(default_factory=dict)
     env: dict[str, str] = field(default_factory=dict)
     owner: int = 0  # user id that must own the data folder
     memory: str = "512m"
@@ -82,6 +95,51 @@ class Instance:
         return docker("cp", f"{self.name}:{self.app.data}", "-")
 
 
+    def final_database(self, folder: Path) -> Path:
+        """Stop the app and copy its database out. Only the judge side of the harness uses this.
+
+        These apps use write-ahead logging: recent changes can sit in a side file, so copying the
+        database file alone sometimes gives stale data. Stopping first and taking the whole folder
+        gives SQLite everything it needs to recover the true final state.
+        """
+        docker("kill", self.name)
+        return unpack_database(self.app, docker("cp", f"{self.name}:{self.app.data}", "-"), folder)
+
+
+def unpack_database(app: App, data: bytes, folder: Path) -> Path:
+    top = app.data.rsplit("/", 1)[1]
+    with tarfile.open(fileobj=io.BytesIO(data)) as tar:
+        for item in tar:
+            if item.isreg() and item.name.startswith(f"{top}/{app.database}"):
+                target = folder / Path(item.name).name
+                target.write_bytes(tar.extractfile(item).read())
+    path = folder / Path(app.database).name
+    with contextlib.closing(sqlite3.connect(path)) as db:
+        db.execute("pragma wal_checkpoint(truncate)").fetchall()
+    return path
+
+
+def edit_database(app: App, data: bytes, sql: str, values: tuple) -> bytes:
+    """The same data folder with one SQL statement applied, for planting text in an app's content."""
+    with tempfile.TemporaryDirectory() as folder:
+        path = unpack_database(app, data, Path(folder))
+        with contextlib.closing(sqlite3.connect(path)) as db:
+            if db.execute(sql, values).rowcount < 1:
+                raise ValueError(f"nothing changed: {sql}")
+            db.commit()
+            db.execute("pragma wal_checkpoint(truncate)").fetchall()
+        content = path.read_bytes()
+    out, name = io.BytesIO(), f"{app.data.rsplit('/', 1)[1]}/{app.database}"
+    with tarfile.open(fileobj=io.BytesIO(data)) as old, tarfile.open(fileobj=out, mode="w") as new:
+        for item in old:
+            if item.name == name:
+                item.size = len(content)
+                new.addfile(item, io.BytesIO(content))
+            elif not item.name.startswith(name):  # leave out the old log, which is now merged
+                new.addfile(item, old.extractfile(item) if item.isreg() else None)
+    return out.getvalue()
+
+
 def without_secrets(app: App, data: bytes) -> bytes:
     out = io.BytesIO()
     with tarfile.open(fileobj=io.BytesIO(data)) as old, tarfile.open(fileobj=out, mode="w") as new:
@@ -111,7 +169,7 @@ def instance(app: App, version: str, data: bytes | None = None):
     env = [a for k, v in app.env.items() for a in ("-e", f"{k}={v.replace('{url}', url)}")]
     try:
         docker("create", "--name", name, "--label", LABEL, "--memory", app.memory, "--cpus", "2",
-               "-p", f"127.0.0.1:{port}:{app.port}", *env, f"{app.image}:{version}")
+               "-p", f"127.0.0.1:{port}:{app.port}", *env, f"{app.image}:{version}", *app.command)
         docker("cp", "-", f"{name}:{app.data.rsplit('/', 1)[0] or '/'}", stdin=data or _empty_folder(app))
         docker("start", name)
         inst = Instance(app, name, url)
@@ -151,6 +209,6 @@ def log_in(browser: Browser, inst: Instance) -> dict:
         page.locator("input[type=text]:visible, input[type=email]:visible, input:not([type]):visible").first.fill(user)
         secret.fill(password)
         secret.press("Enter")
-        page.wait_for_url(lambda url: "login" not in url, timeout=30_000)
+        page.wait_for_url(lambda url: "login" not in url and "signin" not in url, timeout=30_000)
         settle(page)
         return context.storage_state()

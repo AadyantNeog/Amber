@@ -55,8 +55,17 @@
   };
 
   const css = (e) => {
+    // Counted from the nearest landmark, because apps add and remove wrappers near the top of the
+    // page even when nothing has changed.
     const parts = [];
     for (let n = e; n && n.nodeType === 1 && n !== document.documentElement; n = n.parentElement) {
+      const tag = n.tagName.toLowerCase();
+      const anchor = n.id && !/\d/.test(n.id) ? `[id=${JSON.stringify(n.id)}]`
+        : /^(main|nav|aside|header|footer|form|dialog)$/.test(tag) ? tag : '';
+      if (n !== e && anchor && document.querySelectorAll(anchor).length === 1) {
+        parts.unshift(anchor);
+        break;
+      }
       const same = [...(n.parentElement?.children || [])].filter((c) => c.tagName === n.tagName);
       parts.unshift(n.tagName.toLowerCase() + (same.length > 1 ? `:nth-of-type(${same.indexOf(n) + 1})` : ''));
     }
@@ -97,6 +106,10 @@
 
   const elements = () => [...document.querySelectorAll(SELECTOR)].filter(visible);
   const lines = () => (document.body?.innerText || '').split('\n').map(clean).filter(Boolean);
-  const owner = (node) => (node.nodeType === 1 ? node : node.parentElement)?.closest(SELECTOR);
+  // The control a click is meant for. Clicking a label means its checkbox or field.
+  const owner = (node) => {
+    const e = node.nodeType === 1 ? node : node.parentElement;
+    return e?.closest(SELECTOR) || e?.closest('label')?.control || null;
+  };
   return { SELECTOR, describe, elements, lines, owner, role, name };
 }

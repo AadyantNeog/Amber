@@ -1,0 +1,68 @@
+workflow: mealie-delete-recipe
+app: mealie
+inputs:
+  recipe: Tomato soup
+steps:
+- id: open
+  action: goto
+  value: /g/home/r/tomato-soup?edit=true
+  risk: read
+- id: click-delete
+  action: click
+  target:
+    locator:
+      role: button
+      name: Delete
+    fingerprint:
+      tag: button
+      role: button
+      name: Delete
+      text: Delete
+      type: button
+      cls: v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default error
+      neighbours: Delete JSON Close Save
+      css: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3)
+        > button:nth-of-type(1)
+      box:
+      - 854
+      - 245
+      - 103
+      - 36
+  risk: read
+  expect_url: /g/home/r/tomato-soup?edit=true
+  expect_text:
+  - ${recipe}
+  - Are you sure you want to delete this recipe?
+  - Delete Recipe
+- id: click-confirm
+  action: click
+  target:
+    locator:
+      role: button
+      name: Confirm
+    fingerprint:
+      tag: button
+      role: button
+      name: Confirm
+      text: Confirm
+      type: submit
+      cls: v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default error
+      heading: Note
+      neighbours: Cancel Confirm
+      css: '[id="app"] > div:nth-of-type(3) > div > div > div:nth-of-type(2) > button:nth-of-type(2)'
+      box:
+      - 767
+      - 484
+      - 107
+      - 36
+  risk: risky
+  expect_url: /g/home?orderBy=created_at
+  expect_text:
+  - Results
+  - Flat bread
+  allow_requests:
+  - DELETE /api/recipes/tomato-soup
+version: 1
+background: []
+reviewed_by: null
+history: []

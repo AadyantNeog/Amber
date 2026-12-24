@@ -1,0 +1,99 @@
+workflow: vikunja-prioritise-task
+app: vikunja
+inputs:
+  task_title: Book dentist
+steps:
+- id: open
+  action: goto
+  value: /projects/2
+  risk: read
+- id: click-book-dentist
+  action: click
+  target:
+    locator:
+      role: link
+      name: ${task_title}
+    fingerprint:
+      tag: a
+      role: link
+      name: ${task_title}
+      text: ${task_title}
+      cls: task-link
+      href: /tasks/1
+      heading: Household
+      neighbours: ${task_title} Pay invoice Pay insurance
+      css: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(1) > div > div:nth-of-type(2)
+        > span:nth-of-type(1) > a
+      box:
+      - 367
+      - 221
+      - 94
+      - 22
+  risk: read
+  expect_url: /tasks/{n}
+  expect_text:
+  - ${task_title}
+  - Description
+  - Comments
+- id: click-set-priority
+  action: click
+  target:
+    locator:
+      role: button
+      name: Set Priority
+    fingerprint:
+      tag: button
+      role: button
+      name: Set Priority
+      text: SET PRIORITY
+      type: button
+      cls: base-button base-button--type-button button is-outlined
+      heading: Comments
+      neighbours: MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET
+        COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE
+      css: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)
+      box:
+      - 956
+      - 408
+      - 284
+      - 34
+  risk: read
+  expect_url: /tasks/{n}
+  expect_text:
+  - ${task_title}
+  - Priority
+  - Unset
+- id: select-select
+  action: select
+  value: High
+  target:
+    locator:
+      css: main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2)
+        > select
+    fingerprint:
+      tag: select
+      role: combobox
+      text: Unset Low Medium High Urgent DO NOW
+      heading: ${task_title}
+      neighbours: Priority Unset Low Medium High Urgent DO NOW
+      css: main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2)
+        > select
+      box:
+      - 340
+      - 230
+      - 121
+      - 37
+  risk: write
+  expect_url: /tasks/{n}
+  expect_text:
+  - ${task_title}
+  - The task was saved successfully.
+  - Success
+  allow_requests:
+  - POST /api/v1/tasks/{n}
+version: 1
+background:
+- POST /api/v1/user/token
+- POST /api/v1/user/token/refresh
+reviewed_by: null
+history: []

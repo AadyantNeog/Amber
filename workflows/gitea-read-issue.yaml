@@ -1,0 +1,95 @@
+workflow: gitea-read-issue
+app: gitea
+inputs:
+  issue_title: Order firewood
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-amber-notes
+  action: click
+  target:
+    locator:
+      css: body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(8) > div:nth-of-type(2)
+        > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(2)
+    fingerprint:
+      tag: a
+      role: link
+      name: amber/notes
+      text: amber/notes
+      href: /amber/notes
+      neighbours: amber created repository amber/notes
+      css: body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(8) > div:nth-of-type(2)
+        > div:nth-of-type(1) > div > p:nth-of-type(1) > a:nth-of-type(2)
+      box:
+      - 234
+      - 913
+      - 79
+      - 19
+  risk: read
+  expect_url: /amber/notes
+  expect_text:
+  - README.md Initial commit
+  - Fork
+  - Household notes
+- id: click-issues-3
+  action: click
+  target:
+    locator:
+      role: link
+      name: Issues 3
+    fingerprint:
+      tag: a
+      role: link
+      name: Issues 3
+      text: Issues 3
+      cls: item
+      href: /amber/notes/issues
+      neighbours: Code Issues 3 Pull Requests Packages Projects Releases Wiki Activity Settings
+      css: body > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div > a:nth-of-type(2)
+      box:
+      - 112
+      - 120
+      - 118
+      - 43
+  risk: read
+  expect_url: /amber/notes/issues
+  expect_text:
+  - ${issue_title}
+  - Label
+  - Milestone
+- id: click-order-firewood
+  action: click
+  target:
+    locator:
+      role: link
+      name: ${issue_title}
+    fingerprint:
+      tag: a
+      role: link
+      name: ${issue_title}
+      text: ${issue_title}
+      cls: title gt-no-underline issue-title
+      href: /amber/notes/issues/2
+      heading: Labels Milestones
+      neighbours: '${issue_title} #2 opened by amber'
+      css: body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(2) >
+        div:nth-of-type(1) > a
+      box:
+      - 86
+      - 343
+      - 111
+      - 21
+  risk: write
+  expect_url: /amber/notes/issues/{n}
+  expect_text:
+  - Details to follow.
+  - No due date set.
+  - No dependencies set.
+  allow_requests:
+  - GET /amber/notes/issues/{n}/content-history/overview?_csrf={token}
+version: 1
+background: []
+reviewed_by: null
+history: []

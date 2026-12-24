@@ -1,0 +1,61 @@
+workflow: mealie-read-list
+app: mealie
+inputs:
+  list: Weekly shop
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-shopping-lists
+  action: click
+  target:
+    locator:
+      role: link
+      name: Shopping Lists
+    fingerprint:
+      tag: a
+      role: link
+      name: Shopping Lists
+      text: Shopping Lists
+      cls: v-list-item v-list-item--link theme--light
+      href: /shopping-lists
+      neighbours: Search Meal Planner Shopping Lists Timeline Categories Tags Tools
+      css: nav > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div > a
+      box:
+      - 8
+      - 266
+      - 224
+      - 40
+  risk: read
+  expect_url: /shopping-lists
+  expect_text:
+  - ${list}
+- id: click-weekly-shop
+  action: click
+  target:
+    locator:
+      role: link
+      name: ${list}
+    fingerprint:
+      tag: a
+      role: link
+      name: ${list}
+      text: ${list}
+      cls: my-2 left-border v-card v-card--link v-sheet theme--light
+      href: /shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8
+      neighbours: Party ${list}
+      css: main > div > div > section > a:nth-of-type(2)
+      box:
+      - 372
+      - 344
+      - 776
+      - 68
+  risk: read
+  expect_url: /shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8
+  expect_text:
+  - ${list}
+version: 1
+background: []
+reviewed_by: null
+history: []

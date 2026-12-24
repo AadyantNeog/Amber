@@ -1,0 +1,5734 @@
+[
+ {
+  "id": "vikunja/1.0.0/000",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/projects/2",
+  "locator": {
+   "role": "button",
+   "name": "Search"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Search",
+   "text": "SEARCH",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-primary has-no-shadow",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Household",
+   "neighbours": "SEARCH FILTERS",
+   "css": "main > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1155,
+    101,
+    80,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/000",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/admin/site-settings",
+  "locator": {
+   "role": "link",
+   "name": "Backups"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Backups",
+   "text": "Backups",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/admin/backups",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Site Settings Users Groups Backups",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    250,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/000",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings/staff",
+  "locator": {
+   "role": "button",
+   "name": "Reset all passwords"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Reset all passwords",
+   "text": "Reset all passwords",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Staff",
+   "neighbours": "Reset all passwords Invite people",
+   "css": "main > section > div > header > section > span > ul > li > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    908,
+    130,
+    200,
+    30
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/000",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Ribbed red metal (Dejan Krsmanovic, CC BY)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Ribbed red metal (Dejan Krsmanovic, CC BY)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Ribbed red metal (Dejan Krsmanovic, CC BY)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(10)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    796,
+    1966,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/000",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "test_id": "help-label-realm-settings:registrationAllowed"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:registrationAllowed",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:registrationAllowed",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Login screen customization",
+   "neighbours": "User registration",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    428,
+    309,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/001",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "button",
+   "name": "The Rest of This Week"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "The Rest of This Week",
+   "text": "The Rest of This Week",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Custom Today Last Week This Week The Rest of This Week Next Week Next 7 Days Last Month This Month The Rest of This Month Next Month Next 30 Days This Year The ",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(1) > button:nth-of-type(5)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    325,
+    367,
+    32,
+    124
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/001",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/group",
+  "locator": {
+   "role": "checkbox",
+   "name": "Show nutrition information"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Show nutrition information",
+   "text": "",
+   "type": "checkbox",
+   "id": "input-119",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "These items are shared within your group. Editing one of them will change it for",
+   "neighbours": "Show nutrition information",
+   "css": "main > div > div > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    372,
+    775,
+    24,
+    24
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/001",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/dashboard",
+  "locator": {
+   "role": "link",
+   "name": "Ghost-CLI"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Ghost-CLI",
+   "text": "Ghost-CLI",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "https://docs.ghost.org/update",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Critical security update available: update Ghost as soon as possible using Ghost-CLI or Docker. See the security advisories for details.",
+   "css": "body > div:nth-of-type(2) > aside > article > div > a:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    522,
+    15,
+    68,
+    17
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/001",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user",
+  "locator": {
+   "role": "button",
+   "name": "Change scope level of twitter, current scope is local"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Change scope level of twitter, current scope is local",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "button-vue button-vue--icon-only button-vue--vue-tertiary action-item__menutoggle",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Details",
+   "neighbours": "Twitter",
+   "css": "[id=\"personal-settings\"] > div:nth-of-type(10) > section > div:nth-of-type(1) > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1016,
+    620,
+    44,
+    44
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/001",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "test_id": "help-label-realm-settings:rememberMe"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:rememberMe",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:rememberMe",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Login screen customization",
+   "neighbours": "Remember me",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    413,
+    407,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/002",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "button",
+   "name": "This Year"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "This Year",
+   "text": "This Year",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Custom Today Last Week This Week The Rest of This Week Next Week Next 7 Days Last Month This Month The Rest of This Month Next Month Next 30 Days This Year The ",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(1) > button:nth-of-type(13)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    325,
+    1013,
+    32,
+    59
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/002",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/group",
+  "locator": {
+   "role": "textbox",
+   "name": "First day of the week"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "First day of the week",
+   "text": "",
+   "type": "text",
+   "id": "input-108",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "These items are shared within your group. Editing one of them will change it for",
+   "neighbours": "Sunday",
+   "css": "main > div > div > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    461,
+    446,
+    659,
+    32
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/002",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings/general",
+  "locator": {
+   "role": "link",
+   "name": "Settings"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Settings",
+   "text": "Settings",
+   "type": "",
+   "id": "ember41",
+   "name_attr": "",
+   "cls": "ember-view",
+   "test_id": "",
+   "href": "#/settings/",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Settings General",
+   "css": "main > section > div:nth-of-type(1) > header > div > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    368,
+    87,
+    55,
+    24
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/002",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Flippity floppity (Hannes Fritz, CC BY-SA)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Flippity floppity (Hannes Fritz, CC BY-SA)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Flippity floppity (Hannes Fritz, CC BY-SA)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(13)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    604,
+    2078,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/002",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/users",
+  "locator": {
+   "role": "button",
+   "name": "Actions"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Actions",
+   "text": "",
+   "type": "button",
+   "id": "pf-dropdown-toggle-id-17",
+   "name_attr": "",
+   "cls": "pf-c-dropdown__toggle pf-m-plain",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Users",
+   "neighbours": "amber — — — —",
+   "css": "[id=\"pf-tab-section-/master/users/list-list\"] > table > tbody > tr > td:nth-of-type(7) > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1232,
+    351,
+    48,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/003",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "button",
+   "name": "Next Week"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Next Week",
+   "text": "Next Week",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Custom Today Last Week This Week The Rest of This Week Next Week Next 7 Days Last Month This Month The Rest of This Month Next Month Next 30 Days This Year The ",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(1) > button:nth-of-type(6)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    325,
+    491,
+    32,
+    59
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/003",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/g/home/r/tomato-soup?edit=true",
+  "locator": {
+   "role": "link",
+   "name": "Parse"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Parse",
+   "text": "Parse",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "mb-1 v-btn v-btn--disabled v-btn--has-bg v-btn--router theme--light v-size--default",
+   "test_id": "",
+   "href": "/g/home/r/tomato-soup/ingredient-parser",
+   "title": "",
+   "placeholder": "",
+   "heading": "Ingredients",
+   "neighbours": "Parse Bulk Add New",
+   "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > span:nth-of-type(1) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    938,
+    785,
+    98,
+    36
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/003",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings",
+  "locator": {
+   "role": "link",
+   "name": "Integrations Make Ghost work with apps and tools"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Integrations Make Ghost work with apps and tools",
+   "text": "Integrations Make Ghost work with apps and tools",
+   "type": "",
+   "id": "ember34",
+   "name_attr": "",
+   "cls": "ember-view gh-setting-group",
+   "test_id": "",
+   "href": "#/settings/integrations/",
+   "title": "",
+   "placeholder": "",
+   "heading": "Settings",
+   "neighbours": "Integrations Make Ghost work with apps and tools Code injection Add code to your publication Labs Testing ground for new features History View system event log",
+   "css": "main > section > section > div:nth-of-type(6) > a:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    368,
+    763,
+    272,
+    72
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/003",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/apps/photos/",
+  "locator": {
+   "role": "link",
+   "name": "Open the full size \"Birdie.jpg\" image"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Open the full size \"Birdie.jpg\" image",
+   "text": "Birdie.jpg",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "file",
+   "test_id": "",
+   "href": "http://127.0.0.1:60526/remote.php/dav/files/amber/Photos/Birdie.jpg",
+   "title": "",
+   "placeholder": "",
+   "heading": "December 2026",
+   "neighbours": "December 2026 Frog.jpg Birdie.jpg Nextcloud.png Gorilla.jpg Library.jpg Nextcloud community.jpg Toucan.jpg Steps.jpg Vineyard.jpg Nextcloud intro.mp4",
+   "css": "[id=\"app-content-vue\"] > div > div:nth-of-type(2) > div > div > ul > li:nth-of-type(3) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    687,
+    191,
+    309,
+    205
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/003",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/users",
+  "locator": {
+   "css": "[id=\"users:title-bottom-toggle\"]"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Items per page",
+   "text": "",
+   "type": "button",
+   "id": "users:title-bottom-toggle",
+   "name_attr": "",
+   "cls": "pf-c-options-menu__toggle-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Users",
+   "neighbours": "1 - 1",
+   "css": "[id=\"users:title-bottom-pagination\"] > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1114,
+    428,
+    30,
+    33
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/004",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Move"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Move",
+   "text": "MOVE",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(11)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    694,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/004",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/",
+  "locator": {
+   "role": "link",
+   "name": "Meal Planner"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Meal Planner",
+   "text": "Meal Planner",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/group/mealplan/planner/view",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Search Meal Planner Shopping Lists Timeline Categories Tags Tools",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    226,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/004",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/dashboard",
+  "locator": {
+   "role": "link",
+   "name": "security advisories"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "security advisories",
+   "text": "security advisories",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "https://github.com/TryGhost/Ghost/security/advisories",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Critical security update available: update Ghost as soon as possible using Ghost-CLI or Docker. See the security advisories for details.",
+   "css": "body > div:nth-of-type(2) > aside > article > div > a:nth-of-type(3)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    722,
+    15,
+    126,
+    17
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/004",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/apps/dashboard/",
+  "locator": {
+   "role": "button",
+   "name": "Next"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Next",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "next button-vue button-vue--icon-only button-vue--vue-tertiary-no-background",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Recommended files",
+   "neighbours": "",
+   "css": "[id=\"firstrunwizard\"] > div:nth-of-type(2) > button:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1234,
+    226,
+    44,
+    448
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/004",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "test_id": "help-label-realm-settings:resetPasswordAllowed"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:resetPasswordAllowed",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:resetPasswordAllowed",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Login screen customization",
+   "neighbours": "Forgot password",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    427,
+    358,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/005",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Set Repeating Interval"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Set Repeating Interval",
+   "text": "SET REPEATING INTERVAL",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(16)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    938,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/005",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/",
+  "locator": {
+   "role": "link",
+   "name": "Search"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Search",
+   "text": "Search",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/g/home",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Search Meal Planner Shopping Lists Timeline Categories Tags Tools",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    186,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/005",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings/design",
+  "locator": {
+   "role": "link",
+   "name": "Site design"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Site design",
+   "text": "Site design",
+   "type": "",
+   "id": "ember7",
+   "name_attr": "",
+   "cls": "active ember-view gh-nav-menu-title",
+   "test_id": "",
+   "href": "#/settings/design/",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Site design Brand Site-wide Homepage Post",
+   "css": "body > div:nth-of-type(2) > div > nav:nth-of-type(1) > div > section > div:nth-of-type(1) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    16,
+    166,
+    327,
+    34
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/005",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Sea spray (Hannes Fritz, CC BY-SA)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Sea spray (Hannes Fritz, CC BY-SA)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Sea spray (Hannes Fritz, CC BY-SA)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(15)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    988,
+    2078,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/005",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "test_id": "help-label-realm-settings:userManagedAccess"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:userManagedAccess",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:userManagedAccess",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "master",
+   "neighbours": "User-managed access",
+   "css": "form > div:nth-of-type(7) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    314,
+    739,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/006",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Set Due Date"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Set Due Date",
+   "text": "SET DUE DATE",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(12)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    770,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/006",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/group/mealplan/planner/view",
+  "locator": {
+   "role": "tab",
+   "name": "Edit"
+  },
+  "element": {
+   "tag": "a",
+   "role": "tab",
+   "name": "Edit",
+   "text": "Edit",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-tab",
+   "test_id": "",
+   "href": "/group/mealplan/planner/edit",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Meal Planner Edit",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > a:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    382,
+    104,
+    90,
+    48
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/006",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/editor/post",
+  "locator": {
+   "role": "button",
+   "name": "Heading 2"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Heading 2",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dib dim-lite link h9 w9 nudge-top--1",
+   "test_id": "",
+   "href": "",
+   "title": "Heading 2",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add feature image",
+   "css": "main > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(1) > article > div:nth-of-type(2) > ul > li:nth-of-type(3) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    -657,
+    367,
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/006",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Cetonia aurata take off composition (Bernie, Public Domain)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Cetonia aurata take off composition (Bernie, Public Domain)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Cetonia aurata take off composition (Bernie, Public Domain)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(9)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    604,
+    1966,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/006",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/users/add-user",
+  "locator": {
+   "test_id": "create-user"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Create",
+   "text": "Create",
+   "type": "submit",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-button pf-m-primary pf-m-disabled",
+   "test_id": "create-user",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Create user",
+   "neighbours": "Create Cancel",
+   "css": "form > div:nth-of-type(8) > div > div > button",
+   "disabled": true,
+   "editable": false,
+   "box": [
+    480,
+    700,
+    80,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/007",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/projects/2/settings/edit",
+  "locator": {
+   "role": "button",
+   "name": "2"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "2",
+   "text": "2",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button editor-toolbar__button v-popper--has-tooltip",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "1 2 3",
+   "css": "[id=\"projectdescription\"] > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    382,
+    426,
+    32,
+    32
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/007",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/g/home > Create",
+  "locator": {
+   "role": "link",
+   "name": "Create Create a recipe manually"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Create Create a recipe manually",
+   "text": "Create Create a recipe manually",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/g/home/r/create/new",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Import Import a recipe by URL Create Create a recipe manually Cookbook Create a new cookbook",
+   "css": "[id=\"app\"] > div:nth-of-type(2) > div > a:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    23,
+    240,
+    283,
+    56
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/007",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings/design",
+  "locator": {
+   "role": "link",
+   "name": "Change theme"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Change theme",
+   "text": "",
+   "type": "",
+   "id": "ember16",
+   "name_attr": "",
+   "cls": "ember-view",
+   "test_id": "",
+   "href": "#/settings/design/change-theme/",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Change theme Current: casper - v5.6.0",
+   "css": "body > div:nth-of-type(2) > div > nav:nth-of-type(1) > div > section > div:nth-of-type(2) > div > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    0,
+    822,
+    359,
+    60
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/007",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Waxing crescent moon (NASA, Public Domain)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Waxing crescent moon (NASA, Public Domain)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Waxing crescent moon (NASA, Public Domain)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(18)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    796,
+    2190,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/007",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/clients",
+  "locator": {
+   "role": "button",
+   "name": "Global navigation"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Global navigation",
+   "text": "",
+   "type": "button",
+   "id": "nav-toggle",
+   "name_attr": "",
+   "cls": "pf-c-button pf-m-plain",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "amber",
+   "css": "header > div:nth-of-type(1) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    16,
+    18,
+    40,
+    41
+   ]
+  }
+ },
+ {
+  "id": "vikunja/0.24.6/008",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "0.24.6",
+  "page": "/",
+  "locator": {
+   "role": "textbox",
+   "name": "Add a new task…"
+  },
+  "element": {
+   "tag": "textarea",
+   "role": "textbox",
+   "name": "Add a new task…",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "add-task-textarea input textarea-empty",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Add a new task…",
+   "heading": "Good Evening amber!",
+   "neighbours": "ADD",
+   "css": "main > div > div:nth-of-type(1) > div > p:nth-of-type(1) > textarea",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    324,
+    135,
+    850,
+    40
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/008",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/",
+  "locator": {
+   "role": "link",
+   "name": "Tags"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Tags",
+   "text": "Tags",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/g/home/recipes/tags",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Search Meal Planner Shopping Lists Timeline Categories Tags Tools",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    386,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/008",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings/design",
+  "locator": {
+   "role": "button",
+   "name": "Post"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Post",
+   "text": "Post",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "gh-nav-design-tab",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Site design Brand Site-wide Homepage Post",
+   "css": "body > div:nth-of-type(2) > div > nav:nth-of-type(1) > div > section > div:nth-of-type(1) > div > button:nth-of-type(4)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    0,
+    313,
+    359,
+    36
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/008",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/apps/dashboard/",
+  "locator": {
+   "role": "link",
+   "name": "Open settings menu"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Open settings menu",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "header-menu__trigger",
+   "test_id": "",
+   "href": "#",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Dashboard Files Photos Activity",
+   "css": "[id=\"user-menu\"] > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1218,
+    0,
+    50,
+    50
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/008",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "test_id": "cancel"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Cancel",
+   "text": "Cancel",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-button pf-m-link",
+   "test_id": "cancel",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Create client",
+   "neighbours": "Next Back Cancel",
+   "css": "footer > button:nth-of-type(3)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    753,
+    816,
+    81,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/009",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/projects/2/settings/share",
+  "locator": {
+   "role": "combobox",
+   "name": "Permission"
+  },
+  "element": {
+   "tag": "select",
+   "role": "combobox",
+   "name": "Permission",
+   "text": "Read only Read & write Admin",
+   "type": "",
+   "id": "linkShareRight",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Household",
+   "neighbours": "Permission Read only Read & write Admin",
+   "css": "body > section > div > div > div > div > div > div > div:nth-of-type(3) > div > div > div:nth-of-type(1) > div > div > select",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    353,
+    510,
+    149,
+    37
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/009",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/admin/site-settings",
+  "locator": {
+   "role": "link",
+   "name": "Groups"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Groups",
+   "text": "Groups",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/admin/manage/groups",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Site Settings Users Groups Backups",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    210,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/009",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/editor/post",
+  "locator": {
+   "role": "button",
+   "name": "Link"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Link",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dib dim-lite link h9 w9 nudge-top--1",
+   "test_id": "",
+   "href": "",
+   "title": "Link",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add feature image",
+   "css": "main > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(1) > article > div:nth-of-type(2) > ul > li:nth-of-type(7) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    -542,
+    367,
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/009",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "checkbox",
+   "name": "Allow username autocompletion to users within the same groups and limit system address books to users in the same groups"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Allow username autocompletion to users within the same groups and limit system address books to users in the same groups",
+   "text": "",
+   "type": "checkbox",
+   "id": "shareapi_restrict_user_enumeration_to_group",
+   "name_attr": "shareapi_restrict_user_enumeration_to_group",
+   "cls": "checkbox",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Sharing",
+   "neighbours": "Allow username autocompletion to users within the same groups and limit system address books to users in the same groups",
+   "css": "[id=\"shareapi_restrict_user_enumeration_to_group_setting\"] > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    -9992,
+    715,
+    1,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/009",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "test_id": "help-label-realm-settings:authentication"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:authentication",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:authentication",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Template",
+   "neighbours": "From display name",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    440,
+    401,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/010",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/user/settings/general",
+  "locator": {
+   "role": "checkbox",
+   "name": "Send me reminders for tasks via Email"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Send me reminders for tasks via Email",
+   "text": "",
+   "type": "checkbox",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Send me reminders for tasks via Email",
+   "css": "main > div > div > section > div > div > div > div:nth-of-type(3) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    582,
+    335,
+    13,
+    13
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/010",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/user/profile",
+  "locator": {
+   "role": "link",
+   "name": "Manage Data Manage your Food and Units (more options coming soon) Manage Data"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Manage Data Manage your Food and Units (more options coming soon) Manage Data",
+   "text": "Manage Data Manage your Food and Units (more options coming soon) Manage Data",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "d-flex flex-column v-card v-card--link v-sheet v-sheet--outlined theme--light",
+   "test_id": "",
+   "href": "/group/data/foods",
+   "title": "",
+   "placeholder": "",
+   "heading": "Group",
+   "neighbours": "Group Settings Manage your common group settings like mealplan and privacy settings. Group Settings Cookbooks Manage a collection of recipe categories and gener",
+   "css": "main > div > div > section:nth-of-type(4) > section > div:nth-of-type(6) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    772,
+    1427,
+    496,
+    179
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/010",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/editor/post",
+  "locator": {
+   "role": "button",
+   "name": "Heading 3"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Heading 3",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dib dim-lite link h9 w9 nudge-top--1",
+   "test_id": "",
+   "href": "",
+   "title": "Heading 3",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add feature image",
+   "css": "main > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(1) > article > div:nth-of-type(2) > ul > li:nth-of-type(4) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    -621,
+    367,
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/010",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Roulette (Hannes Fritz, CC BY-SA)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Roulette (Hannes Fritz, CC BY-SA)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Roulette (Hannes Fritz, CC BY-SA)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(14)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    796,
+    2078,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/010",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/users",
+  "locator": {
+   "role": "textbox",
+   "name": "search"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "search",
+   "text": "",
+   "type": "text",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-text-input-group__text-input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Search user",
+   "heading": "Users",
+   "neighbours": "Default search",
+   "css": "[id=\"pf-tab-section-/master/users/list-list\"] > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div > span > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    484,
+    248,
+    210,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/011",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "button",
+   "name": "Last Month"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Last Month",
+   "text": "Last Month",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Custom Today Last Week This Week The Rest of This Week Next Week Next 7 Days Last Month This Month The Rest of This Month Next Month Next 30 Days This Year The ",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(1) > button:nth-of-type(8)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    325,
+    631,
+    32,
+    59
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/011",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/admin/site-settings",
+  "locator": {
+   "role": "link",
+   "name": "Users"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Users",
+   "text": "Users",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/admin/manage/users",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Site Settings Users Groups Backups",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    170,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/011",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/dashboard",
+  "locator": {
+   "role": "link",
+   "name": "Docker"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Docker",
+   "text": "Docker",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "https://docs.ghost.org/install/docker#updating-ghost",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Critical security update available: update Ghost as soon as possible using Ghost-CLI or Docker. See the security advisories for details.",
+   "css": "body > div:nth-of-type(2) > aside > article > div > a:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    612,
+    15,
+    47,
+    17
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/011",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin",
+  "locator": {
+   "role": "link",
+   "name": "Select tag …"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Select tag …",
+   "text": "Select tag …",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "select2-choice select2-default",
+   "test_id": "",
+   "href": "javascript:void(0)",
+   "title": "",
+   "placeholder": "",
+   "heading": "Collaborative tags",
+   "neighbours": "Collaborative tags Collaborative tags are available for all users. Restricted tags are visible to users but cannot be assigned by them. Invisible tags are for i",
+   "css": "[id=\"systemtags\"] > div:nth-of-type(1) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    338,
+    1249,
+    400,
+    44
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/011",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "test_id": "next"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Next",
+   "text": "Next",
+   "type": "submit",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-button pf-m-primary",
+   "test_id": "next",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Create client",
+   "neighbours": "Next Back Cancel",
+   "css": "footer > button:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    588,
+    816,
+    66,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/012",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "button",
+   "name": "Next Month"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Next Month",
+   "text": "Next Month",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Custom Today Last Week This Week The Rest of This Week Next Week Next 7 Days Last Month This Month The Rest of This Month Next Month Next 30 Days This Year The ",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(1) > button:nth-of-type(11)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    325,
+    873,
+    32,
+    59
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/012",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/group",
+  "locator": {
+   "role": "checkbox",
+   "name": "Show recipe assets"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Show recipe assets",
+   "text": "",
+   "type": "checkbox",
+   "id": "input-121",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "These items are shared within your group. Editing one of them will change it for",
+   "neighbours": "Show recipe assets",
+   "css": "main > div > div > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    372,
+    859,
+    24,
+    24
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/012",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings",
+  "locator": {
+   "role": "button",
+   "name": "About Ghost"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "About Ghost",
+   "text": "About Ghost",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "gh-btn gh-btn-with-notification",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Settings",
+   "neighbours": "Settings About Ghost",
+   "css": "main > section > div > header > section > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1121,
+    82,
+    111,
+    34
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/012",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "checkbox",
+   "name": "Allow users on this server to send shares to groups on other servers"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Allow users on this server to send shares to groups on other servers",
+   "text": "",
+   "type": "checkbox",
+   "id": "checkbox-radio-switch-ggxmy",
+   "name_attr": "",
+   "cls": "checkbox-radio-switch__input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Federated Cloud Sharing",
+   "neighbours": "Allow users on this server to send shares to groups on other servers",
+   "css": "[id=\"app-content\"] > div:nth-of-type(3) > span:nth-of-type(3) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    338,
+    1255,
+    36,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/012",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/users/add-user",
+  "locator": {
+   "role": "textbox",
+   "name": "Reset Actions"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Reset Actions",
+   "text": "",
+   "type": "text",
+   "id": "requiredActions-actions-select-multi-typeahead-typeahead",
+   "name_attr": "",
+   "cls": "pf-c-form-control pf-c-select__toggle-typeahead",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Select action",
+   "heading": "Create user",
+   "neighbours": "Required user actions",
+   "css": "form > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    480,
+    236,
+    728,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/013",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "textbox",
+   "name": "From"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "From",
+   "text": "",
+   "type": "text",
+   "id": "",
+   "name_attr": "",
+   "cls": "input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "From",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(2) > label:nth-of-type(1) > div > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    342,
+    203,
+    22,
+    36
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/013",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/user/profile",
+  "locator": {
+   "role": "link",
+   "name": "Webhooks Set up webhooks that trigger on days that you have mealplans scheduled. Manage Webhooks"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Webhooks Set up webhooks that trigger on days that you have mealplans scheduled. Manage Webhooks",
+   "text": "Webhooks Set up webhooks that trigger on days that you have mealplans scheduled. Manage Webhooks",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "d-flex flex-column v-card v-card--link v-sheet v-sheet--outlined theme--light",
+   "test_id": "",
+   "href": "/group/webhooks",
+   "title": "",
+   "placeholder": "",
+   "heading": "Group",
+   "neighbours": "Group Settings Manage your common group settings like mealplan and privacy settings. Group Settings Cookbooks Manage a collection of recipe categories and gener",
+   "css": "main > div > div > section:nth-of-type(4) > section > div:nth-of-type(4) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    772,
+    1224,
+    496,
+    179
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/013",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/editor/post",
+  "locator": {
+   "role": "button",
+   "name": "Bold"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Bold",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dib dim-lite link h9 w9 nudge-top--1",
+   "test_id": "",
+   "href": "",
+   "title": "Bold",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add feature image",
+   "css": "main > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(1) > article > div:nth-of-type(2) > ul > li:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    -727,
+    367,
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/013",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user",
+  "locator": {
+   "role": "button",
+   "name": "Email options"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Email options",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "button-vue button-vue--icon-only button-vue--vue-tertiary action-item__menutoggle",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Details",
+   "neighbours": "Primary email for password reset and notifications",
+   "css": "[id=\"personal-settings\"] > div:nth-of-type(4) > section > div:nth-of-type(2) > div > div > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1207,
+    142,
+    30,
+    30
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/013",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "role": "button",
+   "name": "General Settings"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "General Settings",
+   "text": "General Settings",
+   "type": "",
+   "id": "generalSettings",
+   "name_attr": "",
+   "cls": "pf-c-wizard__nav-link pf-m-current",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Create client",
+   "neighbours": "General Settings Capability config Login settings",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > div > div > div > nav > ol > li:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    370,
+    260,
+    169,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/014",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/filters/new",
+  "locator": {
+   "role": "textbox",
+   "name": "Type to add a new label…"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Type to add a new label…",
+   "text": "",
+   "type": "text",
+   "id": "",
+   "name_attr": "",
+   "cls": "input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Type to add a new label…",
+   "heading": "",
+   "neighbours": "Labels",
+   "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(10) > div > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    374,
+    1421,
+    532,
+    24
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/014",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/user/profile/edit",
+  "locator": {
+   "role": "textbox",
+   "name": "Username"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Username",
+   "text": "",
+   "type": "text",
+   "id": "input-116",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Username",
+   "css": "main > div > div > section:nth-of-type(1) > article > div > article > div:nth-of-type(1) > form > div:nth-of-type(1) > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    389,
+    443,
+    742,
+    32
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/014",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/editor/post",
+  "locator": {
+   "role": "button",
+   "name": "Italic"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Italic",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dib dim-lite link h9 w9 nudge-top--1",
+   "test_id": "",
+   "href": "",
+   "title": "Italic",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add feature image",
+   "css": "main > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(1) > article > div:nth-of-type(2) > ul > li:nth-of-type(2) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    -692,
+    367,
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/014",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Rhythm and blues (Zoltán Vörös, CC BY)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Rhythm and blues (Zoltán Vörös, CC BY)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Rhythm and blues (Zoltán Vörös, CC BY)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(7)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    988,
+    1854,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/014",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/authentication",
+  "locator": {
+   "css": "[id=\"authentication:title-bottom-toggle\"]"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Items per page",
+   "text": "",
+   "type": "button",
+   "id": "authentication:title-bottom-toggle",
+   "name_attr": "",
+   "cls": "pf-c-options-menu__toggle-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Authentication",
+   "neighbours": "1 - 7",
+   "css": "[id=\"authentication:title-bottom-pagination\"] > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1114,
+    707,
+    30,
+    33
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/015",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/",
+  "locator": {
+   "role": "link",
+   "name": "Overview"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Overview",
+   "text": "Overview",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "router-link-active router-link-exact-active",
+   "test_id": "",
+   "href": "/",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Overview Upcoming Projects Labels Teams",
+   "css": "aside > nav:nth-of-type(1) > menu > li:nth-of-type(1) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    0,
+    80,
+    300,
+    44
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/015",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/",
+  "locator": {
+   "role": "link",
+   "name": "Settings"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Settings",
+   "text": "Settings",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/admin/site-settings",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Settings Language Dark Mode",
+   "css": "nav > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    768,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/015",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings/design",
+  "locator": {
+   "role": "button",
+   "name": "Homepage"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Homepage",
+   "text": "Homepage",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "gh-nav-design-tab",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Site design Brand Site-wide Homepage Post",
+   "css": "body > div:nth-of-type(2) > div > nav:nth-of-type(1) > div > section > div:nth-of-type(1) > div > button:nth-of-type(3)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    0,
+    277,
+    359,
+    36
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/015",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/apps/photos/",
+  "locator": {
+   "role": "link",
+   "name": "Photos settings"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Photos settings",
+   "text": "Photos settings",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "app-navigation-entry-link",
+   "test_id": "",
+   "href": "#",
+   "title": "Photos settings",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "All media Photos Videos Albums Collaborative albums People Folders Favorites On this day Shared with you Tags Places Map Photos settings",
+   "css": "[id=\"app-navigation-item-gtfnj\"] > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    848,
+    300,
+    44
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/015",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/authentication",
+  "locator": {
+   "css": "[id=\"authentication:title-top-toggle\"]"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Items per page",
+   "text": "",
+   "type": "button",
+   "id": "authentication:title-top-toggle",
+   "name_attr": "",
+   "cls": "pf-c-options-menu__toggle-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Authentication",
+   "neighbours": "1 - 7",
+   "css": "[id=\"authentication:title-top-pagination\"] > div:nth-of-type(2) > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1138,
+    249,
+    30,
+    33
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/016",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Set Priority"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Set Priority",
+   "text": "SET PRIORITY",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    408,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/016",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/g/home/r/tomato-soup?edit=true",
+  "locator": {
+   "role": "textbox",
+   "name": "Original URL"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Original URL",
+   "text": "",
+   "type": "text",
+   "id": "input-342",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Note",
+   "neighbours": "Original URL",
+   "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    276,
+    1455,
+    968,
+    32
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/016",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/editor/post",
+  "locator": {
+   "role": "button",
+   "name": "Quote"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Quote",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dib dim-lite link h9 w9 nudge-top--1",
+   "test_id": "",
+   "href": "",
+   "title": "Quote",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add feature image",
+   "css": "main > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(1) > article > div:nth-of-type(2) > ul > li:nth-of-type(6) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    -577,
+    367,
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/016",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/users",
+  "locator": {
+   "role": "link",
+   "name": "Active users"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Active users",
+   "text": "Active users",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "app-navigation-entry-link",
+   "test_id": "",
+   "href": "/settings/users",
+   "title": "Active users",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add group Active users 1 Admins 1",
+   "css": "[id=\"everyone\"] > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    16,
+    166,
+    240,
+    44
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/016",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/client-scopes",
+  "locator": {
+   "role": "link",
+   "name": "web-origins"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "web-origins",
+   "text": "web-origins",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "http://127.0.0.1:54572/admin/master/console/#/master/client-scopes/385b07e6-f53b-40e8-8560-d1f1dfea5de3/settings",
+   "title": "",
+   "placeholder": "",
+   "heading": "Client scopes",
+   "neighbours": "web-origins Default OpenID Connect — OpenID Connect scope for add allowed web origins to the access token",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > table > tbody > tr:nth-of-type(10) > td:nth-of-type(2) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    350,
+    840,
+    74,
+    18
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/017",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "button",
+   "name": "The Rest of This Month"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "The Rest of This Month",
+   "text": "The Rest of This Month",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Custom Today Last Week This Week The Rest of This Week Next Week Next 7 Days Last Month This Month The Rest of This Month Next Month Next 30 Days This Year The ",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(1) > button:nth-of-type(10)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    325,
+    749,
+    32,
+    124
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/017",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/user/profile/edit",
+  "locator": {
+   "role": "textbox",
+   "name": "Full Name"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Full Name",
+   "text": "",
+   "type": "text",
+   "id": "input-119",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Full Name",
+   "css": "main > div > div > section:nth-of-type(1) > article > div > article > div:nth-of-type(1) > form > div:nth-of-type(2) > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    389,
+    513,
+    742,
+    32
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/017",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/editor/post",
+  "locator": {
+   "role": "button",
+   "name": "Create snippet"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Create snippet",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dib dim-lite link h9 w9 nudge-top--1",
+   "test_id": "",
+   "href": "",
+   "title": "Create snippet",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Add feature image",
+   "css": "main > div:nth-of-type(1) > section > div:nth-of-type(1) > div:nth-of-type(1) > article > div:nth-of-type(2) > ul > li:nth-of-type(9) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    -498,
+    367,
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/017",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user/theming",
+  "locator": {
+   "role": "button",
+   "name": "Butterfly wing scale (Anatoly Mikhaltsov, CC BY-SA)"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Butterfly wing scale (Anatoly Mikhaltsov, CC BY-SA)",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "background background__shipped",
+   "test_id": "",
+   "href": "",
+   "title": "Butterfly wing scale (Anatoly Mikhaltsov, CC BY-SA)",
+   "placeholder": "",
+   "heading": "Background",
+   "neighbours": "Custom background Default background Change color No background",
+   "css": "[id=\"app-content\"] > section > div:nth-of-type(3) > div > button:nth-of-type(8)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    412,
+    1966,
+    176,
+    96
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/017",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "test_id": "general-tab-save"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Save",
+   "text": "Save",
+   "type": "submit",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-button pf-m-primary",
+   "test_id": "general-tab-save",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "master",
+   "neighbours": "Save Revert",
+   "css": "form > div:nth-of-type(9) > div > div > button:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    480,
+    892,
+    67,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/018",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/projects",
+  "locator": {
+   "role": "checkbox",
+   "name": "Show Archived"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Show Archived",
+   "text": "",
+   "type": "checkbox",
+   "id": "fancycheckbox_95rci56",
+   "name_attr": "",
+   "cls": "is-sr-only",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Show Archived",
+   "css": "main > div > header > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    324,
+    95,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/018",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/",
+  "locator": {
+   "role": "button",
+   "name": "Tools"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Tools",
+   "text": "Tools",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-btn v-btn--is-elevated v-btn--has-bg theme--dark v-size--small accent",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Categories Tags Tools Foods Created",
+   "css": "form > div:nth-of-type(2) > div:nth-of-type(3) > span > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    509,
+    168,
+    82,
+    28
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/018",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings",
+  "locator": {
+   "role": "link",
+   "name": "Email newsletter Customize emails and set email addresses"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Email newsletter Customize emails and set email addresses",
+   "text": "Email newsletter Customize emails and set email addresses",
+   "type": "",
+   "id": "ember32",
+   "name_attr": "",
+   "cls": "ember-view gh-setting-group",
+   "test_id": "",
+   "href": "#/settings/newsletters/",
+   "title": "",
+   "placeholder": "",
+   "heading": "Settings",
+   "neighbours": "Membership Access, subscription, and pricing options Email newsletter Customize emails and set email addresses Analytics Decide what data you collect",
+   "css": "main > section > section > div:nth-of-type(4) > a:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    664,
+    536,
+    272,
+    72
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/018",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/apps/photos/",
+  "locator": {
+   "role": "link",
+   "name": "Open the full size \"Nextcloud.png\" image"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Open the full size \"Nextcloud.png\" image",
+   "text": "Nextcloud.png",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "file",
+   "test_id": "",
+   "href": "http://127.0.0.1:60526/remote.php/dav/files/amber/Nextcloud.png",
+   "title": "",
+   "placeholder": "",
+   "heading": "December 2026",
+   "neighbours": "December 2026 Frog.jpg Birdie.jpg Nextcloud.png Gorilla.jpg Library.jpg Nextcloud community.jpg Toucan.jpg Steps.jpg Vineyard.jpg Nextcloud intro.mp4",
+   "css": "[id=\"app-content-vue\"] > div > div:nth-of-type(2) > div > div > ul > li:nth-of-type(4) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1001,
+    191,
+    205,
+    205
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/018",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "test_id": "help-label-clients:acrToLoAMapping"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "clients:acrToLoAMapping",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-clients:acrToLoAMapping",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "master",
+   "neighbours": "ACR to LoA Mapping",
+   "css": "form > div:nth-of-type(6) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    314,
+    611,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/019",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/filters/new",
+  "locator": {
+   "role": "checkbox",
+   "name": "Include Tasks which don't have a value set"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Include Tasks which don't have a value set",
+   "text": "",
+   "type": "checkbox",
+   "id": "fancycheckbox_dg3trfw",
+   "name_attr": "",
+   "cls": "is-sr-only",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Include Tasks which don't have a value set",
+   "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    369,
+    587,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/019",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/user/profile/edit",
+  "locator": {
+   "role": "textbox",
+   "name": "Email"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Email",
+   "text": "",
+   "type": "text",
+   "id": "input-122",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Email",
+   "css": "main > div > div > section:nth-of-type(1) > article > div > article > div:nth-of-type(1) > form > div:nth-of-type(3) > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    389,
+    583,
+    742,
+    32
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/019",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings",
+  "locator": {
+   "role": "link",
+   "name": "Code injection Add code to your publication"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Code injection Add code to your publication",
+   "text": "Code injection Add code to your publication",
+   "type": "",
+   "id": "ember35",
+   "name_attr": "",
+   "cls": "ember-view gh-setting-group",
+   "test_id": "",
+   "href": "#/settings/code-injection/",
+   "title": "",
+   "placeholder": "",
+   "heading": "Settings",
+   "neighbours": "Integrations Make Ghost work with apps and tools Code injection Add code to your publication Labs Testing ground for new features History View system event log",
+   "css": "main > section > section > div:nth-of-type(6) > a:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    664,
+    763,
+    272,
+    72
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/019",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "note",
+   "name": "External documentation for Federated Cloud Sharing"
+  },
+  "element": {
+   "tag": "a",
+   "role": "note",
+   "name": "External documentation for Federated Cloud Sharing",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "settings-section__info",
+   "test_id": "",
+   "href": "https://docs.nextcloud.com/server/27/go.php?to=admin-sharing-federated",
+   "title": "External documentation for Federated Cloud Sharing",
+   "placeholder": "",
+   "heading": "Federated Cloud Sharing",
+   "neighbours": "Federated Cloud Sharing",
+   "css": "[id=\"app-content\"] > div:nth-of-type(3) > h2 > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    570,
+    1054,
+    44,
+    44
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/019",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "role": "button",
+   "name": "Scroll right"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Scroll right",
+   "text": "",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-tabs__scroll-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "master",
+   "neighbours": "General Login Email Themes Keys Events Localization Security defenses Sessions Tokens Client policies User registration",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > nav > button:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1192,
+    192,
+    64,
+    40
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/020",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/user/settings/general",
+  "locator": {
+   "role": "textbox",
+   "name": "Name"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Name",
+   "text": "",
+   "type": "text",
+   "id": "newNameqwfa0dy",
+   "name_attr": "",
+   "cls": "input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "The new Name",
+   "heading": "",
+   "neighbours": "Name",
+   "css": "main > div > div > section > div > div > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    582,
+    194,
+    649,
+    40
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/020",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/g/home/r/tomato-soup",
+  "locator": {
+   "role": "switch",
+   "name": "Keep Screen Awake"
+  },
+  "element": {
+   "tag": "input",
+   "role": "switch",
+   "name": "Keep Screen Awake",
+   "text": "",
+   "type": "checkbox",
+   "id": "input-194",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Instructions",
+   "neighbours": "Keep Screen Awake",
+   "css": "main > div > div > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    1074,
+    623,
+    38,
+    24
+   ]
+  }
+ },
+ {
+  "id": "ghost/5.105.0/020",
+  "app": "ghost",
+  "base": "5.59.0",
+  "version": "5.105.0",
+  "page": "/ghost/#/settings",
+  "locator": {
+   "role": "link",
+   "name": "Analytics Decide what data you collect"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Analytics Decide what data you collect",
+   "text": "Analytics Decide what data you collect",
+   "type": "",
+   "id": "ember33",
+   "name_attr": "",
+   "cls": "ember-view gh-setting-group",
+   "test_id": "",
+   "href": "#/settings/analytics/",
+   "title": "",
+   "placeholder": "",
+   "heading": "Settings",
+   "neighbours": "Membership Access, subscription, and pricing options Email newsletter Customize emails and set email addresses Analytics Decide what data you collect",
+   "css": "main > section > section > div:nth-of-type(4) > a:nth-of-type(3)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    960,
+    536,
+    272,
+    72
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/020",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/users",
+  "locator": {
+   "role": "button",
+   "name": "New user"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "New user",
+   "text": "New user",
+   "type": "button",
+   "id": "new-user-button",
+   "name_attr": "",
+   "cls": "button-vue button-vue--text-only button-vue--vue-secondary",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "New user Add group Active users 1 Admins 1 Settings",
+   "css": "[id=\"app-navigation-vue\"] > div > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    16,
+    58,
+    284,
+    44
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/020",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "test_id": "help-label-realm-settings:registrationEmailAsUsername"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:registrationEmailAsUsername",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:registrationEmailAsUsername",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Email settings",
+   "neighbours": "Email as username",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(2) > div:nth-of-type(2) > form > div:nth-of-type(1) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    439,
+    622,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/021",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/projects/2/settings/edit",
+  "locator": {
+   "role": "textbox",
+   "name": "Project Title"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Project Title",
+   "text": "",
+   "type": "text",
+   "id": "title",
+   "name_attr": "",
+   "cls": "input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "The project title goes here…",
+   "heading": "",
+   "neighbours": "Project Title",
+   "css": "body > section > div > div > div > div > div > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    337,
+    165,
+    606,
+    40
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/021",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/",
+  "locator": {
+   "role": "link",
+   "name": "Tools"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Tools",
+   "text": "Tools",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/g/home/recipes/tools",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Search Meal Planner Shopping Lists Timeline Categories Tags Tools",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    426,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/021",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user",
+  "locator": {
+   "role": "link",
+   "name": "amber"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "amber",
+   "text": "amber",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "preview-card",
+   "test_id": "",
+   "href": "/u/amber",
+   "title": "",
+   "placeholder": "",
+   "heading": "Your profile information",
+   "neighbours": "Profile Enable Profile amber Edit your Profile visibility",
+   "css": "[id=\"personal-settings\"] > div:nth-of-type(1) > section > a:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    338,
+    524,
+    290,
+    116
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/021",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "test_id": "sender-email-address"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Sender email address",
+   "text": "",
+   "type": "email",
+   "id": "kc-sender-email-address",
+   "name_attr": "smtpServer.from",
+   "cls": "pf-c-form-control",
+   "test_id": "sender-email-address",
+   "href": "",
+   "title": "",
+   "placeholder": "Sender email address",
+   "heading": "Template",
+   "neighbours": "From *",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(1) > div:nth-of-type(2) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    480,
+    334,
+    752,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/022",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "button",
+   "name": "This Week"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "This Week",
+   "text": "This Week",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Custom Today Last Week This Week The Rest of This Week Next Week Next 7 Days Last Month This Month The Rest of This Month Next Month Next 30 Days This Year The ",
+   "css": "main > div > p > div:nth-of-type(1) > div > div > div:nth-of-type(1) > button:nth-of-type(4)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    325,
+    307,
+    32,
+    59
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/022",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/group/mealplan/planner/view",
+  "locator": {
+   "role": "button",
+   "name": "Thursday, Dec 24 - Wednesday, Dec 30"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Thursday, Dec 24 - Wednesday, Dec 30",
+   "text": "Thursday, Dec 24 - Wednesday, Dec 30",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "mb-2 v-btn v-btn--is-elevated v-btn--has-bg theme--light v-size--default primary",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Thursday, Dec 24 - Wednesday, Dec 30 Meal Planner Edit Settings Thursday, Dec 24 Friday, Dec 25 Saturday, Dec 26 Sunday, Dec 27 Monday, Dec 28 Tuesday, Dec 29 W",
+   "css": "main > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    252,
+    60,
+    340,
+    36
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/022",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "checkbox",
+   "name": "Set default expiration date"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Set default expiration date",
+   "text": "",
+   "type": "checkbox",
+   "id": "shareapiDefaultExpireDate",
+   "name_attr": "shareapi_default_expire_date",
+   "cls": "checkbox",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Sharing",
+   "neighbours": "Allow public uploads Always ask for a password Enforce password protection Set default expiration date",
+   "css": "[id=\"publicLinkSettings\"] > input:nth-of-type(4)",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    -9992,
+    387,
+    1,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/022",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "test_id": "email-authentication-switch"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Authentication",
+   "text": "",
+   "type": "checkbox",
+   "id": "kc-authentication-switch",
+   "name_attr": "",
+   "cls": "pf-c-switch__input",
+   "test_id": "email-authentication-switch",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Connection & Authentication",
+   "neighbours": "Disabled",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(2) > div:nth-of-type(2) > form > div:nth-of-type(4) > div:nth-of-type(2) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    480,
+    1056,
+    20,
+    20
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/023",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Set Color"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Set Color",
+   "text": "SET COLOR",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(7)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    492,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/023",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/g/home > Create",
+  "locator": {
+   "role": "link",
+   "name": "Import Import a recipe by URL"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Import Import a recipe by URL",
+   "text": "Import Import a recipe by URL",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/g/home/r/create/url",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Import Import a recipe by URL Create Create a recipe manually Cookbook Create a new cookbook",
+   "css": "[id=\"app\"] > div:nth-of-type(2) > div > a:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    23,
+    183,
+    283,
+    56
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/023",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin",
+  "locator": {
+   "css": "[id=\"systemtag_level\"]"
+  },
+  "element": {
+   "tag": "select",
+   "role": "combobox",
+   "name": "",
+   "text": "Public Restricted Invisible",
+   "type": "",
+   "id": "systemtag_level",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Create a new tag",
+   "neighbours": "Public Restricted Invisible Reset Create",
+   "css": "[id=\"systemtags\"] > div:nth-of-type(2) > select",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    741,
+    1347,
+    110,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/023",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/client-scopes",
+  "locator": {
+   "css": "[id=\"client-scopes:clientScopeList-bottom-toggle\"]"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Items per page",
+   "text": "",
+   "type": "button",
+   "id": "client-scopes:clientScopeList-bottom-toggle",
+   "name_attr": "",
+   "cls": "pf-c-options-menu__toggle-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Client scopes",
+   "neighbours": "1 - 10",
+   "css": "[id=\"client-scopes:clientScopeList-bottom-pagination\"] > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1114,
+    914,
+    30,
+    33
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/024",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/teams",
+  "locator": {
+   "role": "link",
+   "name": "Create a new team."
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Create a new team.",
+   "text": "Create a new team.",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "/teams/new",
+   "title": "",
+   "placeholder": "",
+   "heading": "Teams",
+   "neighbours": "You are currently not part of any teams. Create a new team.",
+   "css": "main > div > p > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    865,
+    173,
+    136,
+    22
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/024",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/user/profile",
+  "locator": {
+   "role": "link",
+   "name": "User Settings Manage your preferences, change your password, and update your email Manage User Profile"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "User Settings Manage your preferences, change your password, and update your email Manage User Profile",
+   "text": "User Settings Manage your preferences, change your password, and update your email Manage User Profile",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "d-flex flex-column v-card v-card--link v-sheet v-sheet--outlined theme--light",
+   "test_id": "",
+   "href": "/user/profile/edit",
+   "title": "",
+   "placeholder": "",
+   "heading": "Personal",
+   "neighbours": "User Settings Manage your preferences, change your password, and update your email Manage User Profile API Tokens Manage your API Tokens for access from externa",
+   "css": "main > div > div > section:nth-of-type(3) > section > div:nth-of-type(1) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    252,
+    691,
+    496,
+    201
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/024",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "checkbox",
+   "name": "Allow users on this server to receive group shares from other servers"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Allow users on this server to receive group shares from other servers",
+   "text": "",
+   "type": "checkbox",
+   "id": "checkbox-radio-switch-rpsxs",
+   "name_attr": "",
+   "cls": "checkbox-radio-switch__input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Federated Cloud Sharing",
+   "neighbours": "Allow users on this server to receive group shares from other servers",
+   "css": "[id=\"app-content\"] > div:nth-of-type(3) > span:nth-of-type(4) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    338,
+    1299,
+    36,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/024",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "test_id": "help-label-realm-settings:editUsernameAllowed"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:editUsernameAllowed",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:editUsernameAllowed",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "User info settings",
+   "neighbours": "Edit username",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(3) > div:nth-of-type(2) > form > div > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    412,
+    984,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/0.24.6/025",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "0.24.6",
+  "page": "/filters/new",
+  "locator": {
+   "role": "checkbox",
+   "name": "Sort Alphabetically"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Sort Alphabetically",
+   "text": "",
+   "type": "checkbox",
+   "id": "fancycheckbox_th43tie",
+   "name_attr": "",
+   "cls": "is-sr-only",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Sort Alphabetically",
+   "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    369,
+    668,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/025",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/admin/site-settings",
+  "locator": {
+   "role": "link",
+   "name": "Background Tasks"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Background Tasks",
+   "text": "Background Tasks",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/admin/background-tasks",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Maintenance Background Tasks Parser",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    395,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/025",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin",
+  "locator": {
+   "role": "button",
+   "name": "Select tag …"
+  },
+  "element": {
+   "tag": "input",
+   "role": "button",
+   "name": "Select tag …",
+   "text": "",
+   "type": "text",
+   "id": "s2id_autogen3",
+   "name_attr": "",
+   "cls": "select2-focusser select2-offscreen",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Collaborative tags",
+   "neighbours": "Select tag …",
+   "css": "[id=\"systemtags\"] > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    338,
+    1249,
+    1,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/025",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/users",
+  "locator": {
+   "css": "[id=\"users:title-top-toggle\"]"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Items per page",
+   "text": "",
+   "type": "button",
+   "id": "users:title-top-toggle",
+   "name_attr": "",
+   "cls": "pf-c-options-menu__toggle-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Users",
+   "neighbours": "1 - 1",
+   "css": "[id=\"users:title-top-pagination\"] > div:nth-of-type(2) > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1138,
+    249,
+    30,
+    33
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/026",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Add Labels"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Add Labels",
+   "text": "ADD LABELS",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(4)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    366,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/026",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/group",
+  "locator": {
+   "role": "checkbox",
+   "name": "Disable organizing recipe ingredients by units and food"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Disable organizing recipe ingredients by units and food",
+   "text": "",
+   "type": "checkbox",
+   "id": "input-127",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "These items are shared within your group. Editing one of them will change it for",
+   "neighbours": "Disable organizing recipe ingredients by units and food",
+   "css": "main > div > div > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(6) > div > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    372,
+    1045,
+    24,
+    24
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/026",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "checkbox",
+   "name": "Allow users on this server to receive shares from other servers"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Allow users on this server to receive shares from other servers",
+   "text": "",
+   "type": "checkbox",
+   "id": "checkbox-radio-switch-aolqd",
+   "name_attr": "",
+   "cls": "checkbox-radio-switch__input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Federated Cloud Sharing",
+   "neighbours": "Allow users on this server to receive shares from other servers",
+   "css": "[id=\"app-content\"] > div:nth-of-type(3) > span:nth-of-type(2) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    338,
+    1211,
+    36,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/026",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/clients/add-client",
+  "locator": {
+   "test_id": "back"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Back",
+   "text": "Back",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-button pf-m-secondary pf-m-disabled",
+   "test_id": "back",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Create client",
+   "neighbours": "Next Back Cancel",
+   "css": "footer > button:nth-of-type(2)",
+   "disabled": true,
+   "editable": false,
+   "box": [
+    670,
+    816,
+    67,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/027",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Set Progress"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Set Progress",
+   "text": "SET PROGRESS",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(6)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    450,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/027",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/admin/site-settings",
+  "locator": {
+   "role": "link",
+   "name": "Maintenance"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Maintenance",
+   "text": "Maintenance",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-list-item v-list-item--link theme--light",
+   "test_id": "",
+   "href": "/admin/maintenance",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Maintenance Background Tasks Parser",
+   "css": "nav > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    8,
+    355,
+    224,
+    40
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/027",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/overview",
+  "locator": {
+   "role": "link",
+   "name": "Nextcloud Hub 6"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Nextcloud Hub 6",
+   "text": "Nextcloud Hub 6",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "https://nextcloud.com",
+   "title": "",
+   "placeholder": "",
+   "heading": "Version",
+   "neighbours": "Nextcloud Hub 6 (27.1.11)",
+   "css": "[id=\"version\"] > p > strong > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    338,
+    363,
+    120,
+    20
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/027",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/sessions",
+  "locator": {
+   "css": "[id=\"sessions:title-bottom-toggle\"]"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Items per page",
+   "text": "",
+   "type": "button",
+   "id": "sessions:title-bottom-toggle",
+   "name_attr": "",
+   "cls": "pf-c-options-menu__toggle-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Sessions",
+   "neighbours": "1 - 1",
+   "css": "[id=\"sessions:title-bottom-pagination\"] > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1114,
+    389,
+    30,
+    33
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/028",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/tasks/1",
+  "locator": {
+   "role": "button",
+   "name": "Add to Favorites"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Add to Favorites",
+   "text": "ADD TO FAVORITES",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button button is-outlined",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Comments",
+   "neighbours": "MARK TASK DONE! SUBSCRIBE ADD TO FAVORITESORGANIZATION ADD LABELS SET PRIORITY SET PROGRESS SET COLORMANAGEMENT ASSIGN TO USER ADD ATTACHMENTS ADD RELATION MOVE",
+   "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(3)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    956,
+    290,
+    284,
+    34
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.10.0/028",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.10.0",
+  "page": "/shopping-lists > Weekly shop",
+  "locator": {
+   "role": "checkbox",
+   "name": "Milk"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Milk",
+   "text": "",
+   "type": "checkbox",
+   "id": "input-156",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Milk",
+   "css": "main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > div > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    297,
+    246,
+    24,
+    24
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/028",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/apps/photos/",
+  "locator": {
+   "role": "button",
+   "name": "Actions"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Actions",
+   "text": "Add",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "button-vue button-vue--icon-and-text button-vue--vue-secondary action-item__menutoggle",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "All your media",
+   "neighbours": "All your media Add",
+   "css": "[id=\"app-content-vue\"] > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    529,
+    60,
+    93,
+    44
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/028",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/login",
+  "locator": {
+   "test_id": "help-label-realm-settings:duplicateEmailsAllowed"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:duplicateEmailsAllowed",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:duplicateEmailsAllowed",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Email settings",
+   "neighbours": "Duplicate emails",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(2) > div:nth-of-type(2) > form > div:nth-of-type(3) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    425,
+    720,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/029",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/projects/2/settings/edit",
+  "locator": {
+   "role": "button",
+   "name": "1"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "1",
+   "text": "1",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "base-button base-button--type-button editor-toolbar__button v-popper--has-tooltip",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "1 2 3",
+   "css": "[id=\"projectdescription\"] > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    346,
+    426,
+    32,
+    32
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/029",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/",
+  "locator": {
+   "role": "button",
+   "name": "Categories"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Categories",
+   "text": "Categories",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-btn v-btn--is-elevated v-btn--has-bg theme--dark v-size--small accent",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Categories Tags Tools Foods Created",
+   "css": "form > div:nth-of-type(2) > div:nth-of-type(1) > span > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    293,
+    168,
+    117,
+    28
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/029",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "checkbox",
+   "name": "Search global and public address book for users"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Search global and public address book for users",
+   "text": "",
+   "type": "checkbox",
+   "id": "checkbox-radio-switch-wetby",
+   "name_attr": "",
+   "cls": "checkbox-radio-switch__input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Federated Cloud Sharing",
+   "neighbours": "Search global and public address book for users",
+   "css": "[id=\"app-content\"] > div:nth-of-type(3) > span:nth-of-type(5) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    338,
+    1343,
+    36,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/029",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "test_id": "help-label-realm-settings:replyToDisplayName"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "realm-settings:replyToDisplayName",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "pf-c-form__group-label-help",
+   "test_id": "help-label-realm-settings:replyToDisplayName",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Template",
+   "neighbours": "Reply to display name",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(4) > div:nth-of-type(1) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    314,
+    545,
+    22,
+    24
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/030",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/tasks/by/upcoming",
+  "locator": {
+   "role": "checkbox",
+   "name": "Show overdue tasks"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Show overdue tasks",
+   "text": "",
+   "type": "checkbox",
+   "id": "fancycheckbox_0d59wpq",
+   "name_attr": "",
+   "cls": "is-sr-only",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Tasks from 24 December 2026 until 31 December 2026",
+   "neighbours": "Show overdue tasks",
+   "css": "main > div > p > div:nth-of-type(3) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    324,
+    204,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/030",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/group",
+  "locator": {
+   "role": "checkbox",
+   "name": "Default to landscape view"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Default to landscape view",
+   "text": "",
+   "type": "checkbox",
+   "id": "input-123",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "These items are shared within your group. Editing one of them will change it for",
+   "neighbours": "Default to landscape view",
+   "css": "main > div > div > section:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4) > div > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    372,
+    921,
+    24,
+    24
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/030",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user",
+  "locator": {
+   "role": "textbox",
+   "name": "Your email address"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Your email address",
+   "text": "",
+   "type": "email",
+   "id": "email",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Your email address",
+   "heading": "Details",
+   "neighbours": "Primary email for password reset and notifications",
+   "css": "[id=\"personal-settings\"] > div:nth-of-type(4) > section > div:nth-of-type(2) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    961,
+    139,
+    281,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/030",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings/email",
+  "locator": {
+   "test_id": "from-display-name"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "From display name",
+   "text": "",
+   "type": "text",
+   "id": "kc-from-display-name",
+   "name_attr": "smtpServer.fromDisplayName",
+   "cls": "pf-c-form-control",
+   "test_id": "from-display-name",
+   "href": "",
+   "title": "",
+   "placeholder": "Display name for Sender email address",
+   "heading": "Template",
+   "neighbours": "From display name",
+   "css": "[id=\"kc-main-content-page-container\"] > section:nth-of-type(3) > section > section > article:nth-of-type(1) > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(2) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    480,
+    394,
+    752,
+    36
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/031",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/filters/new",
+  "locator": {
+   "role": "checkbox",
+   "name": "Enable Filter By Progress"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Enable Filter By Progress",
+   "text": "",
+   "type": "checkbox",
+   "id": "fancycheckbox_qckrl32",
+   "name_attr": "",
+   "cls": "is-sr-only",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Enable Filter By Progress",
+   "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(4) > div > div:nth-of-type(2) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    471,
+    914,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/031",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/user/profile",
+  "locator": {
+   "role": "link",
+   "name": "API Tokens Manage your API Tokens for access from external applications Manage Your API Tokens"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "API Tokens Manage your API Tokens for access from external applications Manage Your API Tokens",
+   "text": "API Tokens Manage your API Tokens for access from external applications Manage Your API Tokens",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "d-flex flex-column v-card v-card--link v-sheet v-sheet--outlined theme--light",
+   "test_id": "",
+   "href": "/user/profile/api-tokens",
+   "title": "",
+   "placeholder": "",
+   "heading": "Personal",
+   "neighbours": "User Settings Manage your preferences, change your password, and update your email Manage User Profile API Tokens Manage your API Tokens for access from externa",
+   "css": "main > div > div > section:nth-of-type(3) > section > div:nth-of-type(2) > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    772,
+    691,
+    496,
+    201
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/031",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/apps/photos/",
+  "locator": {
+   "role": "link",
+   "name": "Open the full size \"Frog.jpg\" image"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Open the full size \"Frog.jpg\" image",
+   "text": "Frog.jpg",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "file",
+   "test_id": "",
+   "href": "http://127.0.0.1:60526/remote.php/dav/files/amber/Photos/Frog.jpg",
+   "title": "",
+   "placeholder": "",
+   "heading": "December 2026",
+   "neighbours": "December 2026 Frog.jpg Birdie.jpg Nextcloud.png Gorilla.jpg Library.jpg Nextcloud community.jpg Toucan.jpg Steps.jpg Vineyard.jpg Nextcloud intro.mp4",
+   "css": "[id=\"app-content-vue\"] > div > div:nth-of-type(2) > div > div > ul > li:nth-of-type(2) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    374,
+    191,
+    309,
+    205
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/031",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/realm-settings",
+  "locator": {
+   "test_id": "user-managed-access-switch"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "User-managed access",
+   "text": "",
+   "type": "checkbox",
+   "id": "kc-user-managed-access",
+   "name_attr": "",
+   "cls": "pf-c-switch__input",
+   "test_id": "user-managed-access-switch",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "master",
+   "neighbours": "Off",
+   "css": "form > div:nth-of-type(7) > div:nth-of-type(2) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    480,
+    717,
+    20,
+    20
+   ]
+  }
+ },
+ {
+  "id": "vikunja/0.24.6/032",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "0.24.6",
+  "page": "/user/settings/general",
+  "locator": {
+   "role": "combobox",
+   "name": "Time Zone"
+  },
+  "element": {
+   "tag": "select",
+   "role": "combobox",
+   "name": "Time Zone",
+   "text": "Africa/Abidjan Africa/Accra Africa/Addis_Ababa Africa/Algiers Africa/Asmara Africa/Asmera Africa/Bamako Africa/Bangui Af",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Time Zone Africa/Abidjan Africa/Accra Africa/Addis_Ababa Africa/Algiers Africa/Asmara Africa/Asmera Africa/Bamako Africa/Bangui Africa/Banjul Africa/Bissau Afri",
+   "css": "main > div > div > section > div > div > div > div:nth-of-type(13) > label > div > select",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    668,
+    838,
+    323,
+    37
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/032",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/g/home/r/tomato-soup?edit=true",
+  "locator": {
+   "role": "textbox",
+   "name": "Cook Time"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Cook Time",
+   "text": "",
+   "type": "text",
+   "id": "input-281",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Cook Time",
+   "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    935,
+    485,
+    317,
+    32
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/032",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin/sharing",
+  "locator": {
+   "role": "checkbox",
+   "name": "Exclude groups from sharing"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Exclude groups from sharing",
+   "text": "",
+   "type": "checkbox",
+   "id": "shareapiExcludeGroups",
+   "name_attr": "shareapi_exclude_groups",
+   "cls": "checkbox",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Sharing",
+   "neighbours": "Exclude groups from sharing",
+   "css": "[id=\"shareAPI\"] > div > p:nth-of-type(16) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    -9992,
+    643,
+    1,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/032",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/users/add-user",
+  "locator": {
+   "test_id": "email-verified-switch"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "No",
+   "text": "",
+   "type": "checkbox",
+   "id": "kc-user-email-verified",
+   "name_attr": "",
+   "cls": "pf-c-switch__input",
+   "test_id": "email-verified-switch",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Create user",
+   "neighbours": "Email verified No",
+   "css": "form > div:nth-of-type(4) > div:nth-of-type(2) > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    480,
+    435,
+    20,
+    20
+   ]
+  }
+ },
+ {
+  "id": "vikunja/1.0.0/033",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "1.0.0",
+  "page": "/filters/new",
+  "locator": {
+   "role": "checkbox",
+   "name": "Show Done Tasks"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Show Done Tasks",
+   "text": "",
+   "type": "checkbox",
+   "id": "fancycheckbox_9dz7vv3",
+   "name_attr": "",
+   "cls": "is-sr-only",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Show Done Tasks",
+   "css": "body > section > div > div > div > div > div > div:nth-of-type(3) > div > div > div > div > div:nth-of-type(1) > div:nth-of-type(3) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    369,
+    641,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "mealie/v3.33.0/033",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v3.33.0",
+  "page": "/",
+  "locator": {
+   "role": "button",
+   "name": "Tags"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Tags",
+   "text": "Tags",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-btn v-btn--is-elevated v-btn--has-bg theme--dark v-size--small accent",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Categories Tags Tools Foods Created",
+   "css": "form > div:nth-of-type(2) > div:nth-of-type(2) > span > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    420,
+    168,
+    78,
+    28
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/033",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/user",
+  "locator": {
+   "role": "checkbox",
+   "name": "Enable Profile"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Enable Profile",
+   "text": "",
+   "type": "checkbox",
+   "id": "checkbox-radio-switch-heqch",
+   "name_attr": "",
+   "cls": "checkbox-radio-switch__input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Your profile information",
+   "neighbours": "Enable Profile",
+   "css": "[id=\"personal-settings\"] > div:nth-of-type(1) > section > div:nth-of-type(2) > span > label > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    338,
+    470,
+    36,
+    36
+   ]
+  }
+ },
+ {
+  "id": "keycloak/26.0.5/033",
+  "app": "keycloak",
+  "base": "22.0.5",
+  "version": "26.0.5",
+  "page": "/admin/master/console/#/master/roles",
+  "locator": {
+   "css": "[id=\"roles:roleList-top-toggle\"]"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Items per page",
+   "text": "",
+   "type": "button",
+   "id": "roles:roleList-top-toggle",
+   "name_attr": "",
+   "cls": "pf-c-options-menu__toggle-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Realm roles",
+   "neighbours": "1 - 5",
+   "css": "[id=\"roles:roleList-top-pagination\"] > div:nth-of-type(2) > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1138,
+    210,
+    30,
+    33
+   ]
+  }
+ },
+ {
+  "id": "vikunja/2.9.1/034",
+  "app": "vikunja",
+  "base": "0.23.0",
+  "version": "2.9.1",
+  "page": "/projects/new",
+  "locator": {
+   "role": "textbox",
+   "name": "Type to search for a project…"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Type to search for a project…",
+   "text": "",
+   "type": "text",
+   "id": "",
+   "name_attr": "",
+   "cls": "input",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Type to search for a project…",
+   "heading": "",
+   "neighbours": "Parent Project",
+   "css": "body > section > div > div > div > div > div > div > div:nth-of-type(2) > div > div > div > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    338,
+    435,
+    604,
+    38
+   ]
+  }
+ },
+ {
+  "id": "mealie/v2.8.0/034",
+  "app": "mealie",
+  "base": "v1.0.0",
+  "version": "v2.8.0",
+  "page": "/group",
+  "locator": {
+   "role": "button",
+   "name": "First day of the week Sunday"
+  },
+  "element": {
+   "tag": "div",
+   "role": "button",
+   "name": "First day of the week Sunday",
+   "text": "First day of the week Sunday",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "v-input__slot",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "These items are shared within your group. Editing one of them will change it for",
+   "neighbours": "Group Preferences Private Group Setting your group to private will default all public view options to default. This overrides an individual recipes public view ",
+   "css": "main > div > div > section:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    405,
+    446,
+    743,
+    32
+   ]
+  }
+ },
+ {
+  "id": "nextcloud/29-apache/034",
+  "app": "nextcloud",
+  "base": "27-apache",
+  "version": "29-apache",
+  "page": "/settings/admin",
+  "locator": {
+   "role": "note",
+   "name": "External documentation for Background jobs"
+  },
+  "element": {
+   "tag": "a",
+   "role": "note",
+   "name": "External documentation for Background jobs",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "settings-section__info",
+   "test_id": "",
+   "href": "https://docs.nextcloud.com/server/27/go.php?to=admin-background-jobs",
+   "title": "External documentation for Background jobs",
+   "placeholder": "",
+   "heading": "Background jobs",
+   "neighbours": "Background jobs",
+   "css": "[id=\"app-content\"] > div:nth-of-type(2) > h2 > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    496,
+    73,
+    44,
+    44
+   ]
+  }
+ }
+]

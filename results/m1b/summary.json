@@ -43,7 +43,7 @@
           "new_named": 9,
           "planned_broken": 0,
           "new_planned": 0,
-          "wrong_control": 5,
+          "wrong_control": 6,
           "to_label": 8
         },
         "1.24.7": {
@@ -51,7 +51,7 @@
           "new_named": 8,
           "planned_broken": 0,
           "new_planned": 0,
-          "wrong_control": 7,
+          "wrong_control": 8,
           "to_label": 9
         },
         "1.27.3": {
@@ -59,7 +59,7 @@
           "new_named": 5,
           "planned_broken": 0,
           "new_planned": 0,
-          "wrong_control": 8,
+          "wrong_control": 11,
           "to_label": 11
         },
         "28.5.0": {
@@ -67,7 +67,7 @@
           "new_named": 5,
           "planned_broken": 0,
           "new_planned": 0,
-          "wrong_control": 6,
+          "wrong_control": 9,
           "to_label": 10
         }
       }
@@ -91,7 +91,7 @@
           "new_named": 15,
           "planned_broken": 3,
           "new_planned": 2,
-          "wrong_control": 46,
+          "wrong_control": 66,
           "to_label": 9
         },
         "2.3.0": {
@@ -99,7 +99,7 @@
           "new_named": 0,
           "planned_broken": 3,
           "new_planned": 0,
-          "wrong_control": 31,
+          "wrong_control": 67,
           "to_label": 6
         },
         "2.9.1": {
@@ -107,7 +107,7 @@
           "new_named": 33,
           "planned_broken": 5,
           "new_planned": 2,
-          "wrong_control": 8,
+          "wrong_control": 12,
           "to_label": 6
         }
       }
@@ -123,7 +123,7 @@
           "new_named": 9,
           "planned_broken": 0,
           "new_planned": 0,
-          "wrong_control": 7,
+          "wrong_control": 4,
           "to_label": 0
         },
         "v2.8.0": {
@@ -147,7 +147,7 @@
           "new_named": 5,
           "planned_broken": 1,
           "new_planned": 0,
-          "wrong_control": 0,
+          "wrong_control": 1,
           "to_label": 7
         }
       }

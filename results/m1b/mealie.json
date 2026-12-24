@@ -1,7 +1,7 @@
 {
  "app": "mealie",
  "base": "v1.0.0",
- "saved": 216,
+ "saved": 186,
  "dropped_as_noise": [],
  "readings_disagreed": {
   "v1.12.0": [],
@@ -739,7 +739,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > header > div > button:nth-of-type(1)"
+    "css": "[id=\"app\"] > div > header > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -755,7 +755,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > header > div > a"
+    "css": "[id=\"app\"] > div > header > div > a"
    },
    "planned": [],
    "role": "link",
@@ -771,7 +771,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > header > div > a > button"
+    "css": "[id=\"app\"] > div > header > div > a > button"
    },
    "planned": [],
    "role": "button",
@@ -923,7 +923,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > form > div:nth-of-type(2) > button:nth-of-type(2)"
+    "css": "form > div:nth-of-type(2) > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -931,8 +931,8 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
+    "v3.10.0": "ok",
+    "v3.33.0": "now named 'Reset', recorded ''"
    }
   },
   {
@@ -956,7 +956,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > header > div > button:nth-of-type(2)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > header > div > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -964,7 +964,7 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "ok",
-    "v3.10.0": "gone",
+    "v3.10.0": "ok",
     "v3.33.0": "gone"
    }
   },
@@ -972,7 +972,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a"
    },
    "planned": [],
    "role": "link",
@@ -980,7 +980,7 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "gone",
-    "v3.10.0": "gone",
+    "v3.10.0": "ambiguous",
     "v3.33.0": "gone"
    }
   },
@@ -988,7 +988,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > button"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > button"
    },
    "planned": [],
    "role": "button",
@@ -1004,7 +1004,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -1020,7 +1020,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -1036,7 +1036,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
    },
    "planned": [],
    "role": "button",
@@ -1052,7 +1052,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
    },
    "planned": [],
    "role": "button",
@@ -1068,7 +1068,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
    },
    "planned": [],
    "role": "button",
@@ -1084,7 +1084,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
    },
    "planned": [],
    "role": "button",
@@ -1100,7 +1100,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
    },
    "planned": [
     "edit recipe"
@@ -1118,7 +1118,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > button"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > button"
    },
    "planned": [],
    "role": "button",
@@ -1134,7 +1134,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -1150,7 +1150,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -1166,7 +1166,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
    },
    "planned": [],
    "role": "button",
@@ -1182,7 +1182,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
    },
    "planned": [],
    "role": "button",
@@ -1198,7 +1198,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
    },
    "planned": [],
    "role": "button",
@@ -1214,7 +1214,7 @@
    "page": "/",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
    },
    "planned": [],
    "role": "button",
@@ -1332,7 +1332,7 @@
    "page": "/g/home/r/tomato-soup",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(1)"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -1348,7 +1348,7 @@
    "page": "/g/home/r/tomato-soup",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(2)"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -1364,7 +1364,7 @@
    "page": "/g/home/r/tomato-soup",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
    },
    "planned": [],
    "role": "button",
@@ -1380,7 +1380,7 @@
    "page": "/g/home/r/tomato-soup",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(3) > span > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(3) > span > button"
    },
    "planned": [],
    "role": "button",
@@ -1396,7 +1396,7 @@
    "page": "/g/home/r/tomato-soup",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(4) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(4) > button"
    },
    "planned": [],
    "role": "button",
@@ -1412,7 +1412,7 @@
    "page": "/g/home/r/tomato-soup",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(1) > button"
    },
    "planned": [],
    "role": "button",
@@ -1428,7 +1428,7 @@
    "page": "/g/home/r/tomato-soup",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div > input"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > div:nth-of-type(1) > div > div > div > input"
    },
    "planned": [],
    "role": "checkbox",
@@ -1512,7 +1512,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > nav > div:nth-of-type(1) > button"
+    "css": "nav > div:nth-of-type(1) > button"
    },
    "planned": [],
    "role": "button",
@@ -1520,8 +1520,8 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
    }
   },
   {
@@ -1759,7 +1759,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(1)"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -1775,7 +1775,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -1808,7 +1808,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -1824,7 +1824,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > button"
    },
    "planned": [],
    "role": "button",
@@ -1840,7 +1840,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
    },
    "planned": [],
    "role": "button",
@@ -1856,7 +1856,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
    },
    "planned": [],
    "role": "button",
@@ -1872,7 +1872,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
    },
    "planned": [],
    "role": "button",
@@ -1888,7 +1888,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(1)"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -1904,7 +1904,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(2)"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -1920,7 +1920,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > textarea"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > textarea"
    },
    "planned": [],
    "role": "textbox",
@@ -1936,7 +1936,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -1952,7 +1952,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > button"
    },
    "planned": [],
    "role": "button",
@@ -1968,7 +1968,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -2018,7 +2018,7 @@
    "page": "/g/home/r/tomato-soup?edit=true",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(3) > button"
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(3) > button"
    },
    "planned": [],
    "role": "button",
@@ -2028,6 +2028,54 @@
     "v2.8.0": "gone",
     "v3.10.0": "gone",
     "v3.33.0": "gone"
+   }
+  },
+  {
+   "page": "/g/home/r/create/new",
+   "kind": "position",
+   "locator": {
+    "css": "header > div > button:nth-of-type(1)"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/new",
+   "kind": "position",
+   "locator": {
+    "css": "header > div > a"
+   },
+   "planned": [],
+   "role": "link",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
+   }
+  },
+  {
+   "page": "/g/home/r/create/new",
+   "kind": "position",
+   "locator": {
+    "css": "header > div > a > button"
+   },
+   "planned": [],
+   "role": "button",
+   "name": "",
+   "results": {
+    "v1.12.0": "ok",
+    "v2.8.0": "ok",
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
    }
   },
   {
@@ -2053,7 +2101,7 @@
    "page": "/g/home/r/create/new",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
+    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -2061,8 +2109,8 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
+    "v3.10.0": "ok",
+    "v3.33.0": "ok"
    }
   },
   {
@@ -2171,7 +2219,7 @@
    "page": "/g/home/r/create/url",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div:nth-of-type(1) > section > div > form > div > div:nth-of-type(3) > div > button"
+    "css": "form > div > div:nth-of-type(3) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -2187,7 +2235,7 @@
    "page": "/shopping-lists",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > button"
+    "css": "main > div > div > button"
    },
    "planned": [],
    "role": "button",
@@ -2220,7 +2268,7 @@
    "page": "/shopping-lists",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > a:nth-of-type(1) > div > button"
+    "css": "main > div > div > section > a:nth-of-type(1) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -2228,8 +2276,8 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
+    "v3.10.0": "ambiguous",
+    "v3.33.0": "ambiguous"
    }
   },
   {
@@ -2255,7 +2303,7 @@
    "page": "/shopping-lists",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > a:nth-of-type(2) > div > button"
+    "css": "main > div > div > section > a:nth-of-type(2) > div > button"
    },
    "planned": [],
    "role": "button",
@@ -2263,8 +2311,8 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
+    "v3.10.0": "ambiguous",
+    "v3.33.0": "ambiguous"
    }
   },
   {
@@ -2305,7 +2353,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(1)"
+    "css": "main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -2321,7 +2369,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(2)"
+    "css": "main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -2337,7 +2385,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(3)"
+    "css": "main > div > div > section > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(3) > div > button:nth-of-type(3)"
    },
    "planned": [],
    "role": "button",
@@ -2353,7 +2401,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(3) > button"
+    "css": "main > div > div > section > div:nth-of-type(3) > button"
    },
    "planned": [],
    "role": "button",
@@ -2369,7 +2417,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(1)"
+    "css": "main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -2385,7 +2433,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(2)"
+    "css": "main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(2)"
    },
    "planned": [],
    "role": "button",
@@ -2401,7 +2449,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(3)"
+    "css": "main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(3)"
    },
    "planned": [],
    "role": "button",
@@ -2417,7 +2465,7 @@
    "page": "/shopping-lists > Weekly shop",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(4)"
+    "css": "main > div > div > section > div:nth-of-type(4) > div > button:nth-of-type(4)"
    },
    "planned": [],
    "role": "button",
@@ -2433,7 +2481,7 @@
    "page": "/g/home > Create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > header > div > button:nth-of-type(1)"
+    "css": "[id=\"app\"] > div:nth-of-type(1) > header > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -2449,7 +2497,7 @@
    "page": "/g/home > Create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > header > div > a"
+    "css": "[id=\"app\"] > div:nth-of-type(1) > header > div > a"
    },
    "planned": [],
    "role": "link",
@@ -2465,7 +2513,7 @@
    "page": "/g/home > Create",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > header > div > a > button"
+    "css": "[id=\"app\"] > div:nth-of-type(1) > header > div > a > button"
    },
    "planned": [],
    "role": "button",
@@ -2473,294 +2521,6 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(1) > form > div:nth-of-type(2) > button:nth-of-type(2)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > header > div > button:nth-of-type(2)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a"
-   },
-   "planned": [],
-   "role": "link",
-   "name": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 1 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 2 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 3 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 4 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 5 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(1) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
-   },
-   "planned": [],
-   "role": "link",
-   "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(1)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 1 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(2)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 2 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(3)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 3 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(4)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 4 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(1) > div > button:nth-of-type(5)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Rating 5 of 5",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home > Create",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(1) > main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a > div:nth-of-type(3) > div:nth-of-type(3) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
     "v3.10.0": "gone",
     "v3.33.0": "gone"
    }
@@ -2820,23 +2580,7 @@
    "page": "/g/home/r/tomato-soup?edit=true > Delete",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > nav > div:nth-of-type(1) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Create",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > header > div > button:nth-of-type(1)"
+    "css": "[id=\"app\"] > div:nth-of-type(2) > header > div > button:nth-of-type(1)"
    },
    "planned": [],
    "role": "button",
@@ -2852,7 +2596,7 @@
    "page": "/g/home/r/tomato-soup?edit=true > Delete",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > header > div > a"
+    "css": "[id=\"app\"] > div:nth-of-type(2) > header > div > a"
    },
    "planned": [],
    "role": "link",
@@ -2868,7 +2612,7 @@
    "page": "/g/home/r/tomato-soup?edit=true > Delete",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > header > div > a > button"
+    "css": "[id=\"app\"] > div:nth-of-type(2) > header > div > a > button"
    },
    "planned": [],
    "role": "button",
@@ -2876,230 +2620,6 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "ok",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(1)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > span > div > div > div > div > div:nth-of-type(2) > button:nth-of-type(2)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Bulk Add",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "New",
-   "results": {
-    "v1.12.0": "now named 'Add', recorded 'New'",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(1)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(1) > div > div > button:nth-of-type(2)"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > section > div:nth-of-type(2) > span > div > div > div:nth-of-type(2) > div > div > div > div > div:nth-of-type(1) > div > textarea"
-   },
-   "planned": [],
-   "role": "textbox",
-   "name": "",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Bulk Add",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "New",
-   "results": {
-    "v1.12.0": "now named 'Add', recorded 'New'",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "New",
-   "results": {
-    "v1.12.0": "now named 'Add', recorded 'New'",
-    "v2.8.0": "gone",
-    "v3.10.0": "gone",
-    "v3.33.0": "gone"
-   }
-  },
-  {
-   "page": "/g/home/r/tomato-soup?edit=true > Delete",
-   "kind": "position",
-   "locator": {
-    "css": "body > div > div > div > div:nth-of-type(2) > main > div > div > div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(3) > button"
-   },
-   "planned": [],
-   "role": "button",
-   "name": "Create",
-   "results": {
-    "v1.12.0": "ok",
-    "v2.8.0": "gone",
     "v3.10.0": "gone",
     "v3.33.0": "gone"
    }
@@ -3144,7 +2664,7 @@
    "page": "/group/mealplan/planner/view",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > nav > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a"
+    "css": "nav > div:nth-of-type(2) > div > div:nth-of-type(1) > div > a"
    },
    "planned": [],
    "role": "link",
@@ -3211,7 +2731,7 @@
    "page": "/group/mealplan/planner/view",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
+    "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > a"
    },
    "planned": [],
    "role": "link",
@@ -3227,7 +2747,7 @@
    "page": "/g/home/recipes/categories",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > div > header > div > button"
+    "css": "main > div > div > div > header > div > button"
    },
    "planned": [],
    "role": "button",
@@ -3235,7 +2755,7 @@
    "results": {
     "v1.12.0": "ok",
     "v2.8.0": "ok",
-    "v3.10.0": "gone",
+    "v3.10.0": "ok",
     "v3.33.0": "gone"
    }
   },
@@ -3617,7 +3137,7 @@
    "page": "/user/profile",
    "kind": "position",
    "locator": {
-    "css": "body > div > div > div > div > main > div > div > section:nth-of-type(4) > section > div:nth-of-type(7) > a"
+    "css": "main > div > div > section:nth-of-type(4) > section > div:nth-of-type(7) > a"
    },
    "planned": [],
    "role": "link",

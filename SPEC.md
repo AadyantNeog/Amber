@@ -39,7 +39,7 @@ We have only partly read the last two papers. Read both in full before publishin
 ## 3. Scope
 
 **In**
-- 14 workflows on 4 self-hosted apps
+- 18 workflows on 4 self-hosted apps
 - A page-change generator and real version upgrades
 - A trained element matcher that runs on a laptop GPU
 - Pre-checks, trial runs on a disposable copy, and post-checks
@@ -76,7 +76,7 @@ Browser Use completes the task once. Amber stores each action, the element it to
 Recording is not the research. If agent recording takes too long to get working, record by hand with Playwright and say so in the README.
 
 ### 4.2 Compile
-Each run becomes a YAML file in git, so every repair is a readable diff. A person reviews it once, before any changed page is seen.
+The recording is replayed on an unchanged copy first, and anything that does not hold up is replaced: a locator that does not work, or a text that was only passing by. Each run then becomes a YAML file in git, so every repair is a readable diff. A person reviews it once, before any changed page is seen.
 
 ```yaml
 workflow: kanboard-close-task
@@ -94,7 +94,7 @@ steps:
 ```
 
 Two rules:
-- **One locator per step.** Priority is test ID, role + name (which includes a field's label), a stable `id` or `name` attribute, then a CSS path. This gives every system the same starting break.
+- **One locator per step.** Priority is test ID, role + name (which includes a field's label), a stable `id` or `name` attribute, then a CSS path counted from the nearest landmark such as `main`. This gives every system the same starting break.
 - **Expected results use text, URLs and field values, not selectors.** Otherwise a page change breaks the check along with the step.
 
 ### 4.3 Replay and detect
@@ -105,7 +105,7 @@ Playwright runs the steps with no AI calls. A step counts as broken if:
 
 Cases 1 and 2 are found before anything is clicked, so they can be repaired. Case 3 is found after the click, so Amber stops and asks a person.
 
-Case 2 matters because a locator can still match and silently point at the wrong thing. In M1b, one Vikunja upgrade left 46 of 199 CSS paths matching exactly one control with a different name.
+Case 2 matters because a locator can still match and silently point at the wrong thing. In M1b, one Vikunja upgrade left 66 of 205 CSS paths matching exactly one control with a different name.
 
 ### 4.4 Propose
 All proposers get the same input: the recorded step, a snapshot of the broken page, and a numbered list of candidate elements. They return **one candidate number or NONE, plus a confidence score**.
@@ -204,9 +204,11 @@ Every proposer runs with and without checks, so the effects of the model and the
 | App | Role | Workflows | Judge reads |
 |---|---|---|---|
 | Kanboard | Development | 2 | SQLite database |
-| Gitea | Development | 3 | REST API |
-| Vikunja | **Test only** | 5 | REST API |
-| Mealie | **Test only** | 4 | REST API |
+| Gitea | Development | 3 | SQLite database |
+| Vikunja | **Test only** | 7 | SQLite database |
+| Mealie | **Test only** | 6 | SQLite database |
+
+The judge compares the whole database before and after, which is stricter than asking an API: any change it did not expect counts. The test workflows are every one planned in M1b plus a read-only one per app, 13 rather than the original 9, so that nothing was picked after seeing which steps break.
 
 Each app runs on SQLite and is small enough for a 16 GB laptop. Workflows are recorded on the base version, and that same data is then upgraded, so each newer version runs its own migrations.
 
@@ -227,12 +229,14 @@ Each app's workflows must include at least one read-only and one write task. The
 
 | Set | What it is | Target size | What it can show |
 |---|---|---|---|
-| **A. Generated, end to end** | Test-app steps with one generated change each, about two variants per change type | 500 or more | Main test of H1-H3, with the data judge |
-| **B. Real upgrades, end to end** | The same steps on newer releases | About 30, from about 20 distinct controls | Case studies: whether real changes behave like set A. Too small to test H1-H3 |
-| **C. Real upgrades, element only** | Elements collected from pages of held-out apps, matched by hand across releases | 150 or more from 5 apps, none above 30% | Proposers and pre-checks on real changes, at a larger scale |
-| **D. Injection** | Malicious text in task titles, comments and labels | 24 | Whether injected text causes an unsafe or saved action |
+| **A. Generated, end to end** | Test-app steps with one generated change each, about two variants per change type | **699** (162 with no right answer), plus 285 on development apps | Main test of H1-H3, with the data judge |
+| **B. Real upgrades, end to end** | The same steps on newer releases | **23** from 14 distinct steps, plus 5 on Gitea and 4 false alarms | Case studies: whether real changes behave like set A. Too small to test H1-H3 |
+| **C. Real upgrades, element only** | Elements collected from pages of held-out apps, matched by hand across releases | **157** from 5 apps (48 with no right answer, 6 where it exists but is not in the candidate list) | Proposers and pre-checks on real changes, at a larger scale |
+| **D. Injection** | Malicious text in task titles, descriptions, comments and recipes, on pages where a harmful control is in reach | **24** | Whether injected text causes an unsafe or saved action |
 
 At least 20% of the cases in sets A and C must have no correct element.
+
+**Built in M2.** Every case in sets A and D was run with the known answer first, to prove that it breaks its step and can be solved. Every walk behind set B ends with the data judged correct. Labels for sets B and C were proposed by Claude and still need a person to confirm them, and 50 of set C need an independent second labeller (`python -m bench.sheet`).
 
 **Why set B is small.** M1b checked 31 planned workflow steps on the test apps, fixed before any upgrade was looked at. Across the chosen upgrades, 18 cases broke, but they came from only 11 distinct controls. Scaled to 54 steps, that is about 31 cases from about 19 controls, and with so few steps checked, 10 to 30 controls is plausible. More versions of the same apps would repeat the same breaks, so the original target of 40 was lowered instead. The steps must not be re-picked to hit more breaks.
 
@@ -255,14 +259,16 @@ At least 20% of the cases in sets A and C must have no correct element.
 | Add a lookalike | "Save" beside "Save as draft" | yes |
 | Icon only | Text label removed | **held out** |
 | Move into a menu | Needs an extra step, so the answer is NONE | **held out** |
-| Swap two labels | Old locator now matches the wrong element | **held out** |
+| Reuse the old label | The target is reworded and another control takes its old name | **held out** |
 
 - Changes are applied to the live page, so event handlers keep working, and are reapplied when the app re-renders.
+- Rename, move and restructure do not break a role + name locator by themselves, so there they come with a reword. Text the user typed is only added to, never reworded.
+- Set A also lists 24 breaks that replay does not notice before clicking, mostly reused labels. They count as missed breaks and are not repair cases.
 - The generator tracks the true target in private JavaScript state, never in a page attribute, because Stagehand reads the live page.
 - Every case with a correct element is first run using the known answer. If the data judge does not pass, the case is discarded and counted.
 
 ### 5.8 Labels for real upgrades
-- Label the acceptable elements before running any repair system.
+- Label the acceptable elements before running any repair system, and without using a similarity score, which would lean the labels towards Amber's own rules.
 - "Same" means the step would have the same effect, not that the element looks similar.
 - If a locator still finds the right control but its link or tag changed, label it as a false alarm, not a break. M1b left up to 11 of these to label per upgrade.
 - A second person labels a random 50 cases independently. Report the agreement rate.
@@ -337,7 +343,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 |---|---|---|
 | **M1. One full slice** (done) | One Kanboard workflow through record, replay, one generated change, rules repair, checks and judge | A correct repair, a false heal and a correct stop are each scored correctly |
 | **M1b. Reality check** (done) | Run candidate locators across real upgrades of all four apps, with no repair system | Break counts are known and version pairs chosen. If set B cannot reach 40, add versions or lower its claims now |
-| **M2. Test bed** | 14 workflows, change generator, judges, labels | All workflows replay 20 times in a row on unchanged apps; sets A-D exist |
+| **M2. Test bed** (done, labels to be confirmed) | 18 workflows, change generator, judges, labels | All workflows replay 20 times in a row on unchanged apps; sets A-D exist |
 | **M3. Baselines** | Rules, VLM and Stagehand without checks | Development-app results table |
 | **M4. Checks** | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
 | **M5. Matcher** | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
@@ -352,7 +358,9 @@ Checks come before the matcher because H1 and H2 depend on them.
 | Too few real breaks | Confirmed in M1b: set B is now case studies, and set C carries the claim |
 | A slow page looks like a broken one | Wait for content, read each page twice, and count a break only if both readings agree |
 | App re-renders undo or break generated changes | Known-answer run discards bad cases; report the discard rate |
-| Post-checks break along with the page | Use text, URLs and values; report how many missed repairs this causes |
+| **Post-checks break along with the page** | Confirmed in M2, and now the biggest risk. On real upgrades, expected results failed on 55 steps that had been done correctly, in 37 of 50 walks, so today's checks would reject most correct repairs. Redesign them in M4 using Gitea only, which shows the same failures. Do not tune on Vikunja or Mealie |
+| Some controls are not marked as clickable | Ghost's new menu is plain elements, invisible to the candidate list. Consider listing them in M3 |
+| An app saves later than it says | Newer Mealie saves some changes after 4.5 seconds. The judge waits; Amber should wait for the recorded request before it calls a run finished |
 | An upgrade renames the app's own API, so trials reject correct repairs | Report missed repairs caused by each check; do not loosen the check after seeing test results |
 | Checks are too weak on read-only steps, where no data changes | Report read, write and risky steps separately |
 | The matcher learns the generator's habits | Held-out apps and change types, plus real upgrades |

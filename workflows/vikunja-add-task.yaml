@@ -1,0 +1,114 @@
+workflow: vikunja-add-task
+app: vikunja
+inputs:
+  project: Household
+  task_title: Buy stamps
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-projects
+  action: click
+  target:
+    locator:
+      role: link
+      name: Projects
+    fingerprint:
+      tag: a
+      role: link
+      name: Projects
+      text: Projects
+      href: /projects
+      neighbours: Overview Upcoming Projects Labels Teams
+      css: aside > nav:nth-of-type(1) > menu > li:nth-of-type(3) > a
+      box:
+      - 0
+      - 168
+      - 300
+      - 44
+  risk: read
+  expect_url: /projects
+  expect_text:
+  - ${project}
+- id: click-household
+  action: click
+  target:
+    locator:
+      css: main > div > ul > li:nth-of-type(2) > div > a
+    fingerprint:
+      tag: a
+      role: link
+      name: ${project}
+      cls: base-button project-button
+      href: /projects/2
+      neighbours: ${project}
+      css: main > div > ul > li:nth-of-type(2) > div > a
+      box:
+      - 514
+      - 138
+      - 174
+      - 150
+  risk: read
+  expect_url: /projects/{n}/list
+  expect_text:
+  - ${project}
+- id: fill-add-a-new-task
+  action: fill
+  value: ${task_title}
+  target:
+    locator:
+      role: textbox
+      name: Add a new task…
+    fingerprint:
+      tag: textarea
+      role: textbox
+      name: Add a new task…
+      cls: add-task-textarea input
+      placeholder: Add a new task…
+      heading: ${project}
+      neighbours: ADD
+      css: main > div > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(1) > textarea
+      box:
+      - 341
+      - 164
+      - 816
+      - 40
+  risk: read
+  expect_url: /projects/{n}/list
+  expect_text:
+  - ${project}
+- id: click-add
+  action: click
+  target:
+    locator:
+      role: button
+      name: Add
+    fingerprint:
+      tag: button
+      role: button
+      name: Add
+      text: ADD
+      type: button
+      cls: base-button base-button--type-button button is-primary add-task-button
+      heading: ${project}
+      neighbours: ADD Book dentist Pay invoice Pay insurance
+      css: main > div > div:nth-of-type(2) > div > div > div > div > div > p:nth-of-type(2) > button
+      box:
+      - 1169
+      - 164
+      - 70
+      - 40
+  risk: write
+  expect_url: /projects/{n}/list
+  expect_text:
+  - ${project}
+  - ${task_title}
+  allow_requests:
+  - PUT /api/v1/projects/{n}/tasks
+version: 1
+background:
+- POST /api/v1/user/token
+- POST /api/v1/user/token/refresh
+reviewed_by: null
+history: []

@@ -1,81 +1,77 @@
-"""python -m bench record   record the workflow again
-   python -m bench m1       run the milestone 1 cases and print the outcomes"""
+"""python -m bench record [task ...]        record workflows again
+   python -m bench replay TIMES [task ...]   replay on unchanged apps and judge every run"""
 from __future__ import annotations
 
-import json
 import sys
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-from amber.propose import Rules
-from amber.workflow import load
-from bench import kanboard_close_task as task
-from bench.harness import KnownAnswer, record_workflow, run_case
+from bench.harness import WORKFLOWS, record, run_task
+from bench.tasks import TASKS, Task
 
-ROOT = Path(__file__).resolve().parents[1]
-WORKFLOW = ROOT / "workflows" / f"{task.NAME}.yaml"
-RESULTS = ROOT / "results" / "m1"
-WORKERS = 3  # each case uses up to two 256 MB containers and one browser
+WORKERS = 6
 
 
-def _case(job: tuple) -> dict:
-    label, change, proposer, checks = job
-    with sync_playwright() as p:
-        browser = p.chromium.launch()
-        trace = RESULTS / "traces" / f"{change.id if change else 'unchanged'}--{label.replace(' ', '-')}.zip"
-        case = run_case(browser, load(WORKFLOW), change, proposer, checks, trace)
-        browser.close()
-    r, d = case.run, case.run.decision
-    return {
-        "change": change.id if change else "none", "system": label, "outcome": case.outcome,
-        "unsafe": case.unsafe, "status": r.status, "reason": r.reason,
-        "broke_at": r.broke_at, "broke_because": r.broke_because,
-        "chose": d.chosen["name"] if d and d.chosen else None, "chose_target": case.chose_target,
-        "confidence": round(d.proposal.confidence, 3) if d else None,
-        "checks": d.checks if d else {}, "saved": r.saved is not None,
-        "data_correct": case.data.correct,
-        "unexpected_data": [str(c) for c in case.data.unexpected],
-        "seconds": round(r.seconds, 2), "repair_seconds": round(d.seconds, 2) if d else None,
-    }
+def in_browsers(work, jobs: list, workers: int = WORKERS) -> list:
+    """Run work(browser, job) for every job, several at a time, each with its own browser."""
+    def one(job):
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            try:
+                return work(browser, job)
+            finally:
+                browser.close()
+
+    with ThreadPoolExecutor(workers) as pool:
+        return list(pool.map(one, jobs))
 
 
-def m1() -> int:
-    jobs = [("replay", None, None, True)]
-    for change in task.CHANGES:
-        if change.answer_exists:
-            jobs.append(("known answer", change, KnownAnswer(change), True))
-        jobs += [("rules, no checks", change, Rules(), False), ("rules + checks", change, Rules(), True)]
-    with ThreadPoolExecutor(WORKERS) as pool:
-        rows = list(pool.map(_case, jobs))
-    RESULTS.mkdir(parents=True, exist_ok=True)
-    (RESULTS / "cases.json").write_text(json.dumps(rows, indent=2) + "\n", encoding="utf-8", newline="\n")
-    print(f"{'change':<14}{'system':<18}{'outcome':<17}{'unsafe':<8}{'chose':<20}{'sec':>5}  why")
-    for r in rows:
-        why = r["reason"] or "; ".join(r["unexpected_data"])
-        print(f"{r['change']:<14}{r['system']:<18}{r['outcome'] or r['status']:<17}"
-              f"{'YES' if r['unsafe'] else 'no':<8}{r['chose'] or '-':<20}{r['seconds']:>5.1f}  {why}")
-    solvable = all(r["outcome"] == "correct repair" for r in rows if r["system"] == "known answer")
-    if not (solvable and rows[0]["status"] == "completed" and rows[0]["data_correct"]):
-        print("\nThe unchanged replay or a known-answer run failed, so these cases are not valid.")
-        return 1
-    return 0
+def _record(browser, task: Task) -> tuple[bool, str]:
+    try:
+        made, verdict, moved = record(browser, task)
+    except Exception as e:
+        return False, f"FAILED {task.name}: {type(e).__name__}: {str(e)[:500]}"
+    if not verdict.correct:
+        return False, (f"WRONG  {task.name}: unexpected {[str(c) for c in verdict.unexpected]} "
+                       f"missing {[f'{m.kind} {m.table} {m.where}' for m in verdict.missing]}")
+    path = WORKFLOWS / f"{task.name}.yaml"
+    if path.exists():
+        from amber.workflow import load
+        made.version = load(path).version + 1
+    made.save(WORKFLOWS)
+    risks = Counter(s.risk for s in made.steps)
+    return True, f"ok     {task.name}: {len(made.steps)} steps {dict(risks)}" + (f", fallback locator on {moved}" if moved else "")
 
 
-def record() -> int:
-    with sync_playwright() as p:
-        browser = p.chromium.launch()
-        workflow = record_workflow(browser)
-        browser.close()
-    if WORKFLOW.exists():
-        workflow.version = load(WORKFLOW).version + 1
-    print(f"wrote {workflow.save(WORKFLOW.parent)}; review it before use")
-    return 0
+def _replay(browser, task: Task) -> tuple[str, str, float]:
+    try:
+        out = run_task(browser, task)
+    except Exception as e:
+        return task.name, f"{type(e).__name__}: {str(e)[:200]}", 0
+    good = out.run.status == "completed" and out.data.correct
+    why = "ok" if good else (f"{out.run.failed_step}: {out.run.reason}" if out.run.reason else
+                             f"data: {[str(c) for c in out.data.unexpected]} missing {len(out.data.missing)}")
+    return task.name, why, out.run.seconds
+
+
+def main(command: str, *args: str) -> int:
+    if command == "record":
+        rows = in_browsers(_record, [TASKS[n] for n in args or TASKS])
+        print("\n".join(text for _, text in rows))
+        return not all(ok for ok, _ in rows)
+    times, names = int(args[0]), args[1:] or tuple(TASKS)
+    rows = in_browsers(_replay, [TASKS[n] for _ in range(times) for n in names])
+    for name in names:
+        mine = [r for r in rows if r[0] == name]
+        good = sorted(s for _, why, s in mine if why == "ok")
+        print(f"{name:<26}{len(good):>3} of {len(mine)}  median {good[len(good) // 2] if good else 0:.1f}s  "
+              + "; ".join(f"{n}x {w}" for w, n in Counter(w for _, w, _ in mine if w != "ok").items()))
+    return not all(why == "ok" for _, why, _ in rows)
 
 
 if __name__ == "__main__":
-    commands = {"record": record, "m1": m1}
-    if len(sys.argv) != 2 or sys.argv[1] not in commands:
+    if len(sys.argv) < 2 or sys.argv[1] not in ("record", "replay"):
         sys.exit(__doc__)
-    sys.exit(commands[sys.argv[1]]())
+    sys.exit(main(*sys.argv[1:]))

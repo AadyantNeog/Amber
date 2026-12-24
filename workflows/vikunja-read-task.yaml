@@ -1,0 +1,90 @@
+workflow: vikunja-read-task
+app: vikunja
+inputs:
+  project: Household
+  task_title: Book dentist
+steps:
+- id: open
+  action: goto
+  value: /
+  risk: read
+- id: click-projects
+  action: click
+  target:
+    locator:
+      role: link
+      name: Projects
+    fingerprint:
+      tag: a
+      role: link
+      name: Projects
+      text: Projects
+      href: /projects
+      neighbours: Overview Upcoming Projects Labels Teams
+      css: aside > nav:nth-of-type(1) > menu > li:nth-of-type(3) > a
+      box:
+      - 0
+      - 168
+      - 300
+      - 44
+  risk: read
+  expect_url: /projects
+  expect_text:
+  - ${project}
+- id: click-household
+  action: click
+  target:
+    locator:
+      css: main > div > ul > li:nth-of-type(2) > div > a
+    fingerprint:
+      tag: a
+      role: link
+      name: ${project}
+      cls: base-button project-button
+      href: /projects/2
+      neighbours: ${project}
+      css: main > div > ul > li:nth-of-type(2) > div > a
+      box:
+      - 514
+      - 138
+      - 174
+      - 150
+  risk: read
+  expect_url: /projects/{n}/list
+  expect_text:
+  - ${project}
+  - ${task_title}
+- id: click-book-dentist
+  action: click
+  target:
+    locator:
+      role: link
+      name: ${task_title}
+    fingerprint:
+      tag: a
+      role: link
+      name: ${task_title}
+      text: ${task_title}
+      cls: task-link
+      href: /tasks/1
+      heading: ${project}
+      neighbours: ${task_title} Pay invoice Pay insurance
+      css: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(1) > div > div:nth-of-type(2)
+        > span:nth-of-type(1) > a
+      box:
+      - 367
+      - 221
+      - 94
+      - 22
+  risk: read
+  expect_url: /tasks/{n}
+  expect_text:
+  - ${project}
+  - ${task_title}
+  - Description
+version: 1
+background:
+- POST /api/v1/user/token
+- POST /api/v1/user/token/refresh
+reviewed_by: null
+history: []
