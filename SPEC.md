@@ -293,6 +293,10 @@ At least 20% of the cases in sets A and C must have no correct element.
 - Freeze sets A-D, prompts, cut-offs and the analysis script under a git tag before the final run.
 - Choose cut-offs on development apps only.
 - Run the final test once. If a bug forces a rerun, record the reason and publish both results.
+- **Frozen on 25 December 2026** as the git tag `frozen-v1`. `python -m bench.final` refuses to run if anything has changed since. Test pages were captured first, which asks no system anything: all 730 were reachable and still broken. Rules fixed at the same time:
+  - A hypothesis is *supported* only if its whole 95% interval is on the right side of the line, *inconclusive* if only the estimate is, and otherwise *not supported*. Hypotheses are tested on set A alone.
+  - A failed click counts only if it fails twice, the second time on a quiet machine.
+  - A case that cannot be run for one system is left out for all, and listed.
 
 ## 6. The matcher
 

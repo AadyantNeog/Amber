@@ -109,8 +109,8 @@ class Scene:
         step = made.steps[index]
         if step.id not in self.case.fills:
             return made
-        locator = self.case.fills[step.id]
+        # A label may name several equally right controls; the first is used, as when set B was built.
+        right = describe(locate(session.page, self.case.fills[step.id]).first)
         steps = list(made.steps)
-        steps[index] = replace(step, target={"locator": locator, "fingerprint": fingerprint(
-            describe(locate(session.page, locator).first))})
+        steps[index] = replace(step, target={"locator": {"css": right["css"]}, "fingerprint": fingerprint(right)})
         return replace(made, steps=steps)
