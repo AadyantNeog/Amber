@@ -1,0 +1,1009 @@
+[
+ {
+  "id": "gitea/28.5.0/000",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "button",
+   "name": "HTTP"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "HTTP",
+   "text": "HTTP",
+   "type": "",
+   "id": "repo-clone-https",
+   "name_attr": "",
+   "cls": "ui small compact clone button primary",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "HTTP SSH",
+   "css": "[id=\"clone-panel\"] > button:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    758,
+    267,
+    53,
+    30
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.24.7/001",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.24.7",
+  "page": "/amber/notes/_new/main/",
+  "locator": {
+   "role": "textbox",
+   "name": "Editor content;Press Alt+F1 for Accessibility Options."
+  },
+  "element": {
+   "tag": "textarea",
+   "role": "textbox",
+   "name": "Editor content;Press Alt+F1 for Accessibility Options.",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "inputarea monaco-mouse-cursor-text",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "New File 1",
+   "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > textarea",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    97,
+    273,
+    1139,
+    1
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/002",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/settings",
+  "locator": {
+   "role": "radio",
+   "name": "Use External Issue Tracker"
+  },
+  "element": {
+   "tag": "input",
+   "role": "radio",
+   "name": "Use External Issue Tracker",
+   "text": "",
+   "type": "radio",
+   "id": "_aria_auto_id_57",
+   "name_attr": "enable_external_tracker",
+   "cls": "enable-system-radio hidden",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Use External Issue Tracker",
+   "css": "[id=\"issue_box\"] > div:nth-of-type(3) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    364,
+    1768,
+    17,
+    17
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/003",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues",
+  "locator": {
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Order firewood\""
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Order firewood\"",
+   "text": "",
+   "type": "checkbox",
+   "id": "",
+   "name_attr": "",
+   "cls": "issue-checkbox gt-mt-2 gt-mr-4",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Labels Milestones",
+   "neighbours": "Order firewood #2 opened by amber",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(2) > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    32,
+    348,
+    13,
+    13
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.24.7/004",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.24.7",
+  "page": "/amber/notes/issues/1",
+  "locator": {
+   "role": "button",
+   "name": "Start Time Tracking"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Start Time Tracking",
+   "text": "Start Timer",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "ui fluid button issue-start-time",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Fix the boiler #1",
+   "neighbours": "Start Timer Add Time",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(19) > div > button:nth-of-type(1)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    963,
+    901,
+    270,
+    38
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/005",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues",
+  "locator": {
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Paint the fence\""
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Paint the fence\"",
+   "text": "",
+   "type": "checkbox",
+   "id": "",
+   "name_attr": "",
+   "cls": "issue-checkbox gt-mt-2 gt-mr-4",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Labels Milestones",
+   "neighbours": "Paint the fence #3 opened by amber",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(1) > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    32,
+    289,
+    13,
+    13
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/006",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "link",
+   "name": "Go to file"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "Go to file",
+   "text": "Go to file",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "ui compact basic button",
+   "test_id": "",
+   "href": "/amber/notes/find/branch/main",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "main Go to file Add File",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > a:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    172,
+    267,
+    79,
+    30
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/007",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/",
+  "locator": {
+   "role": "textbox",
+   "name": "Find a repository…"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Find a repository…",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Find a repository…",
+   "heading": "",
+   "neighbours": "All 2 Sources Forks Mirrors Collaborative",
+   "css": "[id=\"dashboard-repo-list\"] > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    825,
+    259,
+    369,
+    40
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.24.7/008",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.24.7",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "menu",
+   "name": "More Operations"
+  },
+  "element": {
+   "tag": "button",
+   "role": "menu",
+   "name": "More Operations",
+   "text": "",
+   "type": "",
+   "id": "more-btn",
+   "name_attr": "",
+   "cls": "ui basic small compact jump dropdown icon button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "HTTP SSH",
+   "css": "[id=\"clone-panel\"] > button:nth-of-type(4)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1211,
+    267,
+    37,
+    30
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/009",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/settings",
+  "locator": {
+   "role": "checkbox",
+   "name": "Close an issue via a commit made in a non default branch"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Close an issue via a commit made in a non default branch",
+   "text": "",
+   "type": "checkbox",
+   "id": "_aria_auto_id_56",
+   "name_attr": "enable_close_issues_via_commit_in_any_branch",
+   "cls": "hidden",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Close an issue via a commit made in a non default branch",
+   "css": "[id=\"internal_issue_box\"] > div:nth-of-type(4) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    378,
+    1734,
+    17,
+    17
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/010",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "button",
+   "name": "Unwatch"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Unwatch",
+   "text": "Unwatch",
+   "type": "submit",
+   "id": "",
+   "name_attr": "",
+   "cls": "ui compact small basic button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Unwatch 1 Star 0 Fork 0",
+   "css": "body > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form:nth-of-type(1) > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    893,
+    72,
+    101,
+    33
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/011",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues/new",
+  "locator": {
+   "role": "button",
+   "name": "Add heading"
+  },
+  "element": {
+   "tag": "md-header",
+   "role": "button",
+   "name": "Add heading",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "markdown-toolbar-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Write Preview",
+   "css": "[id=\"new-issue\"] > div:nth-of-type(1) > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > markdown-toolbar > div:nth-of-type(1) > md-header",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    103,
+    300,
+    26,
+    29
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/012",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues/1",
+  "locator": {
+   "role": "button",
+   "name": "Manually Add Time"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Manually Add Time",
+   "text": "Add Time",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "ui fluid button green issue-add-time gt-mt-3",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Fix the boiler #1",
+   "neighbours": "Start Timer Add Time",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(19) > div > button:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    963,
+    946,
+    270,
+    38
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.22.3/013",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.22.3",
+  "page": "/repo/create",
+  "locator": {
+   "role": "checkbox",
+   "name": "Make Repository Private"
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Make Repository Private",
+   "text": "",
+   "type": "checkbox",
+   "id": "_aria_auto_id_881",
+   "name_attr": "private",
+   "cls": "hidden",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "New Repository",
+   "neighbours": "Make Repository Private",
+   "css": "form > div > div:nth-of-type(3) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    519,
+    349,
+    17,
+    17
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.24.7/014",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.24.7",
+  "page": "/amber/notes",
+  "locator": {
+   "css": "[id=\"repo-clone-url\"]"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "",
+   "text": "",
+   "type": "",
+   "id": "repo-clone-url",
+   "name_attr": "",
+   "cls": "js-clone-url",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "HTTP SSH",
+   "css": "[id=\"clone-panel\"] > input",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    855,
+    267,
+    320,
+    30
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/015",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues",
+  "locator": {
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Fix the boiler\""
+  },
+  "element": {
+   "tag": "input",
+   "role": "checkbox",
+   "name": "Check/Uncheck \"Fix the boiler\"",
+   "text": "",
+   "type": "checkbox",
+   "id": "",
+   "name_attr": "",
+   "cls": "issue-checkbox gt-mt-2 gt-mr-4",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Labels Milestones",
+   "neighbours": "Fix the boiler #1 opened by amber 1",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(4) > li:nth-of-type(3) > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    32,
+    406,
+    13,
+    13
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.22.3/016",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.22.3",
+  "page": "/amber/notes/_new/main/",
+  "locator": {
+   "role": "textbox",
+   "name": "Add '<filename>'"
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Add '<filename>'",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "commit_summary",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Add '<filename>'",
+   "heading": "Commit Changes",
+   "neighbours": "Commit Changes Add a Signed-off-by trailer by the committer at the end of the commit log message. Commit directly to the main branch. Create a new branch for th",
+   "css": "body > div:nth-of-type(1) > div > div:nth-of-type(2) > form > div:nth-of-type(3) > div > div:nth-of-type(1) > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    112,
+    1152,
+    1120,
+    38
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.24.7/017",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.24.7",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "button",
+   "name": "SSH"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "SSH",
+   "text": "SSH",
+   "type": "",
+   "id": "repo-clone-ssh",
+   "name_attr": "",
+   "cls": "ui small compact clone button basic",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "HTTP SSH",
+   "css": "[id=\"clone-panel\"] > button:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    811,
+    267,
+    44,
+    30
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/018",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/settings",
+  "locator": {
+   "role": "radio",
+   "name": "Use Built-In Issue Tracker"
+  },
+  "element": {
+   "tag": "input",
+   "role": "radio",
+   "name": "Use Built-In Issue Tracker",
+   "text": "",
+   "type": "radio",
+   "id": "_aria_auto_id_52",
+   "name_attr": "enable_external_tracker",
+   "cls": "enable-system-radio hidden",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Use Built-In Issue Tracker",
+   "css": "[id=\"issue_box\"] > div:nth-of-type(1) > div > input",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    364,
+    1598,
+    17,
+    17
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/019",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues/new",
+  "locator": {
+   "role": "button",
+   "name": "Drop files or click here to upload."
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Drop files or click here to upload.",
+   "text": "Drop files or click here to upload.",
+   "type": "button",
+   "id": "",
+   "name_attr": "",
+   "cls": "dz-button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Write Preview Drop files or click here to upload. Create Issue",
+   "css": "[id=\"new-issue\"] > div:nth-of-type(1) > div > div > div > div:nth-of-type(3) > div > div:nth-of-type(2) > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    408,
+    564,
+    205,
+    17
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/020",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/issues",
+  "locator": {
+   "role": "link",
+   "name": "amber/notes 3"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "amber/notes 3",
+   "text": "amber/notes 3",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "repo name item",
+   "test_id": "",
+   "href": "/issues?type=your_repositories&repos=[1%2C]&sort=recentupdate&state=open&q=",
+   "title": "amber/notes",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "In your repositories 3 Assigned to you 0 Created by you 3 Mentioning you 0 All 3 amber/notes 3",
+   "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > a:nth-of-type(6)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    27,
+    395,
+    293,
+    41
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.22.3/021",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.22.3",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "button",
+   "name": "main"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "main",
+   "text": "main",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "branch-dropdown-button gt-ellipsis ui basic small compact button gt-df gt-m-0",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "main Go to file Add File",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > div > div > button",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    32,
+    267,
+    95,
+    30
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/022",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues",
+  "locator": {
+   "role": "textbox",
+   "name": "Search..."
+  },
+  "element": {
+   "tag": "input",
+   "role": "textbox",
+   "name": "Search...",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "q",
+   "cls": "",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "Search...",
+   "heading": "Labels Milestones",
+   "neighbours": "Labels Milestones New Issue",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(1) > form > div > input:nth-of-type(8)",
+   "disabled": false,
+   "editable": true,
+   "box": [
+    198,
+    175,
+    900,
+    35
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/023",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "link",
+   "name": "README.md"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "README.md",
+   "text": "README.md",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "muted",
+   "test_id": "",
+   "href": "/amber/notes/src/branch/main/README.md",
+   "title": "README.md",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "README.md Initial commit",
+   "css": "[id=\"repo-files-table\"] > tbody > tr > td:nth-of-type(1) > span > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    71,
+    351,
+    77,
+    35
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/024",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes/issues",
+  "locator": {
+   "role": "button",
+   "name": "Search"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Search",
+   "text": "",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "ui small icon button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "Labels Milestones",
+   "neighbours": "Labels Milestones New Issue",
+   "css": "body > div > div > div:nth-of-type(2) > div:nth-of-type(1) > form > div > button:nth-of-type(2)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1099,
+    175,
+    38,
+    35
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/025",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "button",
+   "name": "Copy URL"
+  },
+  "element": {
+   "tag": "button",
+   "role": "button",
+   "name": "Copy URL",
+   "text": "",
+   "type": "",
+   "id": "clipboard-btn",
+   "name_attr": "",
+   "cls": "ui basic small compact icon button",
+   "test_id": "",
+   "href": "",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "HTTP SSH",
+   "css": "[id=\"clone-panel\"] > button:nth-of-type(3)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    1175,
+    267,
+    36,
+    30
+   ]
+  }
+ },
+ {
+  "id": "gitea/1.24.7/026",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "1.24.7",
+  "page": "/issues",
+  "locator": {
+   "role": "link",
+   "name": "All 3"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "All 3",
+   "text": "All 3",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "active repo name item",
+   "test_id": "",
+   "href": "/issues?type=your_repositories&sort=recentupdate&state=open&q=",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "In your repositories 3 Assigned to you 0 Created by you 3 Mentioning you 0 All 3 amber/notes 3",
+   "css": "body > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > a:nth-of-type(5)",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    27,
+    349,
+    293,
+    41
+   ]
+  }
+ },
+ {
+  "id": "gitea/28.5.0/027",
+  "app": "gitea",
+  "base": "1.20.6",
+  "version": "28.5.0",
+  "page": "/amber/notes",
+  "locator": {
+   "role": "link",
+   "name": "1"
+  },
+  "element": {
+   "tag": "a",
+   "role": "link",
+   "name": "1",
+   "text": "1",
+   "type": "",
+   "id": "",
+   "name_attr": "",
+   "cls": "ui basic label",
+   "test_id": "",
+   "href": "/amber/notes/watchers",
+   "title": "",
+   "placeholder": "",
+   "heading": "",
+   "neighbours": "Unwatch 1",
+   "css": "body > div > div > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > form:nth-of-type(1) > div > a",
+   "disabled": false,
+   "editable": false,
+   "box": [
+    993,
+    72,
+    29,
+    33
+   ]
+  }
+ }
+]

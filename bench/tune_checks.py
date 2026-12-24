@@ -16,7 +16,7 @@ from bench.snapshot import FOLDER, saved
 
 def tries() -> list[tuple[str, object, int]]:
     out = [("real upgrades", c, i) for c in upgrades.cases() if (FOLDER / f"{c.key}.json").exists() for i in saved(c)["tries"]]
-    answers = [stored(n, "dev") for n in ("rules", "vlm", "stagehand", "trees", "cross")]
+    answers = [stored(n, "dev") for n in ("rules", "vlm", "stagehand", "matcher", "cross")]
     out += [("generated", c, i) for c in load("dev") for i in {a[c.id]["index"] for a in answers if c.id in a} - {None}]
     return [(k, c, i) for k, c, i in out if log_path(c, i).exists()]
 

@@ -1,0 +1,4 @@
+# Only for training the matcher (python -m matcher.train). Using it needs requirements.txt alone.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+transformers==5.27.1

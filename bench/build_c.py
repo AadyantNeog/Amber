@@ -3,6 +3,7 @@
 python -m bench.build_c find [app ...]   find the breaks, with both pages' controls and screenshots
 python -m bench.build_c shoot            take the pictures for the labelling page again
 python -m bench.build_c pick             choose the sample (random, fixed seed) before anything is labelled
+python -m bench.build_c dev              the same for Gitea, a development app: find, pick and list
 python -m bench.build_c list             print the sample for labelling
 python -m bench.build_c save             join the labels and save the set
 
@@ -48,7 +49,7 @@ def _shoot(page, name: str) -> None:
 
 
 def find(app_name: str) -> str:
-    app = USED[app_name]
+    app = {**USED, "gitea": APPS["gitea"]}[app_name]
     # The base pages are read twice: once to save locators, once as a control and for screenshots.
     saved, base_pages = saved_locators(app)
     saved = [s for s in saved if s["kind"] != "position"]
@@ -104,10 +105,10 @@ def shoot(job: tuple[str, str]) -> str:
     return f"{name} {version}: {len(wanted)} pictures"
 
 
-def pick() -> str:
+def pick(names: tuple = tuple(USED), size: int = SIZE, per_app: int = PER_APP, file: str = "c-sample.json") -> str:
     rng = random.Random(20261224)
     pool: dict[str, list] = {}
-    for name in USED:
+    for name in names:
         by_control: dict[str, list] = defaultdict(list)
         for p in json.loads((WORK / f"{name}.json").read_text(encoding="utf-8")):
             for b in p["broken"]:
@@ -122,21 +123,21 @@ def pick() -> str:
                                "version": p["version"], "page": p["page"], **b})
         pool[name] = chosen
     sample: list = []
-    while len(sample) < SIZE and any(pool.values()):  # one from each app in turn, so no app dominates
+    while len(sample) < size and any(pool.values()):  # one from each app in turn, so no app dominates
         for name in pool:
-            if pool[name] and sum(c["app"] == name for c in sample) < PER_APP and len(sample) < SIZE:
+            if pool[name] and sum(c["app"] == name for c in sample) < per_app and len(sample) < size:
                 sample.append(pool[name].pop(0))
-        if all(not pool[n] or sum(c["app"] == n for c in sample) >= PER_APP for n in pool):
+        if all(not pool[n] or sum(c["app"] == n for c in sample) >= per_app for n in pool):
             break
-    (SETS / "c-sample.json").write_text(json.dumps(sample, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    (SETS / file).write_text(json.dumps(sample, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     return f"picked {len(sample)}: {dict(Counter(c['app'] for c in sample))}"
 
 
-def listing() -> str:
+def listing(file: str = "c-sample.json", names: tuple = tuple(USED)) -> str:
     """The sample grouped by page: each broken control, then the new page's controls that were not
     there before, and older ones that share a word with a broken control. Menus are shown when relevant."""
-    sample = json.loads((SETS / "c-sample.json").read_text(encoding="utf-8"))
-    pages = {(p["app"], p["version"], p["page"]): p for n in USED
+    sample = json.loads((SETS / file).read_text(encoding="utf-8"))
+    pages = {(p["app"], p["version"], p["page"]): p for n in names
              for p in json.loads((WORK / f"{n}.json").read_text(encoding="utf-8"))}
     groups: dict[tuple, list] = defaultdict(list)
     for c in sample:
@@ -202,6 +203,10 @@ if __name__ == "__main__":
             print("\n".join(pool.map(shoot, [(n, v) for n, a in USED.items() if not names or n in names for v in (a.base, *a.chosen)])))
     elif command == "pick":
         print(pick())
+    elif command == "dev":
+        print(find("gitea"))
+        print(pick(("gitea",), 60, 60, "c-dev-sample.json"))
+        print(listing("c-dev-sample.json", ("gitea",)))
     elif command == "list":
         print(listing())
     elif command == "save":

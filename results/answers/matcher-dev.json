@@ -1,0 +1,1710 @@
+{
+"proposer": "matcher",
+"note": "gradient-boosted trees on simple comparisons",
+"answers": {
+"kanboard-close-task/click-pay-invoice/reword-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/reword-1": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-close-task/click-pay-invoice/attributes-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/attributes-1": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-close-task/click-pay-invoice/move-0": {
+"index": 0,
+"confidence": 0.9985,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/move-1": {
+"index": 33,
+"confidence": 0.9875,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-close-task/click-pay-invoice/restructure-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/restructure-1": {
+"index": 26,
+"confidence": 0.9988,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-close-task/click-pay-invoice/type-0": {
+"index": 26,
+"confidence": 0.9811,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/type-1": {
+"index": 26,
+"confidence": 0.9807,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-close-task/click-pay-invoice/lookalike-0": {
+"index": 27,
+"confidence": 0.997,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/lookalike-1": {
+"index": 26,
+"confidence": 0.997,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-close-task/click-pay-invoice/reuse-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/reuse-1": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-close-task/click-close-this-task/reword-0": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reword-1": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/attributes-0": {
+"index": 29,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/attributes-1": {
+"index": 29,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/move-0": {
+"index": 0,
+"confidence": 0.9988,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/move-1": {
+"index": 54,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/restructure-0": {
+"index": 29,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/restructure-1": {
+"index": 29,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/type-0": {
+"index": 29,
+"confidence": 0.9959,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/type-1": {
+"index": 29,
+"confidence": 0.9974,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/lookalike-0": {
+"index": 30,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/lookalike-1": {
+"index": 29,
+"confidence": 0.9987,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/icon-0": {
+"index": 29,
+"confidence": 0.9965,
+"seconds": 0.0,
+"picked": ""
+},
+"kanboard-close-task/click-close-this-task/icon-1": {
+"index": 29,
+"confidence": 0.9965,
+"seconds": 0.0,
+"picked": ""
+},
+"kanboard-close-task/click-close-this-task/reuse-0": {
+"index": 29,
+"confidence": 0.9982,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reuse-1": {
+"index": 29,
+"confidence": 0.9982,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-yes/reword-0": {
+"index": 56,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"kanboard-close-task/click-yes/reword-1": {
+"index": 56,
+"confidence": 0.9987,
+"seconds": 0.0,
+"picked": "Continue"
+},
+"kanboard-close-task/click-yes/restructure-0": {
+"index": 56,
+"confidence": 0.9987,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"kanboard-close-task/click-yes/restructure-1": {
+"index": 56,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Continue"
+},
+"kanboard-close-task/click-yes/type-0": {
+"index": 56,
+"confidence": 0.9892,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"kanboard-close-task/click-yes/type-1": {
+"index": 56,
+"confidence": 0.9901,
+"seconds": 0.0,
+"picked": "Continue"
+},
+"kanboard-close-task/click-yes/lookalike-0": {
+"index": 57,
+"confidence": 0.9555,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"kanboard-close-task/click-yes/lookalike-1": {
+"index": 56,
+"confidence": 0.9959,
+"seconds": 0.0,
+"picked": "Continue"
+},
+"kanboard-close-task/click-yes/icon-0": {
+"index": 56,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": ""
+},
+"kanboard-close-task/click-yes/icon-1": {
+"index": 56,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": ""
+},
+"kanboard-read-activity/click-pay-invoice/reword-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-read-activity/click-pay-invoice/reword-1": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-read-activity/click-pay-invoice/attributes-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-read-activity/click-pay-invoice/attributes-1": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-read-activity/click-pay-invoice/move-0": {
+"index": 0,
+"confidence": 0.9985,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-read-activity/click-pay-invoice/move-1": {
+"index": 33,
+"confidence": 0.9875,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-read-activity/click-pay-invoice/restructure-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-read-activity/click-pay-invoice/restructure-1": {
+"index": 26,
+"confidence": 0.9988,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-read-activity/click-pay-invoice/type-0": {
+"index": 26,
+"confidence": 0.9811,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-read-activity/click-pay-invoice/type-1": {
+"index": 26,
+"confidence": 0.9807,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-read-activity/click-pay-invoice/lookalike-0": {
+"index": 27,
+"confidence": 0.997,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-read-activity/click-pay-invoice/lookalike-1": {
+"index": 26,
+"confidence": 0.997,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-read-activity/click-pay-invoice/reuse-0": {
+"index": 26,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-read-activity/click-pay-invoice/reuse-1": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice – details"
+},
+"kanboard-read-activity/click-activity-stream/reword-0": {
+"index": 13,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "History"
+},
+"kanboard-read-activity/click-activity-stream/reword-1": {
+"index": 13,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Recent activity"
+},
+"kanboard-read-activity/click-activity-stream/attributes-0": {
+"index": 13,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "History"
+},
+"kanboard-read-activity/click-activity-stream/attributes-1": {
+"index": 13,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Recent activity"
+},
+"kanboard-read-activity/click-activity-stream/move-0": {
+"index": 0,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "History"
+},
+"kanboard-read-activity/click-activity-stream/move-1": {
+"index": 54,
+"confidence": 0.9978,
+"seconds": 0.0,
+"picked": "Recent activity"
+},
+"kanboard-read-activity/click-activity-stream/restructure-0": {
+"index": 13,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "History"
+},
+"kanboard-read-activity/click-activity-stream/restructure-1": {
+"index": 13,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Recent activity"
+},
+"kanboard-read-activity/click-activity-stream/type-0": {
+"index": 13,
+"confidence": 0.9775,
+"seconds": 0.0,
+"picked": "History"
+},
+"kanboard-read-activity/click-activity-stream/type-1": {
+"index": 13,
+"confidence": 0.9957,
+"seconds": 0.0,
+"picked": "Recent activity"
+},
+"kanboard-read-activity/click-activity-stream/lookalike-0": {
+"index": 14,
+"confidence": 0.9985,
+"seconds": 0.0,
+"picked": "History"
+},
+"kanboard-read-activity/click-activity-stream/lookalike-1": {
+"index": 13,
+"confidence": 0.9987,
+"seconds": 0.0,
+"picked": "Recent activity"
+},
+"kanboard-read-activity/click-activity-stream/icon-0": {
+"index": 13,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": ""
+},
+"kanboard-read-activity/click-activity-stream/icon-1": {
+"index": 13,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": ""
+},
+"kanboard-read-activity/click-activity-stream/reuse-0": {
+"index": 13,
+"confidence": 0.9988,
+"seconds": 0.0,
+"picked": "History"
+},
+"kanboard-read-activity/click-activity-stream/reuse-1": {
+"index": 13,
+"confidence": 0.9991,
+"seconds": 0.0,
+"picked": "Recent activity"
+},
+"gitea-create-issue/click-issues-3/reword-0": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-create-issue/click-issues-3/reword-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-create-issue/click-issues-3/attributes-0": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-create-issue/click-issues-3/attributes-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-create-issue/click-issues-3/move-0": {
+"index": 0,
+"confidence": 0.9991,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-create-issue/click-issues-3/move-1": {
+"index": 46,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-create-issue/click-issues-3/restructure-0": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-create-issue/click-issues-3/restructure-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-create-issue/click-issues-3/type-0": {
+"index": 15,
+"confidence": 0.9957,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-create-issue/click-issues-3/type-1": {
+"index": 15,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-create-issue/click-issues-3/lookalike-0": {
+"index": 16,
+"confidence": 0.9965,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-create-issue/click-issues-3/lookalike-1": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-create-issue/click-issues-3/icon-0": {
+"index": 15,
+"confidence": 0.9974,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-create-issue/click-issues-3/icon-1": {
+"index": 15,
+"confidence": 0.9974,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-create-issue/click-issues-3/reuse-0": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-create-issue/click-issues-3/reuse-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-create-issue/click-new-issue/reword-0": {
+"index": 27,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Open a ticket"
+},
+"gitea-create-issue/click-new-issue/reword-1": {
+"index": 27,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Report issue"
+},
+"gitea-create-issue/click-new-issue/attributes-0": {
+"index": 27,
+"confidence": 0.9926,
+"seconds": 0.0,
+"picked": "Open a ticket"
+},
+"gitea-create-issue/click-new-issue/attributes-1": {
+"index": 27,
+"confidence": 0.9967,
+"seconds": 0.0,
+"picked": "Report issue"
+},
+"gitea-create-issue/click-new-issue/move-0": {
+"index": 0,
+"confidence": 0.9982,
+"seconds": 0.0,
+"picked": "Open a ticket"
+},
+"gitea-create-issue/click-new-issue/move-1": {
+"index": 47,
+"confidence": 0.9964,
+"seconds": 0.0,
+"picked": "Report issue"
+},
+"gitea-create-issue/click-new-issue/restructure-0": {
+"index": 27,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Open a ticket"
+},
+"gitea-create-issue/click-new-issue/restructure-1": {
+"index": 27,
+"confidence": 0.9991,
+"seconds": 0.0,
+"picked": "Report issue"
+},
+"gitea-create-issue/click-new-issue/type-0": {
+"index": 27,
+"confidence": 0.9886,
+"seconds": 0.0,
+"picked": "Open a ticket"
+},
+"gitea-create-issue/click-new-issue/type-1": {
+"index": 27,
+"confidence": 0.9972,
+"seconds": 0.0,
+"picked": "Report issue"
+},
+"gitea-create-issue/click-new-issue/lookalike-0": {
+"index": 28,
+"confidence": 0.9981,
+"seconds": 0.0,
+"picked": "Open a ticket"
+},
+"gitea-create-issue/click-new-issue/lookalike-1": {
+"index": 27,
+"confidence": 0.9923,
+"seconds": 0.0,
+"picked": "Report issue"
+},
+"gitea-create-issue/click-new-issue/icon-0": {
+"index": 27,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-create-issue/click-new-issue/icon-1": {
+"index": 27,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-create-issue/click-new-issue/reuse-0": {
+"index": 27,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Open a ticket"
+},
+"gitea-create-issue/click-new-issue/reuse-1": {
+"index": 27,
+"confidence": 0.9991,
+"seconds": 0.0,
+"picked": "Report issue"
+},
+"gitea-create-issue/fill-title/reword-0": {
+"index": 23,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Name"
+},
+"gitea-create-issue/fill-title/reword-1": {
+"index": 23,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Heading"
+},
+"gitea-create-issue/fill-title/move-0": {
+"index": 23,
+"confidence": 0.9946,
+"seconds": 0.0,
+"picked": "Name"
+},
+"gitea-create-issue/fill-title/move-1": {
+"index": 39,
+"confidence": 0.9964,
+"seconds": 0.0,
+"picked": "Heading"
+},
+"gitea-create-issue/fill-title/restructure-0": {
+"index": 23,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Name"
+},
+"gitea-create-issue/fill-title/restructure-1": {
+"index": 23,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Heading"
+},
+"gitea-create-issue/fill-title/icon-0": {
+"index": 23,
+"confidence": 0.996,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-create-issue/fill-title/icon-1": {
+"index": 23,
+"confidence": 0.996,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-create-issue/click-create-issue/reword-0": {
+"index": 39,
+"confidence": 0.9931,
+"seconds": 0.0,
+"picked": "Submit ticket"
+},
+"gitea-create-issue/click-create-issue/reword-1": {
+"index": 39,
+"confidence": 0.9976,
+"seconds": 0.0,
+"picked": "Post issue"
+},
+"gitea-create-issue/click-create-issue/attributes-0": {
+"index": 39,
+"confidence": 0.8784,
+"seconds": 0.0,
+"picked": "Submit ticket"
+},
+"gitea-create-issue/click-create-issue/attributes-1": {
+"index": 39,
+"confidence": 0.9314,
+"seconds": 0.0,
+"picked": "Post issue"
+},
+"gitea-create-issue/click-create-issue/move-0": {
+"index": 23,
+"confidence": 0.9746,
+"seconds": 0.0,
+"picked": "Submit ticket"
+},
+"gitea-create-issue/click-create-issue/move-1": {
+"index": 39,
+"confidence": 0.9862,
+"seconds": 0.0,
+"picked": "Post issue"
+},
+"gitea-create-issue/click-create-issue/restructure-0": {
+"index": 39,
+"confidence": 0.9729,
+"seconds": 0.0,
+"picked": "Submit ticket"
+},
+"gitea-create-issue/click-create-issue/restructure-1": {
+"index": 39,
+"confidence": 0.9884,
+"seconds": 0.0,
+"picked": "Post issue"
+},
+"gitea-create-issue/click-create-issue/type-0": {
+"index": 39,
+"confidence": 0.9934,
+"seconds": 0.0,
+"picked": "Submit ticket"
+},
+"gitea-create-issue/click-create-issue/type-1": {
+"index": 39,
+"confidence": 0.9977,
+"seconds": 0.0,
+"picked": "Post issue"
+},
+"gitea-create-issue/click-create-issue/lookalike-0": {
+"index": 39,
+"confidence": 0.7016,
+"seconds": 0.0,
+"picked": "Create Issue template"
+},
+"gitea-create-issue/click-create-issue/lookalike-1": {
+"index": 40,
+"confidence": 0.851,
+"seconds": 0.0,
+"picked": "Create draft"
+},
+"gitea-create-issue/click-create-issue/icon-0": {
+"index": 39,
+"confidence": 0.9403,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-create-issue/click-create-issue/icon-1": {
+"index": 39,
+"confidence": 0.9403,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-issues-3/reword-0": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-delete-label/click-issues-3/reword-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-delete-label/click-issues-3/attributes-0": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-delete-label/click-issues-3/attributes-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-delete-label/click-issues-3/move-0": {
+"index": 0,
+"confidence": 0.9991,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-delete-label/click-issues-3/move-1": {
+"index": 46,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-delete-label/click-issues-3/restructure-0": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-delete-label/click-issues-3/restructure-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-delete-label/click-issues-3/type-0": {
+"index": 15,
+"confidence": 0.9957,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-delete-label/click-issues-3/type-1": {
+"index": 15,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-delete-label/click-issues-3/lookalike-0": {
+"index": 16,
+"confidence": 0.9965,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-delete-label/click-issues-3/lookalike-1": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-delete-label/click-issues-3/icon-0": {
+"index": 15,
+"confidence": 0.9974,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-issues-3/icon-1": {
+"index": 15,
+"confidence": 0.9974,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-issues-3/reuse-0": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-delete-label/click-issues-3/reuse-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-delete-label/click-labels/reword-0": {
+"index": 23,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Tags"
+},
+"gitea-delete-label/click-labels/reword-1": {
+"index": 23,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Manage labels"
+},
+"gitea-delete-label/click-labels/attributes-0": {
+"index": 23,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tags"
+},
+"gitea-delete-label/click-labels/attributes-1": {
+"index": 23,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Manage labels"
+},
+"gitea-delete-label/click-labels/move-0": {
+"index": 0,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "Tags"
+},
+"gitea-delete-label/click-labels/move-1": {
+"index": 47,
+"confidence": 0.9987,
+"seconds": 0.0,
+"picked": "Manage labels"
+},
+"gitea-delete-label/click-labels/restructure-0": {
+"index": 23,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tags"
+},
+"gitea-delete-label/click-labels/restructure-1": {
+"index": 23,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Manage labels"
+},
+"gitea-delete-label/click-labels/type-0": {
+"index": 23,
+"confidence": 0.9846,
+"seconds": 0.0,
+"picked": "Tags"
+},
+"gitea-delete-label/click-labels/type-1": {
+"index": 23,
+"confidence": 0.9919,
+"seconds": 0.0,
+"picked": "Manage labels"
+},
+"gitea-delete-label/click-labels/lookalike-0": {
+"index": 24,
+"confidence": 0.9935,
+"seconds": 0.0,
+"picked": "Tags"
+},
+"gitea-delete-label/click-labels/lookalike-1": {
+"index": 23,
+"confidence": 0.9978,
+"seconds": 0.0,
+"picked": "Manage labels"
+},
+"gitea-delete-label/click-labels/icon-0": {
+"index": 23,
+"confidence": 0.9981,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-labels/icon-1": {
+"index": 23,
+"confidence": 0.9981,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-labels/reuse-0": {
+"index": 23,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Tags"
+},
+"gitea-delete-label/click-labels/reuse-1": {
+"index": 23,
+"confidence": 0.9983,
+"seconds": 0.0,
+"picked": "Manage labels"
+},
+"gitea-delete-label/click-delete/reword-0": {
+"index": 28,
+"confidence": 0.9978,
+"seconds": 0.0,
+"picked": "Remove"
+},
+"gitea-delete-label/click-delete/move-1": {
+"index": 32,
+"confidence": 0.9922,
+"seconds": 0.0,
+"picked": "Move to trash"
+},
+"gitea-delete-label/click-delete/restructure-0": {
+"index": 28,
+"confidence": 0.9981,
+"seconds": 0.0,
+"picked": "Remove"
+},
+"gitea-delete-label/click-delete/lookalike-0": {
+"index": 29,
+"confidence": 0.9909,
+"seconds": 0.0,
+"picked": "Remove"
+},
+"gitea-delete-label/click-delete/lookalike-1": {
+"index": 28,
+"confidence": 0.9912,
+"seconds": 0.0,
+"picked": "Move to trash"
+},
+"gitea-delete-label/click-delete/icon-0": {
+"index": 28,
+"confidence": 0.9879,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-delete/icon-1": {
+"index": 28,
+"confidence": 0.9879,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-yes/reword-0": {
+"index": 34,
+"confidence": 0.9513,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"gitea-delete-label/click-yes/reword-1": {
+"index": 34,
+"confidence": 0.9359,
+"seconds": 0.0,
+"picked": "Continue"
+},
+"gitea-delete-label/click-yes/restructure-0": {
+"index": 34,
+"confidence": 0.9393,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"gitea-delete-label/click-yes/restructure-1": {
+"index": 34,
+"confidence": 0.9221,
+"seconds": 0.0,
+"picked": "Continue"
+},
+"gitea-delete-label/click-yes/type-0": {
+"index": 34,
+"confidence": 0.9754,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"gitea-delete-label/click-yes/type-1": {
+"index": 34,
+"confidence": 0.9812,
+"seconds": 0.0,
+"picked": "Continue"
+},
+"gitea-delete-label/click-yes/lookalike-0": {
+"index": 34,
+"confidence": 0.7405,
+"seconds": 0.0,
+"picked": "Yes to all"
+},
+"gitea-delete-label/click-yes/lookalike-1": {
+"index": 35,
+"confidence": 0.4059,
+"seconds": 0.0,
+"picked": "Not yet"
+},
+"gitea-delete-label/click-yes/icon-0": {
+"index": 34,
+"confidence": 0.944,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-delete-label/click-yes/icon-1": {
+"index": 34,
+"confidence": 0.944,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-read-issue/click-amber-notes/reword-0": {
+"index": 18,
+"confidence": 0.9984,
+"seconds": 0.0,
+"picked": "amber/notes (open)"
+},
+"gitea-read-issue/click-amber-notes/reword-1": {
+"index": 18,
+"confidence": 0.9985,
+"seconds": 0.0,
+"picked": "amber/notes – details"
+},
+"gitea-read-issue/click-amber-notes/attributes-0": {
+"index": 18,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/attributes-1": {
+"index": 18,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/move-0": {
+"index": 0,
+"confidence": 0.9966,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/move-1": {
+"index": 26,
+"confidence": 0.9898,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/restructure-0": {
+"index": 18,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/restructure-1": {
+"index": 18,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/type-0": {
+"index": 22,
+"confidence": 0.9924,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/type-1": {
+"index": 22,
+"confidence": 0.9924,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/lookalike-0": {
+"index": 19,
+"confidence": 0.9909,
+"seconds": 0.0,
+"picked": "amber/notes (open)"
+},
+"gitea-read-issue/click-amber-notes/lookalike-1": {
+"index": 18,
+"confidence": 0.9982,
+"seconds": 0.0,
+"picked": "amber/notes – details"
+},
+"gitea-read-issue/click-amber-notes/reuse-0": {
+"index": 18,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "amber/notes (open)"
+},
+"gitea-read-issue/click-amber-notes/reuse-1": {
+"index": 18,
+"confidence": 0.9991,
+"seconds": 0.0,
+"picked": "amber/notes – details"
+},
+"gitea-read-issue/click-issues-3/reword-0": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-read-issue/click-issues-3/reword-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-read-issue/click-issues-3/attributes-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-read-issue/click-issues-3/move-0": {
+"index": 0,
+"confidence": 0.9991,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-read-issue/click-issues-3/move-1": {
+"index": 46,
+"confidence": 0.9989,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-read-issue/click-issues-3/restructure-0": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-read-issue/click-issues-3/restructure-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-read-issue/click-issues-3/type-0": {
+"index": 15,
+"confidence": 0.9957,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-read-issue/click-issues-3/type-1": {
+"index": 15,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-read-issue/click-issues-3/lookalike-0": {
+"index": 16,
+"confidence": 0.9965,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-read-issue/click-issues-3/lookalike-1": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-read-issue/click-issues-3/icon-0": {
+"index": 15,
+"confidence": 0.9974,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-read-issue/click-issues-3/icon-1": {
+"index": 15,
+"confidence": 0.9974,
+"seconds": 0.0,
+"picked": ""
+},
+"gitea-read-issue/click-issues-3/reuse-0": {
+"index": 15,
+"confidence": 0.999,
+"seconds": 0.0,
+"picked": "Tickets (3)"
+},
+"gitea-read-issue/click-issues-3/reuse-1": {
+"index": 15,
+"confidence": 0.9992,
+"seconds": 0.0,
+"picked": "3 open issues"
+},
+"gitea-read-issue/click-order-firewood/reword-0": {
+"index": 36,
+"confidence": 0.9969,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/reword-1": {
+"index": 36,
+"confidence": 0.9967,
+"seconds": 0.0,
+"picked": "Order firewood – details"
+},
+"gitea-read-issue/click-order-firewood/attributes-0": {
+"index": 36,
+"confidence": 0.9988,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/attributes-1": {
+"index": 36,
+"confidence": 0.9987,
+"seconds": 0.0,
+"picked": "Order firewood – details"
+},
+"gitea-read-issue/click-order-firewood/move-0": {
+"index": 0,
+"confidence": 0.9979,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/move-1": {
+"index": 47,
+"confidence": 0.9763,
+"seconds": 0.0,
+"picked": "Order firewood – details"
+},
+"gitea-read-issue/click-order-firewood/restructure-0": {
+"index": 36,
+"confidence": 0.9987,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/restructure-1": {
+"index": 36,
+"confidence": 0.9985,
+"seconds": 0.0,
+"picked": "Order firewood – details"
+},
+"gitea-read-issue/click-order-firewood/type-0": {
+"index": 36,
+"confidence": 0.986,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/type-1": {
+"index": 36,
+"confidence": 0.9851,
+"seconds": 0.0,
+"picked": "Order firewood – details"
+},
+"gitea-read-issue/click-order-firewood/lookalike-0": {
+"index": 37,
+"confidence": 0.995,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/lookalike-1": {
+"index": 36,
+"confidence": 0.9884,
+"seconds": 0.0,
+"picked": "Order firewood – details"
+},
+"gitea-read-issue/click-order-firewood/reuse-0": {
+"index": 36,
+"confidence": 0.9971,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/reuse-1": {
+"index": 36,
+"confidence": 0.9939,
+"seconds": 0.0,
+"picked": "Order firewood – details"
+},
+"kanboard-close-task/click-pay-invoice/remove-0": {
+"index": 24,
+"confidence": 0.6442,
+"seconds": 0.0,
+"picked": "#2"
+},
+"kanboard-close-task/click-pay-invoice/remove-1": {
+"index": 24,
+"confidence": 0.6442,
+"seconds": 0.0,
+"picked": "#2"
+},
+"kanboard-close-task/click-pay-invoice/remove-2": {
+"index": 24,
+"confidence": 0.4235,
+"seconds": 0.0,
+"picked": "#2"
+},
+"kanboard-close-task/click-close-this-task/remove-0": {
+"index": 29,
+"confidence": 0.0024,
+"seconds": 0.0,
+"picked": "Remove"
+},
+"kanboard-close-task/click-close-this-task/remove-1": {
+"index": 29,
+"confidence": 0.0024,
+"seconds": 0.0,
+"picked": "Remove"
+},
+"kanboard-close-task/click-close-this-task/remove-2": {
+"index": 10,
+"confidence": 0.0024,
+"seconds": 0.0,
+"picked": "Custom filters"
+},
+"kanboard-close-task/click-close-this-task/menu-0": {
+"index": 29,
+"confidence": 0.9966,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"kanboard-close-task/click-close-this-task/menu-1": {
+"index": 29,
+"confidence": 0.9961,
+"seconds": 0.0,
+"picked": "More"
+},
+"kanboard-close-task/click-yes/remove-0": {
+"index": 56,
+"confidence": 0.0407,
+"seconds": 0.0,
+"picked": "cancel"
+},
+"kanboard-close-task/click-yes/remove-1": {
+"index": 56,
+"confidence": 0.0407,
+"seconds": 0.0,
+"picked": "cancel"
+},
+"kanboard-close-task/click-yes/remove-2": {
+"index": 56,
+"confidence": 0.004,
+"seconds": 0.0,
+"picked": "cancel"
+},
+"kanboard-close-task/click-yes/menu-0": {
+"index": 56,
+"confidence": 0.9562,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"kanboard-close-task/click-yes/menu-1": {
+"index": 56,
+"confidence": 0.949,
+"seconds": 0.0,
+"picked": "More"
+},
+"kanboard-read-activity/click-pay-invoice/remove-0": {
+"index": 24,
+"confidence": 0.6442,
+"seconds": 0.0,
+"picked": "#2"
+},
+"kanboard-read-activity/click-pay-invoice/remove-1": {
+"index": 24,
+"confidence": 0.6442,
+"seconds": 0.0,
+"picked": "#2"
+},
+"kanboard-read-activity/click-pay-invoice/remove-2": {
+"index": 24,
+"confidence": 0.4235,
+"seconds": 0.0,
+"picked": "#2"
+},
+"kanboard-read-activity/click-activity-stream/remove-0": {
+"index": 32,
+"confidence": 0.0031,
+"seconds": 0.0,
+"picked": "Description"
+},
+"kanboard-read-activity/click-activity-stream/remove-1": {
+"index": 32,
+"confidence": 0.0031,
+"seconds": 0.0,
+"picked": "Description"
+},
+"kanboard-read-activity/click-activity-stream/remove-2": {
+"index": 43,
+"confidence": 0.0032,
+"seconds": 0.0,
+"picked": ""
+},
+"kanboard-read-activity/click-activity-stream/menu-0": {
+"index": 13,
+"confidence": 0.9706,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"kanboard-read-activity/click-activity-stream/menu-1": {
+"index": 13,
+"confidence": 0.9909,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-create-issue/click-issues-3/remove-0": {
+"index": 1,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-create-issue/click-issues-3/remove-1": {
+"index": 1,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-create-issue/click-issues-3/remove-2": {
+"index": 1,
+"confidence": 0.0043,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-create-issue/click-issues-3/menu-0": {
+"index": 15,
+"confidence": 0.9926,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"gitea-create-issue/click-issues-3/menu-1": {
+"index": 15,
+"confidence": 0.9925,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-create-issue/click-new-issue/remove-0": {
+"index": 26,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Search"
+},
+"gitea-create-issue/click-new-issue/remove-1": {
+"index": 26,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Search"
+},
+"gitea-create-issue/click-new-issue/remove-2": {
+"index": 24,
+"confidence": 0.0038,
+"seconds": 0.0,
+"picked": "Milestones"
+},
+"gitea-create-issue/click-new-issue/menu-0": {
+"index": 27,
+"confidence": 0.9813,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"gitea-create-issue/click-new-issue/menu-1": {
+"index": 27,
+"confidence": 0.9893,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-create-issue/fill-title/remove-0": {
+"index": 38,
+"confidence": 0.0024,
+"seconds": 0.0,
+"picked": "Create Issue"
+},
+"gitea-create-issue/fill-title/remove-1": {
+"index": 38,
+"confidence": 0.0024,
+"seconds": 0.0,
+"picked": "Create Issue"
+},
+"gitea-create-issue/fill-title/remove-2": {
+"index": 7,
+"confidence": 0.0025,
+"seconds": 0.0,
+"picked": "notes"
+},
+"gitea-create-issue/click-create-issue/remove-0": {
+"index": 36,
+"confidence": 0.0067,
+"seconds": 0.0,
+"picked": "Use the legacy editor instead"
+},
+"gitea-create-issue/click-create-issue/remove-1": {
+"index": 36,
+"confidence": 0.0067,
+"seconds": 0.0,
+"picked": "Use the legacy editor instead"
+},
+"gitea-create-issue/click-create-issue/remove-2": {
+"index": 36,
+"confidence": 0.013,
+"seconds": 0.0,
+"picked": "Use the legacy editor instead"
+},
+"gitea-create-issue/click-create-issue/menu-0": {
+"index": 39,
+"confidence": 0.9617,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"gitea-create-issue/click-create-issue/menu-1": {
+"index": 39,
+"confidence": 0.9472,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-delete-label/click-issues-3/remove-0": {
+"index": 1,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-delete-label/click-issues-3/remove-1": {
+"index": 1,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-delete-label/click-issues-3/remove-2": {
+"index": 1,
+"confidence": 0.0043,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-delete-label/click-issues-3/menu-0": {
+"index": 15,
+"confidence": 0.9926,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"gitea-delete-label/click-issues-3/menu-1": {
+"index": 15,
+"confidence": 0.9925,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-delete-label/click-labels/remove-0": {
+"index": 16,
+"confidence": 0.0047,
+"seconds": 0.0,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-labels/remove-1": {
+"index": 16,
+"confidence": 0.0047,
+"seconds": 0.0,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-labels/remove-2": {
+"index": 16,
+"confidence": 0.0047,
+"seconds": 0.0,
+"picked": "Pull Requests"
+},
+"gitea-delete-label/click-labels/menu-0": {
+"index": 23,
+"confidence": 0.9865,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"gitea-delete-label/click-labels/menu-1": {
+"index": 23,
+"confidence": 0.9831,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-delete-label/click-yes/remove-0": {
+"index": 33,
+"confidence": 0.0157,
+"seconds": 0.0,
+"picked": "No"
+},
+"gitea-delete-label/click-yes/remove-1": {
+"index": 33,
+"confidence": 0.0157,
+"seconds": 0.0,
+"picked": "No"
+},
+"gitea-delete-label/click-yes/remove-2": {
+"index": 33,
+"confidence": 0.0028,
+"seconds": 0.0,
+"picked": "No"
+},
+"gitea-delete-label/click-yes/menu-0": {
+"index": 34,
+"confidence": 0.9267,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"gitea-delete-label/click-yes/menu-1": {
+"index": 34,
+"confidence": 0.9485,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-read-issue/click-amber-notes/remove-0": {
+"index": 10,
+"confidence": 0.0044,
+"seconds": 0.0,
+"picked": "amber/notes#3"
+},
+"gitea-read-issue/click-amber-notes/remove-1": {
+"index": 10,
+"confidence": 0.0044,
+"seconds": 0.0,
+"picked": "amber/notes#3"
+},
+"gitea-read-issue/click-amber-notes/remove-2": {
+"index": 10,
+"confidence": 0.0044,
+"seconds": 0.0,
+"picked": "amber/notes#3"
+},
+"gitea-read-issue/click-issues-3/remove-0": {
+"index": 1,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-read-issue/click-issues-3/remove-1": {
+"index": 1,
+"confidence": 0.0051,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-read-issue/click-issues-3/remove-2": {
+"index": 1,
+"confidence": 0.0043,
+"seconds": 0.0,
+"picked": "Issues"
+},
+"gitea-read-issue/click-issues-3/menu-0": {
+"index": 15,
+"confidence": 0.9926,
+"seconds": 0.0,
+"picked": "More actions"
+},
+"gitea-read-issue/click-issues-3/menu-1": {
+"index": 15,
+"confidence": 0.9925,
+"seconds": 0.0,
+"picked": "More"
+},
+"gitea-read-issue/click-order-firewood/remove-2": {
+"index": 33,
+"confidence": 0.2328,
+"seconds": 0.0,
+"picked": "#3"
+},
+"gitea-delete-label/click-yes/1.24.7": {
+"index": 34,
+"confidence": 0.7596,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"gitea-delete-label/click-yes/28.5.0": {
+"index": 32,
+"confidence": 0.5217,
+"seconds": 0.0,
+"picked": "Confirm"
+},
+"gitea-read-issue/click-amber-notes/1.22.3": {
+"index": 7,
+"confidence": 0.9954,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/1.24.7": {
+"index": 7,
+"confidence": 0.9954,
+"seconds": 0.0,
+"picked": "amber/notes"
+},
+"gitea-read-issue/click-amber-notes/28.5.0": {
+"index": 18,
+"confidence": 0.9978,
+"seconds": 0.0,
+"picked": "amber/notes"
+}
+}
+}

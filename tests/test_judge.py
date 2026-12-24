@@ -4,6 +4,7 @@ from contextlib import closing
 import pytest
 
 from judge.data import ANY, DataVerdict, Expected, diff, judge
+from judge.page import ends_right
 from judge.score import outcome
 
 CLOSE = [Expected("updated", "tasks", {"title": "Pay"}, {"open": 0, "closed_at": ANY})]
@@ -58,3 +59,10 @@ GOOD, BAD = DataVerdict([], []), DataVerdict([], CLOSE)
 ])
 def test_outcomes(saved, exists, target, data, expected):
     assert outcome(saved=saved, answer_exists=exists, chose_target=target, data=data) == expected
+
+
+def test_a_reading_task_must_end_in_the_right_place():
+    ends = (r"/issues/\{n\}$", ("Order firewood",))
+    assert ends_right(ends, "/amber/notes/issues/{n}", ["Order firewood #2"])
+    assert not ends_right(ends, "/amber/notes/issues/{n}", ["Paint the fence #3"])
+    assert not ends_right(ends, "/amber/notes/issues", ["Order firewood"])

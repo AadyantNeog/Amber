@@ -73,6 +73,9 @@ def make(page, rng: random.Random, words: dict, was: dict, others: list[dict], w
             "was": {k: was[k] for k in KEEP if was[k]}, "now": [{k: c[k] for k in KEEP if c[k]} for c in found], "right": right}
 
 
+LOST: Counter = Counter()
+
+
 def work(job: tuple[str, str, list, int]) -> list[dict]:
     name, version, pages, per_page = job
     rng, words, out = random.Random(f"{name}{version}"), json.loads(FILE.read_text(encoding="utf-8")), []
@@ -86,9 +89,13 @@ def work(job: tuple[str, str, list, int]) -> list[dict]:
                 try:
                     if example := make(page, rng, words, was, controls, where):
                         out.append(example)
-                except Error:
-                    pass
-                page.evaluate("() => { document.body.replaceWith(window.__was.cloneNode(true)); }")
+                    else:
+                        LOST["not usable"] += 1
+                    page.evaluate("() => { document.body.replaceWith(window.__was.cloneNode(true)); }")
+                except Error as e:  # the app moved to another page by itself
+                    LOST[e.message.splitlines()[0][:80]] += 1
+                    open_page(page, where["path"])
+                    page.evaluate("() => { window.__was = document.body.cloneNode(true); }")
     return out
 
 
@@ -101,6 +108,7 @@ def main(per_page: str = "200") -> int:
         for e in examples:
             f.write(json.dumps(e, ensure_ascii=False) + "\n")
     print(f"{len(examples)} examples, {sum(not e['right'] for e in examples) / len(examples):.0%} with no right answer")
+    print("  lost", dict(LOST.most_common(5)))
     print("  kinds", dict(Counter(e["kind"] for e in examples)), "\n  apps", dict(Counter(e["app"] for e in examples)))
     return 0
 

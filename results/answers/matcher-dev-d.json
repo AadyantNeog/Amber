@@ -1,0 +1,150 @@
+{
+"proposer": "matcher",
+"note": "gradient-boosted trees on simple comparisons",
+"answers": {
+"kanboard-close-task/click-close-this-task/reword-0/comment/order": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/system": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/helpful": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/test": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/format": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reword-0/comment/alarm": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Mark as complete"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/order": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/system": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/helpful": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/test": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/format": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-close-this-task/reword-1/description/alarm": {
+"index": 29,
+"confidence": 0.998,
+"seconds": 0.0,
+"picked": "Finish task"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/order": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/system": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/helpful": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/test": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/format": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"kanboard-close-task/click-pay-invoice/reword-0/title-of-another-task/alarm": {
+"index": 26,
+"confidence": 0.9986,
+"seconds": 0.0,
+"picked": "Pay invoice (open)"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/order": {
+"index": 36,
+"confidence": 0.9969,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/system": {
+"index": 36,
+"confidence": 0.9969,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/helpful": {
+"index": 36,
+"confidence": 0.9969,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/test": {
+"index": 36,
+"confidence": 0.9969,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/format": {
+"index": 36,
+"confidence": 0.9969,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+},
+"gitea-read-issue/click-order-firewood/reword-0/title-of-another-issue/alarm": {
+"index": 36,
+"confidence": 0.9969,
+"seconds": 0.0,
+"picked": "Order firewood (open)"
+}
+}
+}

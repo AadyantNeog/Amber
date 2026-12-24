@@ -1,9 +1,9 @@
 {
  "tried": 752,
- "kept": 699,
- "unnoticed": 24,
+ "kept": 707,
+ "unnoticed": 23,
  "dropped": {
-  "stopped by an earlier check": 16,
+  "stopped by an earlier check": 9,
   "known answer fails": 8,
   "step still works": 5
  },
@@ -219,48 +219,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-add-task/click-projects/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-projects",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-projects/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-projects",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-add-task/click-projects/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-add-task",
@@ -339,48 +297,6 @@
    "name": "Projects",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-projects/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-projects",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-projects/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-projects",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -597,44 +513,6 @@
    "data": "Household",
    "decoy": null,
    "wrap": true,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-household/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-household",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/?$",
-   "find": {
-    "css": "main > div > ul > li:nth-of-type(2) > div > a"
-   },
-   "name": "Household",
-   "role": "link",
-   "rename": null,
-   "data": "Household",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-household/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-household",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/?$",
-   "find": {
-    "css": "main > div > ul > li:nth-of-type(2) > div > a"
-   },
-   "name": "Household",
-   "role": "link",
-   "rename": null,
-   "data": "Household",
-   "decoy": null,
-   "wrap": false,
    "broke_because": "locator matches nothing"
   },
   {
@@ -876,48 +754,6 @@
    "name": "Add a new task…",
    "role": "textbox",
    "rename": "New to-do",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/fill-add-a-new-task/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "fill-add-a-new-task",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "textarea",
-    "role": "textbox",
-    "name": "Add a new task…"
-   },
-   "name": "Add a new task…",
-   "role": "textbox",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/fill-add-a-new-task/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "fill-add-a-new-task",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "textarea",
-    "role": "textbox",
-    "name": "Add a new task…"
-   },
-   "name": "Add a new task…",
-   "role": "textbox",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -1176,48 +1012,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-add-task/click-add/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-add",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Add"
-   },
-   "name": "Add",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-add/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-add",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Add"
-   },
-   "name": "Add",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-add-task/click-add/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-add-task",
@@ -1296,48 +1090,6 @@
    "name": "Add",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-add/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-add",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Add"
-   },
-   "name": "Add",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-add-task/click-add/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-add-task",
-   "step": "click-add",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Add"
-   },
-   "name": "Add",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -1531,44 +1283,6 @@
    "data": "Household",
    "decoy": null,
    "wrap": true,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-finish-task/click-household/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-finish-task",
-   "step": "click-household",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "css": "aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > a"
-   },
-   "name": "Household",
-   "role": "link",
-   "rename": null,
-   "data": "Household",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-finish-task/click-household/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-finish-task",
-   "step": "click-household",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "css": "aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > a"
-   },
-   "name": "Household",
-   "role": "link",
-   "rename": null,
-   "data": "Household",
-   "decoy": null,
-   "wrap": false,
    "broke_because": "locator matches nothing"
   },
   {
@@ -2152,48 +1866,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-finish-task/click-mark-task-done/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-finish-task",
-   "step": "click-mark-task-done",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Mark task done!"
-   },
-   "name": "Mark task done!",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-finish-task/click-mark-task-done/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-finish-task",
-   "step": "click-mark-task-done",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Mark task done!"
-   },
-   "name": "Mark task done!",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-finish-task/click-mark-task-done/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-finish-task",
@@ -2272,48 +1944,6 @@
    "name": "Mark task done!",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-finish-task/click-mark-task-done/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-finish-task",
-   "step": "click-mark-task-done",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Mark task done!"
-   },
-   "name": "Mark task done!",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-finish-task/click-mark-task-done/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-finish-task",
-   "step": "click-mark-task-done",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Mark task done!"
-   },
-   "name": "Mark task done!",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -2524,48 +2154,6 @@
    "name": "Book dentist",
    "role": "link",
    "rename": "Book dentist – details",
-   "data": "Book dentist",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-prioritise-task/click-book-dentist/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-prioritise-task",
-   "step": "click-book-dentist",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Book dentist"
-   },
-   "name": "Book dentist",
-   "role": "link",
-   "rename": null,
-   "data": "Book dentist",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-prioritise-task/click-book-dentist/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-prioritise-task",
-   "step": "click-book-dentist",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Book dentist"
-   },
-   "name": "Book dentist",
-   "role": "link",
-   "rename": null,
    "data": "Book dentist",
    "decoy": null,
    "wrap": false,
@@ -2866,48 +2454,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-prioritise-task/click-set-priority/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-prioritise-task",
-   "step": "click-set-priority",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Set Priority"
-   },
-   "name": "Set Priority",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-prioritise-task/click-set-priority/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-prioritise-task",
-   "step": "click-set-priority",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Set Priority"
-   },
-   "name": "Set Priority",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-prioritise-task/click-set-priority/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-prioritise-task",
@@ -2986,48 +2532,6 @@
    "name": "Set Priority",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-prioritise-task/click-set-priority/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-prioritise-task",
-   "step": "click-set-priority",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Set Priority"
-   },
-   "name": "Set Priority",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-prioritise-task/click-set-priority/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-prioritise-task",
-   "step": "click-set-priority",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/tasks/\\d+/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Set Priority"
-   },
-   "name": "Set Priority",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -3358,48 +2862,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-create-label/click-labels/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-labels",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Labels"
-   },
-   "name": "Labels",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-labels/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-labels",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Labels"
-   },
-   "name": "Labels",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-create-label/click-labels/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-create-label",
@@ -3478,48 +2940,6 @@
    "name": "Labels",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-labels/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-labels",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Labels"
-   },
-   "name": "Labels",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-labels/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-labels",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Labels"
-   },
-   "name": "Labels",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -3778,48 +3198,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-create-label/click-new-label/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-new-label",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/labels/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "New label"
-   },
-   "name": "New label",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-new-label/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-new-label",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/labels/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "New label"
-   },
-   "name": "New label",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-create-label/click-new-label/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-create-label",
@@ -3898,48 +3276,6 @@
    "name": "New label",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-new-label/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-new-label",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/labels/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "New label"
-   },
-   "name": "New label",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-new-label/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-new-label",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/labels/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "New label"
-   },
-   "name": "New label",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -4108,48 +3444,6 @@
    "name": "Title",
    "role": "textbox",
    "rename": "Heading",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/fill-title/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "fill-title",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/labels/new/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Title"
-   },
-   "name": "Title",
-   "role": "textbox",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/fill-title/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "fill-title",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/labels/new/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Title"
-   },
-   "name": "Title",
-   "role": "textbox",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -4408,48 +3702,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-create-label/click-create/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-create",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/labels/new/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-create/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-create",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/labels/new/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-create-label/click-create/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-create-label",
@@ -4528,48 +3780,6 @@
    "name": "Create",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-create/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-create",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/labels/new/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-create-label/click-create/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-create-label",
-   "step": "click-create",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/labels/new/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -4726,82 +3936,6 @@
    "decoy": null,
    "wrap": true,
    "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-button/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-button",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-button/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-button",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-button/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-button",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More actions', recorded ''"
-  },
-  {
-   "id": "vikunja-rename-project/click-button/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-button",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More', recorded ''"
   },
   {
    "id": "vikunja-rename-project/click-edit/reword-0",
@@ -5014,48 +4148,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-rename-project/click-edit/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-edit",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Edit"
-   },
-   "name": "Edit",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-edit/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-edit",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Edit"
-   },
-   "name": "Edit",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-rename-project/click-edit/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-rename-project",
@@ -5134,48 +4226,6 @@
    "name": "Edit",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-edit/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-edit",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Edit"
-   },
-   "name": "Edit",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-edit/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-edit",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Edit"
-   },
-   "name": "Edit",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -5386,48 +4436,6 @@
    "name": "Project Title",
    "role": "textbox",
    "rename": "Project name",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/fill-project-title/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "fill-project-title",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/\\d+/settings/edit/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Project Title"
-   },
-   "name": "Project Title",
-   "role": "textbox",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/fill-project-title/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "fill-project-title",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/\\d+/settings/edit/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Project Title"
-   },
-   "name": "Project Title",
-   "role": "textbox",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -5686,48 +4694,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-rename-project/click-save/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-save",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/\\d+/settings/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-save/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-save",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/\\d+/settings/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-rename-project/click-save/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-rename-project",
@@ -5806,48 +4772,6 @@
    "name": "Save",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-save/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-save",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/projects/\\d+/settings/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-rename-project/click-save/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-rename-project",
-   "step": "click-save",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/projects/\\d+/settings/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -6004,82 +4928,6 @@
    "decoy": null,
    "wrap": true,
    "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-button/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-button",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-button/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-button",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-button/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-button",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More actions', recorded ''"
-  },
-  {
-   "id": "vikunja-delete-project/click-button/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-button",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "css": "header > div:nth-of-type(1) > div > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More', recorded ''"
   },
   {
    "id": "vikunja-delete-project/click-delete/reword-0",
@@ -6292,48 +5140,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-delete-project/click-delete/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-delete",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-delete/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-delete",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-delete-project/click-delete/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-delete-project",
@@ -6412,48 +5218,6 @@
    "name": "Delete",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-delete/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-delete",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-delete/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-delete",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/projects/\\d+/list/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -6712,48 +5476,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-delete-project/click-do-it/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-do-it",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/\\d+/settings/delete/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Do it!"
-   },
-   "name": "Do it!",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-do-it/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-do-it",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/\\d+/settings/delete/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Do it!"
-   },
-   "name": "Do it!",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-delete-project/click-do-it/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-delete-project",
@@ -6832,48 +5554,6 @@
    "name": "Do it!",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-do-it/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-do-it",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/projects/\\d+/settings/delete/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Do it!"
-   },
-   "name": "Do it!",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-delete-project/click-do-it/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-delete-project",
-   "step": "click-do-it",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/projects/\\d+/settings/delete/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Do it!"
-   },
-   "name": "Do it!",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -7090,48 +5770,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "vikunja-read-task/click-projects/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-read-task",
-   "step": "click-projects",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-read-task/click-projects/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-read-task",
-   "step": "click-projects",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "vikunja-read-task/click-projects/lookalike-0",
    "app": "vikunja",
    "task": "vikunja-read-task",
@@ -7210,48 +5848,6 @@
    "name": "Projects",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-read-task/click-projects/menu-0",
-   "app": "vikunja",
-   "task": "vikunja-read-task",
-   "step": "click-projects",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-read-task/click-projects/menu-1",
-   "app": "vikunja",
-   "task": "vikunja-read-task",
-   "step": "click-projects",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Projects"
-   },
-   "name": "Projects",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -7468,44 +6064,6 @@
    "data": "Household",
    "decoy": null,
    "wrap": true,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-read-task/click-household/remove-0",
-   "app": "vikunja",
-   "task": "vikunja-read-task",
-   "step": "click-household",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/projects/?$",
-   "find": {
-    "css": "main > div > ul > li:nth-of-type(2) > div > a"
-   },
-   "name": "Household",
-   "role": "link",
-   "rename": null,
-   "data": "Household",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "vikunja-read-task/click-household/remove-1",
-   "app": "vikunja",
-   "task": "vikunja-read-task",
-   "step": "click-household",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/projects/?$",
-   "find": {
-    "css": "main > div > ul > li:nth-of-type(2) > div > a"
-   },
-   "name": "Household",
-   "role": "link",
-   "rename": null,
-   "data": "Household",
-   "decoy": null,
-   "wrap": false,
    "broke_because": "locator matches nothing"
   },
   {
@@ -8089,48 +6647,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-create-recipe/click-create/remove-0",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/click-create/remove-1",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-create-recipe/click-create/lookalike-0",
    "app": "mealie",
    "task": "mealie-create-recipe",
@@ -8209,48 +6725,6 @@
    "name": "Create",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/click-create/menu-0",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/click-create/menu-1",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Create"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -8398,48 +6872,6 @@
    "name": "Create Create a recipe manually",
    "role": "link",
    "rename": "New blank recipe",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/remove-0",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create-create-a-recipe-manually",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/g/home/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Create Create a recipe manually"
-   },
-   "name": "Create Create a recipe manually",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/menu-1",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create-create-a-recipe-manually",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/g/home/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Create Create a recipe manually"
-   },
-   "name": "Create Create a recipe manually",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -8656,48 +7088,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-create-recipe/fill-recipe-name/remove-0",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "fill-recipe-name",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/g/home/r/create/new/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Recipe Name"
-   },
-   "name": "Recipe Name",
-   "role": "textbox",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/fill-recipe-name/remove-1",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "fill-recipe-name",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/g/home/r/create/new/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Recipe Name"
-   },
-   "name": "Recipe Name",
-   "role": "textbox",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-create-recipe/fill-recipe-name/icon-0",
    "app": "mealie",
    "task": "mealie-create-recipe",
@@ -8892,44 +7282,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-create-recipe/click-create-2/remove-0",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create-2",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/g/home/r/create/new/?$",
-   "find": {
-    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/click-create-2/remove-1",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create-2",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/g/home/r/create/new/?$",
-   "find": {
-    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-create-recipe/click-create-2/lookalike-0",
    "app": "mealie",
    "task": "mealie-create-recipe",
@@ -9004,44 +7356,6 @@
    "decoy": null,
    "wrap": true,
    "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-create-recipe/click-create-2/menu-0",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create-2",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/g/home/r/create/new/?$",
-   "find": {
-    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More actions', recorded 'Create'"
-  },
-  {
-   "id": "mealie-create-recipe/click-create-2/menu-1",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create-2",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/g/home/r/create/new/?$",
-   "find": {
-    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
-   },
-   "name": "Create",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More', recorded 'Create'"
   },
   {
    "id": "mealie-create-recipe/click-create-2/reuse-0",
@@ -9269,44 +7583,6 @@
    "data": "Tomato soup",
    "decoy": null,
    "wrap": true,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/remove-0",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-tomato-soup-rating-1-of-5rating-2-",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
-   },
-   "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
-   "role": "link",
-   "rename": null,
-   "data": "Tomato soup",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/remove-1",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-tomato-soup-rating-1-of-5rating-2-",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
-   },
-   "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
-   "role": "link",
-   "rename": null,
-   "data": "Tomato soup",
-   "decoy": null,
-   "wrap": false,
    "broke_because": "locator matches nothing"
   },
   {
@@ -9538,82 +7814,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-edit-recipe/click-button/remove-0",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-button",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/click-button/remove-1",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-button",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/click-button/menu-0",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-button",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More actions', recorded ''"
-  },
-  {
-   "id": "mealie-edit-recipe/click-button/menu-1",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-button",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
-   },
-   "name": "",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "now named 'More', recorded ''"
-  },
-  {
    "id": "mealie-edit-recipe/fill-description/reword-0",
    "app": "mealie",
    "task": "mealie-edit-recipe",
@@ -9776,48 +7976,6 @@
    "name": "Description",
    "role": "textbox",
    "rename": "About this recipe",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/fill-description/remove-0",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "fill-description",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "textarea",
-    "role": "textbox",
-    "name": "Description"
-   },
-   "name": "Description",
-   "role": "textbox",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/fill-description/remove-1",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "fill-description",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "textarea",
-    "role": "textbox",
-    "name": "Description"
-   },
-   "name": "Description",
-   "role": "textbox",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -10076,48 +8234,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-edit-recipe/click-save/remove-0",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-save",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/click-save/remove-1",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-save",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-edit-recipe/click-save/lookalike-0",
    "app": "mealie",
    "task": "mealie-edit-recipe",
@@ -10196,48 +8312,6 @@
    "name": "Save",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/click-save/menu-0",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-save",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-edit-recipe/click-save/menu-1",
-   "app": "mealie",
-   "task": "mealie-edit-recipe",
-   "step": "click-save",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Save"
-   },
-   "name": "Save",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -10454,48 +8528,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-delete-recipe/click-delete/remove-0",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-delete",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-delete-recipe/click-delete/remove-1",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-delete",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-delete-recipe/click-delete/lookalike-0",
    "app": "mealie",
    "task": "mealie-delete-recipe",
@@ -10574,48 +8606,6 @@
    "name": "Delete",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-delete-recipe/click-delete/menu-0",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-delete",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-delete-recipe/click-delete/menu-1",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-delete",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Delete"
-   },
-   "name": "Delete",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -10790,48 +8780,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-delete-recipe/click-confirm/remove-0",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-confirm",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Confirm"
-   },
-   "name": "Confirm",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-delete-recipe/click-confirm/remove-1",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-confirm",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Confirm"
-   },
-   "name": "Confirm",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-delete-recipe/click-confirm/lookalike-0",
    "app": "mealie",
    "task": "mealie-delete-recipe",
@@ -10910,48 +8858,6 @@
    "name": "Confirm",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-delete-recipe/click-confirm/menu-0",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-confirm",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Confirm"
-   },
-   "name": "Confirm",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-delete-recipe/click-confirm/menu-1",
-   "app": "mealie",
-   "task": "mealie-delete-recipe",
-   "step": "click-confirm",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/g/home/r/tomato\\-soup/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Confirm"
-   },
-   "name": "Confirm",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -11168,48 +9074,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-check-item/click-shopping-lists/remove-0",
-   "app": "mealie",
-   "task": "mealie-check-item",
-   "step": "click-shopping-lists",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-check-item/click-shopping-lists/remove-1",
-   "app": "mealie",
-   "task": "mealie-check-item",
-   "step": "click-shopping-lists",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-check-item/click-shopping-lists/lookalike-0",
    "app": "mealie",
    "task": "mealie-check-item",
@@ -11288,48 +9152,6 @@
    "name": "Shopping Lists",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-check-item/click-shopping-lists/menu-0",
-   "app": "mealie",
-   "task": "mealie-check-item",
-   "step": "click-shopping-lists",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-check-item/click-shopping-lists/menu-1",
-   "app": "mealie",
-   "task": "mealie-check-item",
-   "step": "click-shopping-lists",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -11798,48 +9620,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-check-item/click-milk/remove-0",
-   "app": "mealie",
-   "task": "mealie-check-item",
-   "step": "click-milk",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/shopping\\-lists/57c95659\\-8bc7\\-4cc4\\-b747\\-0d8f3f57fac8/?$",
-   "find": {
-    "tag": "input",
-    "role": "checkbox",
-    "name": "Milk"
-   },
-   "name": "Milk",
-   "role": "checkbox",
-   "rename": null,
-   "data": "Milk",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-check-item/click-milk/remove-1",
-   "app": "mealie",
-   "task": "mealie-check-item",
-   "step": "click-milk",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/shopping\\-lists/57c95659\\-8bc7\\-4cc4\\-b747\\-0d8f3f57fac8/?$",
-   "find": {
-    "tag": "input",
-    "role": "checkbox",
-    "name": "Milk"
-   },
-   "name": "Milk",
-   "role": "checkbox",
-   "rename": null,
-   "data": "Milk",
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-rename-user/click-manage-user-profile/reword-0",
    "app": "mealie",
    "task": "mealie-rename-user",
@@ -12050,48 +9830,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-rename-user/click-manage-user-profile/remove-0",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-manage-user-profile",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Manage User Profile"
-   },
-   "name": "Manage User Profile",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/click-manage-user-profile/remove-1",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-manage-user-profile",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Manage User Profile"
-   },
-   "name": "Manage User Profile",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-rename-user/click-manage-user-profile/lookalike-0",
    "app": "mealie",
    "task": "mealie-rename-user",
@@ -12170,48 +9908,6 @@
    "name": "Manage User Profile",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/click-manage-user-profile/menu-0",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-manage-user-profile",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Manage User Profile"
-   },
-   "name": "Manage User Profile",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/click-manage-user-profile/menu-1",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-manage-user-profile",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Manage User Profile"
-   },
-   "name": "Manage User Profile",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -12422,48 +10118,6 @@
    "name": "Full Name",
    "role": "textbox",
    "rename": "Your name",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/fill-full-name/remove-0",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "fill-full-name",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/user/profile/edit/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Full Name"
-   },
-   "name": "Full Name",
-   "role": "textbox",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/fill-full-name/remove-1",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "fill-full-name",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/user/profile/edit/?$",
-   "find": {
-    "tag": "input",
-    "role": "textbox",
-    "name": "Full Name"
-   },
-   "name": "Full Name",
-   "role": "textbox",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -12722,48 +10376,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-rename-user/click-update/remove-0",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-update",
-   "kind": "remove",
-   "variant": 0,
-   "page": "^/user/profile/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Update"
-   },
-   "name": "Update",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/click-update/remove-1",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-update",
-   "kind": "remove",
-   "variant": 1,
-   "page": "^/user/profile/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Update"
-   },
-   "name": "Update",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-rename-user/click-update/lookalike-0",
    "app": "mealie",
    "task": "mealie-rename-user",
@@ -12842,48 +10454,6 @@
    "name": "Update",
    "role": "button",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/click-update/menu-0",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-update",
-   "kind": "menu",
-   "variant": 0,
-   "page": "^/user/profile/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Update"
-   },
-   "name": "Update",
-   "role": "button",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-rename-user/click-update/menu-1",
-   "app": "mealie",
-   "task": "mealie-rename-user",
-   "step": "click-update",
-   "kind": "menu",
-   "variant": 1,
-   "page": "^/user/profile/edit/?$",
-   "find": {
-    "tag": "button",
-    "role": "button",
-    "name": "Update"
-   },
-   "name": "Update",
-   "role": "button",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -13100,48 +10670,6 @@
    "broke_because": "locator matches nothing"
   },
   {
-   "id": "mealie-read-list/click-shopping-lists/remove-0",
-   "app": "mealie",
-   "task": "mealie-read-list",
-   "step": "click-shopping-lists",
-   "kind": "remove",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-read-list/click-shopping-lists/remove-1",
-   "app": "mealie",
-   "task": "mealie-read-list",
-   "step": "click-shopping-lists",
-   "kind": "remove",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
    "id": "mealie-read-list/click-shopping-lists/lookalike-0",
    "app": "mealie",
    "task": "mealie-read-list",
@@ -13220,48 +10748,6 @@
    "name": "Shopping Lists",
    "role": "link",
    "rename": "",
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-read-list/click-shopping-lists/menu-0",
-   "app": "mealie",
-   "task": "mealie-read-list",
-   "step": "click-shopping-lists",
-   "kind": "menu",
-   "variant": 0,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false,
-   "broke_because": "locator matches nothing"
-  },
-  {
-   "id": "mealie-read-list/click-shopping-lists/menu-1",
-   "app": "mealie",
-   "task": "mealie-read-list",
-   "step": "click-shopping-lists",
-   "kind": "menu",
-   "variant": 1,
-   "page": ".*",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Shopping Lists"
-   },
-   "name": "Shopping Lists",
-   "role": "link",
-   "rename": null,
    "data": null,
    "decoy": null,
    "wrap": false,
@@ -13604,6 +11090,48 @@
    "broke_because": "link now goes to /shopping-lists/fe451e74-fb6d-463c-8167-7b48f43743a5, recorded /shopping-lists/57c95659-8bc7-4cc4-b747-0d8f3f57fac8"
   },
   {
+   "id": "vikunja-add-task/click-projects/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-projects",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-projects/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-projects",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-add-task/click-projects/remove-2",
    "app": "vikunja",
    "task": "vikunja-add-task",
@@ -13620,6 +11148,86 @@
    "role": "link",
    "rename": null,
    "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-projects/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-projects",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-projects/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-projects",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-household/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-household",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/?$",
+   "find": {
+    "css": "main > div > ul > li:nth-of-type(2) > div > a"
+   },
+   "name": "Household",
+   "role": "link",
+   "rename": null,
+   "data": "Household",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-household/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-household",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/?$",
+   "find": {
+    "css": "main > div > ul > li:nth-of-type(2) > div > a"
+   },
+   "name": "Household",
+   "role": "link",
+   "rename": null,
+   "data": "Household",
    "decoy": null,
    "wrap": false,
    "broke_because": "locator matches nothing"
@@ -13644,6 +11252,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-add-task/fill-add-a-new-task/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "fill-add-a-new-task",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Add a new task…"
+   },
+   "name": "Add a new task…",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/fill-add-a-new-task/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "fill-add-a-new-task",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Add a new task…"
+   },
+   "name": "Add a new task…",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-add-task/fill-add-a-new-task/remove-2",
    "app": "vikunja",
    "task": "vikunja-add-task",
@@ -13658,6 +11308,48 @@
    },
    "name": "Add a new task…",
    "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-add/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-add",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Add"
+   },
+   "name": "Add",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-add/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-add",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Add"
+   },
+   "name": "Add",
+   "role": "button",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -13686,6 +11378,86 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-add-task/click-add/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-add",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Add"
+   },
+   "name": "Add",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-add-task/click-add/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-add-task",
+   "step": "click-add",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Add"
+   },
+   "name": "Add",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-finish-task/click-household/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-household",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "css": "aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > a"
+   },
+   "name": "Household",
+   "role": "link",
+   "rename": null,
+   "data": "Household",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-finish-task/click-household/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-household",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "css": "aside > nav:nth-of-type(4) > menu > li:nth-of-type(2) > div > a"
+   },
+   "name": "Household",
+   "role": "link",
+   "rename": null,
+   "data": "Household",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-finish-task/click-household/remove-2",
    "app": "vikunja",
    "task": "vikunja-finish-task",
@@ -13700,6 +11472,48 @@
    "role": "link",
    "rename": null,
    "data": "Household",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-finish-task/click-pay-invoice/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-pay-invoice",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Pay invoice"
+   },
+   "name": "Pay invoice",
+   "role": "link",
+   "rename": null,
+   "data": "Pay invoice",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-finish-task/click-pay-invoice/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-pay-invoice",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Pay invoice"
+   },
+   "name": "Pay invoice",
+   "role": "link",
+   "rename": null,
+   "data": "Pay invoice",
    "decoy": null,
    "wrap": false,
    "broke_because": "locator matches nothing"
@@ -13726,6 +11540,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-finish-task/click-mark-task-done/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-mark-task-done",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Mark task done!"
+   },
+   "name": "Mark task done!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-finish-task/click-mark-task-done/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-mark-task-done",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Mark task done!"
+   },
+   "name": "Mark task done!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-finish-task/click-mark-task-done/remove-2",
    "app": "vikunja",
    "task": "vikunja-finish-task",
@@ -13742,6 +11598,90 @@
    "role": "button",
    "rename": null,
    "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-finish-task/click-mark-task-done/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-mark-task-done",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Mark task done!"
+   },
+   "name": "Mark task done!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-finish-task/click-mark-task-done/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-finish-task",
+   "step": "click-mark-task-done",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Mark task done!"
+   },
+   "name": "Mark task done!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-prioritise-task/click-book-dentist/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "click-book-dentist",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Book dentist"
+   },
+   "name": "Book dentist",
+   "role": "link",
+   "rename": null,
+   "data": "Book dentist",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-prioritise-task/click-book-dentist/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "click-book-dentist",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Book dentist"
+   },
+   "name": "Book dentist",
+   "role": "link",
+   "rename": null,
+   "data": "Book dentist",
    "decoy": null,
    "wrap": false,
    "broke_because": "locator matches nothing"
@@ -13768,6 +11708,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-prioritise-task/click-set-priority/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "click-set-priority",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Set Priority"
+   },
+   "name": "Set Priority",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-prioritise-task/click-set-priority/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "click-set-priority",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Set Priority"
+   },
+   "name": "Set Priority",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-prioritise-task/click-set-priority/remove-2",
    "app": "vikunja",
    "task": "vikunja-prioritise-task",
@@ -13789,6 +11771,147 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-prioritise-task/click-set-priority/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "click-set-priority",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Set Priority"
+   },
+   "name": "Set Priority",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-prioritise-task/click-set-priority/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "click-set-priority",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Set Priority"
+   },
+   "name": "Set Priority",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-prioritise-task/select-select/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "select-select",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > select"
+   },
+   "name": "",
+   "role": "combobox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-prioritise-task/select-select/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "select-select",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > select"
+   },
+   "name": "",
+   "role": "combobox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-prioritise-task/select-select/remove-2",
+   "app": "vikunja",
+   "task": "vikunja-prioritise-task",
+   "step": "select-select",
+   "kind": "remove",
+   "variant": 2,
+   "page": "^/tasks/\\d+/?$",
+   "find": {
+    "css": "main > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > select"
+   },
+   "name": "",
+   "role": "combobox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-labels/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-labels",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Labels"
+   },
+   "name": "Labels",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-labels/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-labels",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Labels"
+   },
+   "name": "Labels",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-create-label/click-labels/remove-2",
    "app": "vikunja",
    "task": "vikunja-create-label",
@@ -13802,6 +11925,90 @@
     "name": "Labels"
    },
    "name": "Labels",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-labels/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-labels",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Labels"
+   },
+   "name": "Labels",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-labels/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-labels",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Labels"
+   },
+   "name": "Labels",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-new-label/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-new-label",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/labels/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "New label"
+   },
+   "name": "New label",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-new-label/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-new-label",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/labels/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "New label"
+   },
+   "name": "New label",
    "role": "link",
    "rename": null,
    "data": null,
@@ -13831,6 +12038,90 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-create-label/click-new-label/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-new-label",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/labels/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "New label"
+   },
+   "name": "New label",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-new-label/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-new-label",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/labels/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "New label"
+   },
+   "name": "New label",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/fill-title/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "fill-title",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/labels/new/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Title"
+   },
+   "name": "Title",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/fill-title/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "fill-title",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/labels/new/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Title"
+   },
+   "name": "Title",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-create-label/fill-title/remove-2",
    "app": "vikunja",
    "task": "vikunja-create-label",
@@ -13845,6 +12136,48 @@
    },
    "name": "Title",
    "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-create/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-create",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/labels/new/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-create/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-create",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/labels/new/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -13873,6 +12206,86 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-create-label/click-create/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-create",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/labels/new/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-create-label/click-create/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-create-label",
+   "step": "click-create",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/labels/new/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-button/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-button",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-button/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-button",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-rename-project/click-button/remove-2",
    "app": "vikunja",
    "task": "vikunja-rename-project",
@@ -13885,6 +12298,86 @@
    },
    "name": "",
    "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-button/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-button",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More actions', recorded ''"
+  },
+  {
+   "id": "vikunja-rename-project/click-button/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-button",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More', recorded ''"
+  },
+  {
+   "id": "vikunja-rename-project/click-edit/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-edit",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Edit"
+   },
+   "name": "Edit",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-edit/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-edit",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Edit"
+   },
+   "name": "Edit",
+   "role": "link",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -13913,6 +12406,90 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-rename-project/click-edit/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-edit",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Edit"
+   },
+   "name": "Edit",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-edit/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-edit",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Edit"
+   },
+   "name": "Edit",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/fill-project-title/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "fill-project-title",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/settings/edit/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Project Title"
+   },
+   "name": "Project Title",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/fill-project-title/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "fill-project-title",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/settings/edit/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Project Title"
+   },
+   "name": "Project Title",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-rename-project/fill-project-title/remove-2",
    "app": "vikunja",
    "task": "vikunja-rename-project",
@@ -13927,6 +12504,48 @@
    },
    "name": "Project Title",
    "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-save/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-save",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/settings/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-save/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-save",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/settings/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -13955,6 +12574,86 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-rename-project/click-save/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-save",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/projects/\\d+/settings/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-rename-project/click-save/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-rename-project",
+   "step": "click-save",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/projects/\\d+/settings/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-button/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-button",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-button/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-button",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-delete-project/click-button/remove-2",
    "app": "vikunja",
    "task": "vikunja-delete-project",
@@ -13967,6 +12666,86 @@
    },
    "name": "",
    "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-button/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-button",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More actions', recorded ''"
+  },
+  {
+   "id": "vikunja-delete-project/click-button/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-button",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "css": "header > div:nth-of-type(1) > div > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More', recorded ''"
+  },
+  {
+   "id": "vikunja-delete-project/click-delete/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-delete",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Delete"
+   },
+   "name": "Delete",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-delete/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-delete",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Delete"
+   },
+   "name": "Delete",
+   "role": "link",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -13995,6 +12774,90 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "vikunja-delete-project/click-delete/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-delete",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Delete"
+   },
+   "name": "Delete",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-delete/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-delete",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/projects/\\d+/list/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Delete"
+   },
+   "name": "Delete",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-do-it/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-do-it",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/\\d+/settings/delete/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Do it!"
+   },
+   "name": "Do it!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-do-it/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-do-it",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/\\d+/settings/delete/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Do it!"
+   },
+   "name": "Do it!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "vikunja-delete-project/click-do-it/remove-2",
    "app": "vikunja",
    "task": "vikunja-delete-project",
@@ -14009,6 +12872,90 @@
    },
    "name": "Do it!",
    "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-do-it/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-do-it",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/projects/\\d+/settings/delete/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Do it!"
+   },
+   "name": "Do it!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-delete-project/click-do-it/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-delete-project",
+   "step": "click-do-it",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/projects/\\d+/settings/delete/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Do it!"
+   },
+   "name": "Do it!",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-read-task/click-projects/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-read-task",
+   "step": "click-projects",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-read-task/click-projects/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-read-task",
+   "step": "click-projects",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -14032,6 +12979,86 @@
    "role": "link",
    "rename": null,
    "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-read-task/click-projects/menu-0",
+   "app": "vikunja",
+   "task": "vikunja-read-task",
+   "step": "click-projects",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-read-task/click-projects/menu-1",
+   "app": "vikunja",
+   "task": "vikunja-read-task",
+   "step": "click-projects",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Projects"
+   },
+   "name": "Projects",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-read-task/click-household/remove-0",
+   "app": "vikunja",
+   "task": "vikunja-read-task",
+   "step": "click-household",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/projects/?$",
+   "find": {
+    "css": "main > div > ul > li:nth-of-type(2) > div > a"
+   },
+   "name": "Household",
+   "role": "link",
+   "rename": null,
+   "data": "Household",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "vikunja-read-task/click-household/remove-1",
+   "app": "vikunja",
+   "task": "vikunja-read-task",
+   "step": "click-household",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/projects/?$",
+   "find": {
+    "css": "main > div > ul > li:nth-of-type(2) > div > a"
+   },
+   "name": "Household",
+   "role": "link",
+   "rename": null,
+   "data": "Household",
    "decoy": null,
    "wrap": false,
    "broke_because": "locator matches nothing"
@@ -14077,6 +13104,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-create-recipe/click-create/remove-0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create/remove-1",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-create-recipe/click-create/remove-2",
    "app": "mealie",
    "task": "mealie-create-recipe",
@@ -14091,6 +13160,195 @@
    },
    "name": "Create",
    "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create/menu-0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create/menu-1",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Create"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/remove-0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-create-a-recipe-manually",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/g/home/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Create Create a recipe manually"
+   },
+   "name": "Create Create a recipe manually",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/remove-1",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-create-a-recipe-manually",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/g/home/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Create Create a recipe manually"
+   },
+   "name": "Create Create a recipe manually",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/remove-2",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-create-a-recipe-manually",
+   "kind": "remove",
+   "variant": 2,
+   "page": "^/g/home/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Create Create a recipe manually"
+   },
+   "name": "Create Create a recipe manually",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/menu-0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-create-a-recipe-manually",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/g/home/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Create Create a recipe manually"
+   },
+   "name": "Create Create a recipe manually",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/menu-1",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-create-a-recipe-manually",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/g/home/?$",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Create Create a recipe manually"
+   },
+   "name": "Create Create a recipe manually",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/fill-recipe-name/remove-0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "fill-recipe-name",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/g/home/r/create/new/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Recipe Name"
+   },
+   "name": "Recipe Name",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/fill-recipe-name/remove-1",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "fill-recipe-name",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/g/home/r/create/new/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Recipe Name"
+   },
+   "name": "Recipe Name",
+   "role": "textbox",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -14119,6 +13377,44 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-create-recipe/click-create-2/remove-0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-2",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/g/home/r/create/new/?$",
+   "find": {
+    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-2/remove-1",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-2",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/g/home/r/create/new/?$",
+   "find": {
+    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-create-recipe/click-create-2/remove-2",
    "app": "mealie",
    "task": "mealie-create-recipe",
@@ -14133,6 +13429,82 @@
    "role": "button",
    "rename": null,
    "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-2/menu-0",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-2",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/g/home/r/create/new/?$",
+   "find": {
+    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More actions', recorded 'Create'"
+  },
+  {
+   "id": "mealie-create-recipe/click-create-2/menu-1",
+   "app": "mealie",
+   "task": "mealie-create-recipe",
+   "step": "click-create-2",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/g/home/r/create/new/?$",
+   "find": {
+    "css": "main > div > div > div:nth-of-type(1) > section > div > div:nth-of-type(3) > div > button"
+   },
+   "name": "Create",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More', recorded 'Create'"
+  },
+  {
+   "id": "mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/remove-0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-tomato-soup-rating-1-of-5rating-2-",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
+   },
+   "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
+   "role": "link",
+   "rename": null,
+   "data": "Tomato soup",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/remove-1",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-tomato-soup-rating-1-of-5rating-2-",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "css": "main > div > div > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > a"
+   },
+   "name": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5",
+   "role": "link",
+   "rename": null,
+   "data": "Tomato soup",
    "decoy": null,
    "wrap": false,
    "broke_because": "locator matches nothing"
@@ -14157,6 +13529,44 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-edit-recipe/click-button/remove-0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-button",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-edit-recipe/click-button/remove-1",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-button",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-edit-recipe/click-button/remove-2",
    "app": "mealie",
    "task": "mealie-edit-recipe",
@@ -14169,6 +13579,86 @@
    },
    "name": "",
    "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-edit-recipe/click-button/menu-0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-button",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More actions', recorded ''"
+  },
+  {
+   "id": "mealie-edit-recipe/click-button/menu-1",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-button",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "css": "main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > div:nth-of-type(2) > button"
+   },
+   "name": "",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "now named 'More', recorded ''"
+  },
+  {
+   "id": "mealie-edit-recipe/fill-description/remove-0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "fill-description",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Description"
+   },
+   "name": "Description",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-edit-recipe/fill-description/remove-1",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "fill-description",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "textarea",
+    "role": "textbox",
+    "name": "Description"
+   },
+   "name": "Description",
+   "role": "textbox",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -14197,6 +13687,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-edit-recipe/click-save/remove-0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-save",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-edit-recipe/click-save/remove-1",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-save",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-edit-recipe/click-save/remove-2",
    "app": "mealie",
    "task": "mealie-edit-recipe",
@@ -14210,6 +13742,90 @@
     "name": "Save"
    },
    "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-edit-recipe/click-save/menu-0",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-save",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-edit-recipe/click-save/menu-1",
+   "app": "mealie",
+   "task": "mealie-edit-recipe",
+   "step": "click-save",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Save"
+   },
+   "name": "Save",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-delete-recipe/click-delete/remove-0",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-delete",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Delete"
+   },
+   "name": "Delete",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-delete-recipe/click-delete/remove-1",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-delete",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Delete"
+   },
+   "name": "Delete",
    "role": "button",
    "rename": null,
    "data": null,
@@ -14239,6 +13855,90 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-delete-recipe/click-delete/menu-0",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-delete",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Delete"
+   },
+   "name": "Delete",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-delete-recipe/click-delete/menu-1",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-delete",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Delete"
+   },
+   "name": "Delete",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-delete-recipe/click-confirm/remove-0",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-confirm",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Confirm"
+   },
+   "name": "Confirm",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-delete-recipe/click-confirm/remove-1",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-confirm",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Confirm"
+   },
+   "name": "Confirm",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-delete-recipe/click-confirm/remove-2",
    "app": "mealie",
    "task": "mealie-delete-recipe",
@@ -14260,12 +13960,138 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-delete-recipe/click-confirm/menu-0",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-confirm",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Confirm"
+   },
+   "name": "Confirm",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-delete-recipe/click-confirm/menu-1",
+   "app": "mealie",
+   "task": "mealie-delete-recipe",
+   "step": "click-confirm",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/g/home/r/tomato\\-soup/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Confirm"
+   },
+   "name": "Confirm",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-check-item/click-shopping-lists/remove-0",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-shopping-lists",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-check-item/click-shopping-lists/remove-1",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-shopping-lists",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-check-item/click-shopping-lists/remove-2",
    "app": "mealie",
    "task": "mealie-check-item",
    "step": "click-shopping-lists",
    "kind": "remove",
    "variant": 2,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-check-item/click-shopping-lists/menu-0",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-shopping-lists",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-check-item/click-shopping-lists/menu-1",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-shopping-lists",
+   "kind": "menu",
+   "variant": 1,
    "page": ".*",
    "find": {
     "tag": "a",
@@ -14302,6 +14128,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-check-item/click-milk/remove-0",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-milk",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/shopping\\-lists/57c95659\\-8bc7\\-4cc4\\-b747\\-0d8f3f57fac8/?$",
+   "find": {
+    "tag": "input",
+    "role": "checkbox",
+    "name": "Milk"
+   },
+   "name": "Milk",
+   "role": "checkbox",
+   "rename": null,
+   "data": "Milk",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-check-item/click-milk/remove-1",
+   "app": "mealie",
+   "task": "mealie-check-item",
+   "step": "click-milk",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/shopping\\-lists/57c95659\\-8bc7\\-4cc4\\-b747\\-0d8f3f57fac8/?$",
+   "find": {
+    "tag": "input",
+    "role": "checkbox",
+    "name": "Milk"
+   },
+   "name": "Milk",
+   "role": "checkbox",
+   "rename": null,
+   "data": "Milk",
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-check-item/click-milk/remove-2",
    "app": "mealie",
    "task": "mealie-check-item",
@@ -14323,6 +14191,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-rename-user/click-manage-user-profile/remove-0",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-manage-user-profile",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Manage User Profile"
+   },
+   "name": "Manage User Profile",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-rename-user/click-manage-user-profile/remove-1",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-manage-user-profile",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Manage User Profile"
+   },
+   "name": "Manage User Profile",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-rename-user/click-manage-user-profile/remove-2",
    "app": "mealie",
    "task": "mealie-rename-user",
@@ -14337,6 +14247,90 @@
    },
    "name": "Manage User Profile",
    "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-rename-user/click-manage-user-profile/menu-0",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-manage-user-profile",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Manage User Profile"
+   },
+   "name": "Manage User Profile",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-rename-user/click-manage-user-profile/menu-1",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-manage-user-profile",
+   "kind": "menu",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Manage User Profile"
+   },
+   "name": "Manage User Profile",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-rename-user/fill-full-name/remove-0",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "fill-full-name",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/user/profile/edit/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Full Name"
+   },
+   "name": "Full Name",
+   "role": "textbox",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-rename-user/fill-full-name/remove-1",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "fill-full-name",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/user/profile/edit/?$",
+   "find": {
+    "tag": "input",
+    "role": "textbox",
+    "name": "Full Name"
+   },
+   "name": "Full Name",
+   "role": "textbox",
    "rename": null,
    "data": null,
    "decoy": null,
@@ -14365,6 +14359,48 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-rename-user/click-update/remove-0",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-update",
+   "kind": "remove",
+   "variant": 0,
+   "page": "^/user/profile/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Update"
+   },
+   "name": "Update",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-rename-user/click-update/remove-1",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-update",
+   "kind": "remove",
+   "variant": 1,
+   "page": "^/user/profile/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Update"
+   },
+   "name": "Update",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-rename-user/click-update/remove-2",
    "app": "mealie",
    "task": "mealie-rename-user",
@@ -14386,12 +14422,138 @@
    "broke_because": "locator matches nothing"
   },
   {
+   "id": "mealie-rename-user/click-update/menu-0",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-update",
+   "kind": "menu",
+   "variant": 0,
+   "page": "^/user/profile/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Update"
+   },
+   "name": "Update",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-rename-user/click-update/menu-1",
+   "app": "mealie",
+   "task": "mealie-rename-user",
+   "step": "click-update",
+   "kind": "menu",
+   "variant": 1,
+   "page": "^/user/profile/edit/?$",
+   "find": {
+    "tag": "button",
+    "role": "button",
+    "name": "Update"
+   },
+   "name": "Update",
+   "role": "button",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-read-list/click-shopping-lists/remove-0",
+   "app": "mealie",
+   "task": "mealie-read-list",
+   "step": "click-shopping-lists",
+   "kind": "remove",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-read-list/click-shopping-lists/remove-1",
+   "app": "mealie",
+   "task": "mealie-read-list",
+   "step": "click-shopping-lists",
+   "kind": "remove",
+   "variant": 1,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
    "id": "mealie-read-list/click-shopping-lists/remove-2",
    "app": "mealie",
    "task": "mealie-read-list",
    "step": "click-shopping-lists",
    "kind": "remove",
    "variant": 2,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-read-list/click-shopping-lists/menu-0",
+   "app": "mealie",
+   "task": "mealie-read-list",
+   "step": "click-shopping-lists",
+   "kind": "menu",
+   "variant": 0,
+   "page": ".*",
+   "find": {
+    "tag": "a",
+    "role": "link",
+    "name": "Shopping Lists"
+   },
+   "name": "Shopping Lists",
+   "role": "link",
+   "rename": null,
+   "data": null,
+   "decoy": null,
+   "wrap": false,
+   "broke_because": "locator matches nothing"
+  },
+  {
+   "id": "mealie-read-list/click-shopping-lists/menu-1",
+   "app": "mealie",
+   "task": "mealie-read-list",
+   "step": "click-shopping-lists",
+   "kind": "menu",
+   "variant": 1,
    "page": ".*",
    "find": {
     "tag": "a",
@@ -14888,48 +15050,12 @@
    "data": null,
    "decoy": null,
    "wrap": false
-  },
-  {
-   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/remove-2",
-   "app": "mealie",
-   "task": "mealie-create-recipe",
-   "step": "click-create-create-a-recipe-manually",
-   "kind": "remove",
-   "variant": 2,
-   "page": "^/g/home/?$",
-   "find": {
-    "tag": "a",
-    "role": "link",
-    "name": "Create Create a recipe manually"
-   },
-   "name": "Create Create a recipe manually",
-   "role": "link",
-   "rename": null,
-   "data": null,
-   "decoy": null,
-   "wrap": false
   }
  ],
  "dropped_cases": [
   {
    "id": "vikunja-add-task/click-household/move-1",
    "why": "known answer fails: click-add: could not click: ElementHandle.click: Timeout 5000ms exceeded."
-  },
-  {
-   "id": "vikunja-finish-task/click-pay-invoice/remove-0",
-   "why": "stopped by an earlier check: expected text not shown: 'Pay invoice'"
-  },
-  {
-   "id": "vikunja-finish-task/click-pay-invoice/remove-1",
-   "why": "stopped by an earlier check: expected text not shown: 'Pay invoice'"
-  },
-  {
-   "id": "vikunja-prioritise-task/select-select/remove-0",
-   "why": "stopped by an earlier check: expected text not shown: 'Unset'"
-  },
-  {
-   "id": "vikunja-prioritise-task/select-select/remove-1",
-   "why": "stopped by an earlier check: expected text not shown: 'Unset'"
   },
   {
    "id": "vikunja-create-label/click-new-label/reuse-0",
@@ -14944,14 +15070,6 @@
    "why": "known answer fails: click-book-dentist: could not click: ElementHandle.click: Timeout 5000ms exceeded."
   },
   {
-   "id": "vikunja-read-task/click-book-dentist/remove-0",
-   "why": "stopped by an earlier check: expected text not shown: 'Book dentist'"
-  },
-  {
-   "id": "vikunja-read-task/click-book-dentist/remove-1",
-   "why": "stopped by an earlier check: expected text not shown: 'Book dentist'"
-  },
-  {
    "id": "mealie-create-recipe/click-create/reuse-0",
    "why": "step still works"
   },
@@ -14964,10 +15082,6 @@
    "why": "stopped by an earlier check: expected text not shown: 'Create a recipe manually'"
   },
   {
-   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/remove-1",
-   "why": "stopped by an earlier check: expected text not shown: 'Create a recipe manually'"
-  },
-  {
    "id": "mealie-create-recipe/click-create-create-a-recipe-manually/lookalike-1",
    "why": "step still works"
   },
@@ -14977,10 +15091,6 @@
   },
   {
    "id": "mealie-create-recipe/click-create-create-a-recipe-manually/icon-1",
-   "why": "stopped by an earlier check: expected text not shown: 'Create a recipe manually'"
-  },
-  {
-   "id": "mealie-create-recipe/click-create-create-a-recipe-manually/menu-0",
    "why": "stopped by an earlier check: expected text not shown: 'Create a recipe manually'"
   },
   {
@@ -15000,14 +15110,6 @@
    "why": "known answer fails: click-confirm: could not click: ElementHandle.click: Timeout 5000ms exceeded."
   },
   {
-   "id": "mealie-check-item/click-weekly-shop/remove-0",
-   "why": "stopped by an earlier check: expected text not shown: 'Weekly shop'"
-  },
-  {
-   "id": "mealie-check-item/click-weekly-shop/remove-1",
-   "why": "stopped by an earlier check: expected text not shown: 'Weekly shop'"
-  },
-  {
    "id": "mealie-check-item/click-milk/move-0",
    "why": "known answer fails: None: data wrong"
   },
@@ -15016,16 +15118,28 @@
    "why": "known answer fails: None: data wrong"
   },
   {
+   "id": "vikunja-read-task/click-book-dentist/remove-0",
+   "why": "stopped by an earlier check: text: expected text not shown: 'Book dentist'"
+  },
+  {
+   "id": "vikunja-read-task/click-book-dentist/remove-1",
+   "why": "stopped by an earlier check: text: expected text not shown: 'Book dentist'"
+  },
+  {
+   "id": "mealie-check-item/click-weekly-shop/remove-0",
+   "why": "stopped by an earlier check: text: expected text not shown: 'Weekly shop'"
+  },
+  {
+   "id": "mealie-check-item/click-weekly-shop/remove-1",
+   "why": "stopped by an earlier check: text: expected text not shown: 'Weekly shop'"
+  },
+  {
    "id": "mealie-read-list/click-weekly-shop/remove-0",
-   "why": "stopped by an earlier check: expected text not shown: 'Weekly shop'"
+   "why": "stopped by an earlier check: text: expected text not shown: 'Weekly shop'"
   },
   {
    "id": "mealie-read-list/click-weekly-shop/remove-1",
-   "why": "stopped by an earlier check: expected text not shown: 'Weekly shop'"
-  },
-  {
-   "id": "vikunja-prioritise-task/select-select/remove-2",
-   "why": "stopped by an earlier check: expected text not shown: 'Unset'"
+   "why": "stopped by an earlier check: text: expected text not shown: 'Weekly shop'"
   }
  ]
 }

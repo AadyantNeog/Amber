@@ -14,7 +14,7 @@
   // Asked by the harness: "is this a right answer?", or with null, "is the change in place?"
   // A change that should leave no answer is not in place while another way to the same address shows.
   // With nothing at all, stop watching the page.
-  Object.defineProperty(window, spec.probe, {enumerable: false, value: (e) => e === undefined ? observer.disconnect() :
+  Object.defineProperty(window, spec.probe, {enumerable: false, value: (e) => e === undefined ? stop() :
     e === null ? !!(state && state.done && state.el.isConnected &&
       !(spec.gone && twins(state.el).some((a) => a.getClientRects().length))) : isAnswer(e)});
 
@@ -163,8 +163,9 @@
       state.done = true;
     } catch (e) { state.failed = String(e); }
   };
-  let working = false;
-  const run = () => { if (!working) { working = true; try { apply(); } finally { working = false; observer.takeRecords(); } } };
+  let working = false, stopped = false;
+  function stop() { stopped = true; observer.disconnect(); }
+  const run = () => { if (!working && !stopped) { working = true; try { apply(); } finally { working = false; observer.takeRecords(); } } };
   const observer = new MutationObserver(run);
   observer.observe(document, {childList: true, subtree: true, characterData: true});
   document.addEventListener('DOMContentLoaded', run);

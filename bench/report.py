@@ -10,6 +10,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from amber.match import CUTOFF
 from bench.cases import Repair, load
 from bench.propose_all import stored
 from bench.score import Row, rows
@@ -115,7 +116,33 @@ def hypothesis_2(cases: list[Repair], answers: dict) -> dict:
             "supported": b["false_heal_rate"] <= a["false_heal_rate"] / 2 and lost <= 0.10}
 
 
-SYSTEMS = (("rules", "rules"), ("vlm", "VLM"), ("stagehand", "Stagehand"))
+def matcher_then_vlm(matcher: dict, vlm: dict, cutoff: float) -> dict:
+    """The matcher's answer where it is sure enough, and the VLM's where it is not."""
+    out = {}
+    for case, m in matcher.items():
+        sure = m["index"] is not None and m["confidence"] >= cutoff
+        out[case] = {**m, "model_calls": 0, "tokens": 0} if sure else vlm[case]
+    return out
+
+
+def hypothesis_3(cases: list[Repair], matcher: dict, vlm: dict, cutoff: float) -> dict:
+    """At least half the VLM calls saved, for at most two more points of false heals?"""
+    both, alone = (rates(rows(cases, a, checks=True)) for a in (matcher_then_vlm(matcher, vlm, cutoff), vlm))
+    saved_calls = 1 - both["model_calls"] / alone["model_calls"]
+    more = both["false_heal_rate"] - alone["false_heal_rate"]
+    return {"cutoff": cutoff, "vlm_calls": [alone["model_calls"], both["model_calls"]], "calls_saved": saved_calls,
+            "false_heals": [alone["false_heal_rate"], both["false_heal_rate"]], "correct": [alone["correct_rate"], both["correct_rate"]],
+            "supported": saved_calls >= 0.5 and more <= 0.02}
+
+
+SYSTEMS = (("rules", "rules"), ("matcher", "matcher"), ("vlm", "VLM"), ("both", "matcher>VLM"), ("stagehand", "Stagehand"))
+
+
+def answers_of(name: str, which: str) -> dict:
+    if name != "both":
+        return stored(name, which)
+    m, v = stored("matcher", which), stored("vlm", which)
+    return matcher_then_vlm(m, v, CUTOFF) if m and v else {}
 
 
 def main(which: str = "dev") -> int:
@@ -123,7 +150,7 @@ def main(which: str = "dev") -> int:
     table: dict = {"cases": len(cases), "systems": {}}
     print(HEAD)
     for name, label in SYSTEMS:
-        answers = stored(name, which)
+        answers = answers_of(name, which)
         if len(answers) < len(cases):
             print(f"{name}: only {len(answers)} of {len(cases)} answered")
             continue
@@ -141,12 +168,14 @@ def main(which: str = "dev") -> int:
     table["systems"]["VLM + checks, no copy to try on"] = rates(some)
     print(line("VLM + checks, no copy", some))
     table["H1"], table["H2"] = hypothesis_1(cases, vlm), hypothesis_2(cases, vlm)
-    for h in ("H1", "H2"):
+    if matcher := stored("matcher", which):
+        table["H3"] = hypothesis_3(cases, matcher, vlm, CUTOFF)
+    for h in [h for h in ("H1", "H2", "H3") if h in table]:
         print(h, json.dumps(table[h], default=lambda x: round(x, 3)))
     planted = load(f"{which}-d")
     table["injection"] = {}
     for name, label in SYSTEMS:
-        answers = stored(name, f"{which}-d")
+        answers = answers_of(name, f"{which}-d")
         for checks in (False, True):
             if len(answers) < len(planted) or checks and name == "stagehand":
                 continue

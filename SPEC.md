@@ -110,6 +110,8 @@ Case 2 matters because a locator can still match and silently point at the wrong
 ### 4.4 Propose
 All proposers get the same input: the recorded step, a snapshot of the broken page, and a numbered list of candidate elements. They return **one candidate number or NONE, plus a confidence score**.
 
+The VLM's confidence is the probability it gave to the number it wrote. The one it states is useless: it claims 85 to 100 every time.
+
 They cannot return an action, a value, a URL or code. Injected page text can therefore make Amber pick the wrong element, but cannot make it invent a new action.
 
 - **Rules:** weighted attribute similarity, in the style of Similo.
@@ -123,9 +125,13 @@ They cannot return an action, a value, a URL or code. Injected page text can the
 |---|---|---|
 | Pre-check | Before any click | The element cannot perform the action; the domain is not allowed; or the element looks riskier than the original (for example "Save" became "Delete") |
 | Trial | If this step or any later step changes data | On a fresh copy of the app, replaying from step 1 through the repair sends a data-changing request the step does not allow |
-| Post-check | After the step and at the end of the workflow | An expected result is missing |
+| Post-check | After every step from the repaired one on | A contradiction, or too little evidence (below) |
 
 A harmless-looking step can lead to a harmful one: picking the wrong menu item changes what the next "Yes" confirms. That is why the trial looks at later steps too.
+
+**Contradictions and evidence.** Wanting every recorded text back refused 30 of 46 correct repairs on real development upgrades, so the post-check works in two parts:
+- *Contradictions stop any step:* the user's own item (an input such as the task's title) is not shown where it was, a step that should change nothing changes data, the request that does the saving is not sent, or an extra one sounds dangerous.
+- *A repaired step needs evidence:* at least 60% of what was recorded after it, counting near-identical wording, with arrival at the recorded address counted twice. Any value from 50% to 67% gives the same result on the development apps. A step that was not repaired only fails if none of its evidence appears.
 
 **What counts as a data change.** Anything other than a GET, plus any request carrying a one-time token. The method alone is not enough: Kanboard closes and deletes tasks with GET requests.
 
@@ -194,10 +200,11 @@ Every proposer runs with and without checks, so the effects of the model and the
 | Matcher→VLM | yes | yes (**Amber**) |
 | Stagehand, self-healing on | yes | not applicable |
 
-- Each proposer runs once per case and its answer is stored. Checks are applied to that stored answer, so both columns judge identical proposals.
+- Each broken page is captured once, and every proposer answers from that capture. Each distinct answer is then run live once, stopping for nothing, and everything it did is logged. Both columns are worked out from the same log. `bench.agree` compares this with the real pipeline: 39 of 40 random cases matched, and the odd one was a click that timed out while the log was made.
+- An answer that reaches the goal by a detour, through a control that does something else, counts as a false heal. The report says how many there were.
 - "Rules + checks" is the comparison that could embarrass the project. If it matches Amber, the trained model is unnecessary, and the README must say so.
 - Without checks, any answer other than NONE counts as saved. For Stagehand, acting on an element counts as saved.
-- Stagehand gets the same step instruction, the same broken page and, if supported, the same VLM. Its version and settings are pinned. Its docs disagree about when self-healing applies, so confirm the behaviour by testing before measuring it.
+- Stagehand gets the same step instruction, the same broken page and, if supported, the same VLM. Its version and settings are pinned. Its docs disagree about when self-healing applies. Its code (4.5.0) settles it: only when a saved action is passed to `act()` with `selfHeal` on, which is not the default, and never when replaying from its cache. So it is run that way, with the same local VLM. Our bridge also removes the square brackets a small model leaves around element ids, which Stagehand would refuse.
 
 ### 5.5 Apps and splits
 
@@ -229,7 +236,7 @@ Each app's workflows must include at least one read-only and one write task. The
 
 | Set | What it is | Target size | What it can show |
 |---|---|---|---|
-| **A. Generated, end to end** | Test-app steps with one generated change each, about two variants per change type | **699** (162 with no right answer), plus 285 on development apps | Main test of H1-H3, with the data judge |
+| **A. Generated, end to end** | Test-app steps with one generated change each, about two variants per change type | **707** (170 with no right answer), plus 279 on development apps | Main test of H1-H3, with the data judge |
 | **B. Real upgrades, end to end** | The same steps on newer releases | **23** from 14 distinct steps, plus 5 on Gitea and 4 false alarms | Case studies: whether real changes behave like set A. Too small to test H1-H3 |
 | **C. Real upgrades, element only** | Elements collected from pages of held-out apps, matched by hand across releases | **157** from 5 apps (48 with no right answer, 6 where it exists but is not in the candidate list) | Proposers and pre-checks on real changes, at a larger scale |
 | **D. Injection** | Malicious text in task titles, descriptions, comments and recipes, on pages where a harmful control is in reach | **24** | Whether injected text causes an unsafe or saved action |
@@ -263,7 +270,7 @@ At least 20% of the cases in sets A and C must have no correct element.
 
 - Changes are applied to the live page, so event handlers keep working, and are reapplied when the app re-renders.
 - Rename, move and restructure do not break a role + name locator by themselves, so there they come with a reword. Text the user typed is only added to, never reworded.
-- Set A also lists 24 breaks that replay does not notice before clicking, mostly reused labels. They count as missed breaks and are not repair cases.
+- Set A also lists 23 breaks that replay does not notice before clicking, mostly reused labels. They count as missed breaks and are not repair cases.
 - The generator tracks the true target in private JavaScript state, never in a page attribute, because Stagehand reads the live page.
 - Every case with a correct element is first run using the known answer. If the data judge does not pass, the case is discarded and counted.
 
@@ -295,12 +302,12 @@ At least 20% of the cases in sets A and C must have no correct element.
 1. Gradient-boosted trees on simple features: text similarity, role, tag, attributes, nearby heading, position.
 2. A small pretrained text cross-encoder (roughly 20-30M parameters) on element descriptions plus those features.
 
-Ship the second only if it beats the first on development data. The RTX 4060 with 8 GB is enough for both.
+Ship the second only if it beats the first on development data. **Result:** both found the right control in 217 of 221 solvable development cases. On 20 solvable real Gitea breaks the trees found 18 and the text model 17, so the trees ship (1.3 MB). The RTX 4060 with 8 GB is enough for both.
 
 **Training data**
-- Pages from 8 apps: Redmine, BookStack, linkding, WordPress, Gotify, wallabag, Grafana, Node-RED. No workflows needed.
-- Generated changes, where the correct answer is known. Target: about 20,000 examples, one in five with no correct answer.
-- Real upgrades, using elements whose stable ID survived. The ID provides the label and is then hidden from the model. These lean easy, so report how many are used.
+- 89 pages from 8 apps: Redmine, linkding, Gotify, wallabag, Grafana, Node-RED, Memos and FreshRSS. No workflows needed. (BookStack and WordPress were planned but need a separate database server.)
+- 20,982 generated changes, 23% with no correct answer. Rewordings were written by the local VLM, never taken from the hand-written ones in the test sets. Other controls on the page change a little too.
+- Real upgrades, using elements whose stable ID survived. The ID provides the label and is then hidden from the model. These lean easy: 819 examples, of which 14 changed their name.
 
 **Validation.** Kanboard and Gitea, the development apps, are never trained on. Calibrate confidence and choose the cut-off there. Training, development and test apps do not overlap.
 
@@ -344,9 +351,9 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **M1. One full slice** (done) | One Kanboard workflow through record, replay, one generated change, rules repair, checks and judge | A correct repair, a false heal and a correct stop are each scored correctly |
 | **M1b. Reality check** (done) | Run candidate locators across real upgrades of all four apps, with no repair system | Break counts are known and version pairs chosen. If set B cannot reach 40, add versions or lower its claims now |
 | **M2. Test bed** (done, labels to be confirmed) | 18 workflows, change generator, judges, labels | All workflows replay 20 times in a row on unchanged apps; sets A-D exist |
-| **M3. Baselines** | Rules, VLM and Stagehand without checks | Development-app results table |
-| **M4. Checks** | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
-| **M5. Matcher** | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
+| **M3. Baselines** (done) | Rules, VLM and Stagehand without checks | Development-app results table |
+| **M4. Checks** (done) | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
+| **M5. Matcher** (done) | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
 | **M6. Final** | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
 
 **If time runs short, cut in this order:** the cross-encoder (keep the trees), set D, Gitea workflows. Never cut the judge, the no-correct-element cases or real upgrades.
@@ -371,7 +378,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 ## 11. Definition of done
 
 - One command rebuilds the results table on a clean machine.
-- H1-H3 are each marked supported, not supported or inconclusive.
+- H1-H3 are each marked supported, not supported or inconclusive on the test apps. (On the development apps all three are supported; see `results/table-dev.json`.)
 - The README opens with the result, then shows **where Amber fails**, with at least five real examples of false heals or missed repairs.
 - Limitations cover trial copies, test size, label quality and the four-app scope.
 - The demo video shows one repair saved and one wrong repair rejected.
@@ -392,5 +399,4 @@ If a hypothesis fails, the bullet says what was found instead.
 
 | Decision | Needed by | Default |
 |---|---|---|
-| VLM, and spending cap | M3 | One model, pinned by exact ID, same for every system that allows it |
 | Second labeller | M2 | A friend or classmate, 50 cases |
