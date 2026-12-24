@@ -39,6 +39,17 @@ def lines_over_time(session, seconds: float = 1.2) -> tuple[list[str], list[str]
     return now, list(seen)
 
 
+def same_control(found: list[dict], index: int, wanted: dict) -> int | None:
+    """Where a captured control is in a list read later. Lists can shift when a page draws in another
+    order, so it is matched by what it is, and by position only to choose between equals."""
+    keys = ("role", "name", "href", "css"), ("role", "name", "href"), ("role", "name")
+    for key in keys:
+        same = [i for i, c in enumerate(found) if all(c[k] == wanted[k] for k in key)]
+        if same:
+            return min(same, key=lambda i: abs(i - index))
+    return None
+
+
 def log_path(case: Repair, choice: int) -> Path:
     return LOGS / f"{case.key}--{choice}.json"
 
@@ -59,9 +70,10 @@ def observe(browser, job: tuple[Repair, int, dict | None]) -> dict:
                 if step.id == case.step:
                     session.settle()
                     found, handles = candidates(session.page)
-                    if expected and (found[choice]["role"], found[choice]["name"]) != (expected["role"], expected["name"]):
-                        raise ValueError(f"{case.id}: candidate {choice} is now {found[choice]['name']!r}, was {expected['name']!r}")
-                    element, out["chose_right"] = handles[choice], choice in scene.right(session, handles)
+                    at = same_control(found, choice, expected) if expected else choice
+                    if at is None:
+                        raise ValueError(f"{case.id}: {expected['name']!r} is not on the page this time")
+                    element, out["chose_right"] = handles[at], at in scene.right(session, handles)
                 else:
                     made = scene.prepared(session, made, i)
                     step = made.steps[i]

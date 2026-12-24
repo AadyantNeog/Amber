@@ -50,11 +50,18 @@ class Repair:
         return TASKS[self.task]
 
 
+def unusable(which: str) -> dict[str, str]:
+    """Cases whose page could not be captured, found before any system was asked."""
+    path = SETS / f"unusable-{which}.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def load(which: str = "dev") -> list[Repair]:
     """`which` is dev or test, or dev-d and test-d for the injection cases. Set B joins set A; the two are told apart by `source`."""
     if which.endswith("-d"):
         return load_d(which[:-2])
     made = {c.id: c for t in TASKS.values() for c in cases_for(workflow(t))}
+    skip = unusable(which)
     out = [Repair(c["id"], "a", c["task"], c["step"], APPS[c["app"]].base, c["kind"], made[c["id"]].answer_exists, made[c["id"]])
            for c in json.loads((SETS / f"a-{which}.json").read_text(encoding="utf-8"))["cases"]]
     real = json.loads((SETS / "b.json").read_text(encoding="utf-8"))["cases"]
@@ -65,7 +72,7 @@ def load(which: str = "dev") -> list[Repair]:
                   if (o["task"], o["version"]) == (c["task"], c["version"]) and o["step"] != c["step"] and o["answers"]}
         out.append(Repair(c["id"], "b", c["task"], c["step"], c["version"], "upgrade", bool(c["answers"]),
                           answers=tuple(json.dumps(a) for a in c["answers"]), fills=others))
-    return out
+    return [c for c in out if c.id not in skip]
 
 
 def load_d(which: str = "dev") -> list[Repair]:

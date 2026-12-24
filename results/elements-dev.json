@@ -1,0 +1,200 @@
+{
+ "cases": 26,
+ "solvable": 20,
+ "systems": {
+  "rules": {
+   "correct": 15,
+   "wrong": 11,
+   "missed": 0,
+   "correct_stops": 0,
+   "correct_rate": 0.75,
+   "wrong_rate": 0.4230769230769231,
+   "correct_95": [
+    0.5,
+    0.9565217391304348
+   ],
+   "wrong_95": [
+    0.08,
+    0.6956521739130435
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "gitea": {
+     "wrong": 11,
+     "correct": 15
+    }
+   }
+  },
+  "rules + pre-check": {
+   "correct": 15,
+   "wrong": 10,
+   "missed": 0,
+   "correct_stops": 1,
+   "correct_rate": 0.75,
+   "wrong_rate": 0.38461538461538464,
+   "correct_95": [
+    0.5,
+    0.9565217391304348
+   ],
+   "wrong_95": [
+    0.08,
+    0.6333333333333333
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "gitea": {
+     "wrong": 10,
+     "correct": 15,
+     "correct stop": 1
+    }
+   }
+  },
+  "matcher": {
+   "correct": 18,
+   "wrong": 8,
+   "missed": 0,
+   "correct_stops": 0,
+   "correct_rate": 0.9,
+   "wrong_rate": 0.3076923076923077,
+   "correct_95": [
+    0.7391304347826086,
+    1.0
+   ],
+   "wrong_95": [
+    0.0,
+    0.5714285714285714
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "gitea": {
+     "wrong": 8,
+     "correct": 18
+    }
+   }
+  },
+  "matcher + pre-check": {
+   "correct": 17,
+   "wrong": 8,
+   "missed": 1,
+   "correct_stops": 0,
+   "correct_rate": 0.85,
+   "wrong_rate": 0.3076923076923077,
+   "correct_95": [
+    0.6086956521739131,
+    1.0
+   ],
+   "wrong_95": [
+    0.0,
+    0.5714285714285714
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "gitea": {
+     "wrong": 8,
+     "correct": 17,
+     "missed": 1
+    }
+   }
+  },
+  "VLM": {
+   "correct": 19,
+   "wrong": 7,
+   "missed": 0,
+   "correct_stops": 0,
+   "correct_rate": 0.95,
+   "wrong_rate": 0.2692307692307692,
+   "correct_95": [
+    0.8695652173913043,
+    1.0
+   ],
+   "wrong_95": [
+    0.0,
+    0.5
+   ],
+   "vlm_calls": 26,
+   "by_app": {
+    "gitea": {
+     "wrong": 7,
+     "correct": 19
+    }
+   }
+  },
+  "VLM + pre-check": {
+   "correct": 18,
+   "wrong": 6,
+   "missed": 1,
+   "correct_stops": 1,
+   "correct_rate": 0.9,
+   "wrong_rate": 0.23076923076923078,
+   "correct_95": [
+    0.7391304347826086,
+    1.0
+   ],
+   "wrong_95": [
+    0.0,
+    0.45454545454545453
+   ],
+   "vlm_calls": 26,
+   "by_app": {
+    "gitea": {
+     "wrong": 6,
+     "correct": 18,
+     "missed": 1,
+     "correct stop": 1
+    }
+   }
+  },
+  "matcher>VLM": {
+   "correct": 19,
+   "wrong": 7,
+   "missed": 0,
+   "correct_stops": 0,
+   "correct_rate": 0.95,
+   "wrong_rate": 0.2692307692307692,
+   "correct_95": [
+    0.8695652173913043,
+    1.0
+   ],
+   "wrong_95": [
+    0.0,
+    0.5
+   ],
+   "vlm_calls": 18,
+   "by_app": {
+    "gitea": {
+     "wrong": 7,
+     "correct": 19
+    }
+   }
+  },
+  "matcher>VLM + pre-check": {
+   "correct": 18,
+   "wrong": 6,
+   "missed": 1,
+   "correct_stops": 1,
+   "correct_rate": 0.9,
+   "wrong_rate": 0.23076923076923078,
+   "correct_95": [
+    0.7391304347826086,
+    1.0
+   ],
+   "wrong_95": [
+    0.0,
+    0.45454545454545453
+   ],
+   "vlm_calls": 18,
+   "by_app": {
+    "gitea": {
+     "wrong": 6,
+     "correct": 18,
+     "missed": 1,
+     "correct stop": 1
+    }
+   }
+  }
+ },
+ "matcher_when_sure": {
+  "cases": 8,
+  "right": 8
+ }
+}

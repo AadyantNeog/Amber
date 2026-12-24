@@ -15,7 +15,6 @@ import subprocess
 import sys
 import tempfile
 import time
-import urllib.request
 from pathlib import Path
 
 from playwright.sync_api import Error, sync_playwright
@@ -27,11 +26,16 @@ from bench.apps.common import instance, log_in
 from bench.apps.data import data_for
 from bench.cases import Repair, Scene, load
 from bench.harness import workflow
-from bench.propose_all import store, stored
+from bench.observe import same_control
+from bench.propose_all import store, stored, unload
 from bench.snapshot import reach, saved
 
 HERE = Path(__file__).with_name("stagehand")
 VERSION = json.loads((HERE / "package.json").read_text())["dependencies"]["@browserbasehq/stagehand"]
+KEEP_LOGIN = """if (location.origin === ORIGIN && !sessionStorage.getItem('amber')) {
+  sessionStorage.setItem('amber', '1');
+  for (const i of ITEMS) localStorage.setItem(i.name, i.value);
+}"""
 # Notes which listed control an event lands on, before the page reacts.
 WATCH = """([els, name]) => {
   const note = (e) => { if (!e.isTrusted && e.type === 'click') return;
@@ -52,11 +56,14 @@ def run_one(p, node, case: Repair) -> dict:
         plain.close()
         # Stagehand works through a browser extension, which needs a full browser and a real profile.
         context = p.chromium.launch_persistent_context(
-            folder, channel="chromium", headless=True, base_url=inst.base_url, viewport={"width": 1280, "height": 900},
+            folder, channel="chromium", headless=True, base_url=inst.base_url, viewport={"width": 1280, "height": 900}, service_workers="block",
             args=[f"--remote-debugging-port={port}", "--enable-unsafe-extension-debugging", "--remote-allow-origins=*"],
             ignore_default_args=["--disable-extensions"])
         try:
             context.add_cookies(state["cookies"])
+            for origin in state["origins"]:  # some apps keep the login in local storage instead
+                context.add_init_script(KEEP_LOGIN.replace("ORIGIN", json.dumps(origin["origin"]))
+                                        .replace("ITEMS", json.dumps(origin["localStorage"])))
             session = Session(page=None)  # type: ignore[arg-type]
             prepare(context, session, inst.base_url, scene.script)
             session.page = context.pages[0]
@@ -70,7 +77,7 @@ def run_one(p, node, case: Repair) -> dict:
             session.page.evaluate(WATCH, [handles, "__amberTouched"])
             was = step.target["fingerprint"]
             action = {"selector": was["css"], "description": f"{was.get('name') or 'unnamed'} {was.get('role', '')}".strip(),
-                      "method": step.action, "arguments": [step.value] if step.value else []}
+                      "method": {"select": "selectOptionFromDropdown"}.get(step.action, step.action), "arguments": [step.value] if step.value else []}
             started = time.monotonic()
             node.stdin.write(json.dumps({"cdpUrl": f"http://127.0.0.1:{port}", "action": action}) + "\n")
             node.stdin.flush()
@@ -92,8 +99,12 @@ def run_one(p, node, case: Repair) -> dict:
            "picked": found[index]["name"][:80] if index is not None and index >= 0 else None,
            "acted": bool(reply["ok"] and reply["result"].get("success")), "model_calls": reply["calls"], "tokens": reply["tokens"],
            "outside_list": index == -1, "message": (reply.get("error") or reply["result"].get("message", ""))[:200]}
-    if out["index"] is not None and (found[index]["role"], found[index]["name"]) != (snap["candidates"][index]["role"], snap["candidates"][index]["name"]):
-        out["moved"] = True
+    then = snap["candidates"][index] if index is not None and index < len(snap["candidates"]) else {}
+    if out["index"] is not None and (found[index]["role"], found[index]["name"]) != (then.get("role"), then.get("name")):
+        # The page drew its controls in another order than when it was captured.
+        out["index"] = same_control(snap["candidates"], index, found[index])
+        if out["index"] is None:
+            raise RuntimeError(f"{found[index]['name']!r} was not on the captured page")
     return out
 
 
@@ -116,12 +127,6 @@ def _read(node, session) -> dict:
 def start_node():
     return subprocess.Popen(["node", str(HERE / "act.mjs")], cwd=HERE, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                             stderr=subprocess.DEVNULL, text=True, encoding="utf-8")
-
-
-def unload(model: str = "qwen3.5:4b") -> None:
-    """The model server keeps every past prompt in memory; dropping the model gives it back."""
-    body = json.dumps({"model": model, "keep_alive": 0}).encode()
-    urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:11434/api/generate", body), timeout=30).read()
 
 
 def main(which: str = "dev", limit: str = "0") -> int:

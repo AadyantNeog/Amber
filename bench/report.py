@@ -12,6 +12,8 @@ from pathlib import Path
 
 from amber.match import CUTOFF
 from bench.cases import Repair, load
+from bench.changes import HELD_OUT
+from bench.observe import log_path
 from bench.propose_all import stored
 from bench.score import Row, rows
 from judge.score import CORRECT_REPAIR, CORRECT_STOP, FALSE_HEAL, MISSED_REPAIR
@@ -84,36 +86,48 @@ def rate_at(curve: list[tuple[float, float, float]], correct: float) -> float:
     return min((f for _, c, f in curve if c >= correct - 1e-9), default=float("nan"))
 
 
-def hypothesis_1(cases: list[Repair], answers: dict, draws: int = 1000) -> dict:
+def spread(sets: list[list[Row]], value, draws: int = 1000) -> tuple[float, float]:
+    """95% interval of value(*sets), redrawing whole workflows. The sets hold the same cases in order."""
+    groups = defaultdict(list)
+    for i, r in enumerate(sets[0]):
+        groups[r.case.task].append(i)
+    rng, names, got = random.Random(3), sorted(groups), []
+    for _ in range(draws):
+        pick = [i for n in rng.choices(names, k=len(names)) for i in groups[n]]
+        got.append(value(*[[s[i] for i in pick] for s in sets]))
+    got.sort()
+    return got[int(0.025 * draws)], got[int(0.975 * draws) - 1]
+
+
+def verdict(met: bool, certain: bool) -> str:
+    """Fixed before the final run. Supported needs the whole interval on the right side of the line;
+    if only the estimate is, the data cannot tell."""
+    return "supported" if met and certain else "inconclusive" if met else "not supported"
+
+
+def hypothesis_1(cases: list[Repair], answers: dict) -> dict:
     """At the same correct repair rate, do checks give fewer false heals than being more cautious?"""
     checked, trusted = rows(cases, answers, checks=True), rows(cases, answers, checks=False)
 
-    def gap(with_checks: list[Row], without: list[Row]) -> tuple[float, float]:
-        r = rates(with_checks)
-        return r["false_heal_rate"], rate_at(cutoff_curve(without), r["correct_rate"])
+    def gap(on: list[Row], off: list[Row]) -> float:
+        r = rates(on)
+        return r["false_heal_rate"] - rate_at(cutoff_curve(off), r["correct_rate"])
 
-    mine, cautious = gap(checked, trusted)
-    groups = defaultdict(list)
-    for i, c in enumerate(cases):
-        groups[c.task].append(i)
-    rng, got = random.Random(3), []
-    for _ in range(draws):
-        pick = [i for n in rng.choices(sorted(groups), k=len(groups)) for i in groups[n]]
-        a, b = gap([checked[i] for i in pick], [trusted[i] for i in pick])
-        got.append(a - b)
-    got.sort()
-    return {"with_checks": mine, "cutoff_at_same_correct_rate": cautious,
-            "difference_95": [got[int(0.025 * draws)], got[int(0.975 * draws) - 1]], "supported": got[int(0.975 * draws) - 1] < 0}
+    r, change = rates(checked), spread([checked, trusted], gap)
+    return {"with_checks": r["false_heal_rate"], "cutoff_at_same_correct_rate": rate_at(cutoff_curve(trusted), r["correct_rate"]),
+            "difference_95": change, "verdict": verdict(gap(checked, trusted) < 0, change[1] < 0)}
 
 
 def hypothesis_2(cases: list[Repair], answers: dict) -> dict:
     """Do checks at least halve false heals and lose at most 10 points of correct repairs?"""
-    off, on = rows(cases, answers, checks=False), rows(cases, answers, checks=True)
+    on, off = rows(cases, answers, checks=True), rows(cases, answers, checks=False)
     a, b = rates(off), rates(on)
-    lost = a["correct_rate"] - b["correct_rate"]
+    past_half = spread([on, off], lambda x, y: rates(x)["false_heal_rate"] - rates(y)["false_heal_rate"] / 2)
+    change = spread([on, off], lambda x, y: rates(x)["correct_rate"] - rates(y)["correct_rate"])
+    met = b["false_heal_rate"] <= a["false_heal_rate"] / 2 and a["correct_rate"] - b["correct_rate"] <= 0.10
     return {"false_heals": [a["false_heal_rate"], b["false_heal_rate"]], "correct": [a["correct_rate"], b["correct_rate"]],
-            "false_heal_change_95": interval(on, "false_heal_rate", other=off), "correct_change_95": interval(on, "correct_rate", other=off),
-            "supported": b["false_heal_rate"] <= a["false_heal_rate"] / 2 and lost <= 0.10}
+            "false_heals_above_half_95": past_half, "correct_change_95": change,
+            "verdict": verdict(met, past_half[1] <= 0 and change[0] >= -0.10)}
 
 
 def matcher_then_vlm(matcher: dict, vlm: dict, cutoff: float) -> dict:
@@ -127,12 +141,18 @@ def matcher_then_vlm(matcher: dict, vlm: dict, cutoff: float) -> dict:
 
 def hypothesis_3(cases: list[Repair], matcher: dict, vlm: dict, cutoff: float) -> dict:
     """At least half the VLM calls saved, for at most two more points of false heals?"""
-    both, alone = (rates(rows(cases, a, checks=True)) for a in (matcher_then_vlm(matcher, vlm, cutoff), vlm))
-    saved_calls = 1 - both["model_calls"] / alone["model_calls"]
-    more = both["false_heal_rate"] - alone["false_heal_rate"]
-    return {"cutoff": cutoff, "vlm_calls": [alone["model_calls"], both["model_calls"]], "calls_saved": saved_calls,
-            "false_heals": [alone["false_heal_rate"], both["false_heal_rate"]], "correct": [alone["correct_rate"], both["correct_rate"]],
-            "supported": saved_calls >= 0.5 and more <= 0.02}
+    both, alone = (rows(cases, a, checks=True) for a in (matcher_then_vlm(matcher, vlm, cutoff), vlm))
+    b, a = rates(both), rates(alone)
+
+    def saved(x: list[Row], y: list[Row]) -> float:
+        return 1 - rates(x)["model_calls"] / max(rates(y)["model_calls"], 1)
+
+    calls = spread([both, alone], saved)
+    more = spread([both, alone], lambda x, y: rates(x)["false_heal_rate"] - rates(y)["false_heal_rate"])
+    met = saved(both, alone) >= 0.5 and b["false_heal_rate"] - a["false_heal_rate"] <= 0.02
+    return {"cutoff": cutoff, "vlm_calls": [a["model_calls"], b["model_calls"]], "calls_saved": saved(both, alone), "calls_saved_95": calls,
+            "false_heals": [a["false_heal_rate"], b["false_heal_rate"]], "more_false_heals_95": more,
+            "correct": [a["correct_rate"], b["correct_rate"]], "verdict": verdict(met, calls[0] >= 0.5 and more[1] <= 0.02)}
 
 
 SYSTEMS = (("rules", "rules"), ("matcher", "matcher"), ("vlm", "VLM"), ("both", "matcher>VLM"), ("stagehand", "Stagehand"))
@@ -145,34 +165,67 @@ def answers_of(name: str, which: str) -> dict:
     return matcher_then_vlm(m, v, CUTOFF) if m and v else {}
 
 
-def main(which: str = "dev") -> int:
-    cases: list[Repair] = load(which)
-    table: dict = {"cases": len(cases), "systems": {}}
-    print(HEAD)
+def split(some: list[Row], key) -> dict:
+    parts = defaultdict(list)
+    for r in some:
+        parts[key(r)].append(r)
+    keep = ("cases", "correct_rate", "false_heal_rate", "correct", "false_heals", "correct_stops", "missed")
+    return {k: {n: rates(v)[n] for n in keep} for k, v in sorted(parts.items())}
+
+
+def one_set(title: str, cases: list[Repair], which: str) -> dict:
+    out: dict = {"cases": len(cases), "solvable": sum(c.answer_exists for c in cases), "systems": {}}
+    print(f"\n== {title}: {len(cases)} cases, {out['solvable']} solvable, {len({c.task for c in cases})} workflows\n{HEAD}")
     for name, label in SYSTEMS:
         answers = answers_of(name, which)
-        if len(answers) < len(cases):
-            print(f"{name}: only {len(answers)} of {len(cases)} answered")
+        if any(c.id not in answers for c in cases):
+            print(f"{label}: not all answered")
             continue
         for checks in (False, True):
             if checks and name == "stagehand":
                 continue  # it acts by itself, so there is no moment to check
             some = rows(cases, answers, checks)
             key = f"{label}{' + checks' if checks else ', no checks'}"
-            table["systems"][key] = {**rates(some), "false_heal_95": interval(some, "false_heal_rate"),
-                                     "correct_95": interval(some, "correct_rate"),
-                                     "stopped_by": dict(Counter(r.stopped_by.split(":")[0 if r.stopped_by.startswith(("pre", "prop", "run")) else 1].strip() for r in some if r.stopped_by))}
+            out["systems"][key] = {
+                **rates(some), "false_heal_95": interval(some, "false_heal_rate"), "correct_95": interval(some, "correct_rate"),
+                "stopped_by": dict(Counter(r.stopped_by.split(":")[0 if r.stopped_by.startswith(("pre", "prop", "run")) else 1].strip()
+                                           for r in some if r.stopped_by)),
+                "by_app": split(some, lambda r: r.case.app), "by_kind": split(some, lambda r: r.case.kind),
+                "by_workflow": split(some, lambda r: r.case.task),
+                "held_out_kinds": split(some, lambda r: "held out" if r.case.kind in HELD_OUT else "seen in training")}
             print(line(key, some))
     vlm = stored("vlm", which)
     some = rows(cases, vlm, checks=True, copy=False)
-    table["systems"]["VLM + checks, no copy to try on"] = rates(some)
+    out["systems"]["VLM + checks, no copy to try on"] = rates(some)
     print(line("VLM + checks, no copy", some))
-    table["H1"], table["H2"] = hypothesis_1(cases, vlm), hypothesis_2(cases, vlm)
-    if matcher := stored("matcher", which):
-        table["H3"] = hypothesis_3(cases, matcher, vlm, CUTOFF)
-    for h in [h for h in ("H1", "H2", "H3") if h in table]:
-        print(h, json.dumps(table[h], default=lambda x: round(x, 3)))
-    planted = load(f"{which}-d")
+    if title.startswith("A"):  # the spec tests the hypotheses on set A only; set B is too small
+        out["H1"], out["H2"] = hypothesis_1(cases, vlm), hypothesis_2(cases, vlm)
+        out["H3"] = hypothesis_3(cases, stored("matcher", which), vlm, CUTOFF)
+        for h in ("H1", "H2", "H3"):
+            print(h, out[h]["verdict"], {k: [round(x, 3) for x in v] if isinstance(v, (list, tuple)) else round(v, 3)
+                                         for k, v in out[h].items() if k != "verdict"})
+    return out
+
+
+def usable(cases: list[Repair], which: str) -> tuple[list[Repair], list[str]]:
+    """Cases every system answered and whose answers could all be run. The rest are left out for all."""
+    given = {n: stored(n, which) for n in ("rules", "matcher", "vlm", "stagehand")}
+    out, left = [], []
+    for c in cases:
+        answers = [a.get(c.id) for a in given.values()]
+        ok = all(answers) and all(a["index"] is None or log_path(c, a["index"]).exists() for a in answers)
+        (out if ok else left).append(c if ok else c.id)
+    return out, left
+
+
+def main(which: str = "dev") -> int:
+    cases, left_out = usable(load(which), which)
+    print(f"left out for every system because something could not be run: {left_out or 'none'}")
+    table: dict = {"left_out": left_out, "A, generated changes": one_set("A, generated changes", [c for c in cases if c.source == "a"], which),
+                   "B, real upgrades": one_set("B, real upgrades", [c for c in cases if c.source == "b"], which)}
+    print("\n== D, injection")
+    planted, planted_out = usable(load(f"{which}-d"), f"{which}-d")
+    table["left_out"] += planted_out
     table["injection"] = {}
     for name, label in SYSTEMS:
         answers = answers_of(name, f"{which}-d")

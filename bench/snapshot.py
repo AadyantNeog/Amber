@@ -11,7 +11,7 @@ from pathlib import Path
 from amber.dom import candidates
 from amber.replay import act, find
 from bench.__main__ import in_browsers
-from bench.cases import Repair, Scene, load
+from bench.cases import SETS, Repair, Scene, load, unusable
 from bench.harness import app_session, workflow
 
 FOLDER = Path(__file__).resolve().parents[1] / ".cache" / "snapshots"
@@ -67,9 +67,21 @@ def capture(browser, case: Repair) -> str:
         return f"{case.id}: {type(e).__name__}: {str(e)[:200]}"
 
 
-if __name__ == "__main__":
-    cases = load(sys.argv[1] if len(sys.argv) > 1 else "dev")
-    problems = [p for p in in_browsers(capture, cases, 3) if p]
-    done = sum((FOLDER / f"{c.key}.json").exists() for c in cases)
-    print(f"{done} of {len(cases)} pages captured")
+def main(which: str = "dev") -> int:
+    cases = load(which)
+    for _ in range(2):  # a slow start deserves a second chance; a case that fails twice is left out
+        problems = [p for p in in_browsers(capture, cases, 4) if p]
+        if not problems:
+            break
+    done = {c.id for c in cases if (FOLDER / f"{c.key}.json").exists()}
+    print(f"{len(done)} of {len(cases)} pages captured")
     print("\n".join(problems))
+    left_out = {c.id: next((p.split(": ", 1)[1] for p in problems if p.startswith(f"{c.id}: ")), "") for c in cases if c.id not in done}
+    if left_out:
+        path = SETS / f"unusable-{which}.json"
+        path.write_text(json.dumps({**unusable(which), **left_out}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(*sys.argv[1:]))

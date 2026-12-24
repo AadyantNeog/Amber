@@ -1,0 +1,162 @@
+{
+"proposer": "matcher",
+"note": "set C, elements only",
+"answers": {
+"gitea/28.5.0/000": {
+"index": 39,
+"confidence": 0.003,
+"model_calls": 0,
+"picked": "Manage Topics"
+},
+"gitea/1.24.7/001": {
+"index": 26,
+"confidence": 0.9937,
+"model_calls": 0,
+"picked": "Editor content"
+},
+"gitea/28.5.0/002": {
+"index": 62,
+"confidence": 0.5567,
+"model_calls": 0,
+"picked": "Use External Issue Tracker"
+},
+"gitea/28.5.0/003": {
+"index": 33,
+"confidence": 0.7383,
+"model_calls": 0,
+"picked": "Check/Uncheck: Order firewood"
+},
+"gitea/28.5.0/005": {
+"index": 29,
+"confidence": 0.7522,
+"model_calls": 0,
+"picked": "Check/Uncheck: Paint the fence"
+},
+"gitea/28.5.0/006": {
+"index": 25,
+"confidence": 0.0057,
+"model_calls": 0,
+"picked": "Go to file"
+},
+"gitea/28.5.0/007": {
+"index": 20,
+"confidence": 0.1056,
+"model_calls": 0,
+"picked": "Search repos…"
+},
+"gitea/1.24.7/008": {
+"index": 40,
+"confidence": 0.0053,
+"model_calls": 0,
+"picked": "Manage Topics"
+},
+"gitea/28.5.0/009": {
+"index": 61,
+"confidence": 0.9572,
+"model_calls": 0,
+"picked": "Close an issue via a commit made in a non-default branch"
+},
+"gitea/28.5.0/010": {
+"index": 8,
+"confidence": 0.8652,
+"model_calls": 0,
+"picked": "RSS Feed"
+},
+"gitea/28.5.0/011": {
+"index": 22,
+"confidence": 0.5996,
+"model_calls": 0,
+"picked": "Add heading"
+},
+"gitea/28.5.0/012": {
+"index": 56,
+"confidence": 0.1253,
+"model_calls": 0,
+"picked": "Add Time"
+},
+"gitea/1.22.3/013": {
+"index": 8,
+"confidence": 0.9882,
+"model_calls": 0,
+"picked": "Make repository private"
+},
+"gitea/1.24.7/014": {
+"index": 37,
+"confidence": 0.0026,
+"model_calls": 0,
+"picked": ""
+},
+"gitea/28.5.0/015": {
+"index": 37,
+"confidence": 0.8917,
+"model_calls": 0,
+"picked": "Check/Uncheck: Fix the boiler"
+},
+"gitea/1.22.3/016": {
+"index": 27,
+"confidence": 0.9912,
+"model_calls": 0,
+"picked": "Add '{filename}'"
+},
+"gitea/1.24.7/017": {
+"index": 40,
+"confidence": 0.0604,
+"model_calls": 0,
+"picked": "Manage Topics"
+},
+"gitea/28.5.0/018": {
+"index": 57,
+"confidence": 0.1791,
+"model_calls": 0,
+"picked": "Use Built-In Issue Tracker"
+},
+"gitea/28.5.0/019": {
+"index": 40,
+"confidence": 0.9289,
+"model_calls": 0,
+"picked": "Drop files here to upload"
+},
+"gitea/28.5.0/020": {
+"index": 6,
+"confidence": 0.0032,
+"model_calls": 0,
+"picked": "In your repositories 3"
+},
+"gitea/28.5.0/022": {
+"index": 21,
+"confidence": 0.0508,
+"model_calls": 0,
+"picked": "Search…"
+},
+"gitea/28.5.0/023": {
+"index": 32,
+"confidence": 0.9983,
+"model_calls": 0,
+"picked": "README.md"
+},
+"gitea/28.5.0/024": {
+"index": 22,
+"confidence": 0.9361,
+"model_calls": 0,
+"picked": "Search…"
+},
+"gitea/28.5.0/025": {
+"index": 39,
+"confidence": 0.004,
+"model_calls": 0,
+"picked": "Manage Topics"
+},
+"gitea/1.24.7/026": {
+"index": 10,
+"confidence": 0.0061,
+"model_calls": 0,
+"picked": "3 Open"
+},
+"gitea/28.5.0/027": {
+"index": 42,
+"confidence": 0.9925,
+"model_calls": 0,
+"picked": "1 Watchers"
+}
+}
+}

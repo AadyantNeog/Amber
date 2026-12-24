@@ -1,6 +1,6 @@
 """Ask each proposer about every captured page, once, and keep the answers.
 
-python -m bench.propose_all NAME [dev]     NAME is rules or vlm (stagehand: python -m bench.stagehand_run)
+python -m bench.propose_all NAME [dev]     NAME is rules, matcher or vlm (stagehand: python -m bench.stagehand_run)
 
 Answers are stored by case, proposer and prompt version, so later runs need no model.
 """
@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 import sys
 import time
+import urllib.request
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -37,11 +38,20 @@ def stored(name: str, which: str) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))["answers"] if path.exists() else {}
 
 
+def unload(model: str = "qwen3.5:4b") -> None:
+    """The model server keeps every past prompt in memory; dropping the model gives it back."""
+    body = json.dumps({"model": model, "keep_alive": 0}).encode()
+    urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:11434/api/generate", body), timeout=30).read()
+
+
 def ask(name: str, which: str) -> str:
     extra: list[dict] = []
     if name == "rules":
         # No cut-off here: the raw score is stored, and cut-offs are applied when results are worked out.
         proposer, note = Rules(cutoff=0.0), "weighted similarity"
+    elif name == "matcher":
+        from amber.match import Matcher
+        proposer, note = Matcher(), "gradient-boosted trees on simple comparisons"
     elif name == "vlm":
         from amber.vlm import PROMPT_VERSION, OllamaVlm
         proposer = OllamaVlm(keep=extra.append)
@@ -62,6 +72,8 @@ def ask(name: str, which: str) -> str:
                             **({"model": extra[-1]} if extra else {})}
         if len(answers) % 50 == 0:
             store(name, which, answers, note)
+            if name == "vlm":
+                unload()
     store(name, which, answers, note)
     right = none = wrong = 0
     for case in load(which):

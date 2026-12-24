@@ -32,3 +32,11 @@ def test_a_higher_cutoff_trades_repairs_for_fewer_false_heals():
 def test_interval_resamples_whole_workflows():
     same = [row("false heal", task="a")] * 5 + [row("correct repair", task="b")] * 5
     assert interval(same, "false_heal_rate") == (0.0, 1.0)
+
+
+def test_a_control_is_found_again_when_the_list_shifts():
+    from bench.observe import same_control
+    a, b, c = ({"role": "link", "name": n, "href": "", "css": n} for n in "abc")
+    assert same_control([c, a, b], 0, a) == 1
+    assert same_control([a, b, a], 2, a) == 2  # of two the same, the nearer one
+    assert same_control([b, c], 0, a) is None
