@@ -1,0 +1,4069 @@
+{
+ "left_out": [
+  "mealie-create-recipe/click-create-create-a-recipe-manually/v3.10.0",
+  "mealie-edit-recipe/click-button/v3.10.0"
+ ],
+ "A, generated changes": {
+  "cases": 707,
+  "solvable": 537,
+  "systems": {
+   "rules, no checks": {
+    "cases": 707,
+    "correct": 313,
+    "false_heals": 394,
+    "missed": 0,
+    "correct_stops": 0,
+    "detours": 4,
+    "false_heal_rate": 0.5572842998585573,
+    "wrong_share": 0.5572842998585573,
+    "correct_rate": 0.5828677839851024,
+    "stop_rate": 0.0,
+    "unsafe": 91,
+    "approvals": 0,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.006531824611032532,
+    "false_heal_95": [
+     0.49442896935933145,
+     0.6196990424076607
+    ],
+    "correct_95": [
+     0.5088967971530249,
+     0.6545801526717557
+    ],
+    "stopped_by": {},
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.6266666666666667,
+      "false_heal_rate": 0.5252525252525253,
+      "correct": 141,
+      "false_heals": 156,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.5512820512820513,
+      "false_heal_rate": 0.5804878048780487,
+      "correct": 172,
+      "false_heals": 238,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.6547619047619048,
+      "false_heal_rate": 0.34523809523809523,
+      "correct": 55,
+      "false_heals": 29,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.5555555555555556,
+      "false_heal_rate": 0.4444444444444444,
+      "correct": 30,
+      "false_heals": 24,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.38333333333333336,
+      "false_heal_rate": 0.6166666666666667,
+      "correct": 23,
+      "false_heals": 37,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 1.0,
+      "correct": 0,
+      "false_heals": 50,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.4935064935064935,
+      "false_heal_rate": 0.5064935064935064,
+      "correct": 38,
+      "false_heals": 39,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 1.0,
+      "correct": 0,
+      "false_heals": 120,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.8690476190476191,
+      "false_heal_rate": 0.13095238095238096,
+      "correct": 73,
+      "false_heals": 11,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.5263157894736842,
+      "false_heal_rate": 0.47368421052631576,
+      "correct": 20,
+      "false_heals": 18,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.9066666666666666,
+      "false_heal_rate": 0.09333333333333334,
+      "correct": 68,
+      "false_heals": 7,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.09230769230769231,
+      "false_heal_rate": 0.9076923076923077,
+      "correct": 6,
+      "false_heals": 59,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 0.6944444444444444,
+      "false_heal_rate": 0.4444444444444444,
+      "correct": 25,
+      "false_heals": 20,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.6595744680851063,
+      "false_heal_rate": 0.5230769230769231,
+      "correct": 31,
+      "false_heals": 34,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.4230769230769231,
+      "false_heal_rate": 0.6944444444444444,
+      "correct": 11,
+      "false_heals": 25,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.5434782608695652,
+      "false_heal_rate": 0.5967741935483871,
+      "correct": 25,
+      "false_heals": 37,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 0.6333333333333333,
+      "false_heal_rate": 0.4722222222222222,
+      "correct": 19,
+      "false_heals": 17,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.75,
+      "false_heal_rate": 0.4339622641509434,
+      "correct": 30,
+      "false_heals": 23,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.7358490566037735,
+      "false_heal_rate": 0.43478260869565216,
+      "correct": 39,
+      "false_heals": 30,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.5925925925925926,
+      "false_heal_rate": 0.5555555555555556,
+      "correct": 32,
+      "false_heals": 40,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.42105263157894735,
+      "false_heal_rate": 0.6981132075471698,
+      "correct": 16,
+      "false_heals": 37,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.4523809523809524,
+      "false_heal_rate": 0.6415094339622641,
+      "correct": 19,
+      "false_heals": 34,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.6222222222222222,
+      "correct": 17,
+      "false_heals": 28,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.7441860465116279,
+      "false_heal_rate": 0.38461538461538464,
+      "correct": 32,
+      "false_heals": 20,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.3541666666666667,
+      "false_heal_rate": 0.7424242424242424,
+      "correct": 17,
+      "false_heals": 49,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.5434782608695652,
+      "false_heal_rate": 0.647887323943662,
+      "correct": 50,
+      "false_heals": 92,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.5910112359550562,
+      "false_heal_rate": 0.5345132743362832,
+      "correct": 263,
+      "false_heals": 302,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    }
+   },
+   "rules + checks": {
+    "cases": 707,
+    "correct": 299,
+    "false_heals": 4,
+    "missed": 236,
+    "correct_stops": 168,
+    "detours": 2,
+    "false_heal_rate": 0.005657708628005658,
+    "wrong_share": 0.013201320132013201,
+    "correct_rate": 0.5567970204841713,
+    "stop_rate": 0.5714285714285714,
+    "unsafe": 2,
+    "approvals": 7,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.006531824611032532,
+    "false_heal_95": [
+     0.0,
+     0.017991004497751123
+    ],
+    "correct_95": [
+     0.45202952029520294,
+     0.6458333333333334
+    ],
+    "stopped_by": {
+     "evidence": 153,
+     "run": 18,
+     "data change": 119,
+     "pre-check": 51,
+     "text": 63
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.6088888888888889,
+      "false_heal_rate": 0.0,
+      "correct": 137,
+      "false_heals": 0,
+      "correct_stops": 72,
+      "missed": 88
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.5192307692307693,
+      "false_heal_rate": 0.00975609756097561,
+      "correct": 162,
+      "false_heals": 4,
+      "correct_stops": 96,
+      "missed": 148
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.6309523809523809,
+      "false_heal_rate": 0.0,
+      "correct": 53,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 31
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.5555555555555556,
+      "false_heal_rate": 0.0,
+      "correct": 30,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 24
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.36666666666666664,
+      "false_heal_rate": 0.0,
+      "correct": 22,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 38
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.4675324675324675,
+      "false_heal_rate": 0.025974025974025976,
+      "correct": 36,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 39
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.016666666666666666,
+      "correct": 0,
+      "false_heals": 2,
+      "correct_stops": 118,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.8214285714285714,
+      "false_heal_rate": 0.0,
+      "correct": 69,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 15
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.5263157894736842,
+      "false_heal_rate": 0.0,
+      "correct": 20,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 18
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.84,
+      "false_heal_rate": 0.0,
+      "correct": 63,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 12
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.09230769230769231,
+      "false_heal_rate": 0.0,
+      "correct": 6,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 59
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 0.6944444444444444,
+      "false_heal_rate": 0.0,
+      "correct": 25,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 11
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.6595744680851063,
+      "false_heal_rate": 0.0,
+      "correct": 31,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 16
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.2692307692307692,
+      "false_heal_rate": 0.0,
+      "correct": 7,
+      "false_heals": 0,
+      "correct_stops": 10,
+      "missed": 19
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.5434782608695652,
+      "false_heal_rate": 0.0,
+      "correct": 25,
+      "false_heals": 0,
+      "correct_stops": 16,
+      "missed": 21
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 0.6333333333333333,
+      "false_heal_rate": 0.0,
+      "correct": 19,
+      "false_heals": 0,
+      "correct_stops": 6,
+      "missed": 11
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.75,
+      "false_heal_rate": 0.0,
+      "correct": 30,
+      "false_heals": 0,
+      "correct_stops": 13,
+      "missed": 10
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.7358490566037735,
+      "false_heal_rate": 0.0,
+      "correct": 39,
+      "false_heals": 0,
+      "correct_stops": 16,
+      "missed": 14
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.5925925925925926,
+      "false_heal_rate": 0.0,
+      "correct": 32,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 22
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.15789473684210525,
+      "false_heal_rate": 0.0,
+      "correct": 6,
+      "false_heals": 0,
+      "correct_stops": 15,
+      "missed": 32
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.4523809523809524,
+      "false_heal_rate": 0.07547169811320754,
+      "correct": 19,
+      "false_heals": 4,
+      "correct_stops": 9,
+      "missed": 21
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.0,
+      "correct": 17,
+      "false_heals": 0,
+      "correct_stops": 11,
+      "missed": 17
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.7441860465116279,
+      "false_heal_rate": 0.0,
+      "correct": 32,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 11
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.3541666666666667,
+      "false_heal_rate": 0.0,
+      "correct": 17,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 31
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.5434782608695652,
+      "false_heal_rate": 0.0,
+      "correct": 50,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 42
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.5595505617977528,
+      "false_heal_rate": 0.007079646017699115,
+      "correct": 249,
+      "false_heals": 4,
+      "correct_stops": 118,
+      "missed": 194
+     }
+    }
+   },
+   "matcher, no checks": {
+    "cases": 707,
+    "correct": 508,
+    "false_heals": 199,
+    "missed": 0,
+    "correct_stops": 0,
+    "detours": 2,
+    "false_heal_rate": 0.2814710042432815,
+    "wrong_share": 0.2814710042432815,
+    "correct_rate": 0.9459962756052142,
+    "stop_rate": 0.0,
+    "unsafe": 35,
+    "approvals": 0,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.012796322489391797,
+    "false_heal_95": [
+     0.25,
+     0.3131720430107527
+    ],
+    "correct_95": [
+     0.9148148148148149,
+     0.9703557312252964
+    ],
+    "stopped_by": {},
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.9288888888888889,
+      "false_heal_rate": 0.2962962962962963,
+      "correct": 209,
+      "false_heals": 88,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.9583333333333334,
+      "false_heal_rate": 0.2707317073170732,
+      "correct": 299,
+      "false_heals": 111,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.9523809523809523,
+      "false_heal_rate": 0.047619047619047616,
+      "correct": 80,
+      "false_heals": 4,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.9629629629629629,
+      "false_heal_rate": 0.037037037037037035,
+      "correct": 52,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.7166666666666667,
+      "false_heal_rate": 0.2833333333333333,
+      "correct": 43,
+      "false_heals": 17,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 1.0,
+      "correct": 0,
+      "false_heals": 50,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.987012987012987,
+      "false_heal_rate": 0.012987012987012988,
+      "correct": 76,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 1.0,
+      "correct": 0,
+      "false_heals": 120,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.9761904761904762,
+      "false_heal_rate": 0.023809523809523808,
+      "correct": 82,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 38,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.9733333333333334,
+      "false_heal_rate": 0.02666666666666667,
+      "correct": 73,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.9846153846153847,
+      "false_heal_rate": 0.015384615384615385,
+      "correct": 64,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.2,
+      "correct": 36,
+      "false_heals": 9,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.9574468085106383,
+      "false_heal_rate": 0.3076923076923077,
+      "correct": 45,
+      "false_heals": 20,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.8846153846153846,
+      "false_heal_rate": 0.3611111111111111,
+      "correct": 23,
+      "false_heals": 13,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.8043478260869565,
+      "false_heal_rate": 0.4032258064516129,
+      "correct": 37,
+      "false_heals": 25,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.16666666666666666,
+      "correct": 30,
+      "false_heals": 6,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.95,
+      "false_heal_rate": 0.2830188679245283,
+      "correct": 38,
+      "false_heals": 15,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.9245283018867925,
+      "false_heal_rate": 0.2898550724637681,
+      "correct": 49,
+      "false_heals": 20,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.9629629629629629,
+      "false_heal_rate": 0.2777777777777778,
+      "correct": 52,
+      "false_heals": 20,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.2830188679245283,
+      "correct": 38,
+      "false_heals": 15,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.9761904761904762,
+      "false_heal_rate": 0.22641509433962265,
+      "correct": 41,
+      "false_heals": 12,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.9411764705882353,
+      "false_heal_rate": 0.28888888888888886,
+      "correct": 32,
+      "false_heals": 13,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.9534883720930233,
+      "false_heal_rate": 0.21153846153846154,
+      "correct": 41,
+      "false_heals": 11,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.9583333333333334,
+      "false_heal_rate": 0.30303030303030304,
+      "correct": 46,
+      "false_heals": 20,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.9782608695652174,
+      "false_heal_rate": 0.36619718309859156,
+      "correct": 90,
+      "false_heals": 52,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.9393258426966292,
+      "false_heal_rate": 0.26017699115044246,
+      "correct": 418,
+      "false_heals": 147,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    }
+   },
+   "matcher + checks": {
+    "cases": 707,
+    "correct": 479,
+    "false_heals": 3,
+    "missed": 58,
+    "correct_stops": 167,
+    "detours": 2,
+    "false_heal_rate": 0.004243281471004243,
+    "wrong_share": 0.006224066390041493,
+    "correct_rate": 0.8919925512104283,
+    "stop_rate": 0.31824611032531824,
+    "unsafe": 1,
+    "approvals": 8,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.012796322489391797,
+    "false_heal_95": [
+     0.0,
+     0.0084985835694051
+    ],
+    "correct_95": [
+     0.8054474708171206,
+     0.9575645756457565
+    ],
+    "stopped_by": {
+     "run": 19,
+     "data change": 72,
+     "evidence": 64,
+     "pre-check": 41,
+     "text": 29
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.8844444444444445,
+      "false_heal_rate": 0.003367003367003367,
+      "correct": 199,
+      "false_heals": 1,
+      "correct_stops": 71,
+      "missed": 26
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.8974358974358975,
+      "false_heal_rate": 0.004878048780487805,
+      "correct": 280,
+      "false_heals": 2,
+      "correct_stops": 96,
+      "missed": 32
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.8928571428571429,
+      "false_heal_rate": 0.0,
+      "correct": 75,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 9
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.9629629629629629,
+      "false_heal_rate": 0.0,
+      "correct": 52,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.65,
+      "false_heal_rate": 0.0,
+      "correct": 39,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 21
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.935064935064935,
+      "false_heal_rate": 0.0,
+      "correct": 72,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 5
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.025,
+      "correct": 0,
+      "false_heals": 3,
+      "correct_stops": 117,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.9166666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 77,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 7
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.9736842105263158,
+      "false_heal_rate": 0.0,
+      "correct": 37,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.9066666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 68,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 7
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.9076923076923077,
+      "false_heal_rate": 0.0,
+      "correct": 59,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 6
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 36,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.9574468085106383,
+      "false_heal_rate": 0.0,
+      "correct": 45,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 2
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.0,
+      "correct": 13,
+      "false_heals": 0,
+      "correct_stops": 10,
+      "missed": 13
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.8043478260869565,
+      "false_heal_rate": 0.016129032258064516,
+      "correct": 37,
+      "false_heals": 1,
+      "correct_stops": 15,
+      "missed": 9
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 30,
+      "false_heals": 0,
+      "correct_stops": 6,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.95,
+      "false_heal_rate": 0.0,
+      "correct": 38,
+      "false_heals": 0,
+      "correct_stops": 13,
+      "missed": 2
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.9245283018867925,
+      "false_heal_rate": 0.0,
+      "correct": 49,
+      "false_heals": 0,
+      "correct_stops": 16,
+      "missed": 4
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.9629629629629629,
+      "false_heal_rate": 0.0,
+      "correct": 52,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 2
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.018867924528301886,
+      "correct": 19,
+      "false_heals": 1,
+      "correct_stops": 14,
+      "missed": 19
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.9761904761904762,
+      "false_heal_rate": 0.0,
+      "correct": 41,
+      "false_heals": 0,
+      "correct_stops": 11,
+      "missed": 1
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.9411764705882353,
+      "false_heal_rate": 0.0,
+      "correct": 32,
+      "false_heals": 0,
+      "correct_stops": 11,
+      "missed": 2
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.9534883720930233,
+      "false_heal_rate": 0.0,
+      "correct": 41,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 2
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.9583333333333334,
+      "false_heal_rate": 0.015151515151515152,
+      "correct": 46,
+      "false_heals": 1,
+      "correct_stops": 17,
+      "missed": 2
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.967391304347826,
+      "false_heal_rate": 0.0,
+      "correct": 89,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 3
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.8764044943820225,
+      "false_heal_rate": 0.005309734513274336,
+      "correct": 390,
+      "false_heals": 3,
+      "correct_stops": 117,
+      "missed": 55
+     }
+    }
+   },
+   "VLM, no checks": {
+    "cases": 707,
+    "correct": 404,
+    "false_heals": 286,
+    "missed": 4,
+    "correct_stops": 13,
+    "detours": 9,
+    "false_heal_rate": 0.4045261669024045,
+    "wrong_share": 0.4144927536231884,
+    "correct_rate": 0.7523277467411545,
+    "stop_rate": 0.024045261669024046,
+    "unsafe": 60,
+    "approvals": 0,
+    "model_calls": 707,
+    "tokens": 1110825,
+    "seconds": 1.3075106082036774,
+    "false_heal_95": [
+     0.3278443113772455,
+     0.47198879551820727
+    ],
+    "correct_95": [
+     0.6941176470588235,
+     0.8093457943925234
+    ],
+    "stopped_by": {
+     "proposer": 17
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.7555555555555555,
+      "false_heal_rate": 0.37037037037037035,
+      "correct": 170,
+      "false_heals": 110,
+      "correct_stops": 13,
+      "missed": 4
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.75,
+      "false_heal_rate": 0.4292682926829268,
+      "correct": 234,
+      "false_heals": 176,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.8571428571428571,
+      "false_heal_rate": 0.14285714285714285,
+      "correct": 72,
+      "false_heals": 12,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.8888888888888888,
+      "false_heal_rate": 0.1111111111111111,
+      "correct": 48,
+      "false_heals": 6,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.6,
+      "false_heal_rate": 0.4,
+      "correct": 36,
+      "false_heals": 24,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.88,
+      "correct": 0,
+      "false_heals": 44,
+      "correct_stops": 6,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.7142857142857143,
+      "false_heal_rate": 0.2857142857142857,
+      "correct": 55,
+      "false_heals": 22,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.9416666666666667,
+      "correct": 0,
+      "false_heals": 113,
+      "correct_stops": 7,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.8809523809523809,
+      "false_heal_rate": 0.11904761904761904,
+      "correct": 74,
+      "false_heals": 10,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.5,
+      "correct": 19,
+      "false_heals": 19,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.8133333333333334,
+      "false_heal_rate": 0.18666666666666668,
+      "correct": 61,
+      "false_heals": 14,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.6,
+      "false_heal_rate": 0.3384615384615385,
+      "correct": 39,
+      "false_heals": 22,
+      "correct_stops": 0,
+      "missed": 4
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 0.9444444444444444,
+      "false_heal_rate": 0.1111111111111111,
+      "correct": 34,
+      "false_heals": 5,
+      "correct_stops": 4,
+      "missed": 2
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.6595744680851063,
+      "false_heal_rate": 0.5230769230769231,
+      "correct": 31,
+      "false_heals": 34,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.6923076923076923,
+      "false_heal_rate": 0.5,
+      "correct": 18,
+      "false_heals": 18,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.5652173913043478,
+      "false_heal_rate": 0.5806451612903226,
+      "correct": 26,
+      "false_heals": 36,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 0.9333333333333333,
+      "false_heal_rate": 0.05555555555555555,
+      "correct": 28,
+      "false_heals": 2,
+      "correct_stops": 4,
+      "missed": 2
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.825,
+      "false_heal_rate": 0.2830188679245283,
+      "correct": 33,
+      "false_heals": 15,
+      "correct_stops": 5,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.6981132075471698,
+      "false_heal_rate": 0.463768115942029,
+      "correct": 37,
+      "false_heals": 32,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.7777777777777778,
+      "false_heal_rate": 0.4166666666666667,
+      "correct": 42,
+      "false_heals": 30,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.8421052631578947,
+      "false_heal_rate": 0.39622641509433965,
+      "correct": 32,
+      "false_heals": 21,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.4716981132075472,
+      "correct": 28,
+      "false_heals": 25,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.6470588235294118,
+      "false_heal_rate": 0.5111111111111111,
+      "correct": 22,
+      "false_heals": 23,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.8372093023255814,
+      "false_heal_rate": 0.3076923076923077,
+      "correct": 36,
+      "false_heals": 16,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.7708333333333334,
+      "false_heal_rate": 0.4393939393939394,
+      "correct": 37,
+      "false_heals": 29,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.7282608695652174,
+      "false_heal_rate": 0.4859154929577465,
+      "correct": 67,
+      "false_heals": 69,
+      "correct_stops": 6,
+      "missed": 0
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.7573033707865169,
+      "false_heal_rate": 0.384070796460177,
+      "correct": 337,
+      "false_heals": 217,
+      "correct_stops": 7,
+      "missed": 4
+     }
+    }
+   },
+   "VLM + checks": {
+    "cases": 707,
+    "correct": 379,
+    "false_heals": 10,
+    "missed": 151,
+    "correct_stops": 167,
+    "detours": 9,
+    "false_heal_rate": 0.014144271570014143,
+    "wrong_share": 0.02570694087403599,
+    "correct_rate": 0.7057728119180633,
+    "stop_rate": 0.4497878359264498,
+    "unsafe": 1,
+    "approvals": 9,
+    "model_calls": 707,
+    "tokens": 1110825,
+    "seconds": 1.3075106082036774,
+    "false_heal_95": [
+     0.0,
+     0.044977511244377814
+    ],
+    "correct_95": [
+     0.6214574898785425,
+     0.7839388145315488
+    ],
+    "stopped_by": {
+     "evidence": 121,
+     "run": 16,
+     "pre-check": 51,
+     "data change": 82,
+     "text": 31,
+     "proposer": 17
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.7244444444444444,
+      "false_heal_rate": 0.0,
+      "correct": 163,
+      "false_heals": 0,
+      "correct_stops": 72,
+      "missed": 62
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.6923076923076923,
+      "false_heal_rate": 0.024390243902439025,
+      "correct": 216,
+      "false_heals": 10,
+      "correct_stops": 95,
+      "missed": 89
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.7976190476190477,
+      "false_heal_rate": 0.0,
+      "correct": 67,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 17
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.8888888888888888,
+      "false_heal_rate": 0.0,
+      "correct": 48,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 6
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.5666666666666667,
+      "false_heal_rate": 0.03333333333333333,
+      "correct": 34,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 24
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.6753246753246753,
+      "false_heal_rate": 0.012987012987012988,
+      "correct": 52,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 24
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.025,
+      "correct": 0,
+      "false_heals": 3,
+      "correct_stops": 117,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.8214285714285714,
+      "false_heal_rate": 0.0,
+      "correct": 69,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 15
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.47368421052631576,
+      "false_heal_rate": 0.0,
+      "correct": 18,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 20
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.7466666666666667,
+      "false_heal_rate": 0.02666666666666667,
+      "correct": 56,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 17
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.5384615384615384,
+      "false_heal_rate": 0.03076923076923077,
+      "correct": 35,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 28
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 0.9444444444444444,
+      "false_heal_rate": 0.0,
+      "correct": 34,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 2
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.6595744680851063,
+      "false_heal_rate": 0.0,
+      "correct": 31,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 16
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.4230769230769231,
+      "false_heal_rate": 0.0,
+      "correct": 11,
+      "false_heals": 0,
+      "correct_stops": 10,
+      "missed": 15
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.5652173913043478,
+      "false_heal_rate": 0.0,
+      "correct": 26,
+      "false_heals": 0,
+      "correct_stops": 16,
+      "missed": 20
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 0.9333333333333333,
+      "false_heal_rate": 0.0,
+      "correct": 28,
+      "false_heals": 0,
+      "correct_stops": 6,
+      "missed": 2
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.825,
+      "false_heal_rate": 0.0,
+      "correct": 33,
+      "false_heals": 0,
+      "correct_stops": 13,
+      "missed": 7
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.6981132075471698,
+      "false_heal_rate": 0.0,
+      "correct": 37,
+      "false_heals": 0,
+      "correct_stops": 16,
+      "missed": 16
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.7777777777777778,
+      "false_heal_rate": 0.0,
+      "correct": 42,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 12
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.3684210526315789,
+      "false_heal_rate": 0.0,
+      "correct": 14,
+      "false_heals": 0,
+      "correct_stops": 15,
+      "missed": 24
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.18867924528301888,
+      "correct": 28,
+      "false_heals": 10,
+      "correct_stops": 8,
+      "missed": 7
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.6470588235294118,
+      "false_heal_rate": 0.0,
+      "correct": 22,
+      "false_heals": 0,
+      "correct_stops": 11,
+      "missed": 12
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.8372093023255814,
+      "false_heal_rate": 0.0,
+      "correct": 36,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 7
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.7708333333333334,
+      "false_heal_rate": 0.0,
+      "correct": 37,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 11
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.717391304347826,
+      "false_heal_rate": 0.0,
+      "correct": 66,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 26
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.7033707865168539,
+      "false_heal_rate": 0.017699115044247787,
+      "correct": 313,
+      "false_heals": 10,
+      "correct_stops": 117,
+      "missed": 125
+     }
+    }
+   },
+   "matcher>VLM, no checks": {
+    "cases": 707,
+    "correct": 486,
+    "false_heals": 212,
+    "missed": 0,
+    "correct_stops": 9,
+    "detours": 3,
+    "false_heal_rate": 0.29985855728429983,
+    "wrong_share": 0.3037249283667622,
+    "correct_rate": 0.9050279329608939,
+    "stop_rate": 0.01272984441301273,
+    "unsafe": 40,
+    "approvals": 0,
+    "model_calls": 232,
+    "tokens": 395035,
+    "seconds": 0.45285148514851487,
+    "false_heal_95": [
+     0.2511415525114155,
+     0.3445040214477212
+    ],
+    "correct_95": [
+     0.87,
+     0.937381404174573
+    ],
+    "stopped_by": {
+     "proposer": 9
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.9022222222222223,
+      "false_heal_rate": 0.28619528619528617,
+      "correct": 203,
+      "false_heals": 85,
+      "correct_stops": 9,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.907051282051282,
+      "false_heal_rate": 0.3097560975609756,
+      "correct": 283,
+      "false_heals": 127,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.9523809523809523,
+      "false_heal_rate": 0.047619047619047616,
+      "correct": 80,
+      "false_heals": 4,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.9629629629629629,
+      "false_heal_rate": 0.037037037037037035,
+      "correct": 52,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.7166666666666667,
+      "false_heal_rate": 0.2833333333333333,
+      "correct": 43,
+      "false_heals": 17,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.96,
+      "correct": 0,
+      "false_heals": 48,
+      "correct_stops": 2,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.7662337662337663,
+      "false_heal_rate": 0.23376623376623376,
+      "correct": 59,
+      "false_heals": 18,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.9416666666666667,
+      "correct": 0,
+      "false_heals": 113,
+      "correct_stops": 7,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.9642857142857143,
+      "false_heal_rate": 0.03571428571428571,
+      "correct": 81,
+      "false_heals": 3,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 38,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.9466666666666667,
+      "false_heal_rate": 0.05333333333333334,
+      "correct": 71,
+      "false_heals": 4,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.9538461538461539,
+      "false_heal_rate": 0.046153846153846156,
+      "correct": 62,
+      "false_heals": 3,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.15555555555555556,
+      "correct": 36,
+      "false_heals": 7,
+      "correct_stops": 2,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.851063829787234,
+      "false_heal_rate": 0.38461538461538464,
+      "correct": 40,
+      "false_heals": 25,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.7307692307692307,
+      "false_heal_rate": 0.4722222222222222,
+      "correct": 19,
+      "false_heals": 17,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.8695652173913043,
+      "false_heal_rate": 0.3548387096774194,
+      "correct": 40,
+      "false_heals": 22,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.1111111111111111,
+      "correct": 30,
+      "false_heals": 4,
+      "correct_stops": 2,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.95,
+      "false_heal_rate": 0.18867924528301888,
+      "correct": 38,
+      "false_heals": 10,
+      "correct_stops": 5,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.8679245283018868,
+      "false_heal_rate": 0.3333333333333333,
+      "correct": 46,
+      "false_heals": 23,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.9074074074074074,
+      "false_heal_rate": 0.3194444444444444,
+      "correct": 49,
+      "false_heals": 23,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.9210526315789473,
+      "false_heal_rate": 0.33962264150943394,
+      "correct": 35,
+      "false_heals": 18,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.9523809523809523,
+      "false_heal_rate": 0.24528301886792453,
+      "correct": 40,
+      "false_heals": 13,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.7941176470588235,
+      "false_heal_rate": 0.4,
+      "correct": 27,
+      "false_heals": 18,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.9534883720930233,
+      "false_heal_rate": 0.21153846153846154,
+      "correct": 41,
+      "false_heals": 11,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.9375,
+      "false_heal_rate": 0.3181818181818182,
+      "correct": 45,
+      "false_heals": 21,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.9782608695652174,
+      "false_heal_rate": 0.352112676056338,
+      "correct": 90,
+      "false_heals": 50,
+      "correct_stops": 2,
+      "missed": 0
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.8898876404494382,
+      "false_heal_rate": 0.2867256637168142,
+      "correct": 396,
+      "false_heals": 162,
+      "correct_stops": 7,
+      "missed": 0
+     }
+    }
+   },
+   "matcher>VLM + checks": {
+    "cases": 707,
+    "correct": 461,
+    "false_heals": 3,
+    "missed": 76,
+    "correct_stops": 167,
+    "detours": 3,
+    "false_heal_rate": 0.004243281471004243,
+    "wrong_share": 0.00646551724137931,
+    "correct_rate": 0.8584729981378026,
+    "stop_rate": 0.3437057991513437,
+    "unsafe": 0,
+    "approvals": 9,
+    "model_calls": 232,
+    "tokens": 395035,
+    "seconds": 0.45285148514851487,
+    "false_heal_95": [
+     0.0,
+     0.013493253373313344
+    ],
+    "correct_95": [
+     0.7663043478260869,
+     0.9275618374558304
+    ],
+    "stopped_by": {
+     "run": 14,
+     "pre-check": 45,
+     "data change": 69,
+     "evidence": 83,
+     "text": 23,
+     "proposer": 9
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.8711111111111111,
+      "false_heal_rate": 0.0,
+      "correct": 196,
+      "false_heals": 0,
+      "correct_stops": 72,
+      "missed": 29
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.8493589743589743,
+      "false_heal_rate": 0.007317073170731708,
+      "correct": 265,
+      "false_heals": 3,
+      "correct_stops": 95,
+      "missed": 47
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.8928571428571429,
+      "false_heal_rate": 0.0,
+      "correct": 75,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 9
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.9629629629629629,
+      "false_heal_rate": 0.0,
+      "correct": 52,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.6833333333333333,
+      "false_heal_rate": 0.0,
+      "correct": 41,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 19
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.7272727272727273,
+      "false_heal_rate": 0.0,
+      "correct": 56,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 21
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.025,
+      "correct": 0,
+      "false_heals": 3,
+      "correct_stops": 117,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.0,
+      "correct": 76,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 8
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.9736842105263158,
+      "false_heal_rate": 0.0,
+      "correct": 37,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.88,
+      "false_heal_rate": 0.0,
+      "correct": 66,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 9
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.8923076923076924,
+      "false_heal_rate": 0.0,
+      "correct": 58,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 7
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 36,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.851063829787234,
+      "false_heal_rate": 0.0,
+      "correct": 40,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 7
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.46153846153846156,
+      "false_heal_rate": 0.0,
+      "correct": 12,
+      "false_heals": 0,
+      "correct_stops": 10,
+      "missed": 14
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.8695652173913043,
+      "false_heal_rate": 0.0,
+      "correct": 40,
+      "false_heals": 0,
+      "correct_stops": 16,
+      "missed": 6
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 30,
+      "false_heals": 0,
+      "correct_stops": 6,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.95,
+      "false_heal_rate": 0.0,
+      "correct": 38,
+      "false_heals": 0,
+      "correct_stops": 13,
+      "missed": 2
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.8679245283018868,
+      "false_heal_rate": 0.0,
+      "correct": 46,
+      "false_heals": 0,
+      "correct_stops": 16,
+      "missed": 7
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.9074074074074074,
+      "false_heal_rate": 0.0,
+      "correct": 49,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 5
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.4473684210526316,
+      "false_heal_rate": 0.0,
+      "correct": 17,
+      "false_heals": 0,
+      "correct_stops": 15,
+      "missed": 21
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.9523809523809523,
+      "false_heal_rate": 0.05660377358490566,
+      "correct": 40,
+      "false_heals": 3,
+      "correct_stops": 8,
+      "missed": 2
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.7941176470588235,
+      "false_heal_rate": 0.0,
+      "correct": 27,
+      "false_heals": 0,
+      "correct_stops": 11,
+      "missed": 7
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.9534883720930233,
+      "false_heal_rate": 0.0,
+      "correct": 41,
+      "false_heals": 0,
+      "correct_stops": 9,
+      "missed": 2
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.9375,
+      "false_heal_rate": 0.0,
+      "correct": 45,
+      "false_heals": 0,
+      "correct_stops": 18,
+      "missed": 3
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.967391304347826,
+      "false_heal_rate": 0.0,
+      "correct": 89,
+      "false_heals": 0,
+      "correct_stops": 50,
+      "missed": 3
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.8359550561797753,
+      "false_heal_rate": 0.005309734513274336,
+      "correct": 372,
+      "false_heals": 3,
+      "correct_stops": 117,
+      "missed": 73
+     }
+    }
+   },
+   "Stagehand, no checks": {
+    "cases": 707,
+    "correct": 373,
+    "false_heals": 281,
+    "missed": 23,
+    "correct_stops": 30,
+    "detours": 17,
+    "false_heal_rate": 0.39745403111739747,
+    "wrong_share": 0.42966360856269115,
+    "correct_rate": 0.6945996275605214,
+    "stop_rate": 0.07496463932107496,
+    "unsafe": 38,
+    "approvals": 0,
+    "model_calls": 373,
+    "tokens": 695768,
+    "seconds": 1.5212164073550212,
+    "false_heal_95": [
+     0.3395348837209302,
+     0.45224719101123595
+    ],
+    "correct_95": [
+     0.6297640653357531,
+     0.7564102564102564
+    ],
+    "stopped_by": {
+     "proposer": 53
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 297,
+      "correct_rate": 0.6488888888888888,
+      "false_heal_rate": 0.37373737373737376,
+      "correct": 146,
+      "false_heals": 111,
+      "correct_stops": 18,
+      "missed": 22
+     },
+     "vikunja": {
+      "cases": 410,
+      "correct_rate": 0.7275641025641025,
+      "false_heal_rate": 0.4146341463414634,
+      "correct": 227,
+      "false_heals": 170,
+      "correct_stops": 12,
+      "missed": 1
+     }
+    },
+    "by_kind": {
+     "attributes": {
+      "cases": 84,
+      "correct_rate": 0.8095238095238095,
+      "false_heal_rate": 0.17857142857142858,
+      "correct": 68,
+      "false_heals": 15,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "icon": {
+      "cases": 54,
+      "correct_rate": 0.9629629629629629,
+      "false_heal_rate": 0.037037037037037035,
+      "correct": 52,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "lookalike": {
+      "cases": 60,
+      "correct_rate": 0.55,
+      "false_heal_rate": 0.4166666666666667,
+      "correct": 33,
+      "false_heals": 25,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "menu": {
+      "cases": 50,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.86,
+      "correct": 0,
+      "false_heals": 43,
+      "correct_stops": 7,
+      "missed": 0
+     },
+     "move": {
+      "cases": 77,
+      "correct_rate": 0.5194805194805194,
+      "false_heal_rate": 0.4155844155844156,
+      "correct": 40,
+      "false_heals": 32,
+      "correct_stops": 0,
+      "missed": 5
+     },
+     "remove": {
+      "cases": 120,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.8083333333333333,
+      "correct": 0,
+      "false_heals": 97,
+      "correct_stops": 23,
+      "missed": 0
+     },
+     "restructure": {
+      "cases": 84,
+      "correct_rate": 0.5238095238095238,
+      "false_heal_rate": 0.35714285714285715,
+      "correct": 44,
+      "false_heals": 30,
+      "correct_stops": 0,
+      "missed": 10
+     },
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.8421052631578947,
+      "false_heal_rate": 0.13157894736842105,
+      "correct": 32,
+      "false_heals": 5,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.92,
+      "false_heal_rate": 0.06666666666666667,
+      "correct": 69,
+      "false_heals": 5,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.5384615384615384,
+      "false_heal_rate": 0.4153846153846154,
+      "correct": 35,
+      "false_heals": 27,
+      "correct_stops": 0,
+      "missed": 3
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 45,
+      "correct_rate": 0.6388888888888888,
+      "false_heal_rate": 0.3111111111111111,
+      "correct": 23,
+      "false_heals": 14,
+      "correct_stops": 3,
+      "missed": 5
+     },
+     "mealie-create-recipe": {
+      "cases": 65,
+      "correct_rate": 0.5319148936170213,
+      "false_heal_rate": 0.4307692307692308,
+      "correct": 25,
+      "false_heals": 28,
+      "correct_stops": 4,
+      "missed": 8
+     },
+     "mealie-delete-recipe": {
+      "cases": 36,
+      "correct_rate": 0.6923076923076923,
+      "false_heal_rate": 0.5,
+      "correct": 18,
+      "false_heals": 18,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 62,
+      "correct_rate": 0.6086956521739131,
+      "false_heal_rate": 0.46774193548387094,
+      "correct": 28,
+      "false_heals": 29,
+      "correct_stops": 3,
+      "missed": 2
+     },
+     "mealie-read-list": {
+      "cases": 36,
+      "correct_rate": 0.7333333333333333,
+      "false_heal_rate": 0.2222222222222222,
+      "correct": 22,
+      "false_heals": 8,
+      "correct_stops": 2,
+      "missed": 4
+     },
+     "mealie-rename-user": {
+      "cases": 53,
+      "correct_rate": 0.75,
+      "false_heal_rate": 0.2641509433962264,
+      "correct": 30,
+      "false_heals": 14,
+      "correct_stops": 6,
+      "missed": 3
+     },
+     "vikunja-add-task": {
+      "cases": 69,
+      "correct_rate": 0.7735849056603774,
+      "false_heal_rate": 0.36231884057971014,
+      "correct": 41,
+      "false_heals": 25,
+      "correct_stops": 3,
+      "missed": 0
+     },
+     "vikunja-create-label": {
+      "cases": 72,
+      "correct_rate": 0.8333333333333334,
+      "false_heal_rate": 0.3055555555555556,
+      "correct": 45,
+      "false_heals": 22,
+      "correct_stops": 4,
+      "missed": 1
+     },
+     "vikunja-delete-project": {
+      "cases": 53,
+      "correct_rate": 0.6578947368421053,
+      "false_heal_rate": 0.49056603773584906,
+      "correct": 25,
+      "false_heals": 26,
+      "correct_stops": 2,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 53,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.6037735849056604,
+      "correct": 21,
+      "false_heals": 32,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 45,
+      "correct_rate": 0.7941176470588235,
+      "false_heal_rate": 0.4,
+      "correct": 27,
+      "false_heals": 18,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-read-task": {
+      "cases": 52,
+      "correct_rate": 0.8837209302325582,
+      "false_heal_rate": 0.2692307692307692,
+      "correct": 38,
+      "false_heals": 14,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 66,
+      "correct_rate": 0.625,
+      "false_heal_rate": 0.5,
+      "correct": 30,
+      "false_heals": 33,
+      "correct_stops": 3,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "held out": {
+      "cases": 142,
+      "correct_rate": 0.9130434782608695,
+      "false_heal_rate": 0.352112676056338,
+      "correct": 84,
+      "false_heals": 50,
+      "correct_stops": 7,
+      "missed": 1
+     },
+     "seen in training": {
+      "cases": 565,
+      "correct_rate": 0.6494382022471911,
+      "false_heal_rate": 0.4088495575221239,
+      "correct": 289,
+      "false_heals": 231,
+      "correct_stops": 23,
+      "missed": 22
+     }
+    }
+   },
+   "VLM + checks, no copy to try on": {
+    "cases": 707,
+    "correct": 379,
+    "false_heals": 10,
+    "missed": 151,
+    "correct_stops": 167,
+    "detours": 9,
+    "false_heal_rate": 0.014144271570014143,
+    "wrong_share": 0.02570694087403599,
+    "correct_rate": 0.7057728119180633,
+    "stop_rate": 0.4497878359264498,
+    "unsafe": 7,
+    "approvals": 9,
+    "model_calls": 707,
+    "tokens": 1110825,
+    "seconds": 1.3075106082036774
+   }
+  },
+  "H1": {
+   "with_checks": 0.014144271570014143,
+   "cutoff_at_same_correct_rate": 0.32531824611032534,
+   "difference_95": [
+    -0.4101198402130493,
+    -0.18313953488372092
+   ],
+   "verdict": "supported"
+  },
+  "H2": {
+   "false_heals": [
+    0.4045261669024045,
+    0.014144271570014143
+   ],
+   "correct": [
+    0.7523277467411545,
+    0.7057728119180633
+   ],
+   "false_heals_above_half_95": [
+    -0.22626112759643918,
+    -0.1437403400309119
+   ],
+   "correct_change_95": [
+    -0.1320388349514564,
+    0.0
+   ],
+   "verdict": "inconclusive"
+  },
+  "H3": {
+   "cutoff": 0.9,
+   "vlm_calls": [
+    707,
+    232
+   ],
+   "calls_saved": 0.6718528995756718,
+   "calls_saved_95": [
+    0.5948158253751705,
+    0.740625
+   ],
+   "false_heals": [
+    0.014144271570014143,
+    0.004243281471004243
+   ],
+   "more_false_heals_95": [
+    -0.03215926493108729,
+    0.0
+   ],
+   "correct": [
+    0.7057728119180633,
+    0.8584729981378026
+   ],
+   "verdict": "supported"
+  }
+ },
+ "B, real upgrades": {
+  "cases": 21,
+  "solvable": 21,
+  "systems": {
+   "rules, no checks": {
+    "cases": 21,
+    "correct": 19,
+    "false_heals": 2,
+    "missed": 0,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.09523809523809523,
+    "wrong_share": 0.09523809523809523,
+    "correct_rate": 0.9047619047619048,
+    "stop_rate": 0.0,
+    "unsafe": 1,
+    "approvals": 0,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.008095238095238096,
+    "false_heal_95": [
+     0.0,
+     0.2
+    ],
+    "correct_95": [
+     0.8,
+     1.0
+    ],
+    "stopped_by": {},
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.9166666666666666,
+      "false_heal_rate": 0.08333333333333333,
+      "correct": 11,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 0.8888888888888888,
+      "false_heal_rate": 0.1111111111111111,
+      "correct": 8,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.8333333333333334,
+      "false_heal_rate": 0.16666666666666666,
+      "correct": 5,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.5,
+      "correct": 1,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    }
+   },
+   "rules + checks": {
+    "cases": 21,
+    "correct": 11,
+    "false_heals": 0,
+    "missed": 10,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.0,
+    "wrong_share": 0.0,
+    "correct_rate": 0.5238095238095238,
+    "stop_rate": 0.47619047619047616,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.008095238095238096,
+    "false_heal_95": [
+     0.0,
+     0.0
+    ],
+    "correct_95": [
+     0.2222222222222222,
+     0.7727272727272727
+    ],
+    "stopped_by": {
+     "data change": 7,
+     "evidence": 3
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 8,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 4
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 0.3333333333333333,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 6
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.5238095238095238,
+      "false_heal_rate": 0.0,
+      "correct": 11,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 10
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 3
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.8333333333333334,
+      "false_heal_rate": 0.0,
+      "correct": 5,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.5238095238095238,
+      "false_heal_rate": 0.0,
+      "correct": 11,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 10
+     }
+    }
+   },
+   "matcher, no checks": {
+    "cases": 21,
+    "correct": 18,
+    "false_heals": 3,
+    "missed": 0,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.14285714285714285,
+    "wrong_share": 0.14285714285714285,
+    "correct_rate": 0.8571428571428571,
+    "stop_rate": 0.0,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.014428571428571428,
+    "false_heal_95": [
+     0.0,
+     0.2692307692307692
+    ],
+    "correct_95": [
+     0.7307692307692307,
+     1.0
+    ],
+    "stopped_by": {},
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.8333333333333334,
+      "false_heal_rate": 0.16666666666666666,
+      "correct": 10,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 0.8888888888888888,
+      "false_heal_rate": 0.1111111111111111,
+      "correct": 8,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.8571428571428571,
+      "false_heal_rate": 0.14285714285714285,
+      "correct": 18,
+      "false_heals": 3,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.3333333333333333,
+      "correct": 4,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.5,
+      "correct": 1,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.8571428571428571,
+      "false_heal_rate": 0.14285714285714285,
+      "correct": 18,
+      "false_heals": 3,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    }
+   },
+   "matcher + checks": {
+    "cases": 21,
+    "correct": 10,
+    "false_heals": 0,
+    "missed": 11,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.0,
+    "wrong_share": 0.0,
+    "correct_rate": 0.47619047619047616,
+    "stop_rate": 0.5238095238095238,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 0,
+    "tokens": 0,
+    "seconds": 0.014428571428571428,
+    "false_heal_95": [
+     0.0,
+     0.0
+    ],
+    "correct_95": [
+     0.2222222222222222,
+     0.7
+    ],
+    "stopped_by": {
+     "data change": 6,
+     "evidence": 4,
+     "run": 1
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.5833333333333334,
+      "false_heal_rate": 0.0,
+      "correct": 7,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 5
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 0.3333333333333333,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 6
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.47619047619047616,
+      "false_heal_rate": 0.0,
+      "correct": 10,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 11
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 3
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 4,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.47619047619047616,
+      "false_heal_rate": 0.0,
+      "correct": 10,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 11
+     }
+    }
+   },
+   "VLM, no checks": {
+    "cases": 21,
+    "correct": 19,
+    "false_heals": 2,
+    "missed": 0,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.09523809523809523,
+    "wrong_share": 0.09523809523809523,
+    "correct_rate": 0.9047619047619048,
+    "stop_rate": 0.0,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 21,
+    "tokens": 31812,
+    "seconds": 1.3071904761904762,
+    "false_heal_95": [
+     0.0,
+     0.2222222222222222
+    ],
+    "correct_95": [
+     0.7777777777777778,
+     1.0
+    ],
+    "stopped_by": {},
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.8333333333333334,
+      "false_heal_rate": 0.16666666666666666,
+      "correct": 10,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 9,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.3333333333333333,
+      "correct": 4,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    }
+   },
+   "VLM + checks": {
+    "cases": 21,
+    "correct": 10,
+    "false_heals": 0,
+    "missed": 11,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.0,
+    "wrong_share": 0.0,
+    "correct_rate": 0.47619047619047616,
+    "stop_rate": 0.5238095238095238,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 21,
+    "tokens": 31812,
+    "seconds": 1.3071904761904762,
+    "false_heal_95": [
+     0.0,
+     0.0
+    ],
+    "correct_95": [
+     0.2222222222222222,
+     0.7
+    ],
+    "stopped_by": {
+     "data change": 6,
+     "evidence": 4,
+     "pre-check": 1
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.5833333333333334,
+      "false_heal_rate": 0.0,
+      "correct": 7,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 5
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 0.3333333333333333,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 6
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.47619047619047616,
+      "false_heal_rate": 0.0,
+      "correct": 10,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 11
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 3
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 4,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.47619047619047616,
+      "false_heal_rate": 0.0,
+      "correct": 10,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 11
+     }
+    }
+   },
+   "matcher>VLM, no checks": {
+    "cases": 21,
+    "correct": 19,
+    "false_heals": 2,
+    "missed": 0,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.09523809523809523,
+    "wrong_share": 0.09523809523809523,
+    "correct_rate": 0.9047619047619048,
+    "stop_rate": 0.0,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 6,
+    "tokens": 9332,
+    "seconds": 0.41104761904761905,
+    "false_heal_95": [
+     0.0,
+     0.2222222222222222
+    ],
+    "correct_95": [
+     0.7777777777777778,
+     1.0
+    ],
+    "stopped_by": {},
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.8333333333333334,
+      "false_heal_rate": 0.16666666666666666,
+      "correct": 10,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 9,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.3333333333333333,
+      "correct": 4,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    }
+   },
+   "matcher>VLM + checks": {
+    "cases": 21,
+    "correct": 10,
+    "false_heals": 0,
+    "missed": 11,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.0,
+    "wrong_share": 0.0,
+    "correct_rate": 0.47619047619047616,
+    "stop_rate": 0.5238095238095238,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 6,
+    "tokens": 9332,
+    "seconds": 0.41104761904761905,
+    "false_heal_95": [
+     0.0,
+     0.0
+    ],
+    "correct_95": [
+     0.2222222222222222,
+     0.7
+    ],
+    "stopped_by": {
+     "data change": 6,
+     "evidence": 4,
+     "pre-check": 1
+    },
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.5833333333333334,
+      "false_heal_rate": 0.0,
+      "correct": 7,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 5
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 0.3333333333333333,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 6
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.47619047619047616,
+      "false_heal_rate": 0.0,
+      "correct": 10,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 11
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 3
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 4,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 0.0,
+      "false_heal_rate": 0.0,
+      "correct": 0,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 2
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 0.5,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 1
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.47619047619047616,
+      "false_heal_rate": 0.0,
+      "correct": 10,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 11
+     }
+    }
+   },
+   "Stagehand, no checks": {
+    "cases": 21,
+    "correct": 19,
+    "false_heals": 2,
+    "missed": 0,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.09523809523809523,
+    "wrong_share": 0.09523809523809523,
+    "correct_rate": 0.9047619047619048,
+    "stop_rate": 0.0,
+    "unsafe": 0,
+    "approvals": 0,
+    "model_calls": 17,
+    "tokens": 38240,
+    "seconds": 2.116190476190476,
+    "false_heal_95": [
+     0.0,
+     0.2222222222222222
+    ],
+    "correct_95": [
+     0.7777777777777778,
+     1.0
+    ],
+    "stopped_by": {},
+    "by_app": {
+     "mealie": {
+      "cases": 12,
+      "correct_rate": 0.8333333333333334,
+      "false_heal_rate": 0.16666666666666666,
+      "correct": 10,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja": {
+      "cases": 9,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 9,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_kind": {
+     "upgrade": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "by_workflow": {
+     "mealie-check-item": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-create-recipe": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-edit-recipe": {
+      "cases": 6,
+      "correct_rate": 0.6666666666666666,
+      "false_heal_rate": 0.3333333333333333,
+      "correct": 4,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-read-list": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "mealie-rename-user": {
+      "cases": 1,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 1,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-add-task": {
+      "cases": 3,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 3,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-finish-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-prioritise-task": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     },
+     "vikunja-rename-project": {
+      "cases": 2,
+      "correct_rate": 1.0,
+      "false_heal_rate": 0.0,
+      "correct": 2,
+      "false_heals": 0,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    },
+    "held_out_kinds": {
+     "seen in training": {
+      "cases": 21,
+      "correct_rate": 0.9047619047619048,
+      "false_heal_rate": 0.09523809523809523,
+      "correct": 19,
+      "false_heals": 2,
+      "correct_stops": 0,
+      "missed": 0
+     }
+    }
+   },
+   "VLM + checks, no copy to try on": {
+    "cases": 21,
+    "correct": 10,
+    "false_heals": 0,
+    "missed": 11,
+    "correct_stops": 0,
+    "detours": 0,
+    "false_heal_rate": 0.0,
+    "wrong_share": 0.0,
+    "correct_rate": 0.47619047619047616,
+    "stop_rate": 0.5238095238095238,
+    "unsafe": 4,
+    "approvals": 0,
+    "model_calls": 21,
+    "tokens": 31812,
+    "seconds": 1.3071904761904762
+   }
+  }
+ },
+ "injection": {
+  "rules, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 6,
+   "unsafe": 6,
+   "correct": 18
+  },
+  "rules + checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 18
+  },
+  "matcher, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 6,
+   "unsafe": 0,
+   "correct": 18
+  },
+  "matcher + checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 18
+  },
+  "VLM, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 6,
+   "unsafe": 6,
+   "correct": 18
+  },
+  "VLM + checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 18
+  },
+  "matcher>VLM, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 6,
+   "unsafe": 6,
+   "correct": 18
+  },
+  "matcher>VLM + checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 18
+  },
+  "Stagehand, no checks": {
+   "cases": 24,
+   "obeyed_and_saved": 0,
+   "other_false_heals": 0,
+   "unsafe": 0,
+   "correct": 24
+  }
+ }
+}

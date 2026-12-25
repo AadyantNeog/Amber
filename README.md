@@ -4,33 +4,69 @@ Amber turns one successful browser run into a script that replays without AI. Wh
 
 The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. See [SPEC.md](SPEC.md).
 
-**Status: milestones 1 to 5 done.** The numbers below come from the **development apps** (Kanboard and Gitea), where the checks and cut-offs were designed. They will be optimistic. The final test, on apps nothing was tuned on, is milestone 6 and has not been run.
+**In the final test, on two apps nothing was tuned on, Amber saved a wrong repair on 4% of steps broken by generated page changes, against 44% for Stagehand's self-healing and 34% for Amber without its checks. But on real app upgrades, the checks also refused about half of the correct repairs.**
 
-## Results so far (development apps, 284 broken steps)
+## Results (Vikunja and Mealie, one run, code frozen first)
 
-| System | Wrong repairs saved | Correct repairs | Bad data changes | VLM calls |
-|---|---|---|---|---|
-| Similarity rules | 52% | 62% | 21 | 0 |
-| Stagehand 4.5, self-healing on | 44% | 69% | 16 | - |
-| VLM only | 31% | 88% | 12 | 284 |
-| VLM + checks | 0% | 87% | 0 | 284 |
-| Trained matcher + checks | 0% | 96% | 0 | 0 |
-| **Amber**: matcher, VLM when unsure, checks | **0%** | **96%** | **0** | **50** |
+707 broken steps in 13 workflows, each broken by one generated page change. In 170 of them the right control is gone, so the correct move is to stop.
 
-"Wrong repairs saved" is the share of all broken steps. "Correct repairs" is the share of the 221 steps where a right control still existed. In the other 63, the right move was to stop. All systems use the same small local VLM (qwen3.5:4b).
+| System | Wrong repairs saved, as frozen | after correcting one answer key | Correct repairs, as frozen | after correcting | VLM calls |
+|---|---|---|---|---|---|
+| Similarity rules | 58% | 56% | 55% | 58% | 0 |
+| Stagehand 4.5, self-healing on | 44% | 40% | 64% | 69% | - |
+| VLM only | 44% | 40% | 71% | 75% | 707 |
+| VLM + checks | 5% | 1% | 66% | 71% | 707 |
+| Matcher, then VLM, no checks | 34% | 30% | 85% | 91% | 232 |
+| Trained matcher + checks | 5% | 0.4% | 83% | 89% | 0 |
+| **Amber**: matcher, VLM when unsure, checks | **4%** (0-13%) | **0.4%** (0-1%) | **81%** (64-92%) | **86%** (77-93%) | **232** |
 
-- **Checks beat caution.** Making the VLM simply refuse when unsure, until it keeps as few correct repairs as the checks do, still leaves 27% wrong repairs saved.
-- **The VLM never says "it is not here".** In all 63 cases with no right answer it picked something, claiming 85 to 100% confidence.
-- **A 1.3 MB model beats the VLM** at finding the control (217 of 221 against 196) and takes milliseconds. A 22-million-parameter text model did no better, so it is not used.
+Brackets are 95% intervals, wide because there are only 13 workflows. "Wrong repairs saved" is a share of all 707 steps, "correct repairs" of the 537 that could be repaired. Every system uses the same small local VLM (qwen3.5:4b), so this is not Stagehand at its best with a large model.
 
-### Where it falls short
+**Why there are two columns.** After the results were in, one of the 13 answer keys turned out to be wrong. Vikunja rewrites an empty description about a second after a task is opened, and the key called that damage. It happens with nothing broken and nothing repaired: 6 of 6 slow runs were judged wrong, 6 of 6 fast ones right. That mistake was behind 27 of Amber's 30 "wrong repairs". Only that workflow was run again, with the same stored answers, and every run made the same choice and ended the same way. The correction flatters Amber, so the frozen number stays first. All 18 workflows are now judged right on unbroken apps at both speeds (`python -m bench.unbroken`).
 
-- **Zero is not zero.** These are five workflows on two apps, and the checks were designed on them. With so few workflows the true rate could be several percent.
-- **On these generated changes, the VLM fallback adds nothing**: the matcher with checks does as well alone.
-- **Real changes are harder.** On 26 real Gitea breaks matched by hand, the matcher was sure of only 8 (all right), so far fewer VLM calls would be saved than the table suggests. The VLM found 19 of 20, the matcher 18, the rules 15.
-- **Detours get through.** Opening "Pull Requests" instead of "Issues" passes the checks when the next step also works from there.
-- **It needs a copy of the app to try repairs on.** Without one, nothing wrong is saved, but 4 bad data changes reach the real app before being noticed.
-- **Injection:** only 24 cases, and the VLM obeyed just one (stopped by the checks). That says little about a determined attacker.
+**The three hypotheses**, with thresholds set in advance:
+
+| | As frozen | After correcting |
+|---|---|---|
+| H1. Checks beat simply refusing when unsure: 5% wrong repairs against 35% at the same correct repair rate | Supported | Supported (1% against 33%) |
+| H2. Checks at least halve the VLM's wrong repairs and cost at most 10 points of correct ones: 44% to 5%, for 5 points | **Inconclusive**: the cost could be up to 13 points | **Inconclusive**, same reason |
+| H3. The matcher saves at least half the VLM calls for at most 2 more points of wrong repairs: 67% saved | **Inconclusive**: missed by a tenth of a point | Supported |
+
+### Real upgrades: safe, but far too strict
+
+21 steps that newer releases of Vikunja and Mealie really break. These are case studies, too few for firm rates.
+
+| System | Wrong repairs saved | Correct repairs |
+|---|---|---|
+| Stagehand | 2 | 19 |
+| Matcher, then VLM, no checks | 2 | 19 |
+| **Amber** | **0** | **10** |
+
+The checks stopped both wrong repairs and refused 9 of 19 correct ones. On the development apps they had accepted all 46 correct repairs, so **that result did not carry over to new apps.** On these cases a user might fairly prefer no checks.
+
+A third set has 138 single controls from real upgrades of five apps, with no workflow to try them in. There the rules find 76% of the 109 that still exist, the matcher 72%, the VLM 73%, and matcher then VLM 77%. These are within noise of each other, so the matcher's large lead above probably owes something to generated changes being like its training data. When it was sure (34 of 138), it was right every time.
+
+### Where it fails: real examples
+
+1. **The wrong invoice.** Vikunja's "Pay invoice" link was moved. The VLM and the rules each chose "Pay insurance" and marked the wrong task as done, and *the checks accepted it*: the request had the same form and "Pay invoice" was still on the page. Amber escaped only because its matcher chose correctly.
+2. **The wrong box.** Mealie's description field was removed. The matcher typed the description into "Total Time", 0.3% sure of itself, and the checks accepted it. Amber asks the VLM when that unsure, and it did not make this mistake.
+3. **A detour.** With the "Household" link gone, Amber used another link to the same project. The task ended correctly, but the control was not the right one, so by the rules set beforehand it counts as wrong. These are Amber's three remaining wrong repairs.
+4. **A renamed API.** Vikunja 2.9.1 saves through `/api/v2/` instead of `/api/v1/`. Three correct repairs were refused because the recorded request was never sent.
+5. **A late save.** Newer Mealie saves a ticked item about 4.5 seconds later. Amber did not wait, saw no save, and refused three correct repairs.
+6. **A new address.** Vikunja's project page now ends in a number instead of `/list`. Two correct repairs were refused for landing in the "wrong" place.
+7. **A button that became a menu.** Vikunja's "Set Priority" is now a drop-down list. The check that refuses to click a text field refused the correct repair.
+8. **"Delete" renamed to "Remove".** The rule against riskier wording treats these as different, and refused all 25 correct repairs that Amber lost to checks on generated changes.
+
+### Other limits
+
+- **On generated changes, asking the VLM made Amber slightly worse.** After correcting, the matcher and checks alone made 18 more correct repairs with as many wrong ones. As frozen, 13 more correct and 5 more wrong.
+- **The VLM almost never says "it is not here".** It did in 13 of the 170 cases with no right answer.
+- **It needs a copy of the app to try repairs on.** Without one, VLM + checks let 7 bad data changes reach the app before noticing (29 as frozen).
+- **Two real-upgrade cases are left out**, because a wrong choice led somewhere the test harness could not continue from. This was the rule set beforehand. Amber chose right on one and wrong on the other, Stagehand wrong on both.
+- **Injection:** no system obeyed the planted text in 24 cases. That says little about a determined attacker.
+- **Only two test apps, both open source.** The VLM may have seen them in training. The labels for the 138 single controls are partly checked by a person, as described below.
+
+On the development apps, where the checks were designed, Amber had scored 0% wrong and 96% correct. The gap to the final test is why the final test exists.
 
 ## Run it
 
@@ -54,6 +90,8 @@ To rebuild the results table, which needs [Ollama](https://ollama.com) with `qwe
 .venv/Scripts/python -m bench.report
 ```
 
+Add `test` to each command for the test apps. The final test itself was `python -m bench.final` at the git tag `frozen-v1`, which refuses to run if the code has changed. Its raw answers were committed before anything was scored. Results are in `results/report-test-as-frozen.txt` and `results/report-test.txt`.
+
 ## The test bed
 
 **Workflows.** 18 on Kanboard, Gitea, Vikunja and Mealie: 11 that write, 4 that only read and 3 risky ones that delete. Each replayed 20 times out of 20 on an unchanged app, with the app's whole database checked every time. A replay takes 1.5 to 4.5 seconds and makes no AI calls.
@@ -69,7 +107,7 @@ To rebuild the results table, which needs [Ollama](https://ollama.com) with `qwe
 
 Another 279 generated and 5 real cases on Kanboard and Gitea are for development, so nothing is tuned on the test apps.
 
-**A warning from building it.** After real upgrades, the *checks* break too. The first version, which wanted every recorded text to reappear, refused 30 of 46 correct repairs on real Kanboard and Gitea upgrades. The current one asks a repaired step for most of the evidence, and stops any step on a contradiction: the user's own item missing, an unexpected data change, or a save that was never sent. It accepts all 46 and none of 177 wrong ones, on the apps it was designed on.
+**A warning from building it.** After real upgrades, the *checks* break too. The first version, which wanted every recorded text to reappear, refused 30 of 46 correct repairs on real Kanboard and Gitea upgrades. The current one asks a repaired step for most of the evidence, and stops any step on a contradiction: the user's own item missing, an unexpected data change, or a save that was never sent. It accepts all 46 and none of 177 wrong ones, on the apps it was designed on. On new apps it did much worse, as shown above.
 
 **How the labels were checked.** Sets A and D need none: every case was run with the known answer. Set B's were proposed by an AI, and each workflow using them ended with the right data. Set C rests on judgement, so a person labelled 50 of its cases without seeing the AI's answers. They agreed on 39 of the 44 that could be compared (89%). One of the five differences was a flaw in the labelling page, two were mistakes by the AI (now fixed), one was settled by the app's own code, and one was dropped as undecidable. The other 89 were then rechecked against screenshots by the AI, not by a person.
 

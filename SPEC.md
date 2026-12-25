@@ -297,6 +297,9 @@ At least 20% of the cases in sets A and C must have no correct element.
   - A hypothesis is *supported* only if its whole 95% interval is on the right side of the line, *inconclusive* if only the estimate is, and otherwise *not supported*. Hypotheses are tested on set A alone.
   - A failed click counts only if it fails twice, the second time on a quiet machine.
   - A case that cannot be run for one system is left out for all, and listed.
+- **What went wrong after the freeze.** The tag was not moved. Both results are published.
+  1. The report crashed: a Vikunja task had its version-specific expected change in the slot for where a reading task ends. One word was added. No answer or judged run was affected.
+  2. The answer key for `vikunja-prioritise-task` did not allow for Vikunja rewriting an empty description about a second after a task is opened, which it also does on an unbroken app. The key was corrected and that workflow's 95 runs repeated with the stored answers. All 95 made the same choice and ended the same way; only the verdict changed. `python -m bench.unbroken` now checks every key at two speeds, and should have been run before the freeze.
 
 ## 6. The matcher
 
@@ -358,7 +361,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **M3. Baselines** (done) | Rules, VLM and Stagehand without checks | Development-app results table |
 | **M4. Checks** (done) | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
 | **M5. Matcher** (done) | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
-| **M6. Final** | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
+| **M6. Final** (test and report done; one-command rebuild, demo video and write-up left) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
 
 **If time runs short, cut in this order:** the cross-encoder (keep the trees), set D, Gitea workflows. Never cut the judge, the no-correct-element cases or real upgrades.
 
@@ -372,7 +375,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **Post-checks break along with the page** | Confirmed in M2, and now the biggest risk. On real upgrades, expected results failed on 55 steps that had been done correctly, in 37 of 50 walks, so today's checks would reject most correct repairs. Redesign them in M4 using Gitea only, which shows the same failures. Do not tune on Vikunja or Mealie |
 | Some controls are not marked as clickable | Ghost's new menu is plain elements, invisible to the candidate list. Consider listing them in M3 |
 | An app saves later than it says | Newer Mealie saves some changes after 4.5 seconds. The judge waits; Amber should wait for the recorded request before it calls a run finished |
-| An upgrade renames the app's own API, so trials reject correct repairs | Report missed repairs caused by each check; do not loosen the check after seeing test results |
+| An upgrade renames the app's own API, so trials reject correct repairs | Happened: with late saves and new addresses, checks refused 9 of 19 correct repairs on real upgrades of the test apps. Reported, and the checks were not loosened |
 | Checks are too weak on read-only steps, where no data changes | Report read, write and risky steps separately |
 | The matcher learns the generator's habits | Held-out apps and change types, plus real upgrades |
 | VLM may have seen these open-source apps in training | State it as a limitation; generated changes reduce the effect |
@@ -382,7 +385,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 ## 11. Definition of done
 
 - One command rebuilds the results table on a clean machine.
-- H1-H3 are each marked supported, not supported or inconclusive on the test apps. (On the development apps all three are supported; see `results/table-dev.json`.)
+- H1-H3 are each marked supported, not supported or inconclusive on the test apps. **Done:** H1 supported, H2 inconclusive, H3 inconclusive as frozen and supported after correcting one answer key. (On the development apps all three were supported.)
 - The README opens with the result, then shows **where Amber fails**, with at least five real examples of false heals or missed repairs.
 - Limitations cover trial copies, test size, label quality and the four-app scope.
 - The demo video shows one repair saved and one wrong repair rejected.
@@ -393,9 +396,9 @@ Checks come before the matcher because H1 and H2 depend on them.
 
 > Amber compiles AI browser-agent runs into deterministic workflows and repairs them when websites change. It combines a trained element matcher, VLM fallback and step-level checks to reduce incorrect repairs, and measures how often they still get through.
 
-**Resume** (fill in only from the final run)
+**Resume** (from the final run, using the as-frozen numbers)
 
-> Built Amber, a self-healing workflow runner for browser agents. Evaluated 9 repair configurations on [N] broken steps, including [N] from real app upgrades; step-level checks cut false heals from [X]% to [Y]% while keeping [Z]% of correct repairs.
+> Built Amber, a self-healing workflow runner for browser agents. Evaluated 9 repair configurations on 728 broken steps, including 21 from real app upgrades. On 707 generated breaks, step-level checks cut wrong repairs from 34% to 4% while keeping 95% of correct ones; on the real upgrades they stopped both wrong repairs but refused 9 of 19 correct ones.
 
 If a hypothesis fails, the bullet says what was found instead.
 

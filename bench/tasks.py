@@ -102,7 +102,8 @@ TASKS = {t.name: t for t in (
     Task("vikunja-prioritise-task", "vikunja", "write", "/projects/2",
          (link("Book dentist"), button("Set Priority"), ("select", "css=main select", "High")),
          {"task_title": "Book dentist"},
-         (updated("tasks", {"title": "Book dentist"}, priority=3),)),
+         # Its editor turns an empty description into an empty paragraph once it has had a second to load.
+         (updated("tasks", {"title": "Book dentist"}, {"description": "<p></p>"}, priority=3),)),
     Task("vikunja-create-label", "vikunja", "write", "/",
          (link("Labels"), link("New label"), fill("Title", "garden"), button("Create")),
          {"label": "garden"}, (added("labels", title="garden", created_by_id=1),)),
