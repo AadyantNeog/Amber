@@ -1,0 +1,9 @@
+# docker compose run --rm amber reproduce
+services:
+  amber:
+    build: .
+    command: reproduce
+    network_mode: none  # everything it needs is in the image
+    read_only: true
+    tmpfs: /tmp
+    cap_drop: [ALL]

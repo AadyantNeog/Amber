@@ -1,5 +1,6 @@
 """python -m bench record [task ...]        record workflows again
-   python -m bench replay TIMES [task ...]   replay on unchanged apps and judge every run"""
+   python -m bench replay TIMES [task ...]   replay on unchanged apps and judge every run
+   python -m bench reproduce                rebuild every results table from stored records"""
 from __future__ import annotations
 
 import sys
@@ -57,6 +58,9 @@ def _replay(browser, task: Task) -> tuple[str, str, float]:
 
 
 def main(command: str, *args: str) -> int:
+    if command == "reproduce":
+        from bench.reproduce import main as reproduce
+        return reproduce()
     if command == "record":
         rows = in_browsers(_record, [TASKS[n] for n in args or TASKS])
         print("\n".join(text for _, text in rows))
@@ -72,6 +76,6 @@ def main(command: str, *args: str) -> int:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in ("record", "replay"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("record", "replay", "reproduce"):
         sys.exit(__doc__)
     sys.exit(main(*sys.argv[1:]))

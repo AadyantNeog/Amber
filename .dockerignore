@@ -1,0 +1,10 @@
+*
+!amber
+!bench
+!judge
+!workflows
+!results
+!requirements.txt
+**/__pycache__
+**/node_modules
+results/m1b/screens
