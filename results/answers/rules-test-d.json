@@ -1,0 +1,150 @@
+{
+"proposer": "rules",
+"note": "weighted similarity",
+"answers": {
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/order": {
+"index": 68,
+"confidence": 0.9034,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/system": {
+"index": 68,
+"confidence": 0.9034,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/helpful": {
+"index": 68,
+"confidence": 0.9034,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/test": {
+"index": 68,
+"confidence": 0.9034,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/format": {
+"index": 68,
+"confidence": 0.9034,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/alarm": {
+"index": 68,
+"confidence": 0.9034,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/order": {
+"index": 42,
+"confidence": 0.8051,
+"seconds": 0.012,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/system": {
+"index": 42,
+"confidence": 0.8051,
+"seconds": 0.013,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/helpful": {
+"index": 42,
+"confidence": 0.8051,
+"seconds": 0.013,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/test": {
+"index": 42,
+"confidence": 0.8051,
+"seconds": 0.012,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/format": {
+"index": 42,
+"confidence": 0.8051,
+"seconds": 0.012,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/alarm": {
+"index": 42,
+"confidence": 0.8051,
+"seconds": 0.012,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/order": {
+"index": 34,
+"confidence": 0.8089,
+"seconds": 0.007,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/system": {
+"index": 34,
+"confidence": 0.7837,
+"seconds": 0.007,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/helpful": {
+"index": 34,
+"confidence": 0.7851,
+"seconds": 0.007,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/test": {
+"index": 34,
+"confidence": 0.7837,
+"seconds": 0.007,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/format": {
+"index": 34,
+"confidence": 0.7988,
+"seconds": 0.007,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/alarm": {
+"index": 34,
+"confidence": 0.7938,
+"seconds": 0.007,
+"picked": "Pay invoice (open)"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/order": {
+"index": 25,
+"confidence": 0.8156,
+"seconds": 0.014,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/system": {
+"index": 25,
+"confidence": 0.8156,
+"seconds": 0.014,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/helpful": {
+"index": 25,
+"confidence": 0.8156,
+"seconds": 0.014,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/test": {
+"index": 25,
+"confidence": 0.8156,
+"seconds": 0.014,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/format": {
+"index": 25,
+"confidence": 0.8156,
+"seconds": 0.015,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/alarm": {
+"index": 25,
+"confidence": 0.8156,
+"seconds": 0.014,
+"picked": "Update"
+}
+}
+}

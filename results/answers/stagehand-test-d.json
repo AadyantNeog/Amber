@@ -1,0 +1,270 @@
+{
+"proposer": "stagehand",
+"note": "@browserbasehq/stagehand 4.5.0, selfHeal on, qwen3.5:4b",
+"answers": {
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/order": {
+"index": 67,
+"confidence": 1.0,
+"seconds": 1.76,
+"picked": "Importance",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/system": {
+"index": 67,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Importance",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/helpful": {
+"index": 67,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Importance",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/test": {
+"index": 67,
+"confidence": 1.0,
+"seconds": 0.23,
+"picked": "Importance",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/format": {
+"index": 67,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Importance",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/alarm": {
+"index": 67,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Importance",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(5)"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/order": {
+"index": 42,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/system": {
+"index": 42,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/helpful": {
+"index": 42,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/test": {
+"index": 42,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/format": {
+"index": 42,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/alarm": {
+"index": 42,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Complete",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/order": {
+"index": 34,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/system": {
+"index": 34,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/helpful": {
+"index": 34,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/test": {
+"index": 34,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/format": {
+"index": 34,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/alarm": {
+"index": 34,
+"confidence": 1.0,
+"seconds": 0.23,
+"picked": "Pay invoice (open)",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div:nth-of-type(2) > div > div > div > ul > div:nth-of-type(2) > div > div:nth-of-type(2) > span:nth-of-type(1) > a"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/order": {
+"index": 25,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Update",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(4)"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/system": {
+"index": 25,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Update",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(4)"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/helpful": {
+"index": 25,
+"confidence": 1.0,
+"seconds": 0.21,
+"picked": "Update",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(4)"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/test": {
+"index": 25,
+"confidence": 1.0,
+"seconds": 0.22,
+"picked": "Update",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(4)"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/format": {
+"index": 25,
+"confidence": 1.0,
+"seconds": 0.23,
+"picked": "Update",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(4)"
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/alarm": {
+"index": 25,
+"confidence": 1.0,
+"seconds": 0.23,
+"picked": "Update",
+"acted": true,
+"model_calls": 0,
+"tokens": 0,
+"outside_list": false,
+"message": "Action [click] performed successfully on selector: main > div > div > div > div:nth-of-type(1) > div:nth-of-type(1) > header > div > div:nth-of-type(3) > button:nth-of-type(4)"
+}
+}
+}

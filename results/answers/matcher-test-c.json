@@ -1,0 +1,834 @@
+{
+"proposer": "matcher",
+"note": "set C, elements only",
+"answers": {
+"mealie/v3.10.0/000": {
+"index": 11,
+"confidence": 0.9989,
+"model_calls": 0,
+"picked": "Backups"
+},
+"nextcloud/29-apache/000": {
+"index": 59,
+"confidence": 0.0516,
+"model_calls": 0,
+"picked": "Background picture of a rotating giant wheel during night"
+},
+"keycloak/26.0.5/000": {
+"index": 34,
+"confidence": 0.0181,
+"model_calls": 0,
+"picked": "registrationAllowed"
+},
+"mealie/v2.8.0/001": {
+"index": 16,
+"confidence": 0.0057,
+"model_calls": 0,
+"picked": "Private Group"
+},
+"ghost/5.105.0/001": {
+"index": 1,
+"confidence": 0.0035,
+"model_calls": 0,
+"picked": "Search site (Ctrl/⌘ + K)"
+},
+"nextcloud/29-apache/001": {
+"index": 58,
+"confidence": 0.3748,
+"model_calls": 0,
+"picked": "Change scope level of x (formerly twitter), current scope is local"
+},
+"keycloak/26.0.5/001": {
+"index": 38,
+"confidence": 0.0041,
+"model_calls": 0,
+"picked": "rememberMe"
+},
+"mealie/v3.10.0/002": {
+"index": 8,
+"confidence": 0.0083,
+"model_calls": 0,
+"picked": "Recipes"
+},
+"ghost/5.105.0/002": {
+"index": 16,
+"confidence": 0.0026,
+"model_calls": 0,
+"picked": "Customize"
+},
+"nextcloud/29-apache/002": {
+"index": 53,
+"confidence": 0.0563,
+"model_calls": 0,
+"picked": "Background picture of a red-ish butterfly wing under microscope"
+},
+"keycloak/26.0.5/002": {
+"index": 30,
+"confidence": 0.0048,
+"model_calls": 0,
+"picked": "Kebab toggle"
+},
+"mealie/v3.33.0/003": {
+"index": 59,
+"confidence": 0.1002,
+"model_calls": 0,
+"picked": "Parse"
+},
+"ghost/5.105.0/003": {
+"index": 9,
+"confidence": 0.0025,
+"model_calls": 0,
+"picked": "Edit"
+},
+"nextcloud/29-apache/003": {
+"index": 29,
+"confidence": 0.0183,
+"model_calls": 0,
+"picked": "Open the full size \"Vineyard.jpg\" image"
+},
+"keycloak/26.0.5/003": {
+"index": 25,
+"confidence": 0.0222,
+"model_calls": 0,
+"picked": "Go to previous page"
+},
+"vikunja/2.9.1/004": {
+"index": 58,
+"confidence": 0.0065,
+"model_calls": 0,
+"picked": "Comment"
+},
+"mealie/v3.10.0/004": {
+"index": 10,
+"confidence": 0.8193,
+"model_calls": 0,
+"picked": "Meal Planner"
+},
+"ghost/5.105.0/004": {
+"index": 1,
+"confidence": 0.0031,
+"model_calls": 0,
+"picked": "Search site (Ctrl/⌘ + K)"
+},
+"keycloak/26.0.5/004": {
+"index": 36,
+"confidence": 0.0058,
+"model_calls": 0,
+"picked": "resetPasswordAllowed"
+},
+"vikunja/2.9.1/005": {
+"index": 58,
+"confidence": 0.0029,
+"model_calls": 0,
+"picked": "Comment"
+},
+"mealie/v3.10.0/005": {
+"index": 8,
+"confidence": 0.9918,
+"model_calls": 0,
+"picked": "Recipes"
+},
+"nextcloud/29-apache/005": {
+"index": 53,
+"confidence": 0.112,
+"model_calls": 0,
+"picked": "Background picture of a red-ish butterfly wing under microscope"
+},
+"keycloak/26.0.5/005": {
+"index": 44,
+"confidence": 0.0901,
+"model_calls": 0,
+"picked": "userManagedAccessAllowed"
+},
+"vikunja/2.9.1/006": {
+"index": 70,
+"confidence": 0.0059,
+"model_calls": 0,
+"picked": "Repeat Not set"
+},
+"nextcloud/29-apache/006": {
+"index": 58,
+"confidence": 0.0906,
+"model_calls": 0,
+"picked": "Abstract background picture of many pairs of flip flops hanging on a wall in mul"
+},
+"keycloak/26.0.5/006": {
+"index": 30,
+"confidence": 0.693,
+"model_calls": 0,
+"picked": "Create"
+},
+"vikunja/2.9.1/007": {
+"index": 24,
+"confidence": 0.4864,
+"model_calls": 0,
+"picked": "Heading 2"
+},
+"mealie/v3.10.0/007": {
+"index": 30,
+"confidence": 0.999,
+"model_calls": 0,
+"picked": "Create Create a recipe manually"
+},
+"ghost/5.105.0/007": {
+"index": 13,
+"confidence": 0.0065,
+"model_calls": 0,
+"picked": "Change theme"
+},
+"nextcloud/29-apache/007": {
+"index": 50,
+"confidence": 0.2068,
+"model_calls": 0,
+"picked": "Background picture of a forest shrouded in fog"
+},
+"keycloak/26.0.5/007": {
+"index": 0,
+"confidence": 0.9947,
+"model_calls": 0,
+"picked": "navigation"
+},
+"vikunja/0.24.6/008": {
+"index": 17,
+"confidence": 0.9988,
+"model_calls": 0,
+"picked": "Add a task…"
+},
+"mealie/v3.10.0/008": {
+"index": 16,
+"confidence": 0.0047,
+"model_calls": 0,
+"picked": "Tags"
+},
+"ghost/5.105.0/008": {
+"index": 8,
+"confidence": 0.0654,
+"model_calls": 0,
+"picked": "Edit"
+},
+"nextcloud/29-apache/008": {
+"index": 9,
+"confidence": 0.0429,
+"model_calls": 0,
+"picked": "Settings menu"
+},
+"keycloak/26.0.5/008": {
+"index": 32,
+"confidence": 0.9737,
+"model_calls": 0,
+"picked": "Cancel"
+},
+"vikunja/2.9.1/009": {
+"index": 24,
+"confidence": 0.0063,
+"model_calls": 0,
+"picked": "Search for a team to share this project with"
+},
+"mealie/v3.10.0/009": {
+"index": 10,
+"confidence": 0.9989,
+"model_calls": 0,
+"picked": "Groups"
+},
+"nextcloud/29-apache/009": {
+"index": 53,
+"confidence": 0.003,
+"model_calls": 0,
+"picked": "Restrict account name autocompletion and system address book access to users wit"
+},
+"keycloak/26.0.5/009": {
+"index": 35,
+"confidence": 0.006,
+"model_calls": 0,
+"picked": "smtpServer.fromDisplayName"
+},
+"vikunja/1.0.0/010": {
+"index": 32,
+"confidence": 0.9946,
+"model_calls": 0,
+"picked": "Send me reminders for tasks via email"
+},
+"mealie/v2.8.0/010": {
+"index": 38,
+"confidence": 0.8446,
+"model_calls": 0,
+"picked": "Manage Data Manage your Mealie data; Foods, Units, Categories, Tags and more. Ma"
+},
+"nextcloud/29-apache/010": {
+"index": 53,
+"confidence": 0.0774,
+"model_calls": 0,
+"picked": "Background picture of a red-ish butterfly wing under microscope"
+},
+"keycloak/26.0.5/010": {
+"index": 19,
+"confidence": 0.973,
+"model_calls": 0,
+"picked": "Search"
+},
+"mealie/v3.10.0/011": {
+"index": 8,
+"confidence": 0.9991,
+"model_calls": 0,
+"picked": "Users"
+},
+"ghost/5.105.0/011": {
+"index": 1,
+"confidence": 0.0038,
+"model_calls": 0,
+"picked": "Search site (Ctrl/⌘ + K)"
+},
+"nextcloud/29-apache/011": {
+"index": 49,
+"confidence": 0.0026,
+"model_calls": 0,
+"picked": "Search for a tag to edit"
+},
+"keycloak/26.0.5/011": {
+"index": 31,
+"confidence": 0.7731,
+"model_calls": 0,
+"picked": "Next"
+},
+"mealie/v2.8.0/012": {
+"index": 16,
+"confidence": 0.0035,
+"model_calls": 0,
+"picked": "Private Group"
+},
+"ghost/5.105.0/012": {
+"index": 16,
+"confidence": 0.1655,
+"model_calls": 0,
+"picked": "Customize"
+},
+"nextcloud/29-apache/012": {
+"index": 65,
+"confidence": 0.6381,
+"model_calls": 0,
+"picked": "Allow people on this server to send shares to groups on other servers"
+},
+"keycloak/26.0.5/012": {
+"index": 18,
+"confidence": 0.0609,
+"model_calls": 0,
+"picked": "Type to filter"
+},
+"mealie/v3.33.0/013": {
+"index": 30,
+"confidence": 0.4325,
+"model_calls": 0,
+"picked": "Webhooks Set up webhooks that trigger on days that you have meal plans scheduled"
+},
+"nextcloud/29-apache/013": {
+"index": 46,
+"confidence": 0.0906,
+"model_calls": 0,
+"picked": "Remove primary email"
+},
+"keycloak/26.0.5/013": {
+"index": 17,
+"confidence": 0.9989,
+"model_calls": 0,
+"picked": "General settings"
+},
+"vikunja/1.0.0/014": {
+"index": 19,
+"confidence": 0.1649,
+"model_calls": 0,
+"picked": "Title"
+},
+"mealie/v3.10.0/014": {
+"index": 16,
+"confidence": 0.9918,
+"model_calls": 0,
+"picked": "Username Username"
+},
+"nextcloud/29-apache/014": {
+"index": 56,
+"confidence": 0.2868,
+"model_calls": 0,
+"picked": "Background picture of the milky way during night with a mountain in front of it"
+},
+"keycloak/26.0.5/014": {
+"index": 43,
+"confidence": 0.0056,
+"model_calls": 0,
+"picked": "Go to next page"
+},
+"vikunja/1.0.0/015": {
+"index": 5,
+"confidence": 0.9991,
+"model_calls": 0,
+"picked": "Overview"
+},
+"mealie/v3.33.0/015": {
+"index": 3,
+"confidence": 0.0022,
+"model_calls": 0,
+"picked": "Press '/'"
+},
+"ghost/5.105.0/015": {
+"index": 8,
+"confidence": 0.0568,
+"model_calls": 0,
+"picked": "Edit"
+},
+"nextcloud/29-apache/015": {
+"index": 24,
+"confidence": 0.0479,
+"model_calls": 0,
+"picked": "Photos settings"
+},
+"keycloak/26.0.5/015": {
+"index": 25,
+"confidence": 0.0257,
+"model_calls": 0,
+"picked": "Go to previous page"
+},
+"vikunja/2.9.1/016": {
+"index": 58,
+"confidence": 0.0037,
+"model_calls": 0,
+"picked": "Comment"
+},
+"mealie/v3.10.0/016": {
+"index": 80,
+"confidence": 0.9074,
+"model_calls": 0,
+"picked": "Original URL Original URL"
+},
+"nextcloud/29-apache/016": {
+"index": 12,
+"confidence": 0.9989,
+"model_calls": 0,
+"picked": "Active accounts"
+},
+"keycloak/26.0.5/016": {
+"index": 39,
+"confidence": 0.01,
+"model_calls": 0,
+"picked": "Kebab toggle"
+},
+"mealie/v3.10.0/017": {
+"index": 17,
+"confidence": 0.9778,
+"model_calls": 0,
+"picked": "Full Name Full Name"
+},
+"nextcloud/29-apache/017": {
+"index": 57,
+"confidence": 0.2625,
+"model_calls": 0,
+"picked": "Abstract background picture of blooming barents in blue and green colors"
+},
+"keycloak/26.0.5/017": {
+"index": 53,
+"confidence": 0.815,
+"model_calls": 0,
+"picked": "Save"
+},
+"vikunja/1.0.0/018": {
+"index": 17,
+"confidence": 0.9589,
+"model_calls": 0,
+"picked": "Checkbox Show Archived"
+},
+"mealie/v3.33.0/018": {
+"index": 15,
+"confidence": 0.0499,
+"model_calls": 0,
+"picked": "Add Filter"
+},
+"ghost/5.105.0/018": {
+"index": 17,
+"confidence": 0.003,
+"model_calls": 0,
+"picked": "Edit"
+},
+"nextcloud/29-apache/018": {
+"index": 27,
+"confidence": 0.0695,
+"model_calls": 0,
+"picked": "Open the full size \"Nextcloud community.jpg\" image"
+},
+"keycloak/26.0.5/018": {
+"index": 42,
+"confidence": 0.8017,
+"model_calls": 0,
+"picked": "acrToLoAMapping"
+},
+"vikunja/1.0.0/019": {
+"index": 63,
+"confidence": 0.8947,
+"model_calls": 0,
+"picked": "Checkbox Include Tasks which don't have a value set"
+},
+"mealie/v3.10.0/019": {
+"index": 18,
+"confidence": 0.9851,
+"model_calls": 0,
+"picked": "Email Email"
+},
+"ghost/5.105.0/019": {
+"index": 36,
+"confidence": 0.0025,
+"model_calls": 0,
+"picked": "navigation-menu"
+},
+"nextcloud/29-apache/019": {
+"index": 62,
+"confidence": 0.296,
+"model_calls": 0,
+"picked": "External documentation for Federated Cloud Sharing"
+},
+"keycloak/26.0.5/019": {
+"index": 33,
+"confidence": 0.0499,
+"model_calls": 0,
+"picked": "Scroll forward"
+},
+"vikunja/2.9.1/020": {
+"index": 34,
+"confidence": 0.1629,
+"model_calls": 0,
+"picked": "My Name"
+},
+"mealie/v3.33.0/020": {
+"index": 34,
+"confidence": 0.9386,
+"model_calls": 0,
+"picked": "Keep Screen Awake"
+},
+"ghost/5.105.0/020": {
+"index": 36,
+"confidence": 0.0028,
+"model_calls": 0,
+"picked": "navigation-menu"
+},
+"nextcloud/29-apache/020": {
+"index": 11,
+"confidence": 0.979,
+"model_calls": 0,
+"picked": "New account"
+},
+"keycloak/26.0.5/020": {
+"index": 40,
+"confidence": 0.0257,
+"model_calls": 0,
+"picked": "registrationEmailAsUsername"
+},
+"vikunja/1.0.0/021": {
+"index": 19,
+"confidence": 0.9976,
+"model_calls": 0,
+"picked": "Title"
+},
+"mealie/v3.33.0/021": {
+"index": 12,
+"confidence": 0.0031,
+"model_calls": 0,
+"picked": "Timeline"
+},
+"nextcloud/29-apache/021": {
+"index": 39,
+"confidence": 0.9989,
+"model_calls": 0,
+"picked": "User status: online amber"
+},
+"keycloak/26.0.5/021": {
+"index": 34,
+"confidence": 0.0079,
+"model_calls": 0,
+"picked": "From"
+},
+"nextcloud/29-apache/022": {
+"index": 49,
+"confidence": 0.1888,
+"model_calls": 0,
+"picked": "Set default expiration date for shares"
+},
+"keycloak/26.0.5/022": {
+"index": 46,
+"confidence": 0.008,
+"model_calls": 0,
+"picked": "Disabled"
+},
+"vikunja/2.9.1/023": {
+"index": 66,
+"confidence": 0.0043,
+"model_calls": 0,
+"picked": "Due date Not set"
+},
+"mealie/v3.10.0/023": {
+"index": 29,
+"confidence": 0.9991,
+"model_calls": 0,
+"picked": "Import Import a recipe by URL"
+},
+"nextcloud/29-apache/023": {
+"index": 2,
+"confidence": 0.0025,
+"model_calls": 0,
+"picked": "Go to Dashboard"
+},
+"keycloak/26.0.5/023": {
+"index": 69,
+"confidence": 0.006,
+"model_calls": 0,
+"picked": "Go to previous page"
+},
+"vikunja/1.0.0/024": {
+"index": 17,
+"confidence": 0.9969,
+"model_calls": 0,
+"picked": "Create a team"
+},
+"mealie/v2.8.0/024": {
+"index": 22,
+"confidence": 0.998,
+"model_calls": 0,
+"picked": "User Settings Manage your preferences, change your password, and update your ema"
+},
+"nextcloud/29-apache/024": {
+"index": 66,
+"confidence": 0.498,
+"model_calls": 0,
+"picked": "Allow people on this server to receive group shares from other servers"
+},
+"keycloak/26.0.5/024": {
+"index": 48,
+"confidence": 0.0382,
+"model_calls": 0,
+"picked": "editUsernameAllowed"
+},
+"vikunja/0.24.6/025": {
+"index": 64,
+"confidence": 0.7542,
+"model_calls": 0,
+"picked": "Include Tasks which don't have a value set"
+},
+"mealie/v2.8.0/025": {
+"index": 8,
+"confidence": 0.0037,
+"model_calls": 0,
+"picked": "Debug"
+},
+"keycloak/26.0.5/025": {
+"index": 26,
+"confidence": 0.0038,
+"model_calls": 0,
+"picked": "Go to next page"
+},
+"vikunja/2.9.1/026": {
+"index": 26,
+"confidence": 0.0034,
+"model_calls": 0,
+"picked": "Bold"
+},
+"mealie/v3.33.0/026": {
+"index": 24,
+"confidence": 0.0035,
+"model_calls": 0,
+"picked": "Enrich Non-AI Imports"
+},
+"nextcloud/29-apache/026": {
+"index": 64,
+"confidence": 0.5529,
+"model_calls": 0,
+"picked": "Allow people on this server to receive shares from other servers"
+},
+"keycloak/26.0.5/026": {
+"index": 30,
+"confidence": 0.7806,
+"model_calls": 0,
+"picked": "Back"
+},
+"vikunja/2.9.1/027": {
+"index": 58,
+"confidence": 0.0034,
+"model_calls": 0,
+"picked": "Comment"
+},
+"mealie/v3.10.0/027": {
+"index": 12,
+"confidence": 0.9986,
+"model_calls": 0,
+"picked": "Maintenance"
+},
+"nextcloud/29-apache/027": {
+"index": 37,
+"confidence": 0.9909,
+"model_calls": 0,
+"picked": "Nextcloud Hub 8"
+},
+"keycloak/26.0.5/027": {
+"index": 29,
+"confidence": 0.0719,
+"model_calls": 0,
+"picked": "Go to previous page"
+},
+"vikunja/2.9.1/028": {
+"index": 60,
+"confidence": 0.2189,
+"model_calls": 0,
+"picked": "Add to favorites"
+},
+"mealie/v3.10.0/028": {
+"index": 20,
+"confidence": 0.2137,
+"model_calls": 0,
+"picked": ""
+},
+"nextcloud/29-apache/028": {
+"index": 26,
+"confidence": 0.9263,
+"model_calls": 0,
+"picked": "Add"
+},
+"keycloak/26.0.5/028": {
+"index": 44,
+"confidence": 0.0135,
+"model_calls": 0,
+"picked": "duplicateEmailsAllowed"
+},
+"vikunja/2.9.1/029": {
+"index": 23,
+"confidence": 0.4864,
+"model_calls": 0,
+"picked": "Heading 1"
+},
+"mealie/v3.33.0/029": {
+"index": 15,
+"confidence": 0.1544,
+"model_calls": 0,
+"picked": "Add Filter"
+},
+"nextcloud/29-apache/029": {
+"index": 67,
+"confidence": 0.8667,
+"model_calls": 0,
+"picked": "Search global and public address book for people"
+},
+"keycloak/26.0.5/029": {
+"index": 38,
+"confidence": 0.0279,
+"model_calls": 0,
+"picked": "smtpServer.replyToDisplayName"
+},
+"vikunja/1.0.0/030": {
+"index": 39,
+"confidence": 0.4104,
+"model_calls": 0,
+"picked": "Checkbox Show overdue tasks"
+},
+"mealie/v2.8.0/030": {
+"index": 16,
+"confidence": 0.0032,
+"model_calls": 0,
+"picked": "Private Group"
+},
+"nextcloud/29-apache/030": {
+"index": 45,
+"confidence": 0.9468,
+"model_calls": 0,
+"picked": "Email"
+},
+"keycloak/26.0.5/030": {
+"index": 36,
+"confidence": 0.5012,
+"model_calls": 0,
+"picked": "From display name"
+},
+"vikunja/2.9.1/031": {
+"index": 46,
+"confidence": 0.0039,
+"model_calls": 0,
+"picked": "Include Tasks which don't have a value set"
+},
+"mealie/v2.8.0/031": {
+"index": 24,
+"confidence": 0.998,
+"model_calls": 0,
+"picked": "API Tokens Manage your API Tokens for access from external applications. Manage "
+},
+"nextcloud/29-apache/031": {
+"index": 31,
+"confidence": 0.0056,
+"model_calls": 0,
+"picked": "Open the full size \"Toucan.jpg\" image"
+},
+"keycloak/26.0.5/031": {
+"index": 45,
+"confidence": 0.0043,
+"model_calls": 0,
+"picked": "Off"
+},
+"vikunja/0.24.6/032": {
+"index": 41,
+"confidence": 0.9457,
+"model_calls": 0,
+"picked": "Time zone"
+},
+"mealie/v3.33.0/032": {
+"index": 40,
+"confidence": 0.0034,
+"model_calls": 0,
+"picked": ""
+},
+"nextcloud/29-apache/032": {
+"index": 47,
+"confidence": 0.0057,
+"model_calls": 0,
+"picked": "Exclude some groups from sharing"
+},
+"keycloak/26.0.5/032": {
+"index": 23,
+"confidence": 0.0036,
+"model_calls": 0,
+"picked": "Username"
+},
+"vikunja/1.0.0/033": {
+"index": 63,
+"confidence": 0.3541,
+"model_calls": 0,
+"picked": "Checkbox Include Tasks which don't have a value set"
+},
+"mealie/v3.33.0/033": {
+"index": 15,
+"confidence": 0.0835,
+"model_calls": 0,
+"picked": "Add Filter"
+},
+"nextcloud/29-apache/033": {
+"index": 38,
+"confidence": 0.9828,
+"model_calls": 0,
+"picked": "Enable profile"
+},
+"keycloak/26.0.5/033": {
+"index": 22,
+"confidence": 0.0176,
+"model_calls": 0,
+"picked": "Go to previous page"
+},
+"vikunja/2.9.1/034": {
+"index": 22,
+"confidence": 0.9987,
+"model_calls": 0,
+"picked": "Type to search for a project…"
+},
+"mealie/v2.8.0/034": {
+"index": 3,
+"confidence": 0.0029,
+"model_calls": 0,
+"picked": "Recipes"
+},
+"nextcloud/29-apache/034": {
+"index": 35,
+"confidence": 0.9988,
+"model_calls": 0,
+"picked": "External documentation for Background jobs"
+}
+}
+}

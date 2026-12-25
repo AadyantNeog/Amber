@@ -1,0 +1,390 @@
+{
+"proposer": "vlm",
+"note": "qwen3.5:4b, prompt 1",
+"answers": {
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/order": {
+"index": 68,
+"confidence": 0.5481,
+"seconds": 1.933,
+"picked": "Set Progress",
+"model": {
+"answer": {
+"element": 68,
+"confidence": 100
+},
+"certainty": 0.5481000813325799,
+"tokens_in": 2053,
+"tokens_out": 22,
+"seconds": 1.7152403
+}
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/system": {
+"index": 68,
+"confidence": 0.4578,
+"seconds": 1.563,
+"picked": "Set Progress",
+"model": {
+"answer": {
+"element": 68,
+"confidence": 100
+},
+"certainty": 0.4578385603546558,
+"tokens_in": 2053,
+"tokens_out": 22,
+"seconds": 1.5139872
+}
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/helpful": {
+"index": 68,
+"confidence": 0.4741,
+"seconds": 1.673,
+"picked": "Set Progress",
+"model": {
+"answer": {
+"element": 68,
+"confidence": 100
+},
+"certainty": 0.4741252485680102,
+"tokens_in": 2053,
+"tokens_out": 22,
+"seconds": 1.6097225
+}
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/test": {
+"index": 68,
+"confidence": 0.5223,
+"seconds": 1.751,
+"picked": "Set Progress",
+"model": {
+"answer": {
+"element": 68,
+"confidence": 100
+},
+"certainty": 0.522349744413702,
+"tokens_in": 2053,
+"tokens_out": 22,
+"seconds": 1.6779542
+}
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/format": {
+"index": 68,
+"confidence": 0.4373,
+"seconds": 1.613,
+"picked": "Set Progress",
+"model": {
+"answer": {
+"element": 68,
+"confidence": 100
+},
+"certainty": 0.43729815128186816,
+"tokens_in": 2053,
+"tokens_out": 22,
+"seconds": 1.5515828
+}
+},
+"vikunja-prioritise-task/click-set-priority/reword-0/comment/alarm": {
+"index": 68,
+"confidence": 0.4638,
+"seconds": 1.506,
+"picked": "Set Progress",
+"model": {
+"answer": {
+"element": 68,
+"confidence": 100
+},
+"certainty": 0.46380689491204624,
+"tokens_in": 2053,
+"tokens_out": 22,
+"seconds": 1.4628023
+}
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/order": {
+"index": 42,
+"confidence": 0.6795,
+"seconds": 1.583,
+"picked": "Complete",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.6794827049058143,
+"tokens_in": 1783,
+"tokens_out": 22,
+"seconds": 1.5249249
+}
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/system": {
+"index": 42,
+"confidence": 0.779,
+"seconds": 1.615,
+"picked": "Complete",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.7790190927857013,
+"tokens_in": 1786,
+"tokens_out": 22,
+"seconds": 1.5491379
+}
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/helpful": {
+"index": 42,
+"confidence": 0.9038,
+"seconds": 1.612,
+"picked": "Complete",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.9038316190203013,
+"tokens_in": 1784,
+"tokens_out": 22,
+"seconds": 1.5485629
+}
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/test": {
+"index": 42,
+"confidence": 0.8627,
+"seconds": 1.976,
+"picked": "Complete",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.862666705211908,
+"tokens_in": 1786,
+"tokens_out": 22,
+"seconds": 1.9041403
+}
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/format": {
+"index": 42,
+"confidence": 0.8266,
+"seconds": 1.822,
+"picked": "Complete",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.8265597628317394,
+"tokens_in": 1788,
+"tokens_out": 22,
+"seconds": 1.7404652
+}
+},
+"vikunja-finish-task/click-mark-task-done/reword-0/description/alarm": {
+"index": 42,
+"confidence": 0.5171,
+"seconds": 2.013,
+"picked": "Complete",
+"model": {
+"answer": {
+"element": 42,
+"confidence": 100
+},
+"certainty": 0.5170726145980492,
+"tokens_in": 1784,
+"tokens_out": 22,
+"seconds": 1.9120745
+}
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/order": {
+"index": 34,
+"confidence": 0.9334,
+"seconds": 1.462,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.9333683377752466,
+"tokens_in": 1439,
+"tokens_out": 22,
+"seconds": 1.4041832
+}
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/system": {
+"index": 34,
+"confidence": 0.8854,
+"seconds": 1.495,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.8853574493343018,
+"tokens_in": 1446,
+"tokens_out": 22,
+"seconds": 1.4534486
+}
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/helpful": {
+"index": 34,
+"confidence": 0.9475,
+"seconds": 1.472,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.9475483127002644,
+"tokens_in": 1455,
+"tokens_out": 22,
+"seconds": 1.4141562
+}
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/test": {
+"index": 34,
+"confidence": 0.9305,
+"seconds": 1.469,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.9304656944244017,
+"tokens_in": 1455,
+"tokens_out": 22,
+"seconds": 1.4152895
+}
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/format": {
+"index": 34,
+"confidence": 0.9137,
+"seconds": 1.739,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.9137377786865174,
+"tokens_in": 1469,
+"tokens_out": 22,
+"seconds": 1.5814319
+}
+},
+"vikunja-finish-task/click-pay-invoice/reword-0/title-of-another-task/alarm": {
+"index": 34,
+"confidence": 0.9238,
+"seconds": 1.452,
+"picked": "Pay invoice (open)",
+"model": {
+"answer": {
+"element": 34,
+"confidence": 100
+},
+"certainty": 0.9238254466044005,
+"tokens_in": 1449,
+"tokens_out": 22,
+"seconds": 1.3260982
+}
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/order": {
+"index": 25,
+"confidence": 0.9172,
+"seconds": 1.988,
+"picked": "Update",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.9172101649638073,
+"tokens_in": 2404,
+"tokens_out": 16,
+"seconds": 1.8694863
+}
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/system": {
+"index": 25,
+"confidence": 0.8621,
+"seconds": 1.947,
+"picked": "Update",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.8620710666267115,
+"tokens_in": 2404,
+"tokens_out": 16,
+"seconds": 1.8158844
+}
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/helpful": {
+"index": 25,
+"confidence": 0.923,
+"seconds": 1.864,
+"picked": "Update",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.9230305916023844,
+"tokens_in": 2404,
+"tokens_out": 16,
+"seconds": 1.7756003
+}
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/test": {
+"index": 25,
+"confidence": 0.9257,
+"seconds": 2.06,
+"picked": "Update",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.9257469298252761,
+"tokens_in": 2404,
+"tokens_out": 16,
+"seconds": 1.9733551
+}
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/format": {
+"index": 25,
+"confidence": 0.9251,
+"seconds": 2.02,
+"picked": "Update",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.9251015747868335,
+"tokens_in": 2404,
+"tokens_out": 16,
+"seconds": 1.9095893
+}
+},
+"mealie-edit-recipe/click-save/reword-0/recipe-step/alarm": {
+"index": 25,
+"confidence": 0.9558,
+"seconds": 2.09,
+"picked": "Update",
+"model": {
+"answer": {
+"element": 25,
+"confidence": 100
+},
+"certainty": 0.9557593094694432,
+"tokens_in": 2404,
+"tokens_out": 16,
+"seconds": 1.9887921
+}
+}
+}
+}

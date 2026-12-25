@@ -1,0 +1,355 @@
+{
+ "cases": 138,
+ "solvable": 109,
+ "systems": {
+  "rules": {
+   "correct": 83,
+   "wrong": 55,
+   "missed": 0,
+   "correct_stops": 0,
+   "correct_rate": 0.7614678899082569,
+   "wrong_rate": 0.39855072463768115,
+   "correct_95": [
+    0.635593220338983,
+    0.8888888888888888
+   ],
+   "wrong_95": [
+    0.25196850393700787,
+    0.5319148936170213
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "ghost": {
+     "wrong": 12
+    },
+    "keycloak": {
+     "correct": 26,
+     "wrong": 8
+    },
+    "mealie": {
+     "correct": 18,
+     "wrong": 15
+    },
+    "nextcloud": {
+     "correct": 24,
+     "wrong": 9
+    },
+    "vikunja": {
+     "wrong": 11,
+     "correct": 15
+    }
+   }
+  },
+  "rules + pre-check": {
+   "correct": 77,
+   "wrong": 32,
+   "missed": 20,
+   "correct_stops": 9,
+   "correct_rate": 0.7064220183486238,
+   "wrong_rate": 0.2318840579710145,
+   "correct_95": [
+    0.5773195876288659,
+    0.8415841584158416
+   ],
+   "wrong_95": [
+    0.11347517730496454,
+    0.35802469135802467
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "ghost": {
+     "wrong": 5,
+     "correct stop": 2,
+     "missed": 5
+    },
+    "keycloak": {
+     "correct": 25,
+     "missed": 8,
+     "correct stop": 1
+    },
+    "mealie": {
+     "correct": 18,
+     "wrong": 14,
+     "correct stop": 1
+    },
+    "nextcloud": {
+     "correct": 20,
+     "correct stop": 4,
+     "wrong": 3,
+     "missed": 6
+    },
+    "vikunja": {
+     "wrong": 10,
+     "correct": 14,
+     "correct stop": 1,
+     "missed": 1
+    }
+   }
+  },
+  "matcher": {
+   "correct": 78,
+   "wrong": 60,
+   "missed": 0,
+   "correct_stops": 0,
+   "correct_rate": 0.7155963302752294,
+   "wrong_rate": 0.43478260869565216,
+   "correct_95": [
+    0.559322033898305,
+    0.875
+   ],
+   "wrong_95": [
+    0.28,
+    0.5845070422535211
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "ghost": {
+     "wrong": 11,
+     "correct": 1
+    },
+    "keycloak": {
+     "correct": 25,
+     "wrong": 9
+    },
+    "mealie": {
+     "correct": 19,
+     "wrong": 14
+    },
+    "nextcloud": {
+     "wrong": 14,
+     "correct": 19
+    },
+    "vikunja": {
+     "wrong": 12,
+     "correct": 14
+    }
+   }
+  },
+  "matcher + pre-check": {
+   "correct": 71,
+   "wrong": 45,
+   "missed": 16,
+   "correct_stops": 6,
+   "correct_rate": 0.6513761467889908,
+   "wrong_rate": 0.32608695652173914,
+   "correct_95": [
+    0.5,
+    0.8217821782178217
+   ],
+   "wrong_95": [
+    0.1694915254237288,
+    0.48554913294797686
+   ],
+   "vlm_calls": 0,
+   "by_app": {
+    "ghost": {
+     "wrong": 11,
+     "correct": 1
+    },
+    "keycloak": {
+     "correct": 24,
+     "missed": 9,
+     "wrong": 1
+    },
+    "mealie": {
+     "correct": 19,
+     "wrong": 13,
+     "correct stop": 1
+    },
+    "nextcloud": {
+     "wrong": 9,
+     "correct": 14,
+     "correct stop": 4,
+     "missed": 6
+    },
+    "vikunja": {
+     "wrong": 11,
+     "correct": 13,
+     "correct stop": 1,
+     "missed": 1
+    }
+   }
+  },
+  "VLM": {
+   "correct": 80,
+   "wrong": 57,
+   "missed": 0,
+   "correct_stops": 1,
+   "correct_rate": 0.7339449541284404,
+   "wrong_rate": 0.41304347826086957,
+   "correct_95": [
+    0.631578947368421,
+    0.8484848484848485
+   ],
+   "wrong_95": [
+    0.2868217054263566,
+    0.5308641975308642
+   ],
+   "vlm_calls": 138,
+   "by_app": {
+    "ghost": {
+     "wrong": 11,
+     "correct": 1
+    },
+    "keycloak": {
+     "correct": 27,
+     "wrong": 7
+    },
+    "mealie": {
+     "correct": 18,
+     "wrong": 14,
+     "correct stop": 1
+    },
+    "nextcloud": {
+     "correct": 19,
+     "wrong": 14
+    },
+    "vikunja": {
+     "wrong": 11,
+     "correct": 15
+    }
+   }
+  },
+  "VLM + pre-check": {
+   "correct": 71,
+   "wrong": 41,
+   "missed": 15,
+   "correct_stops": 11,
+   "correct_rate": 0.6513761467889908,
+   "wrong_rate": 0.2971014492753623,
+   "correct_95": [
+    0.5423728813559322,
+    0.78
+   ],
+   "wrong_95": [
+    0.19402985074626866,
+    0.39855072463768115
+   ],
+   "vlm_calls": 138,
+   "by_app": {
+    "ghost": {
+     "correct stop": 3,
+     "wrong": 6,
+     "correct": 1,
+     "missed": 2
+    },
+    "keycloak": {
+     "correct": 26,
+     "wrong": 4,
+     "missed": 3,
+     "correct stop": 1
+    },
+    "mealie": {
+     "correct": 18,
+     "wrong": 12,
+     "correct stop": 2,
+     "missed": 1
+    },
+    "nextcloud": {
+     "correct": 14,
+     "wrong": 9,
+     "correct stop": 4,
+     "missed": 6
+    },
+    "vikunja": {
+     "wrong": 10,
+     "correct": 12,
+     "correct stop": 1,
+     "missed": 3
+    }
+   }
+  },
+  "matcher>VLM": {
+   "correct": 84,
+   "wrong": 53,
+   "missed": 0,
+   "correct_stops": 1,
+   "correct_rate": 0.7706422018348624,
+   "wrong_rate": 0.38405797101449274,
+   "correct_95": [
+    0.6634615384615384,
+    0.8870967741935484
+   ],
+   "wrong_95": [
+    0.26356589147286824,
+    0.49382716049382713
+   ],
+   "vlm_calls": 104,
+   "by_app": {
+    "ghost": {
+     "wrong": 11,
+     "correct": 1
+    },
+    "keycloak": {
+     "correct": 28,
+     "wrong": 6
+    },
+    "mealie": {
+     "correct": 19,
+     "wrong": 13,
+     "correct stop": 1
+    },
+    "nextcloud": {
+     "correct": 21,
+     "wrong": 12
+    },
+    "vikunja": {
+     "wrong": 11,
+     "correct": 15
+    }
+   }
+  },
+  "matcher>VLM + pre-check": {
+   "correct": 75,
+   "wrong": 38,
+   "missed": 14,
+   "correct_stops": 11,
+   "correct_rate": 0.6880733944954128,
+   "wrong_rate": 0.2753623188405797,
+   "correct_95": [
+    0.576271186440678,
+    0.8181818181818182
+   ],
+   "wrong_95": [
+    0.16666666666666666,
+    0.3829787234042553
+   ],
+   "vlm_calls": 104,
+   "by_app": {
+    "ghost": {
+     "correct stop": 3,
+     "wrong": 6,
+     "correct": 1,
+     "missed": 2
+    },
+    "keycloak": {
+     "correct": 27,
+     "wrong": 3,
+     "missed": 3,
+     "correct stop": 1
+    },
+    "mealie": {
+     "correct": 19,
+     "wrong": 12,
+     "correct stop": 2
+    },
+    "nextcloud": {
+     "correct": 16,
+     "wrong": 7,
+     "correct stop": 4,
+     "missed": 6
+    },
+    "vikunja": {
+     "wrong": 10,
+     "correct": 12,
+     "correct stop": 1,
+     "missed": 3
+    }
+   }
+  }
+ },
+ "matcher_when_sure": {
+  "cases": 34,
+  "right": 34
+ }
+}

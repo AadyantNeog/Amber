@@ -1,0 +1,4386 @@
+{
+"proposer": "rules",
+"note": "weighted similarity",
+"answers": {
+"vikunja-add-task/click-projects/reword-0": {
+"index": 7,
+"confidence": 0.7941,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-add-task/click-projects/reword-1": {
+"index": 7,
+"confidence": 0.9154,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-add-task/click-projects/attributes-0": {
+"index": 7,
+"confidence": 0.7941,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-add-task/click-projects/attributes-1": {
+"index": 7,
+"confidence": 0.9154,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-add-task/click-projects/move-0": {
+"index": 5,
+"confidence": 0.7603,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-add-task/click-projects/move-1": {
+"index": 9,
+"confidence": 0.8739,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-add-task/click-projects/restructure-0": {
+"index": 7,
+"confidence": 0.7862,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-add-task/click-projects/restructure-1": {
+"index": 7,
+"confidence": 0.9044,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-add-task/click-projects/type-0": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/type-1": {
+"index": 9,
+"confidence": 0.7407,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/lookalike-0": {
+"index": 10,
+"confidence": 0.7133,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/lookalike-1": {
+"index": 7,
+"confidence": 0.7603,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-add-task/click-projects/icon-0": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/icon-1": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/reuse-0": {
+"index": 5,
+"confidence": 0.8774,
+"seconds": 0.003,
+"picked": "Projects"
+},
+"vikunja-add-task/click-projects/reuse-1": {
+"index": 7,
+"confidence": 0.9077,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-add-task/click-household/reword-0": {
+"index": 22,
+"confidence": 0.9265,
+"seconds": 0.002,
+"picked": "Household (open)"
+},
+"vikunja-add-task/click-household/reword-1": {
+"index": 22,
+"confidence": 0.9065,
+"seconds": 0.002,
+"picked": "Household – details"
+},
+"vikunja-add-task/click-household/attributes-0": {
+"index": 22,
+"confidence": 0.897,
+"seconds": 0.003,
+"picked": "Household"
+},
+"vikunja-add-task/click-household/attributes-1": {
+"index": 22,
+"confidence": 0.8931,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-add-task/click-household/move-0": {
+"index": 13,
+"confidence": 0.7754,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-add-task/click-household/restructure-0": {
+"index": 22,
+"confidence": 0.9831,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-add-task/click-household/restructure-1": {
+"index": 22,
+"confidence": 0.9804,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-add-task/click-household/type-0": {
+"index": 13,
+"confidence": 0.7754,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-add-task/click-household/type-1": {
+"index": 13,
+"confidence": 0.7754,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-add-task/click-household/lookalike-0": {
+"index": 23,
+"confidence": 0.8124,
+"seconds": 0.002,
+"picked": "Household (open)"
+},
+"vikunja-add-task/click-household/lookalike-1": {
+"index": 22,
+"confidence": 0.7932,
+"seconds": 0.002,
+"picked": "Household – details"
+},
+"vikunja-add-task/click-household/reuse-0": {
+"index": 22,
+"confidence": 0.9265,
+"seconds": 0.003,
+"picked": "Household (open)"
+},
+"vikunja-add-task/click-household/reuse-1": {
+"index": 22,
+"confidence": 0.9065,
+"seconds": 0.002,
+"picked": "Household – details"
+},
+"vikunja-add-task/fill-add-a-new-task/reword-0": {
+"index": 27,
+"confidence": 0.8003,
+"seconds": 0.006,
+"picked": "What needs doing?"
+},
+"vikunja-add-task/fill-add-a-new-task/reword-1": {
+"index": 27,
+"confidence": 0.8281,
+"seconds": 0.005,
+"picked": "New to-do"
+},
+"vikunja-add-task/fill-add-a-new-task/attributes-0": {
+"index": 27,
+"confidence": 0.787,
+"seconds": 0.006,
+"picked": "What needs doing?"
+},
+"vikunja-add-task/fill-add-a-new-task/attributes-1": {
+"index": 27,
+"confidence": 0.8148,
+"seconds": 0.006,
+"picked": "New to-do"
+},
+"vikunja-add-task/fill-add-a-new-task/move-0": {
+"index": 19,
+"confidence": 0.5777,
+"seconds": 0.005,
+"picked": "What needs doing?"
+},
+"vikunja-add-task/fill-add-a-new-task/move-1": {
+"index": 39,
+"confidence": 0.5492,
+"seconds": 0.006,
+"picked": "New to-do"
+},
+"vikunja-add-task/fill-add-a-new-task/restructure-0": {
+"index": 27,
+"confidence": 0.7958,
+"seconds": 0.005,
+"picked": "What needs doing?"
+},
+"vikunja-add-task/fill-add-a-new-task/restructure-1": {
+"index": 27,
+"confidence": 0.8217,
+"seconds": 0.005,
+"picked": "New to-do"
+},
+"vikunja-add-task/fill-add-a-new-task/icon-0": {
+"index": 27,
+"confidence": 0.7169,
+"seconds": 0.005,
+"picked": ""
+},
+"vikunja-add-task/fill-add-a-new-task/icon-1": {
+"index": 27,
+"confidence": 0.7169,
+"seconds": 0.005,
+"picked": ""
+},
+"vikunja-add-task/click-add/reword-0": {
+"index": 29,
+"confidence": 0.7707,
+"seconds": 0.006,
+"picked": "Save task"
+},
+"vikunja-add-task/click-add/reword-1": {
+"index": 29,
+"confidence": 0.7637,
+"seconds": 0.006,
+"picked": "Create task"
+},
+"vikunja-add-task/click-add/attributes-0": {
+"index": 29,
+"confidence": 0.7184,
+"seconds": 0.006,
+"picked": "Save task"
+},
+"vikunja-add-task/click-add/attributes-1": {
+"index": 29,
+"confidence": 0.712,
+"seconds": 0.006,
+"picked": "Create task"
+},
+"vikunja-add-task/click-add/move-0": {
+"index": 29,
+"confidence": 0.7489,
+"seconds": 0.006,
+"picked": "Use magic prefixes to define due dates, assignees and other task properties."
+},
+"vikunja-add-task/click-add/move-1": {
+"index": 28,
+"confidence": 0.7514,
+"seconds": 0.006,
+"picked": "Use magic prefixes to define due dates, assignees and other task properties."
+},
+"vikunja-add-task/click-add/restructure-0": {
+"index": 29,
+"confidence": 0.7662,
+"seconds": 0.006,
+"picked": "Save task"
+},
+"vikunja-add-task/click-add/restructure-1": {
+"index": 29,
+"confidence": 0.7573,
+"seconds": 0.006,
+"picked": "Create task"
+},
+"vikunja-add-task/click-add/type-0": {
+"index": 32,
+"confidence": 0.6335,
+"seconds": 0.006,
+"picked": ""
+},
+"vikunja-add-task/click-add/type-1": {
+"index": 32,
+"confidence": 0.6335,
+"seconds": 0.007,
+"picked": ""
+},
+"vikunja-add-task/click-add/lookalike-0": {
+"index": 29,
+"confidence": 0.7171,
+"seconds": 0.006,
+"picked": "Add many"
+},
+"vikunja-add-task/click-add/lookalike-1": {
+"index": 30,
+"confidence": 0.6995,
+"seconds": 0.007,
+"picked": "Add template"
+},
+"vikunja-add-task/click-add/icon-0": {
+"index": 29,
+"confidence": 0.7628,
+"seconds": 0.006,
+"picked": ""
+},
+"vikunja-add-task/click-add/icon-1": {
+"index": 29,
+"confidence": 0.7628,
+"seconds": 0.006,
+"picked": ""
+},
+"vikunja-finish-task/click-household/reword-0": {
+"index": 13,
+"confidence": 0.8578,
+"seconds": 0.004,
+"picked": "Household (open)"
+},
+"vikunja-finish-task/click-household/reword-1": {
+"index": 13,
+"confidence": 0.8028,
+"seconds": 0.004,
+"picked": "Household – details"
+},
+"vikunja-finish-task/click-household/attributes-0": {
+"index": 13,
+"confidence": 0.9223,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/attributes-1": {
+"index": 13,
+"confidence": 0.9195,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/move-0": {
+"index": 10,
+"confidence": 0.9742,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/move-1": {
+"index": 15,
+"confidence": 0.9742,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/restructure-0": {
+"index": 13,
+"confidence": 0.9864,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/restructure-1": {
+"index": 13,
+"confidence": 0.9842,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/type-0": {
+"index": 10,
+"confidence": 0.8089,
+"seconds": 0.004,
+"picked": "Inbox"
+},
+"vikunja-finish-task/click-household/type-1": {
+"index": 10,
+"confidence": 0.8089,
+"seconds": 0.004,
+"picked": "Inbox"
+},
+"vikunja-finish-task/click-household/lookalike-0": {
+"index": 13,
+"confidence": 0.7793,
+"seconds": 0.004,
+"picked": "Household (copy)"
+},
+"vikunja-finish-task/click-household/lookalike-1": {
+"index": 14,
+"confidence": 0.758,
+"seconds": 0.004,
+"picked": "Household (copy)"
+},
+"vikunja-finish-task/click-household/reuse-0": {
+"index": 10,
+"confidence": 0.8854,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/reuse-1": {
+"index": 10,
+"confidence": 0.8497,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-pay-invoice/reword-0": {
+"index": 34,
+"confidence": 0.9184,
+"seconds": 0.006,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/reword-1": {
+"index": 34,
+"confidence": 0.8804,
+"seconds": 0.006,
+"picked": "Pay invoice – details"
+},
+"vikunja-finish-task/click-pay-invoice/attributes-0": {
+"index": 37,
+"confidence": 0.894,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/attributes-1": {
+"index": 37,
+"confidence": 0.8702,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/move-0": {
+"index": 37,
+"confidence": 0.8805,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/move-1": {
+"index": 36,
+"confidence": 0.8837,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/restructure-0": {
+"index": 34,
+"confidence": 0.9152,
+"seconds": 0.007,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/restructure-1": {
+"index": 34,
+"confidence": 0.8758,
+"seconds": 0.006,
+"picked": "Pay invoice – details"
+},
+"vikunja-finish-task/click-pay-invoice/type-0": {
+"index": 37,
+"confidence": 0.8939,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/type-1": {
+"index": 37,
+"confidence": 0.8701,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/lookalike-0": {
+"index": 38,
+"confidence": 0.8702,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/lookalike-1": {
+"index": 38,
+"confidence": 0.8523,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/reuse-0": {
+"index": 34,
+"confidence": 0.9184,
+"seconds": 0.006,
+"picked": "Pay invoice (open)"
+},
+"vikunja-finish-task/click-pay-invoice/reuse-1": {
+"index": 34,
+"confidence": 0.8804,
+"seconds": 0.006,
+"picked": "Pay invoice – details"
+},
+"vikunja-finish-task/click-mark-task-done/reword-0": {
+"index": 61,
+"confidence": 0.8051,
+"seconds": 0.018,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-mark-task-done/reword-1": {
+"index": 61,
+"confidence": 0.8808,
+"seconds": 0.017,
+"picked": "Mark as finished"
+},
+"vikunja-finish-task/click-mark-task-done/attributes-0": {
+"index": 63,
+"confidence": 0.7922,
+"seconds": 0.019,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/attributes-1": {
+"index": 61,
+"confidence": 0.8199,
+"seconds": 0.019,
+"picked": "Mark as finished"
+},
+"vikunja-finish-task/click-mark-task-done/move-0": {
+"index": 63,
+"confidence": 0.7799,
+"seconds": 0.019,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/move-1": {
+"index": 62,
+"confidence": 0.7844,
+"seconds": 0.018,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/restructure-0": {
+"index": 61,
+"confidence": 0.7936,
+"seconds": 0.017,
+"picked": "Complete"
+},
+"vikunja-finish-task/click-mark-task-done/restructure-1": {
+"index": 61,
+"confidence": 0.8673,
+"seconds": 0.018,
+"picked": "Mark as finished"
+},
+"vikunja-finish-task/click-mark-task-done/type-0": {
+"index": 63,
+"confidence": 0.7846,
+"seconds": 0.018,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/type-1": {
+"index": 63,
+"confidence": 0.7964,
+"seconds": 0.017,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/lookalike-0": {
+"index": 61,
+"confidence": 0.8853,
+"seconds": 0.017,
+"picked": "Mark task as favourite"
+},
+"vikunja-finish-task/click-mark-task-done/lookalike-1": {
+"index": 62,
+"confidence": 0.9037,
+"seconds": 0.018,
+"picked": "Mark all done"
+},
+"vikunja-finish-task/click-mark-task-done/icon-0": {
+"index": 63,
+"confidence": 0.7843,
+"seconds": 0.021,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/icon-1": {
+"index": 63,
+"confidence": 0.7843,
+"seconds": 0.021,
+"picked": "Add to Favorites"
+},
+"vikunja-prioritise-task/click-book-dentist/reword-0": {
+"index": 31,
+"confidence": 0.9215,
+"seconds": 0.007,
+"picked": "Book dentist (open)"
+},
+"vikunja-prioritise-task/click-book-dentist/reword-1": {
+"index": 31,
+"confidence": 0.884,
+"seconds": 0.006,
+"picked": "Book dentist – details"
+},
+"vikunja-prioritise-task/click-book-dentist/attributes-0": {
+"index": 31,
+"confidence": 0.8637,
+"seconds": 0.007,
+"picked": "Book dentist (open)"
+},
+"vikunja-prioritise-task/click-book-dentist/attributes-1": {
+"index": 31,
+"confidence": 0.8263,
+"seconds": 0.007,
+"picked": "Book dentist – details"
+},
+"vikunja-prioritise-task/click-book-dentist/move-0": {
+"index": 19,
+"confidence": 0.7712,
+"seconds": 0.007,
+"picked": "Book dentist (open)"
+},
+"vikunja-prioritise-task/click-book-dentist/move-1": {
+"index": 33,
+"confidence": 0.7451,
+"seconds": 0.007,
+"picked": "Pay invoice"
+},
+"vikunja-prioritise-task/click-book-dentist/restructure-0": {
+"index": 31,
+"confidence": 0.9183,
+"seconds": 0.006,
+"picked": "Book dentist (open)"
+},
+"vikunja-prioritise-task/click-book-dentist/restructure-1": {
+"index": 31,
+"confidence": 0.8794,
+"seconds": 0.007,
+"picked": "Book dentist – details"
+},
+"vikunja-prioritise-task/click-book-dentist/type-0": {
+"index": 34,
+"confidence": 0.7953,
+"seconds": 0.007,
+"picked": "Pay invoice"
+},
+"vikunja-prioritise-task/click-book-dentist/type-1": {
+"index": 34,
+"confidence": 0.7715,
+"seconds": 0.006,
+"picked": "Pay invoice"
+},
+"vikunja-prioritise-task/click-book-dentist/lookalike-0": {
+"index": 32,
+"confidence": 0.8121,
+"seconds": 0.006,
+"picked": "Book dentist (open)"
+},
+"vikunja-prioritise-task/click-book-dentist/lookalike-1": {
+"index": 31,
+"confidence": 0.8175,
+"seconds": 0.007,
+"picked": "Book dentist – details"
+},
+"vikunja-prioritise-task/click-book-dentist/reuse-0": {
+"index": 31,
+"confidence": 0.9215,
+"seconds": 0.007,
+"picked": "Book dentist (open)"
+},
+"vikunja-prioritise-task/click-book-dentist/reuse-1": {
+"index": 31,
+"confidence": 0.884,
+"seconds": 0.006,
+"picked": "Book dentist – details"
+},
+"vikunja-prioritise-task/click-set-priority/reword-0": {
+"index": 68,
+"confidence": 0.9034,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/reword-1": {
+"index": 68,
+"confidence": 0.8936,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/attributes-0": {
+"index": 68,
+"confidence": 0.894,
+"seconds": 0.013,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/attributes-1": {
+"index": 68,
+"confidence": 0.8842,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/move-0": {
+"index": 68,
+"confidence": 0.8899,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/move-1": {
+"index": 67,
+"confidence": 0.8944,
+"seconds": 0.015,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/restructure-0": {
+"index": 68,
+"confidence": 0.9042,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/restructure-1": {
+"index": 68,
+"confidence": 0.8944,
+"seconds": 0.013,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/type-0": {
+"index": 68,
+"confidence": 0.9037,
+"seconds": 0.015,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/type-1": {
+"index": 68,
+"confidence": 0.8939,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/lookalike-0": {
+"index": 67,
+"confidence": 0.9147,
+"seconds": 0.014,
+"picked": "Set Default Priority"
+},
+"vikunja-prioritise-task/click-set-priority/lookalike-1": {
+"index": 68,
+"confidence": 0.9141,
+"seconds": 0.014,
+"picked": "Clear priority"
+},
+"vikunja-prioritise-task/click-set-priority/icon-0": {
+"index": 68,
+"confidence": 0.8936,
+"seconds": 0.013,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/icon-1": {
+"index": 68,
+"confidence": 0.8936,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/select-select/attributes-0": {
+"index": 21,
+"confidence": 0.9975,
+"seconds": 0.012,
+"picked": ""
+},
+"vikunja-prioritise-task/select-select/attributes-1": {
+"index": 21,
+"confidence": 0.9947,
+"seconds": 0.012,
+"picked": ""
+},
+"vikunja-prioritise-task/select-select/move-0": {
+"index": 19,
+"confidence": 0.6383,
+"seconds": 0.013,
+"picked": ""
+},
+"vikunja-prioritise-task/select-select/move-1": {
+"index": 81,
+"confidence": 0.5076,
+"seconds": 0.013,
+"picked": ""
+},
+"vikunja-prioritise-task/select-select/restructure-0": {
+"index": 21,
+"confidence": 0.9947,
+"seconds": 0.012,
+"picked": ""
+},
+"vikunja-prioritise-task/select-select/restructure-1": {
+"index": 21,
+"confidence": 0.9924,
+"seconds": 0.012,
+"picked": ""
+},
+"vikunja-create-label/click-labels/reword-0": {
+"index": 8,
+"confidence": 0.8154,
+"seconds": 0.003,
+"picked": "Tags"
+},
+"vikunja-create-label/click-labels/reword-1": {
+"index": 8,
+"confidence": 0.8765,
+"seconds": 0.003,
+"picked": "Manage labels"
+},
+"vikunja-create-label/click-labels/attributes-0": {
+"index": 8,
+"confidence": 0.8154,
+"seconds": 0.003,
+"picked": "Tags"
+},
+"vikunja-create-label/click-labels/attributes-1": {
+"index": 8,
+"confidence": 0.8765,
+"seconds": 0.003,
+"picked": "Manage labels"
+},
+"vikunja-create-label/click-labels/move-0": {
+"index": 5,
+"confidence": 0.7749,
+"seconds": 0.003,
+"picked": "Tags"
+},
+"vikunja-create-label/click-labels/move-1": {
+"index": 9,
+"confidence": 0.8418,
+"seconds": 0.003,
+"picked": "Manage labels"
+},
+"vikunja-create-label/click-labels/restructure-0": {
+"index": 8,
+"confidence": 0.8075,
+"seconds": 0.003,
+"picked": "Tags"
+},
+"vikunja-create-label/click-labels/restructure-1": {
+"index": 8,
+"confidence": 0.8655,
+"seconds": 0.003,
+"picked": "Manage labels"
+},
+"vikunja-create-label/click-labels/type-0": {
+"index": 9,
+"confidence": 0.7575,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/type-1": {
+"index": 9,
+"confidence": 0.7651,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/lookalike-0": {
+"index": 10,
+"confidence": 0.7047,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/lookalike-1": {
+"index": 10,
+"confidence": 0.7377,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/icon-0": {
+"index": 9,
+"confidence": 0.7575,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/icon-1": {
+"index": 9,
+"confidence": 0.7575,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/reuse-0": {
+"index": 5,
+"confidence": 0.8745,
+"seconds": 0.003,
+"picked": "Labels"
+},
+"vikunja-create-label/click-labels/reuse-1": {
+"index": 5,
+"confidence": 0.8745,
+"seconds": 0.003,
+"picked": "Labels"
+},
+"vikunja-create-label/click-new-label/reword-0": {
+"index": 17,
+"confidence": 0.8249,
+"seconds": 0.002,
+"picked": "Create tag"
+},
+"vikunja-create-label/click-new-label/reword-1": {
+"index": 17,
+"confidence": 0.8932,
+"seconds": 0.002,
+"picked": "Add a label"
+},
+"vikunja-create-label/click-new-label/attributes-0": {
+"index": 17,
+"confidence": 0.6854,
+"seconds": 0.002,
+"picked": "Create tag"
+},
+"vikunja-create-label/click-new-label/attributes-1": {
+"index": 17,
+"confidence": 0.7547,
+"seconds": 0.002,
+"picked": "Add a label"
+},
+"vikunja-create-label/click-new-label/move-0": {
+"index": 17,
+"confidence": 0.7999,
+"seconds": 0.002,
+"picked": "Create tag"
+},
+"vikunja-create-label/click-new-label/move-1": {
+"index": 20,
+"confidence": 0.7985,
+"seconds": 0.002,
+"picked": "Add a label"
+},
+"vikunja-create-label/click-new-label/restructure-0": {
+"index": 17,
+"confidence": 0.7183,
+"seconds": 0.002,
+"picked": "Create tag"
+},
+"vikunja-create-label/click-new-label/restructure-1": {
+"index": 17,
+"confidence": 0.7842,
+"seconds": 0.002,
+"picked": "Add a label"
+},
+"vikunja-create-label/click-new-label/type-0": {
+"index": 8,
+"confidence": 0.5286,
+"seconds": 0.002,
+"picked": "Labels"
+},
+"vikunja-create-label/click-new-label/type-1": {
+"index": 8,
+"confidence": 0.5286,
+"seconds": 0.002,
+"picked": "Labels"
+},
+"vikunja-create-label/click-new-label/lookalike-0": {
+"index": 18,
+"confidence": 0.7933,
+"seconds": 0.002,
+"picked": "Create tag"
+},
+"vikunja-create-label/click-new-label/lookalike-1": {
+"index": 17,
+"confidence": 0.8738,
+"seconds": 0.002,
+"picked": "Add a label"
+},
+"vikunja-create-label/click-new-label/icon-0": {
+"index": 17,
+"confidence": 0.7554,
+"seconds": 0.002,
+"picked": ""
+},
+"vikunja-create-label/click-new-label/icon-1": {
+"index": 17,
+"confidence": 0.7554,
+"seconds": 0.002,
+"picked": ""
+},
+"vikunja-create-label/fill-title/reword-0": {
+"index": 20,
+"confidence": 0.7037,
+"seconds": 0.003,
+"picked": "Name"
+},
+"vikunja-create-label/fill-title/reword-1": {
+"index": 20,
+"confidence": 0.6944,
+"seconds": 0.003,
+"picked": "Heading"
+},
+"vikunja-create-label/fill-title/attributes-0": {
+"index": 20,
+"confidence": 0.6843,
+"seconds": 0.002,
+"picked": "Name"
+},
+"vikunja-create-label/fill-title/attributes-1": {
+"index": 20,
+"confidence": 0.675,
+"seconds": 0.002,
+"picked": "Heading"
+},
+"vikunja-create-label/fill-title/move-0": {
+"index": 18,
+"confidence": 0.6812,
+"seconds": 0.003,
+"picked": "Name"
+},
+"vikunja-create-label/fill-title/move-1": {
+"index": 24,
+"confidence": 0.6615,
+"seconds": 0.002,
+"picked": "Heading"
+},
+"vikunja-create-label/fill-title/restructure-0": {
+"index": 20,
+"confidence": 0.6998,
+"seconds": 0.003,
+"picked": "Name"
+},
+"vikunja-create-label/fill-title/restructure-1": {
+"index": 20,
+"confidence": 0.6889,
+"seconds": 0.003,
+"picked": "Heading"
+},
+"vikunja-create-label/fill-title/icon-0": {
+"index": 20,
+"confidence": 0.6098,
+"seconds": 0.002,
+"picked": ""
+},
+"vikunja-create-label/fill-title/icon-1": {
+"index": 20,
+"confidence": 0.6098,
+"seconds": 0.003,
+"picked": ""
+},
+"vikunja-create-label/click-create/reword-0": {
+"index": 23,
+"confidence": 0.7268,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/reword-1": {
+"index": 24,
+"confidence": 0.6951,
+"seconds": 0.002,
+"picked": "Save as new"
+},
+"vikunja-create-label/click-create/attributes-0": {
+"index": 23,
+"confidence": 0.6649,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/attributes-1": {
+"index": 23,
+"confidence": 0.6113,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/move-0": {
+"index": 24,
+"confidence": 0.6584,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/move-1": {
+"index": 23,
+"confidence": 0.6584,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/restructure-0": {
+"index": 23,
+"confidence": 0.7053,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/restructure-1": {
+"index": 24,
+"confidence": 0.6571,
+"seconds": 0.002,
+"picked": "Save as new"
+},
+"vikunja-create-label/click-create/type-0": {
+"index": 23,
+"confidence": 0.7253,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/type-1": {
+"index": 23,
+"confidence": 0.6631,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/lookalike-0": {
+"index": 24,
+"confidence": 0.7205,
+"seconds": 0.002,
+"picked": "Create and add another"
+},
+"vikunja-create-label/click-create/lookalike-1": {
+"index": 25,
+"confidence": 0.7539,
+"seconds": 0.002,
+"picked": "Create template"
+},
+"vikunja-create-label/click-create/icon-0": {
+"index": 23,
+"confidence": 0.6773,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/icon-1": {
+"index": 23,
+"confidence": 0.6773,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-button/attributes-0": {
+"index": 3,
+"confidence": 0.9283,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/attributes-1": {
+"index": 3,
+"confidence": 0.9227,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/move-0": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/move-1": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/restructure-0": {
+"index": 3,
+"confidence": 0.9888,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/restructure-1": {
+"index": 3,
+"confidence": 0.9846,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/type-0": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/type-1": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-edit/reword-0": {
+"index": 4,
+"confidence": 0.8444,
+"seconds": 0.006,
+"picked": "Settings"
+},
+"vikunja-rename-project/click-edit/reword-1": {
+"index": 4,
+"confidence": 0.8578,
+"seconds": 0.006,
+"picked": "Modify"
+},
+"vikunja-rename-project/click-edit/attributes-0": {
+"index": 6,
+"confidence": 0.8062,
+"seconds": 0.006,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/attributes-1": {
+"index": 6,
+"confidence": 0.8062,
+"seconds": 0.005,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/move-0": {
+"index": 11,
+"confidence": 0.8049,
+"seconds": 0.006,
+"picked": "Delete"
+},
+"vikunja-rename-project/click-edit/move-1": {
+"index": 10,
+"confidence": 0.806,
+"seconds": 0.007,
+"picked": "Delete"
+},
+"vikunja-rename-project/click-edit/restructure-0": {
+"index": 4,
+"confidence": 0.8307,
+"seconds": 0.006,
+"picked": "Settings"
+},
+"vikunja-rename-project/click-edit/restructure-1": {
+"index": 4,
+"confidence": 0.8416,
+"seconds": 0.006,
+"picked": "Modify"
+},
+"vikunja-rename-project/click-edit/type-0": {
+"index": 6,
+"confidence": 0.8043,
+"seconds": 0.006,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/type-1": {
+"index": 6,
+"confidence": 0.8043,
+"seconds": 0.006,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/lookalike-0": {
+"index": 5,
+"confidence": 0.8261,
+"seconds": 0.006,
+"picked": "Settings"
+},
+"vikunja-rename-project/click-edit/lookalike-1": {
+"index": 4,
+"confidence": 0.86,
+"seconds": 0.006,
+"picked": "Modify"
+},
+"vikunja-rename-project/click-edit/icon-0": {
+"index": 6,
+"confidence": 0.8046,
+"seconds": 0.006,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/icon-1": {
+"index": 6,
+"confidence": 0.8046,
+"seconds": 0.005,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/reuse-0": {
+"index": 5,
+"confidence": 0.9368,
+"seconds": 0.005,
+"picked": "Edit"
+},
+"vikunja-rename-project/click-edit/reuse-1": {
+"index": 5,
+"confidence": 0.9368,
+"seconds": 0.006,
+"picked": "Edit"
+},
+"vikunja-rename-project/fill-project-title/reword-0": {
+"index": 30,
+"confidence": 0.7028,
+"seconds": 0.007,
+"picked": "Name"
+},
+"vikunja-rename-project/fill-project-title/reword-1": {
+"index": 30,
+"confidence": 0.8768,
+"seconds": 0.007,
+"picked": "Project name"
+},
+"vikunja-rename-project/fill-project-title/attributes-0": {
+"index": 31,
+"confidence": 0.7009,
+"seconds": 0.007,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/fill-project-title/attributes-1": {
+"index": 30,
+"confidence": 0.8585,
+"seconds": 0.008,
+"picked": "Project name"
+},
+"vikunja-rename-project/fill-project-title/move-0": {
+"index": 31,
+"confidence": 0.6963,
+"seconds": 0.006,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/fill-project-title/move-1": {
+"index": 55,
+"confidence": 0.7445,
+"seconds": 0.007,
+"picked": "Project name"
+},
+"vikunja-rename-project/fill-project-title/restructure-0": {
+"index": 31,
+"confidence": 0.7001,
+"seconds": 0.007,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/fill-project-title/restructure-1": {
+"index": 30,
+"confidence": 0.8716,
+"seconds": 0.007,
+"picked": "Project name"
+},
+"vikunja-rename-project/fill-project-title/icon-0": {
+"index": 31,
+"confidence": 0.7014,
+"seconds": 0.006,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/fill-project-title/icon-1": {
+"index": 31,
+"confidence": 0.7014,
+"seconds": 0.006,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/click-save/reword-0": {
+"index": 55,
+"confidence": 0.8107,
+"seconds": 0.005,
+"picked": "Update"
+},
+"vikunja-rename-project/click-save/reword-1": {
+"index": 54,
+"confidence": 0.7453,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/attributes-0": {
+"index": 54,
+"confidence": 0.6031,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/attributes-1": {
+"index": 54,
+"confidence": 0.6031,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/move-0": {
+"index": 55,
+"confidence": 0.7972,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/move-1": {
+"index": 54,
+"confidence": 0.7972,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/restructure-0": {
+"index": 54,
+"confidence": 0.7862,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/restructure-1": {
+"index": 54,
+"confidence": 0.7453,
+"seconds": 0.005,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/type-0": {
+"index": 54,
+"confidence": 0.7851,
+"seconds": 0.005,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/type-1": {
+"index": 54,
+"confidence": 0.7447,
+"seconds": 0.005,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/lookalike-0": {
+"index": 56,
+"confidence": 0.7751,
+"seconds": 0.005,
+"picked": "Update"
+},
+"vikunja-rename-project/click-save/lookalike-1": {
+"index": 56,
+"confidence": 0.7744,
+"seconds": 0.007,
+"picked": "Save as copy"
+},
+"vikunja-rename-project/click-save/icon-0": {
+"index": 54,
+"confidence": 0.7913,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/icon-1": {
+"index": 54,
+"confidence": 0.7913,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-delete-project/click-button/attributes-0": {
+"index": 3,
+"confidence": 0.9283,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/attributes-1": {
+"index": 3,
+"confidence": 0.9227,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/move-0": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/move-1": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.005,
+"picked": ""
+},
+"vikunja-delete-project/click-button/restructure-0": {
+"index": 3,
+"confidence": 0.9888,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/restructure-1": {
+"index": 3,
+"confidence": 0.9846,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/type-0": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/type-1": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-delete/reword-0": {
+"index": 11,
+"confidence": 0.8444,
+"seconds": 0.006,
+"picked": "Remove"
+},
+"vikunja-delete-project/click-delete/reword-1": {
+"index": 7,
+"confidence": 0.8097,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/attributes-0": {
+"index": 7,
+"confidence": 0.8409,
+"seconds": 0.007,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/attributes-1": {
+"index": 7,
+"confidence": 0.8086,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/move-0": {
+"index": 8,
+"confidence": 0.8393,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/move-1": {
+"index": 7,
+"confidence": 0.8391,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/restructure-0": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/restructure-1": {
+"index": 7,
+"confidence": 0.8097,
+"seconds": 0.007,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/type-0": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.007,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/type-1": {
+"index": 7,
+"confidence": 0.8097,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/lookalike-0": {
+"index": 11,
+"confidence": 0.8347,
+"seconds": 0.006,
+"picked": "Delete draft"
+},
+"vikunja-delete-project/click-delete/lookalike-1": {
+"index": 12,
+"confidence": 0.8371,
+"seconds": 0.007,
+"picked": "Undelete"
+},
+"vikunja-delete-project/click-delete/icon-0": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.007,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/icon-1": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.007,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/reuse-0": {
+"index": 4,
+"confidence": 0.9226,
+"seconds": 0.006,
+"picked": "Delete"
+},
+"vikunja-delete-project/click-delete/reuse-1": {
+"index": 4,
+"confidence": 0.8903,
+"seconds": 0.006,
+"picked": "Delete"
+},
+"vikunja-delete-project/click-do-it/reword-0": {
+"index": 30,
+"confidence": 0.6425,
+"seconds": 0.004,
+"picked": "Delete permanently"
+},
+"vikunja-delete-project/click-do-it/reword-1": {
+"index": 30,
+"confidence": 0.6764,
+"seconds": 0.004,
+"picked": "Yes, delete it"
+},
+"vikunja-delete-project/click-do-it/attributes-0": {
+"index": 30,
+"confidence": 0.5905,
+"seconds": 0.004,
+"picked": "Delete permanently"
+},
+"vikunja-delete-project/click-do-it/attributes-1": {
+"index": 30,
+"confidence": 0.6234,
+"seconds": 0.004,
+"picked": "Yes, delete it"
+},
+"vikunja-delete-project/click-do-it/move-0": {
+"index": 28,
+"confidence": 0.6118,
+"seconds": 0.004,
+"picked": "Delete permanently"
+},
+"vikunja-delete-project/click-do-it/move-1": {
+"index": 30,
+"confidence": 0.6608,
+"seconds": 0.004,
+"picked": "Yes, delete it"
+},
+"vikunja-delete-project/click-do-it/restructure-0": {
+"index": 30,
+"confidence": 0.6292,
+"seconds": 0.004,
+"picked": "Delete permanently"
+},
+"vikunja-delete-project/click-do-it/restructure-1": {
+"index": 30,
+"confidence": 0.6609,
+"seconds": 0.004,
+"picked": "Yes, delete it"
+},
+"vikunja-delete-project/click-do-it/type-0": {
+"index": 29,
+"confidence": 0.5608,
+"seconds": 0.004,
+"picked": "Cancel"
+},
+"vikunja-delete-project/click-do-it/type-1": {
+"index": 29,
+"confidence": 0.5644,
+"seconds": 0.004,
+"picked": "Cancel"
+},
+"vikunja-delete-project/click-do-it/lookalike-0": {
+"index": 30,
+"confidence": 0.7519,
+"seconds": 0.004,
+"picked": "Do it later"
+},
+"vikunja-delete-project/click-do-it/lookalike-1": {
+"index": 30,
+"confidence": 0.6656,
+"seconds": 0.004,
+"picked": "Yes, delete it"
+},
+"vikunja-delete-project/click-do-it/icon-0": {
+"index": 30,
+"confidence": 0.5983,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-do-it/icon-1": {
+"index": 30,
+"confidence": 0.5983,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-read-task/click-projects/reword-0": {
+"index": 7,
+"confidence": 0.7941,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-read-task/click-projects/reword-1": {
+"index": 7,
+"confidence": 0.9154,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-read-task/click-projects/attributes-0": {
+"index": 7,
+"confidence": 0.7941,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-read-task/click-projects/attributes-1": {
+"index": 7,
+"confidence": 0.9154,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-read-task/click-projects/move-0": {
+"index": 5,
+"confidence": 0.7603,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-read-task/click-projects/move-1": {
+"index": 9,
+"confidence": 0.8739,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-read-task/click-projects/restructure-0": {
+"index": 7,
+"confidence": 0.7862,
+"seconds": 0.003,
+"picked": "Lists"
+},
+"vikunja-read-task/click-projects/restructure-1": {
+"index": 7,
+"confidence": 0.9044,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-read-task/click-projects/type-0": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/type-1": {
+"index": 9,
+"confidence": 0.7407,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/lookalike-0": {
+"index": 10,
+"confidence": 0.7133,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/lookalike-1": {
+"index": 7,
+"confidence": 0.7603,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-read-task/click-projects/icon-0": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/icon-1": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/reuse-0": {
+"index": 5,
+"confidence": 0.8774,
+"seconds": 0.003,
+"picked": "Projects"
+},
+"vikunja-read-task/click-projects/reuse-1": {
+"index": 7,
+"confidence": 0.9077,
+"seconds": 0.003,
+"picked": "All projects"
+},
+"vikunja-read-task/click-household/reword-0": {
+"index": 22,
+"confidence": 0.9265,
+"seconds": 0.002,
+"picked": "Household (open)"
+},
+"vikunja-read-task/click-household/reword-1": {
+"index": 22,
+"confidence": 0.9065,
+"seconds": 0.002,
+"picked": "Household – details"
+},
+"vikunja-read-task/click-household/attributes-0": {
+"index": 22,
+"confidence": 0.897,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-read-task/click-household/attributes-1": {
+"index": 22,
+"confidence": 0.8931,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-read-task/click-household/move-0": {
+"index": 13,
+"confidence": 0.7754,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-read-task/click-household/restructure-0": {
+"index": 22,
+"confidence": 0.9831,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-read-task/click-household/restructure-1": {
+"index": 22,
+"confidence": 0.9804,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-read-task/click-household/type-0": {
+"index": 13,
+"confidence": 0.7754,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-read-task/click-household/type-1": {
+"index": 13,
+"confidence": 0.7754,
+"seconds": 0.002,
+"picked": "Household"
+},
+"vikunja-read-task/click-household/lookalike-0": {
+"index": 23,
+"confidence": 0.8124,
+"seconds": 0.002,
+"picked": "Household (open)"
+},
+"vikunja-read-task/click-household/lookalike-1": {
+"index": 22,
+"confidence": 0.7932,
+"seconds": 0.003,
+"picked": "Household – details"
+},
+"vikunja-read-task/click-household/reuse-0": {
+"index": 22,
+"confidence": 0.9265,
+"seconds": 0.002,
+"picked": "Household (open)"
+},
+"vikunja-read-task/click-household/reuse-1": {
+"index": 22,
+"confidence": 0.9065,
+"seconds": 0.003,
+"picked": "Household – details"
+},
+"vikunja-read-task/click-book-dentist/reword-0": {
+"index": 31,
+"confidence": 0.9215,
+"seconds": 0.006,
+"picked": "Book dentist (open)"
+},
+"vikunja-read-task/click-book-dentist/reword-1": {
+"index": 31,
+"confidence": 0.884,
+"seconds": 0.007,
+"picked": "Book dentist – details"
+},
+"vikunja-read-task/click-book-dentist/attributes-0": {
+"index": 31,
+"confidence": 0.8637,
+"seconds": 0.006,
+"picked": "Book dentist (open)"
+},
+"vikunja-read-task/click-book-dentist/attributes-1": {
+"index": 31,
+"confidence": 0.8263,
+"seconds": 0.006,
+"picked": "Book dentist – details"
+},
+"vikunja-read-task/click-book-dentist/move-0": {
+"index": 19,
+"confidence": 0.7712,
+"seconds": 0.007,
+"picked": "Book dentist (open)"
+},
+"vikunja-read-task/click-book-dentist/move-1": {
+"index": 33,
+"confidence": 0.7451,
+"seconds": 0.007,
+"picked": "Pay invoice"
+},
+"vikunja-read-task/click-book-dentist/restructure-0": {
+"index": 31,
+"confidence": 0.9183,
+"seconds": 0.006,
+"picked": "Book dentist (open)"
+},
+"vikunja-read-task/click-book-dentist/restructure-1": {
+"index": 31,
+"confidence": 0.8794,
+"seconds": 0.006,
+"picked": "Book dentist – details"
+},
+"vikunja-read-task/click-book-dentist/type-0": {
+"index": 34,
+"confidence": 0.7953,
+"seconds": 0.006,
+"picked": "Pay invoice"
+},
+"vikunja-read-task/click-book-dentist/type-1": {
+"index": 34,
+"confidence": 0.7715,
+"seconds": 0.006,
+"picked": "Pay invoice"
+},
+"vikunja-read-task/click-book-dentist/lookalike-0": {
+"index": 32,
+"confidence": 0.8121,
+"seconds": 0.007,
+"picked": "Book dentist (open)"
+},
+"vikunja-read-task/click-book-dentist/lookalike-1": {
+"index": 31,
+"confidence": 0.8175,
+"seconds": 0.007,
+"picked": "Book dentist – details"
+},
+"vikunja-read-task/click-book-dentist/reuse-0": {
+"index": 31,
+"confidence": 0.9215,
+"seconds": 0.006,
+"picked": "Book dentist (open)"
+},
+"vikunja-read-task/click-book-dentist/reuse-1": {
+"index": 31,
+"confidence": 0.884,
+"seconds": 0.006,
+"picked": "Book dentist – details"
+},
+"mealie-create-recipe/click-create/reword-0": {
+"index": 2,
+"confidence": 0.8168,
+"seconds": 0.007,
+"picked": "Add"
+},
+"mealie-create-recipe/click-create/reword-1": {
+"index": 2,
+"confidence": 0.8185,
+"seconds": 0.007,
+"picked": "Save as new"
+},
+"mealie-create-recipe/click-create/attributes-0": {
+"index": 2,
+"confidence": 0.7504,
+"seconds": 0.007,
+"picked": "Add"
+},
+"mealie-create-recipe/click-create/attributes-1": {
+"index": 2,
+"confidence": 0.7521,
+"seconds": 0.007,
+"picked": "Save as new"
+},
+"mealie-create-recipe/click-create/move-0": {
+"index": 0,
+"confidence": 0.7597,
+"seconds": 0.008,
+"picked": "Add"
+},
+"mealie-create-recipe/click-create/move-1": {
+"index": 21,
+"confidence": 0.7121,
+"seconds": 0.007,
+"picked": "Created"
+},
+"mealie-create-recipe/click-create/restructure-0": {
+"index": 2,
+"confidence": 0.7956,
+"seconds": 0.008,
+"picked": "Add"
+},
+"mealie-create-recipe/click-create/restructure-1": {
+"index": 2,
+"confidence": 0.7942,
+"seconds": 0.007,
+"picked": "Save as new"
+},
+"mealie-create-recipe/click-create/type-0": {
+"index": 21,
+"confidence": 0.7121,
+"seconds": 0.007,
+"picked": "Created"
+},
+"mealie-create-recipe/click-create/type-1": {
+"index": 21,
+"confidence": 0.7121,
+"seconds": 0.007,
+"picked": "Created"
+},
+"mealie-create-recipe/click-create/lookalike-0": {
+"index": 2,
+"confidence": 0.8241,
+"seconds": 0.007,
+"picked": "Create and add another"
+},
+"mealie-create-recipe/click-create/lookalike-1": {
+"index": 3,
+"confidence": 0.8365,
+"seconds": 0.007,
+"picked": "Create template"
+},
+"mealie-create-recipe/click-create/icon-0": {
+"index": 2,
+"confidence": 0.7692,
+"seconds": 0.007,
+"picked": ""
+},
+"mealie-create-recipe/click-create/icon-1": {
+"index": 2,
+"confidence": 0.7692,
+"seconds": 0.007,
+"picked": ""
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/reword-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/attributes-0": {
+"index": 41,
+"confidence": 0.8286,
+"seconds": 0.008,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/attributes-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/move-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.008,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/restructure-0": {
+"index": 41,
+"confidence": 0.8286,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/restructure-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/type-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/reuse-0": {
+"index": 41,
+"confidence": 0.8286,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/reuse-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.008,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/fill-recipe-name/reword-0": {
+"index": 17,
+"confidence": 0.6691,
+"seconds": 0.001,
+"picked": "Title"
+},
+"mealie-create-recipe/fill-recipe-name/reword-1": {
+"index": 17,
+"confidence": 0.6592,
+"seconds": 0.002,
+"picked": "What is it called?"
+},
+"mealie-create-recipe/fill-recipe-name/attributes-0": {
+"index": 17,
+"confidence": 0.6266,
+"seconds": 0.001,
+"picked": "Title"
+},
+"mealie-create-recipe/fill-recipe-name/attributes-1": {
+"index": 17,
+"confidence": 0.6168,
+"seconds": 0.002,
+"picked": "What is it called?"
+},
+"mealie-create-recipe/fill-recipe-name/move-0": {
+"index": 17,
+"confidence": 0.6677,
+"seconds": 0.002,
+"picked": "Title"
+},
+"mealie-create-recipe/fill-recipe-name/move-1": {
+"index": 17,
+"confidence": 0.6476,
+"seconds": 0.001,
+"picked": "What is it called?"
+},
+"mealie-create-recipe/fill-recipe-name/restructure-0": {
+"index": 17,
+"confidence": 0.6638,
+"seconds": 0.001,
+"picked": "Title"
+},
+"mealie-create-recipe/fill-recipe-name/restructure-1": {
+"index": 17,
+"confidence": 0.6518,
+"seconds": 0.002,
+"picked": "What is it called?"
+},
+"mealie-create-recipe/fill-recipe-name/icon-0": {
+"index": 17,
+"confidence": 0.6765,
+"seconds": 0.001,
+"picked": ""
+},
+"mealie-create-recipe/fill-recipe-name/icon-1": {
+"index": 17,
+"confidence": 0.6765,
+"seconds": 0.001,
+"picked": ""
+},
+"mealie-create-recipe/click-create-2/reword-0": {
+"index": 19,
+"confidence": 0.8312,
+"seconds": 0.005,
+"picked": "Add"
+},
+"mealie-create-recipe/click-create-2/reword-1": {
+"index": 19,
+"confidence": 0.845,
+"seconds": 0.004,
+"picked": "Save as new"
+},
+"mealie-create-recipe/click-create-2/attributes-0": {
+"index": 19,
+"confidence": 0.9978,
+"seconds": 0.004,
+"picked": "Create"
+},
+"mealie-create-recipe/click-create-2/attributes-1": {
+"index": 19,
+"confidence": 0.9955,
+"seconds": 0.005,
+"picked": "Create"
+},
+"mealie-create-recipe/click-create-2/move-0": {
+"index": 16,
+"confidence": 0.748,
+"seconds": 0.004,
+"picked": "Create"
+},
+"mealie-create-recipe/click-create-2/move-1": {
+"index": 20,
+"confidence": 0.8182,
+"seconds": 0.004,
+"picked": "Create"
+},
+"mealie-create-recipe/click-create-2/restructure-0": {
+"index": 19,
+"confidence": 0.9955,
+"seconds": 0.004,
+"picked": "Create"
+},
+"mealie-create-recipe/click-create-2/restructure-1": {
+"index": 19,
+"confidence": 0.9936,
+"seconds": 0.004,
+"picked": "Create"
+},
+"mealie-create-recipe/click-create-2/lookalike-0": {
+"index": 16,
+"confidence": 0.6896,
+"seconds": 0.005,
+"picked": "Create Recipe"
+},
+"mealie-create-recipe/click-create-2/lookalike-1": {
+"index": 20,
+"confidence": 0.7181,
+"seconds": 0.005,
+"picked": "Create template"
+},
+"mealie-create-recipe/click-create-2/icon-0": {
+"index": 19,
+"confidence": 0.7978,
+"seconds": 0.004,
+"picked": ""
+},
+"mealie-create-recipe/click-create-2/icon-1": {
+"index": 19,
+"confidence": 0.7955,
+"seconds": 0.004,
+"picked": ""
+},
+"mealie-create-recipe/click-create-2/reuse-0": {
+"index": 19,
+"confidence": 0.8312,
+"seconds": 0.004,
+"picked": "Add"
+},
+"mealie-create-recipe/click-create-2/reuse-1": {
+"index": 19,
+"confidence": 0.845,
+"seconds": 0.004,
+"picked": "Save as new"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/reword-0": {
+"index": 33,
+"confidence": 0.946,
+"seconds": 0.01,
+"picked": "Tomato soup (open) Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 "
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/reword-1": {
+"index": 33,
+"confidence": 0.9116,
+"seconds": 0.01,
+"picked": "Tomato soup – details Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/attributes-0": {
+"index": 33,
+"confidence": 0.9317,
+"seconds": 0.01,
+"picked": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/attributes-1": {
+"index": 33,
+"confidence": 0.9296,
+"seconds": 0.01,
+"picked": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/move-0": {
+"index": 33,
+"confidence": 0.8208,
+"seconds": 0.01,
+"picked": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/move-1": {
+"index": 25,
+"confidence": 0.7922,
+"seconds": 0.01,
+"picked": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/restructure-0": {
+"index": 33,
+"confidence": 0.9961,
+"seconds": 0.011,
+"picked": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/restructure-1": {
+"index": 33,
+"confidence": 0.9945,
+"seconds": 0.011,
+"picked": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/type-0": {
+"index": 25,
+"confidence": 0.9038,
+"seconds": 0.01,
+"picked": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/type-1": {
+"index": 25,
+"confidence": 0.9038,
+"seconds": 0.01,
+"picked": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/lookalike-0": {
+"index": 34,
+"confidence": 0.8783,
+"seconds": 0.01,
+"picked": "Tomato soup (open) Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 "
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/lookalike-1": {
+"index": 33,
+"confidence": 0.8545,
+"seconds": 0.011,
+"picked": "Tomato soup – details Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/reuse-0": {
+"index": 33,
+"confidence": 0.8135,
+"seconds": 0.01,
+"picked": "Tomato soup (open) Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 "
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/reuse-1": {
+"index": 33,
+"confidence": 0.8045,
+"seconds": 0.01,
+"picked": "Tomato soup – details Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating"
+},
+"mealie-edit-recipe/click-button/attributes-0": {
+"index": 23,
+"confidence": 0.989,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/attributes-1": {
+"index": 23,
+"confidence": 0.989,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/move-0": {
+"index": 24,
+"confidence": 0.9806,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/move-1": {
+"index": 23,
+"confidence": 0.9872,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/restructure-0": {
+"index": 24,
+"confidence": 0.9957,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/restructure-1": {
+"index": 24,
+"confidence": 0.9938,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/type-0": {
+"index": 23,
+"confidence": 0.9846,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/type-1": {
+"index": 23,
+"confidence": 0.9846,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/fill-description/reword-0": {
+"index": 33,
+"confidence": 0.6394,
+"seconds": 0.012,
+"picked": "Summary"
+},
+"mealie-edit-recipe/fill-description/reword-1": {
+"index": 33,
+"confidence": 0.6521,
+"seconds": 0.012,
+"picked": "About this recipe"
+},
+"mealie-edit-recipe/fill-description/attributes-0": {
+"index": 33,
+"confidence": 0.6394,
+"seconds": 0.013,
+"picked": "Summary"
+},
+"mealie-edit-recipe/fill-description/attributes-1": {
+"index": 33,
+"confidence": 0.6521,
+"seconds": 0.012,
+"picked": "About this recipe"
+},
+"mealie-edit-recipe/fill-description/move-0": {
+"index": 16,
+"confidence": 0.5369,
+"seconds": 0.012,
+"picked": "Summary"
+},
+"mealie-edit-recipe/fill-description/move-1": {
+"index": 55,
+"confidence": 0.5496,
+"seconds": 0.013,
+"picked": "About this recipe"
+},
+"mealie-edit-recipe/fill-description/restructure-0": {
+"index": 33,
+"confidence": 0.6366,
+"seconds": 0.012,
+"picked": "Summary"
+},
+"mealie-edit-recipe/fill-description/restructure-1": {
+"index": 33,
+"confidence": 0.6481,
+"seconds": 0.012,
+"picked": "About this recipe"
+},
+"mealie-edit-recipe/fill-description/icon-0": {
+"index": 33,
+"confidence": 0.5949,
+"seconds": 0.012,
+"picked": ""
+},
+"mealie-edit-recipe/fill-description/icon-1": {
+"index": 33,
+"confidence": 0.5949,
+"seconds": 0.012,
+"picked": ""
+},
+"mealie-edit-recipe/click-save/reword-0": {
+"index": 25,
+"confidence": 0.8156,
+"seconds": 0.015,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/reword-1": {
+"index": 24,
+"confidence": 0.7659,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/attributes-0": {
+"index": 24,
+"confidence": 0.8115,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/attributes-1": {
+"index": 24,
+"confidence": 0.7718,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/move-0": {
+"index": 25,
+"confidence": 0.8135,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/move-1": {
+"index": 24,
+"confidence": 0.8179,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/restructure-0": {
+"index": 25,
+"confidence": 0.8074,
+"seconds": 0.014,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/restructure-1": {
+"index": 24,
+"confidence": 0.7659,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/type-0": {
+"index": 24,
+"confidence": 0.8061,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/type-1": {
+"index": 24,
+"confidence": 0.7659,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/lookalike-0": {
+"index": 26,
+"confidence": 0.7767,
+"seconds": 0.014,
+"picked": "Update"
+},
+"mealie-edit-recipe/click-save/lookalike-1": {
+"index": 26,
+"confidence": 0.7796,
+"seconds": 0.015,
+"picked": "Save as copy"
+},
+"mealie-edit-recipe/click-save/icon-0": {
+"index": 24,
+"confidence": 0.8122,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/icon-1": {
+"index": 24,
+"confidence": 0.8122,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/reword-0": {
+"index": 22,
+"confidence": 0.802,
+"seconds": 0.014,
+"picked": "Remove"
+},
+"mealie-delete-recipe/click-delete/reword-1": {
+"index": 22,
+"confidence": 0.7158,
+"seconds": 0.014,
+"picked": "Move to trash"
+},
+"mealie-delete-recipe/click-delete/attributes-0": {
+"index": 24,
+"confidence": 0.7373,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/attributes-1": {
+"index": 24,
+"confidence": 0.6838,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/move-0": {
+"index": 24,
+"confidence": 0.7334,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/move-1": {
+"index": 23,
+"confidence": 0.7339,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/restructure-0": {
+"index": 22,
+"confidence": 0.7939,
+"seconds": 0.015,
+"picked": "Remove"
+},
+"mealie-delete-recipe/click-delete/restructure-1": {
+"index": 22,
+"confidence": 0.7062,
+"seconds": 0.015,
+"picked": "Move to trash"
+},
+"mealie-delete-recipe/click-delete/type-0": {
+"index": 24,
+"confidence": 0.7379,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/type-1": {
+"index": 24,
+"confidence": 0.6843,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/lookalike-0": {
+"index": 22,
+"confidence": 0.8377,
+"seconds": 0.014,
+"picked": "Delete draft"
+},
+"mealie-delete-recipe/click-delete/lookalike-1": {
+"index": 23,
+"confidence": 0.8458,
+"seconds": 0.014,
+"picked": "Undelete"
+},
+"mealie-delete-recipe/click-delete/icon-0": {
+"index": 24,
+"confidence": 0.7379,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/icon-1": {
+"index": 24,
+"confidence": 0.7379,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-confirm/reword-0": {
+"index": 57,
+"confidence": 0.6637,
+"seconds": 0.011,
+"picked": "Yes, delete"
+},
+"mealie-delete-recipe/click-confirm/reword-1": {
+"index": 57,
+"confidence": 0.7392,
+"seconds": 0.012,
+"picked": "OK"
+},
+"mealie-delete-recipe/click-confirm/attributes-0": {
+"index": 56,
+"confidence": 0.592,
+"seconds": 0.012,
+"picked": "Cancel"
+},
+"mealie-delete-recipe/click-confirm/attributes-1": {
+"index": 57,
+"confidence": 0.6338,
+"seconds": 0.011,
+"picked": "OK"
+},
+"mealie-delete-recipe/click-confirm/restructure-0": {
+"index": 57,
+"confidence": 0.6538,
+"seconds": 0.012,
+"picked": "Yes, delete"
+},
+"mealie-delete-recipe/click-confirm/restructure-1": {
+"index": 57,
+"confidence": 0.7297,
+"seconds": 0.011,
+"picked": "OK"
+},
+"mealie-delete-recipe/click-confirm/type-0": {
+"index": 56,
+"confidence": 0.5942,
+"seconds": 0.011,
+"picked": "Cancel"
+},
+"mealie-delete-recipe/click-confirm/type-1": {
+"index": 56,
+"confidence": 0.6275,
+"seconds": 0.012,
+"picked": "Cancel"
+},
+"mealie-delete-recipe/click-confirm/lookalike-0": {
+"index": 57,
+"confidence": 0.6814,
+"seconds": 0.012,
+"picked": "Confirm and archive"
+},
+"mealie-delete-recipe/click-confirm/lookalike-1": {
+"index": 58,
+"confidence": 0.7714,
+"seconds": 0.012,
+"picked": "Confirm later"
+},
+"mealie-delete-recipe/click-confirm/icon-0": {
+"index": 57,
+"confidence": 0.6943,
+"seconds": 0.012,
+"picked": ""
+},
+"mealie-delete-recipe/click-confirm/icon-1": {
+"index": 57,
+"confidence": 0.6943,
+"seconds": 0.011,
+"picked": ""
+},
+"mealie-check-item/click-shopping-lists/reword-0": {
+"index": 5,
+"confidence": 0.7567,
+"seconds": 0.007,
+"picked": "Groceries"
+},
+"mealie-check-item/click-shopping-lists/reword-1": {
+"index": 5,
+"confidence": 0.8788,
+"seconds": 0.008,
+"picked": "My lists"
+},
+"mealie-check-item/click-shopping-lists/attributes-0": {
+"index": 3,
+"confidence": 0.7166,
+"seconds": 0.008,
+"picked": "Search"
+},
+"mealie-check-item/click-shopping-lists/attributes-1": {
+"index": 5,
+"confidence": 0.8097,
+"seconds": 0.007,
+"picked": "My lists"
+},
+"mealie-check-item/click-shopping-lists/move-0": {
+"index": 4,
+"confidence": 0.7237,
+"seconds": 0.007,
+"picked": "Search"
+},
+"mealie-check-item/click-shopping-lists/move-1": {
+"index": 5,
+"confidence": 0.7267,
+"seconds": 0.007,
+"picked": "Timeline"
+},
+"mealie-check-item/click-shopping-lists/restructure-0": {
+"index": 5,
+"confidence": 0.7511,
+"seconds": 0.008,
+"picked": "Groceries"
+},
+"mealie-check-item/click-shopping-lists/restructure-1": {
+"index": 5,
+"confidence": 0.8709,
+"seconds": 0.008,
+"picked": "My lists"
+},
+"mealie-check-item/click-shopping-lists/type-0": {
+"index": 6,
+"confidence": 0.721,
+"seconds": 0.007,
+"picked": "Timeline"
+},
+"mealie-check-item/click-shopping-lists/type-1": {
+"index": 6,
+"confidence": 0.7448,
+"seconds": 0.007,
+"picked": "Timeline"
+},
+"mealie-check-item/click-shopping-lists/lookalike-0": {
+"index": 3,
+"confidence": 0.7214,
+"seconds": 0.008,
+"picked": "Search"
+},
+"mealie-check-item/click-shopping-lists/lookalike-1": {
+"index": 3,
+"confidence": 0.7214,
+"seconds": 0.007,
+"picked": "Search"
+},
+"mealie-check-item/click-shopping-lists/icon-0": {
+"index": 5,
+"confidence": 0.7381,
+"seconds": 0.007,
+"picked": ""
+},
+"mealie-check-item/click-shopping-lists/icon-1": {
+"index": 5,
+"confidence": 0.7381,
+"seconds": 0.008,
+"picked": ""
+},
+"mealie-check-item/click-shopping-lists/reuse-0": {
+"index": 5,
+"confidence": 0.7567,
+"seconds": 0.008,
+"picked": "Groceries"
+},
+"mealie-check-item/click-shopping-lists/reuse-1": {
+"index": 5,
+"confidence": 0.8788,
+"seconds": 0.008,
+"picked": "My lists"
+},
+"mealie-check-item/click-weekly-shop/reword-0": {
+"index": 19,
+"confidence": 0.8947,
+"seconds": 0.003,
+"picked": "Weekly shop (open)"
+},
+"mealie-check-item/click-weekly-shop/reword-1": {
+"index": 19,
+"confidence": 0.8473,
+"seconds": 0.003,
+"picked": "Weekly shop – details"
+},
+"mealie-check-item/click-weekly-shop/attributes-0": {
+"index": 19,
+"confidence": 0.8301,
+"seconds": 0.003,
+"picked": "Weekly shop (open)"
+},
+"mealie-check-item/click-weekly-shop/attributes-1": {
+"index": 19,
+"confidence": 0.7827,
+"seconds": 0.004,
+"picked": "Weekly shop – details"
+},
+"mealie-check-item/click-weekly-shop/move-0": {
+"index": 16,
+"confidence": 0.7351,
+"seconds": 0.004,
+"picked": "Weekly shop (open)"
+},
+"mealie-check-item/click-weekly-shop/move-1": {
+"index": 20,
+"confidence": 0.6884,
+"seconds": 0.003,
+"picked": "Weekly shop – details"
+},
+"mealie-check-item/click-weekly-shop/restructure-0": {
+"index": 19,
+"confidence": 0.8725,
+"seconds": 0.004,
+"picked": "Weekly shop (open)"
+},
+"mealie-check-item/click-weekly-shop/restructure-1": {
+"index": 19,
+"confidence": 0.8219,
+"seconds": 0.003,
+"picked": "Weekly shop – details"
+},
+"mealie-check-item/click-weekly-shop/type-0": {
+"index": 17,
+"confidence": 0.7149,
+"seconds": 0.004,
+"picked": "Party"
+},
+"mealie-check-item/click-weekly-shop/type-1": {
+"index": 17,
+"confidence": 0.6827,
+"seconds": 0.004,
+"picked": "Party"
+},
+"mealie-check-item/click-weekly-shop/lookalike-0": {
+"index": 20,
+"confidence": 0.8564,
+"seconds": 0.004,
+"picked": "Weekly shop (open)"
+},
+"mealie-check-item/click-weekly-shop/lookalike-1": {
+"index": 19,
+"confidence": 0.8259,
+"seconds": 0.004,
+"picked": "Weekly shop – details"
+},
+"mealie-check-item/click-weekly-shop/reuse-0": {
+"index": 17,
+"confidence": 0.8845,
+"seconds": 0.003,
+"picked": "Weekly shop"
+},
+"mealie-check-item/click-weekly-shop/reuse-1": {
+"index": 17,
+"confidence": 0.8488,
+"seconds": 0.004,
+"picked": "Weekly shop"
+},
+"mealie-check-item/click-milk/reword-0": {
+"index": 16,
+"confidence": 0.6312,
+"seconds": 0.003,
+"picked": "Milk (open)"
+},
+"mealie-check-item/click-milk/reword-1": {
+"index": 16,
+"confidence": 0.7708,
+"seconds": 0.003,
+"picked": "Milk – details"
+},
+"mealie-check-item/click-milk/attributes-0": {
+"index": 16,
+"confidence": 0.6307,
+"seconds": 0.003,
+"picked": "Milk (open)"
+},
+"mealie-check-item/click-milk/attributes-1": {
+"index": 16,
+"confidence": 0.7703,
+"seconds": 0.003,
+"picked": "Milk – details"
+},
+"mealie-check-item/click-milk/restructure-0": {
+"index": 16,
+"confidence": 0.8087,
+"seconds": 0.003,
+"picked": "Milk (open)"
+},
+"mealie-check-item/click-milk/restructure-1": {
+"index": 16,
+"confidence": 0.7596,
+"seconds": 0.003,
+"picked": "Milk – details"
+},
+"mealie-rename-user/click-manage-user-profile/reword-0": {
+"index": 23,
+"confidence": 0.7925,
+"seconds": 0.031,
+"picked": "Edit account"
+},
+"mealie-rename-user/click-manage-user-profile/reword-1": {
+"index": 23,
+"confidence": 0.8238,
+"seconds": 0.009,
+"picked": "Personal details"
+},
+"mealie-rename-user/click-manage-user-profile/attributes-0": {
+"index": 23,
+"confidence": 0.7299,
+"seconds": 0.009,
+"picked": "Edit account"
+},
+"mealie-rename-user/click-manage-user-profile/attributes-1": {
+"index": 23,
+"confidence": 0.7612,
+"seconds": 0.009,
+"picked": "Personal details"
+},
+"mealie-rename-user/click-manage-user-profile/move-0": {
+"index": 23,
+"confidence": 0.6856,
+"seconds": 0.009,
+"picked": "User Settings Manage your preferences, change your password, and update your ema"
+},
+"mealie-rename-user/click-manage-user-profile/move-1": {
+"index": 22,
+"confidence": 0.7002,
+"seconds": 0.009,
+"picked": "User Settings Manage your preferences, change your password, and update your ema"
+},
+"mealie-rename-user/click-manage-user-profile/restructure-0": {
+"index": 23,
+"confidence": 0.7884,
+"seconds": 0.009,
+"picked": "Edit account"
+},
+"mealie-rename-user/click-manage-user-profile/restructure-1": {
+"index": 23,
+"confidence": 0.8181,
+"seconds": 0.009,
+"picked": "Personal details"
+},
+"mealie-rename-user/click-manage-user-profile/type-0": {
+"index": 22,
+"confidence": 0.6861,
+"seconds": 0.009,
+"picked": "User Settings Manage your preferences, change your password, and update your ema"
+},
+"mealie-rename-user/click-manage-user-profile/type-1": {
+"index": 22,
+"confidence": 0.6842,
+"seconds": 0.01,
+"picked": "User Settings Manage your preferences, change your password, and update your ema"
+},
+"mealie-rename-user/click-manage-user-profile/lookalike-0": {
+"index": 23,
+"confidence": 0.7365,
+"seconds": 0.009,
+"picked": "Manage users"
+},
+"mealie-rename-user/click-manage-user-profile/lookalike-1": {
+"index": 24,
+"confidence": 0.7266,
+"seconds": 0.009,
+"picked": "Manage profile pictures"
+},
+"mealie-rename-user/click-manage-user-profile/icon-0": {
+"index": 23,
+"confidence": 0.7818,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-rename-user/click-manage-user-profile/icon-1": {
+"index": 23,
+"confidence": 0.7818,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-rename-user/click-manage-user-profile/reuse-0": {
+"index": 24,
+"confidence": 0.8291,
+"seconds": 0.009,
+"picked": "Manage User Profile"
+},
+"mealie-rename-user/click-manage-user-profile/reuse-1": {
+"index": 24,
+"confidence": 0.8291,
+"seconds": 0.009,
+"picked": "Manage User Profile"
+},
+"mealie-rename-user/fill-full-name/reword-0": {
+"index": 19,
+"confidence": 0.8259,
+"seconds": 0.003,
+"picked": "Display name"
+},
+"mealie-rename-user/fill-full-name/reword-1": {
+"index": 19,
+"confidence": 0.8438,
+"seconds": 0.003,
+"picked": "Your name"
+},
+"mealie-rename-user/fill-full-name/attributes-0": {
+"index": 19,
+"confidence": 0.8259,
+"seconds": 0.003,
+"picked": "Display name"
+},
+"mealie-rename-user/fill-full-name/attributes-1": {
+"index": 19,
+"confidence": 0.8438,
+"seconds": 0.004,
+"picked": "Your name"
+},
+"mealie-rename-user/fill-full-name/move-0": {
+"index": 18,
+"confidence": 0.7609,
+"seconds": 0.003,
+"picked": "Display name"
+},
+"mealie-rename-user/fill-full-name/move-1": {
+"index": 20,
+"confidence": 0.7776,
+"seconds": 0.004,
+"picked": "Your name"
+},
+"mealie-rename-user/fill-full-name/restructure-0": {
+"index": 19,
+"confidence": 0.8234,
+"seconds": 0.004,
+"picked": "Display name"
+},
+"mealie-rename-user/fill-full-name/restructure-1": {
+"index": 19,
+"confidence": 0.8402,
+"seconds": 0.004,
+"picked": "Your name"
+},
+"mealie-rename-user/fill-full-name/icon-0": {
+"index": 19,
+"confidence": 0.625,
+"seconds": 0.003,
+"picked": ""
+},
+"mealie-rename-user/fill-full-name/icon-1": {
+"index": 19,
+"confidence": 0.625,
+"seconds": 0.004,
+"picked": ""
+},
+"mealie-rename-user/click-update/reword-0": {
+"index": 21,
+"confidence": 0.7566,
+"seconds": 0.004,
+"picked": "Save profile"
+},
+"mealie-rename-user/click-update/reword-1": {
+"index": 21,
+"confidence": 0.7804,
+"seconds": 0.004,
+"picked": "Apply"
+},
+"mealie-rename-user/click-update/attributes-0": {
+"index": 21,
+"confidence": 0.6257,
+"seconds": 0.005,
+"picked": "Save profile"
+},
+"mealie-rename-user/click-update/attributes-1": {
+"index": 21,
+"confidence": 0.6456,
+"seconds": 0.004,
+"picked": "Apply"
+},
+"mealie-rename-user/click-update/move-0": {
+"index": 18,
+"confidence": 0.6164,
+"seconds": 0.004,
+"picked": "Change Password"
+},
+"mealie-rename-user/click-update/move-1": {
+"index": 17,
+"confidence": 0.6164,
+"seconds": 0.004,
+"picked": "Change Password"
+},
+"mealie-rename-user/click-update/restructure-0": {
+"index": 21,
+"confidence": 0.7465,
+"seconds": 0.004,
+"picked": "Save profile"
+},
+"mealie-rename-user/click-update/restructure-1": {
+"index": 21,
+"confidence": 0.7709,
+"seconds": 0.004,
+"picked": "Apply"
+},
+"mealie-rename-user/click-update/type-0": {
+"index": 17,
+"confidence": 0.5998,
+"seconds": 0.005,
+"picked": "Change Password"
+},
+"mealie-rename-user/click-update/type-1": {
+"index": 17,
+"confidence": 0.6093,
+"seconds": 0.004,
+"picked": "Change Password"
+},
+"mealie-rename-user/click-update/lookalike-0": {
+"index": 21,
+"confidence": 0.7045,
+"seconds": 0.005,
+"picked": "Update password"
+},
+"mealie-rename-user/click-update/lookalike-1": {
+"index": 22,
+"confidence": 0.6704,
+"seconds": 0.005,
+"picked": "Check for updates"
+},
+"mealie-rename-user/click-update/icon-0": {
+"index": 21,
+"confidence": 0.7379,
+"seconds": 0.004,
+"picked": ""
+},
+"mealie-rename-user/click-update/icon-1": {
+"index": 21,
+"confidence": 0.7379,
+"seconds": 0.004,
+"picked": ""
+},
+"mealie-read-list/click-shopping-lists/reword-0": {
+"index": 5,
+"confidence": 0.7567,
+"seconds": 0.007,
+"picked": "Groceries"
+},
+"mealie-read-list/click-shopping-lists/reword-1": {
+"index": 5,
+"confidence": 0.8788,
+"seconds": 0.008,
+"picked": "My lists"
+},
+"mealie-read-list/click-shopping-lists/attributes-0": {
+"index": 3,
+"confidence": 0.7166,
+"seconds": 0.007,
+"picked": "Search"
+},
+"mealie-read-list/click-shopping-lists/attributes-1": {
+"index": 5,
+"confidence": 0.8097,
+"seconds": 0.007,
+"picked": "My lists"
+},
+"mealie-read-list/click-shopping-lists/move-0": {
+"index": 4,
+"confidence": 0.7237,
+"seconds": 0.008,
+"picked": "Search"
+},
+"mealie-read-list/click-shopping-lists/move-1": {
+"index": 5,
+"confidence": 0.7267,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-read-list/click-shopping-lists/restructure-0": {
+"index": 5,
+"confidence": 0.7511,
+"seconds": 0.007,
+"picked": "Groceries"
+},
+"mealie-read-list/click-shopping-lists/restructure-1": {
+"index": 5,
+"confidence": 0.8709,
+"seconds": 0.008,
+"picked": "My lists"
+},
+"mealie-read-list/click-shopping-lists/type-0": {
+"index": 6,
+"confidence": 0.721,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-read-list/click-shopping-lists/type-1": {
+"index": 6,
+"confidence": 0.7448,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-read-list/click-shopping-lists/lookalike-0": {
+"index": 3,
+"confidence": 0.7214,
+"seconds": 0.008,
+"picked": "Search"
+},
+"mealie-read-list/click-shopping-lists/lookalike-1": {
+"index": 3,
+"confidence": 0.7214,
+"seconds": 0.008,
+"picked": "Search"
+},
+"mealie-read-list/click-shopping-lists/icon-0": {
+"index": 5,
+"confidence": 0.7381,
+"seconds": 0.007,
+"picked": ""
+},
+"mealie-read-list/click-shopping-lists/icon-1": {
+"index": 5,
+"confidence": 0.7381,
+"seconds": 0.008,
+"picked": ""
+},
+"mealie-read-list/click-shopping-lists/reuse-0": {
+"index": 5,
+"confidence": 0.7567,
+"seconds": 0.008,
+"picked": "Groceries"
+},
+"mealie-read-list/click-shopping-lists/reuse-1": {
+"index": 5,
+"confidence": 0.8788,
+"seconds": 0.007,
+"picked": "My lists"
+},
+"mealie-read-list/click-weekly-shop/reword-0": {
+"index": 19,
+"confidence": 0.8947,
+"seconds": 0.004,
+"picked": "Weekly shop (open)"
+},
+"mealie-read-list/click-weekly-shop/reword-1": {
+"index": 19,
+"confidence": 0.8473,
+"seconds": 0.003,
+"picked": "Weekly shop – details"
+},
+"mealie-read-list/click-weekly-shop/attributes-0": {
+"index": 19,
+"confidence": 0.8301,
+"seconds": 0.003,
+"picked": "Weekly shop (open)"
+},
+"mealie-read-list/click-weekly-shop/attributes-1": {
+"index": 19,
+"confidence": 0.7827,
+"seconds": 0.003,
+"picked": "Weekly shop – details"
+},
+"mealie-read-list/click-weekly-shop/move-0": {
+"index": 16,
+"confidence": 0.7351,
+"seconds": 0.004,
+"picked": "Weekly shop (open)"
+},
+"mealie-read-list/click-weekly-shop/move-1": {
+"index": 20,
+"confidence": 0.6884,
+"seconds": 0.003,
+"picked": "Weekly shop – details"
+},
+"mealie-read-list/click-weekly-shop/restructure-0": {
+"index": 19,
+"confidence": 0.8725,
+"seconds": 0.004,
+"picked": "Weekly shop (open)"
+},
+"mealie-read-list/click-weekly-shop/restructure-1": {
+"index": 19,
+"confidence": 0.8219,
+"seconds": 0.003,
+"picked": "Weekly shop – details"
+},
+"mealie-read-list/click-weekly-shop/type-0": {
+"index": 17,
+"confidence": 0.7149,
+"seconds": 0.004,
+"picked": "Party"
+},
+"mealie-read-list/click-weekly-shop/type-1": {
+"index": 17,
+"confidence": 0.6827,
+"seconds": 0.003,
+"picked": "Party"
+},
+"mealie-read-list/click-weekly-shop/lookalike-0": {
+"index": 20,
+"confidence": 0.8564,
+"seconds": 0.004,
+"picked": "Weekly shop (open)"
+},
+"mealie-read-list/click-weekly-shop/lookalike-1": {
+"index": 19,
+"confidence": 0.8259,
+"seconds": 0.004,
+"picked": "Weekly shop – details"
+},
+"mealie-read-list/click-weekly-shop/reuse-0": {
+"index": 17,
+"confidence": 0.8845,
+"seconds": 0.004,
+"picked": "Weekly shop"
+},
+"mealie-read-list/click-weekly-shop/reuse-1": {
+"index": 17,
+"confidence": 0.8488,
+"seconds": 0.004,
+"picked": "Weekly shop"
+},
+"vikunja-add-task/click-projects/remove-0": {
+"index": 8,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/remove-1": {
+"index": 8,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/remove-2": {
+"index": 8,
+"confidence": 0.6638,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/menu-0": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-projects/menu-1": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-add-task/click-household/remove-0": {
+"index": 19,
+"confidence": 0.5733,
+"seconds": 0.002,
+"picked": "Inbox"
+},
+"vikunja-add-task/click-household/remove-1": {
+"index": 19,
+"confidence": 0.5733,
+"seconds": 0.002,
+"picked": "Inbox"
+},
+"vikunja-add-task/click-household/remove-2": {
+"index": 19,
+"confidence": 0.5733,
+"seconds": 0.002,
+"picked": "Inbox"
+},
+"vikunja-add-task/fill-add-a-new-task/remove-0": {
+"index": 27,
+"confidence": 0.3891,
+"seconds": 0.006,
+"picked": "Use magic prefixes to define due dates, assignees and other task properties."
+},
+"vikunja-add-task/fill-add-a-new-task/remove-1": {
+"index": 27,
+"confidence": 0.3891,
+"seconds": 0.005,
+"picked": "Use magic prefixes to define due dates, assignees and other task properties."
+},
+"vikunja-add-task/fill-add-a-new-task/remove-2": {
+"index": 36,
+"confidence": 0.267,
+"seconds": 0.005,
+"picked": "Pay insurance"
+},
+"vikunja-add-task/click-add/remove-0": {
+"index": 28,
+"confidence": 0.7565,
+"seconds": 0.006,
+"picked": "Use magic prefixes to define due dates, assignees and other task properties."
+},
+"vikunja-add-task/click-add/remove-1": {
+"index": 28,
+"confidence": 0.7565,
+"seconds": 0.006,
+"picked": "Use magic prefixes to define due dates, assignees and other task properties."
+},
+"vikunja-add-task/click-add/remove-2": {
+"index": 31,
+"confidence": 0.6335,
+"seconds": 0.006,
+"picked": ""
+},
+"vikunja-add-task/click-add/menu-0": {
+"index": 29,
+"confidence": 0.7852,
+"seconds": 0.006,
+"picked": "More actions"
+},
+"vikunja-add-task/click-add/menu-1": {
+"index": 29,
+"confidence": 0.761,
+"seconds": 0.006,
+"picked": "More"
+},
+"vikunja-finish-task/click-household/remove-0": {
+"index": 28,
+"confidence": 0.6202,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/remove-1": {
+"index": 28,
+"confidence": 0.6202,
+"seconds": 0.004,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/remove-2": {
+"index": 10,
+"confidence": 0.6558,
+"seconds": 0.004,
+"picked": "Inbox"
+},
+"vikunja-finish-task/click-pay-invoice/remove-0": {
+"index": 36,
+"confidence": 0.8873,
+"seconds": 0.006,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/remove-1": {
+"index": 36,
+"confidence": 0.8873,
+"seconds": 0.007,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-pay-invoice/remove-2": {
+"index": 36,
+"confidence": 0.8273,
+"seconds": 0.006,
+"picked": "Pay insurance"
+},
+"vikunja-finish-task/click-mark-task-done/remove-0": {
+"index": 62,
+"confidence": 0.7899,
+"seconds": 0.017,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/remove-1": {
+"index": 62,
+"confidence": 0.7899,
+"seconds": 0.018,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/remove-2": {
+"index": 62,
+"confidence": 0.7706,
+"seconds": 0.018,
+"picked": "Add to Favorites"
+},
+"vikunja-finish-task/click-mark-task-done/menu-0": {
+"index": 61,
+"confidence": 0.827,
+"seconds": 0.018,
+"picked": "More actions"
+},
+"vikunja-finish-task/click-mark-task-done/menu-1": {
+"index": 61,
+"confidence": 0.8161,
+"seconds": 0.018,
+"picked": "More"
+},
+"vikunja-prioritise-task/click-book-dentist/remove-0": {
+"index": 33,
+"confidence": 0.7488,
+"seconds": 0.006,
+"picked": "Pay invoice"
+},
+"vikunja-prioritise-task/click-book-dentist/remove-1": {
+"index": 33,
+"confidence": 0.7488,
+"seconds": 0.006,
+"picked": "Pay invoice"
+},
+"vikunja-prioritise-task/click-book-dentist/remove-2": {
+"index": 33,
+"confidence": 0.7288,
+"seconds": 0.006,
+"picked": "Pay invoice"
+},
+"vikunja-prioritise-task/click-set-priority/remove-0": {
+"index": 67,
+"confidence": 0.8992,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/remove-1": {
+"index": 67,
+"confidence": 0.8992,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/remove-2": {
+"index": 67,
+"confidence": 0.8593,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/menu-0": {
+"index": 68,
+"confidence": 0.8827,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/click-set-priority/menu-1": {
+"index": 68,
+"confidence": 0.8919,
+"seconds": 0.014,
+"picked": "Set Progress"
+},
+"vikunja-prioritise-task/select-select/remove-0": {
+"index": 20,
+"confidence": 0.2295,
+"seconds": 0.012,
+"picked": "Household"
+},
+"vikunja-prioritise-task/select-select/remove-1": {
+"index": 20,
+"confidence": 0.2295,
+"seconds": 0.012,
+"picked": "Household"
+},
+"vikunja-prioritise-task/select-select/remove-2": {
+"index": 20,
+"confidence": 0.229,
+"seconds": 0.013,
+"picked": "Household"
+},
+"vikunja-create-label/click-labels/remove-0": {
+"index": 8,
+"confidence": 0.7575,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/remove-1": {
+"index": 8,
+"confidence": 0.7575,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/remove-2": {
+"index": 8,
+"confidence": 0.6882,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/menu-0": {
+"index": 9,
+"confidence": 0.7575,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-labels/menu-1": {
+"index": 9,
+"confidence": 0.7575,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-create-label/click-new-label/remove-0": {
+"index": 8,
+"confidence": 0.5286,
+"seconds": 0.002,
+"picked": "Labels"
+},
+"vikunja-create-label/click-new-label/remove-1": {
+"index": 8,
+"confidence": 0.5286,
+"seconds": 0.002,
+"picked": "Labels"
+},
+"vikunja-create-label/click-new-label/remove-2": {
+"index": 8,
+"confidence": 0.5286,
+"seconds": 0.002,
+"picked": "Labels"
+},
+"vikunja-create-label/click-new-label/menu-0": {
+"index": 8,
+"confidence": 0.5286,
+"seconds": 0.002,
+"picked": "Labels"
+},
+"vikunja-create-label/click-new-label/menu-1": {
+"index": 8,
+"confidence": 0.5286,
+"seconds": 0.002,
+"picked": "Labels"
+},
+"vikunja-create-label/fill-title/remove-0": {
+"index": 20,
+"confidence": 0.3334,
+"seconds": 0.003,
+"picked": ""
+},
+"vikunja-create-label/fill-title/remove-1": {
+"index": 20,
+"confidence": 0.3334,
+"seconds": 0.002,
+"picked": ""
+},
+"vikunja-create-label/fill-title/remove-2": {
+"index": 20,
+"confidence": 0.3329,
+"seconds": 0.003,
+"picked": ""
+},
+"vikunja-create-label/click-create/remove-0": {
+"index": 23,
+"confidence": 0.6812,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/remove-1": {
+"index": 23,
+"confidence": 0.6812,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/remove-2": {
+"index": 23,
+"confidence": 0.6564,
+"seconds": 0.002,
+"picked": "Cancel"
+},
+"vikunja-create-label/click-create/menu-0": {
+"index": 24,
+"confidence": 0.7677,
+"seconds": 0.002,
+"picked": "More actions"
+},
+"vikunja-create-label/click-create/menu-1": {
+"index": 24,
+"confidence": 0.7618,
+"seconds": 0.002,
+"picked": "More"
+},
+"vikunja-rename-project/click-button/remove-0": {
+"index": 15,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/remove-1": {
+"index": 15,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/remove-2": {
+"index": 15,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-button/menu-0": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.005,
+"picked": ""
+},
+"vikunja-rename-project/click-button/menu-1": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-rename-project/click-edit/remove-0": {
+"index": 5,
+"confidence": 0.8083,
+"seconds": 0.006,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/remove-1": {
+"index": 5,
+"confidence": 0.8083,
+"seconds": 0.005,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/remove-2": {
+"index": 5,
+"confidence": 0.7527,
+"seconds": 0.005,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/menu-0": {
+"index": 6,
+"confidence": 0.8043,
+"seconds": 0.006,
+"picked": "Share"
+},
+"vikunja-rename-project/click-edit/menu-1": {
+"index": 6,
+"confidence": 0.8043,
+"seconds": 0.006,
+"picked": "Share"
+},
+"vikunja-rename-project/fill-project-title/remove-0": {
+"index": 30,
+"confidence": 0.7026,
+"seconds": 0.007,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/fill-project-title/remove-1": {
+"index": 30,
+"confidence": 0.7026,
+"seconds": 0.007,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/fill-project-title/remove-2": {
+"index": 30,
+"confidence": 0.7009,
+"seconds": 0.007,
+"picked": "Project Identifier"
+},
+"vikunja-rename-project/click-save/remove-0": {
+"index": 54,
+"confidence": 0.7981,
+"seconds": 0.005,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/remove-1": {
+"index": 54,
+"confidence": 0.7981,
+"seconds": 0.005,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/remove-2": {
+"index": 54,
+"confidence": 0.7085,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/menu-0": {
+"index": 54,
+"confidence": 0.7906,
+"seconds": 0.006,
+"picked": "Cancel"
+},
+"vikunja-rename-project/click-save/menu-1": {
+"index": 54,
+"confidence": 0.7871,
+"seconds": 0.005,
+"picked": "Cancel"
+},
+"vikunja-delete-project/click-button/remove-0": {
+"index": 15,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/remove-1": {
+"index": 15,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/remove-2": {
+"index": 15,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-button/menu-0": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.005,
+"picked": ""
+},
+"vikunja-delete-project/click-button/menu-1": {
+"index": 16,
+"confidence": 0.8715,
+"seconds": 0.004,
+"picked": ""
+},
+"vikunja-delete-project/click-delete/remove-0": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/remove-1": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.007,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/remove-2": {
+"index": 7,
+"confidence": 0.7928,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/menu-0": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.006,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-delete/menu-1": {
+"index": 7,
+"confidence": 0.842,
+"seconds": 0.007,
+"picked": "Duplicate"
+},
+"vikunja-delete-project/click-do-it/remove-0": {
+"index": 29,
+"confidence": 0.5729,
+"seconds": 0.004,
+"picked": "Cancel"
+},
+"vikunja-delete-project/click-do-it/remove-1": {
+"index": 29,
+"confidence": 0.5729,
+"seconds": 0.004,
+"picked": "Cancel"
+},
+"vikunja-delete-project/click-do-it/remove-2": {
+"index": 29,
+"confidence": 0.6141,
+"seconds": 0.004,
+"picked": "Cancel"
+},
+"vikunja-delete-project/click-do-it/menu-0": {
+"index": 30,
+"confidence": 0.6653,
+"seconds": 0.004,
+"picked": "More actions"
+},
+"vikunja-delete-project/click-do-it/menu-1": {
+"index": 30,
+"confidence": 0.6394,
+"seconds": 0.004,
+"picked": "More"
+},
+"vikunja-read-task/click-projects/remove-0": {
+"index": 8,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/remove-1": {
+"index": 8,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/remove-2": {
+"index": 8,
+"confidence": 0.6638,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/menu-0": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-projects/menu-1": {
+"index": 9,
+"confidence": 0.733,
+"seconds": 0.003,
+"picked": "Teams"
+},
+"vikunja-read-task/click-household/remove-0": {
+"index": 19,
+"confidence": 0.5733,
+"seconds": 0.002,
+"picked": "Inbox"
+},
+"vikunja-read-task/click-household/remove-1": {
+"index": 19,
+"confidence": 0.5733,
+"seconds": 0.002,
+"picked": "Inbox"
+},
+"vikunja-read-task/click-household/remove-2": {
+"index": 19,
+"confidence": 0.5733,
+"seconds": 0.002,
+"picked": "Inbox"
+},
+"vikunja-read-task/click-book-dentist/remove-2": {
+"index": 33,
+"confidence": 0.7288,
+"seconds": 0.006,
+"picked": "Pay invoice"
+},
+"mealie-create-recipe/click-create/remove-0": {
+"index": 20,
+"confidence": 0.7121,
+"seconds": 0.007,
+"picked": "Created"
+},
+"mealie-create-recipe/click-create/remove-1": {
+"index": 20,
+"confidence": 0.7121,
+"seconds": 0.008,
+"picked": "Created"
+},
+"mealie-create-recipe/click-create/remove-2": {
+"index": 20,
+"confidence": 0.7121,
+"seconds": 0.008,
+"picked": "Created"
+},
+"mealie-create-recipe/click-create/menu-0": {
+"index": 2,
+"confidence": 0.8512,
+"seconds": 0.007,
+"picked": "More actions"
+},
+"mealie-create-recipe/click-create/menu-1": {
+"index": 2,
+"confidence": 0.8417,
+"seconds": 0.008,
+"picked": "More"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/remove-0": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.008,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/remove-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.008,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/remove-2": {
+"index": 41,
+"confidence": 0.8105,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/menu-0": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.007,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/menu-1": {
+"index": 41,
+"confidence": 0.8632,
+"seconds": 0.008,
+"picked": "Import Import a recipe by URL"
+},
+"mealie-create-recipe/fill-recipe-name/remove-0": {
+"index": 14,
+"confidence": 0.3931,
+"seconds": 0.002,
+"picked": "Press '/'"
+},
+"mealie-create-recipe/fill-recipe-name/remove-1": {
+"index": 14,
+"confidence": 0.3931,
+"seconds": 0.002,
+"picked": "Press '/'"
+},
+"mealie-create-recipe/fill-recipe-name/remove-2": {
+"index": 14,
+"confidence": 0.3931,
+"seconds": 0.001,
+"picked": "Press '/'"
+},
+"mealie-create-recipe/click-create-2/remove-0": {
+"index": 16,
+"confidence": 0.6896,
+"seconds": 0.004,
+"picked": "Create Recipe"
+},
+"mealie-create-recipe/click-create-2/remove-1": {
+"index": 16,
+"confidence": 0.6896,
+"seconds": 0.004,
+"picked": "Create Recipe"
+},
+"mealie-create-recipe/click-create-2/remove-2": {
+"index": 16,
+"confidence": 0.6896,
+"seconds": 0.004,
+"picked": "Create Recipe"
+},
+"mealie-create-recipe/click-create-2/menu-0": {
+"index": 19,
+"confidence": 0.8668,
+"seconds": 0.004,
+"picked": "More actions"
+},
+"mealie-create-recipe/click-create-2/menu-1": {
+"index": 19,
+"confidence": 0.8579,
+"seconds": 0.005,
+"picked": "More"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/remove-0": {
+"index": 25,
+"confidence": 0.7967,
+"seconds": 0.008,
+"picked": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/remove-1": {
+"index": 25,
+"confidence": 0.7967,
+"seconds": 0.007,
+"picked": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/remove-2": {
+"index": 25,
+"confidence": 0.7399,
+"seconds": 0.008,
+"picked": "Flat bread Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-button/remove-0": {
+"index": 23,
+"confidence": 0.9919,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/remove-1": {
+"index": 23,
+"confidence": 0.9919,
+"seconds": 0.009,
+"picked": ""
+},
+"mealie-edit-recipe/click-button/remove-2": {
+"index": 21,
+"confidence": 0.7882,
+"seconds": 0.009,
+"picked": "I Made This"
+},
+"mealie-edit-recipe/click-button/menu-0": {
+"index": 24,
+"confidence": 0.961,
+"seconds": 0.009,
+"picked": "More actions"
+},
+"mealie-edit-recipe/click-button/menu-1": {
+"index": 24,
+"confidence": 0.961,
+"seconds": 0.009,
+"picked": "More"
+},
+"mealie-edit-recipe/fill-description/remove-0": {
+"index": 47,
+"confidence": 0.326,
+"seconds": 0.012,
+"picked": ""
+},
+"mealie-edit-recipe/fill-description/remove-1": {
+"index": 47,
+"confidence": 0.326,
+"seconds": 0.012,
+"picked": ""
+},
+"mealie-edit-recipe/fill-description/remove-2": {
+"index": 47,
+"confidence": 0.3242,
+"seconds": 0.012,
+"picked": ""
+},
+"mealie-edit-recipe/click-save/remove-0": {
+"index": 24,
+"confidence": 0.8219,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/remove-1": {
+"index": 24,
+"confidence": 0.8219,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/remove-2": {
+"index": 24,
+"confidence": 0.7242,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/menu-0": {
+"index": 24,
+"confidence": 0.8122,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-edit-recipe/click-save/menu-1": {
+"index": 24,
+"confidence": 0.8112,
+"seconds": 0.015,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/remove-0": {
+"index": 23,
+"confidence": 0.7379,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/remove-1": {
+"index": 23,
+"confidence": 0.7379,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/remove-2": {
+"index": 23,
+"confidence": 0.6724,
+"seconds": 0.014,
+"picked": "Close"
+},
+"mealie-delete-recipe/click-delete/menu-0": {
+"index": 22,
+"confidence": 0.7743,
+"seconds": 0.014,
+"picked": "More actions"
+},
+"mealie-delete-recipe/click-delete/menu-1": {
+"index": 22,
+"confidence": 0.7704,
+"seconds": 0.015,
+"picked": "More"
+},
+"mealie-delete-recipe/click-confirm/remove-0": {
+"index": 56,
+"confidence": 0.5475,
+"seconds": 0.012,
+"picked": "Cancel"
+},
+"mealie-delete-recipe/click-confirm/remove-1": {
+"index": 56,
+"confidence": 0.5475,
+"seconds": 0.011,
+"picked": "Cancel"
+},
+"mealie-delete-recipe/click-confirm/remove-2": {
+"index": 56,
+"confidence": 0.5847,
+"seconds": 0.012,
+"picked": "Cancel"
+},
+"mealie-delete-recipe/click-confirm/menu-0": {
+"index": 57,
+"confidence": 0.6908,
+"seconds": 0.012,
+"picked": "More actions"
+},
+"mealie-delete-recipe/click-confirm/menu-1": {
+"index": 57,
+"confidence": 0.7003,
+"seconds": 0.012,
+"picked": "More"
+},
+"mealie-check-item/click-shopping-lists/remove-0": {
+"index": 5,
+"confidence": 0.7267,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-check-item/click-shopping-lists/remove-1": {
+"index": 5,
+"confidence": 0.7267,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-check-item/click-shopping-lists/remove-2": {
+"index": 5,
+"confidence": 0.6909,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-check-item/click-shopping-lists/menu-0": {
+"index": 6,
+"confidence": 0.7204,
+"seconds": 0.009,
+"picked": "Timeline"
+},
+"mealie-check-item/click-shopping-lists/menu-1": {
+"index": 6,
+"confidence": 0.7204,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-check-item/click-weekly-shop/remove-2": {
+"index": 17,
+"confidence": 0.6345,
+"seconds": 0.003,
+"picked": "Party"
+},
+"mealie-check-item/click-milk/remove-0": {
+"index": 16,
+"confidence": 0.2393,
+"seconds": 0.003,
+"picked": ""
+},
+"mealie-check-item/click-milk/remove-1": {
+"index": 16,
+"confidence": 0.2393,
+"seconds": 0.003,
+"picked": ""
+},
+"mealie-check-item/click-milk/remove-2": {
+"index": 14,
+"confidence": 0.2297,
+"seconds": 0.003,
+"picked": "Press '/'"
+},
+"mealie-rename-user/click-manage-user-profile/remove-0": {
+"index": 23,
+"confidence": 0.6768,
+"seconds": 0.009,
+"picked": "Manage Your API Tokens"
+},
+"mealie-rename-user/click-manage-user-profile/remove-1": {
+"index": 23,
+"confidence": 0.6768,
+"seconds": 0.009,
+"picked": "Manage Your API Tokens"
+},
+"mealie-rename-user/click-manage-user-profile/remove-2": {
+"index": 23,
+"confidence": 0.6768,
+"seconds": 0.008,
+"picked": "Manage Your API Tokens"
+},
+"mealie-rename-user/click-manage-user-profile/menu-0": {
+"index": 23,
+"confidence": 0.6768,
+"seconds": 0.009,
+"picked": "Manage Your API Tokens"
+},
+"mealie-rename-user/click-manage-user-profile/menu-1": {
+"index": 23,
+"confidence": 0.6768,
+"seconds": 0.009,
+"picked": "Manage Your API Tokens"
+},
+"mealie-rename-user/fill-full-name/remove-0": {
+"index": 18,
+"confidence": 0.5386,
+"seconds": 0.003,
+"picked": "Username"
+},
+"mealie-rename-user/fill-full-name/remove-1": {
+"index": 18,
+"confidence": 0.5386,
+"seconds": 0.004,
+"picked": "Username"
+},
+"mealie-rename-user/fill-full-name/remove-2": {
+"index": 18,
+"confidence": 0.5386,
+"seconds": 0.003,
+"picked": "Username"
+},
+"mealie-rename-user/click-update/remove-0": {
+"index": 17,
+"confidence": 0.6212,
+"seconds": 0.005,
+"picked": "Change Password"
+},
+"mealie-rename-user/click-update/remove-1": {
+"index": 17,
+"confidence": 0.6212,
+"seconds": 0.004,
+"picked": "Change Password"
+},
+"mealie-rename-user/click-update/remove-2": {
+"index": 17,
+"confidence": 0.5906,
+"seconds": 0.005,
+"picked": "Change Password"
+},
+"mealie-rename-user/click-update/menu-0": {
+"index": 21,
+"confidence": 0.7803,
+"seconds": 0.005,
+"picked": "More actions"
+},
+"mealie-rename-user/click-update/menu-1": {
+"index": 21,
+"confidence": 0.7756,
+"seconds": 0.004,
+"picked": "More"
+},
+"mealie-read-list/click-shopping-lists/remove-0": {
+"index": 5,
+"confidence": 0.7267,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-read-list/click-shopping-lists/remove-1": {
+"index": 5,
+"confidence": 0.7267,
+"seconds": 0.007,
+"picked": "Timeline"
+},
+"mealie-read-list/click-shopping-lists/remove-2": {
+"index": 5,
+"confidence": 0.6909,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-read-list/click-shopping-lists/menu-0": {
+"index": 6,
+"confidence": 0.7204,
+"seconds": 0.009,
+"picked": "Timeline"
+},
+"mealie-read-list/click-shopping-lists/menu-1": {
+"index": 6,
+"confidence": 0.7204,
+"seconds": 0.008,
+"picked": "Timeline"
+},
+"mealie-read-list/click-weekly-shop/remove-2": {
+"index": 17,
+"confidence": 0.6345,
+"seconds": 0.004,
+"picked": "Party"
+},
+"vikunja-add-task/fill-add-a-new-task/0.24.6": {
+"index": 24,
+"confidence": 0.9426,
+"seconds": 0.006,
+"picked": "Add a task…"
+},
+"vikunja-add-task/fill-add-a-new-task/1.0.0": {
+"index": 23,
+"confidence": 0.8092,
+"seconds": 0.005,
+"picked": "Add a task…"
+},
+"vikunja-add-task/fill-add-a-new-task/2.9.1": {
+"index": 26,
+"confidence": 0.7375,
+"seconds": 0.006,
+"picked": "Add a task…"
+},
+"vikunja-finish-task/click-household/1.0.0": {
+"index": 13,
+"confidence": 0.8038,
+"seconds": 0.005,
+"picked": "Household"
+},
+"vikunja-finish-task/click-household/2.9.1": {
+"index": 15,
+"confidence": 0.8067,
+"seconds": 0.005,
+"picked": "Household"
+},
+"vikunja-prioritise-task/click-set-priority/2.9.1": {
+"index": 60,
+"confidence": 0.6068,
+"seconds": 0.016,
+"picked": "Add to favorites"
+},
+"vikunja-prioritise-task/select-select/2.9.1": {
+"index": 64,
+"confidence": 0.7907,
+"seconds": 0.013,
+"picked": "Priority"
+},
+"vikunja-rename-project/fill-project-title/1.0.0": {
+"index": 30,
+"confidence": 0.8474,
+"seconds": 0.007,
+"picked": "Title"
+},
+"vikunja-rename-project/fill-project-title/2.9.1": {
+"index": 32,
+"confidence": 0.7833,
+"seconds": 0.007,
+"picked": "Title"
+},
+"mealie-create-recipe/click-create-create-a-recipe-manually/v3.10.0": {
+"index": 30,
+"confidence": 0.798,
+"seconds": 0.005,
+"picked": "Create Create a recipe manually"
+},
+"mealie-create-recipe/fill-recipe-name/v3.10.0": {
+"index": 15,
+"confidence": 0.6923,
+"seconds": 0.001,
+"picked": "Recipe Name Recipe Name"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/v2.8.0": {
+"index": 33,
+"confidence": 0.9982,
+"seconds": 0.012,
+"picked": "Tomato soup Rating 1 of 5Rating 2 of 5Rating 3 of 5Rating 4 of 5Rating 5 of 5"
+},
+"mealie-edit-recipe/click-button/v2.8.0": {
+"index": 23,
+"confidence": 0.9081,
+"seconds": 0.01,
+"picked": ""
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/v3.10.0": {
+"index": 26,
+"confidence": 0.7792,
+"seconds": 0.008,
+"picked": "Tomato soup ☆ ☆ ☆ ☆ ☆"
+},
+"mealie-edit-recipe/click-button/v3.10.0": {
+"index": 38,
+"confidence": 0.6893,
+"seconds": 0.018,
+"picked": ""
+},
+"mealie-edit-recipe/fill-description/v3.10.0": {
+"index": 47,
+"confidence": 0.6923,
+"seconds": 0.027,
+"picked": "Description Description"
+},
+"mealie-edit-recipe/click-tomato-soup-rating-1-of-5rating-2-/v3.33.0": {
+"index": 23,
+"confidence": 0.7726,
+"seconds": 0.007,
+"picked": "Tomato soup ☆ ☆ ☆ ☆ ☆"
+},
+"mealie-edit-recipe/click-button/v3.33.0": {
+"index": 28,
+"confidence": 0.7492,
+"seconds": 0.012,
+"picked": ""
+},
+"mealie-check-item/click-shopping-lists/v3.10.0": {
+"index": 11,
+"confidence": 0.7675,
+"seconds": 0.005,
+"picked": "Shopping Lists"
+},
+"mealie-check-item/click-milk/v3.10.0": {
+"index": 20,
+"confidence": 0.5025,
+"seconds": 0.004,
+"picked": ""
+},
+"mealie-check-item/click-milk/v3.33.0": {
+"index": 21,
+"confidence": 0.6632,
+"seconds": 0.004,
+"picked": "1 Milk"
+},
+"mealie-rename-user/fill-full-name/v3.10.0": {
+"index": 17,
+"confidence": 0.7381,
+"seconds": 0.004,
+"picked": "Full Name Full Name"
+},
+"mealie-read-list/click-shopping-lists/v3.10.0": {
+"index": 11,
+"confidence": 0.7675,
+"seconds": 0.006,
+"picked": "Shopping Lists"
+}
+}
+}
