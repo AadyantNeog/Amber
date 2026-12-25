@@ -299,7 +299,8 @@ At least 20% of the cases in sets A and C must have no correct element.
   - A case that cannot be run for one system is left out for all, and listed.
 - **What went wrong after the freeze.** The tag was not moved. Both results are published.
   1. The report crashed: a Vikunja task had its version-specific expected change in the slot for where a reading task ends. One word was added. No answer or judged run was affected.
-  2. The answer key for `vikunja-prioritise-task` did not allow for Vikunja rewriting an empty description about a second after a task is opened, which it also does on an unbroken app. The key was corrected and that workflow's 95 runs repeated with the stored answers. All 95 made the same choice and ended the same way; only the verdict changed. `python -m bench.unbroken` now checks every key at two speeds, and should have been run before the freeze.
+  2. The answer key for `vikunja-prioritise-task` did not allow for Vikunja rewriting an empty description about a second after a task is opened, which it also does on an unbroken app. The key was corrected and that workflow's 95 runs repeated with the stored answers. All 95 made the same choice and ended the same way; only the verdict changed. `python -m bench.unbroken` now checks every key at three speeds, and should have been run before the freeze.
+  3. Making the demo showed the same mistake in `vikunja-finish-task` and `vikunja-read-task`, but only when a task stays open for several seconds. No stored run was affected, so both tables are unchanged. The keys were corrected.
 
 ## 6. The matcher
 
@@ -361,7 +362,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **M3. Baselines** (done) | Rules, VLM and Stagehand without checks | Development-app results table |
 | **M4. Checks** (done) | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
 | **M5. Matcher** (done) | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
-| **M6. Final** (test, report and one-command rebuild done; demo video and write-up left) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
+| **M6. Final** (test, report, one-command rebuild and demo video done; write-up left) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
 
 **If time runs short, cut in this order:** the cross-encoder (keep the trees), set D, Gitea workflows. Never cut the judge, the no-correct-element cases or real upgrades.
 
@@ -388,7 +389,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 - H1-H3 are each marked supported, not supported or inconclusive on the test apps. **Done:** H1 supported, H2 inconclusive, H3 inconclusive as frozen and supported after correcting one answer key. (On the development apps all three were supported.)
 - The README opens with the result, then shows **where Amber fails**, with at least five real examples of false heals or missed repairs.
 - Limitations cover trial copies, test size, label quality and the four-app scope.
-- The demo video shows one repair saved and one wrong repair rejected.
+- The demo video shows one repair saved and one wrong repair rejected. **Done:** `docs/demo.webm`, made from real runs by `python -m bench.demo`.
 
 ## 12. Descriptions
 

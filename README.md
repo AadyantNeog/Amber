@@ -6,6 +6,10 @@ The aim is a measurement: how much each safeguard reduces wrong repairs, and how
 
 **In the final test, on two apps nothing was tuned on, Amber saved a wrong repair on 4% of steps broken by generated page changes, against 44% for Stagehand's self-healing and 34% for Amber without its checks. But on real app upgrades, the checks also refused about half of the correct repairs.**
 
+[![Amber saves one right repair, then catches a wrong one on a copy of the app](docs/demo.gif)](docs/demo.webm)
+
+*A real run on a real app, slowed down ([video, 2 minutes](docs/demo.webm)). It ends with the results below. `python -m bench.demo` makes it again.*
+
 ## Results (Vikunja and Mealie, one run, code frozen first)
 
 707 broken steps in 13 workflows, each broken by one generated page change. In 170 of them the right control is gone, so the correct move is to stop.
@@ -22,7 +26,7 @@ The aim is a measurement: how much each safeguard reduces wrong repairs, and how
 
 Brackets are 95% intervals, wide because there are only 13 workflows. "Wrong repairs saved" is a share of all 707 steps, "correct repairs" of the 537 that could be repaired. Every system uses the same small local VLM (qwen3.5:4b), so this is not Stagehand at its best with a large model.
 
-**Why there are two columns.** After the results were in, one of the 13 answer keys turned out to be wrong. Vikunja rewrites an empty description about a second after a task is opened, and the key called that damage. It happens with nothing broken and nothing repaired: 6 of 6 slow runs were judged wrong, 6 of 6 fast ones right. That mistake was behind 27 of Amber's 30 "wrong repairs". Only that workflow was run again, with the same stored answers, and every run made the same choice and ended the same way. The correction flatters Amber, so the frozen number stays first. All 18 workflows are now judged right on unbroken apps at both speeds (`python -m bench.unbroken`).
+**Why there are two columns.** After the results were in, one of the 13 answer keys turned out to be wrong. Vikunja rewrites an empty description about a second after a task is opened, and the key called that damage. It happens with nothing broken and nothing repaired: 6 of 6 slow runs were judged wrong, 6 of 6 fast ones right. That mistake was behind 27 of Amber's 30 "wrong repairs". Only that workflow was run again, with the same stored answers, and every run made the same choice and ended the same way. The correction flatters Amber, so the frozen number stays first. Making the demo later showed that two more keys had the same mistake, but only when a task stays open for several seconds. No stored run waited that long, so no result changed. All 18 workflows are now judged right on unbroken apps with 0, 1 and 8 seconds between steps (`python -m bench.unbroken`).
 
 **The three hypotheses**, with thresholds set in advance:
 

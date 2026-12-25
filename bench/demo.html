@@ -1,0 +1,63 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  :root { --back: #12161c; --panel: #1b212a; --line: #303946; --text: #eef1f5; --soft: #a3adba; --amber: #f7a928; --good: #43c98b; --bad: #ff7466; }
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1920px; height: 1080px; background: var(--back); color: var(--text); font: 28px/1.4 "Segoe UI", system-ui, sans-serif; overflow: hidden; }
+  #run { display: grid; grid-template-columns: 1280px 1fr; gap: 40px; padding: 36px 40px; height: 100%; }
+  h1 { font-size: 38px; line-height: 1.25; font-weight: 600; min-height: 96px; text-wrap: balance; }
+  #where { height: 52px; display: flex; align-items: center; gap: 14px; font-size: 26px; font-weight: 600; color: var(--soft); }
+  #where::before { content: ""; width: 16px; height: 16px; border-radius: 50%; background: var(--soft); }
+  .copy #where { color: var(--amber); } .copy #where::before { background: var(--amber); }
+  #app { position: relative; width: 1280px; height: 900px; border-radius: 6px; outline: 4px solid var(--line); overflow: hidden; background: var(--panel); }
+  .copy #app { outline: 4px dashed var(--amber); }
+  #app img { width: 1280px; height: 900px; display: block; }
+  .box { position: absolute; border: 5px solid var(--amber); border-radius: 8px; }
+  .box.good { border-color: var(--good); } .box.bad { border-color: var(--bad); }
+  #pointer { position: absolute; width: 44px; display: none; filter: drop-shadow(0 2px 3px #0008); }
+  aside { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+  ol { list-style: none; padding: 0; display: grid; gap: 8px; }
+  li { display: grid; grid-template-columns: 40px 1fr; padding: 8px 14px; border-radius: 8px; color: var(--soft); }
+  li.now { background: var(--panel); color: var(--text); } li.done { color: var(--text); }
+  li.done b { color: var(--good); } li.broken { background: #3a1f1f; color: var(--text); } li.broken b { color: var(--bad); }
+  #say { border-top: 2px solid var(--line); padding-top: 24px; }
+  #say strong { display: block; font-size: 36px; line-height: 1.25; font-weight: 600; margin-bottom: 12px; text-wrap: balance; }
+  #say.good strong { color: var(--good); } #say.bad strong { color: var(--bad); } #say.amber strong { color: var(--amber); }
+  #say p { white-space: pre-line; }
+  #card { display: none; height: 100%; padding: 0 200px; flex-direction: column; justify-content: center; gap: 36px; }
+  .card #card { display: flex; } .card #run { display: none; }
+  #card h2 { font-size: 72px; line-height: 1.12; font-weight: 600; text-wrap: balance; }
+  #card p { font-size: 36px; color: var(--soft); white-space: pre-line; max-width: 1400px; }
+  table { border-collapse: collapse; font-size: 38px; } td, th { text-align: left; padding: 16px 60px 16px 0; border-bottom: 2px solid var(--line); font-weight: 400; }
+  th { color: var(--soft); font-size: 30px; } td + td { font-variant-numeric: tabular-nums; } tr.us td { color: var(--amber); font-weight: 600; }
+</style>
+<body>
+<div id="run">
+  <main><div id="where"></div><div id="app"><img alt=""><div id="boxes"></div>
+    <svg id="pointer" viewBox="0 0 24 24"><path d="M4 2l15 12-7 1 4 7-3 1.5-4-7-5 5z" fill="#111" stroke="#fff" stroke-width="1.5"/></svg></div></main>
+  <aside><h1></h1><ol></ol><div id="say"><strong></strong><p></p></div></aside>
+</div>
+<div id="card"><h2></h2><p class="lead"></p><table></table><p class="foot"></p></div>
+<script>
+  const $ = (s) => document.querySelector(s);
+  const marks = { done: "✓", broken: "✕", now: "›", todo: "" };
+  const make = (tag, text, cls = "") => Object.assign(document.createElement(tag), { textContent: text, className: cls });
+  window.show = async (s) => {
+    document.body.className = s.card ? "card" : s.copy ? "copy" : "";
+    if (s.card) {
+      $("#card h2").textContent = s.card.title; $(".lead").textContent = s.card.lead || ""; $(".foot").textContent = s.card.foot || "";
+      $("table").replaceChildren(...(s.card.rows || []).map((r, i) => {
+        const tr = make("tr", "", r[0].startsWith("Amber,") ? "us" : ""); tr.append(...r.map((c) => make(i ? "td" : "th", c))); return tr; }));
+      return;
+    }
+    $("#where").textContent = s.copy ? "Throwaway copy of the app" : "The real app";
+    $("h1").textContent = s.title;
+    $("ol").replaceChildren(...s.steps.map(([text, state]) => { const li = make("li", "", state); li.append(make("b", marks[state]), make("span", text)); return li; }));
+    $("#say").className = s.tone; $("#say strong").textContent = s.big; $("#say p").textContent = s.small;
+    $("#boxes").replaceChildren(...s.boxes.map(([x, y, w, h, tone]) => {
+      const d = make("div", "", "box " + tone); d.style.cssText = `left:${x - 9}px;top:${y - 9}px;width:${w + 18}px;height:${h + 18}px`; return d; }));
+    $("#app img").style.visibility = s.picture ? "visible" : "hidden";
+    if (s.picture) { $("#app img").src = "data:image/jpeg;base64," + s.picture; await $("#app img").decode(); }
+  };
+  window.point = (at) => { const p = $("#pointer").style; p.display = at ? "block" : "none"; if (at) { p.left = at[0] + "px"; p.top = at[1] + "px"; } };
+</script>

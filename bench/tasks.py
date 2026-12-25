@@ -96,7 +96,7 @@ TASKS = {t.name: t for t in (
     Task("vikunja-finish-task", "vikunja", "write", "/",
          (click("aside a[href='/projects/2']"), link("Pay invoice"), button("Mark task done!")),
          {"project": "Household", "task_title": "Pay invoice"},
-         (updated("tasks", {"title": "Pay invoice", "done": 0}, done=1, done_at=ANY),),
+         (updated("tasks", {"title": "Pay invoice", "done": 0}, {"description": "<p></p>"}, done=1, done_at=ANY),),
          (updated("task_buckets", {}, {"bucket_id": ANY}), added("task_positions"),
           updated("task_positions", {}, {"position": ANY}))),
     Task("vikunja-prioritise-task", "vikunja", "write", "/projects/2",
@@ -120,7 +120,9 @@ TASKS = {t.name: t for t in (
          expected_on={"2.9.1": (updated("projects", {"title": "Household"}, deleted_at=ANY, deleted_by_id=1),)}),  # now has a trash
     Task("vikunja-read-task", "vikunja", "read", "/",
          (link("Projects"), click("main a[href='/projects/2']"), link("Book dentist")),
-         {"project": "Household", "task_title": "Book dentist"}, ends=(r"/tasks/\{n\}$", ("Book dentist", "Ask about Friday"))),
+         {"project": "Household", "task_title": "Book dentist"},
+         allowed=(updated("tasks", {"title": "Book dentist"}, description="<p></p>"),),  # opening a task is enough for that
+         ends=(r"/tasks/\{n\}$", ("Book dentist", "Ask about Friday"))),
     Task("mealie-create-recipe", "mealie", "write", "/",
          (button("Create"), click("a[href$='/r/create/new']"), fill("Recipe Name", "Green curry"),
           click("main form button:has-text('Create'), main .v-card__actions button:has-text('Create')")),
