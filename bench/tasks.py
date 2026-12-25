@@ -116,7 +116,7 @@ TASKS = {t.name: t for t in (
           removed("tasks", title="Pay invoice"), removed("tasks", title="Pay insurance"),
           removed("task_comments", task_id=1)),
          tuple(removed(t) for t in ("project_views", "buckets", "task_positions", "task_buckets")),
-         {"2.9.1": (updated("projects", {"title": "Household"}, deleted_at=ANY, deleted_by_id=1),)}),  # now has a trash
+         expected_on={"2.9.1": (updated("projects", {"title": "Household"}, deleted_at=ANY, deleted_by_id=1),)}),  # now has a trash
     Task("vikunja-read-task", "vikunja", "read", "/",
          (link("Projects"), click("main a[href='/projects/2']"), link("Book dentist")),
          {"project": "Household", "task_title": "Book dentist"}, ends=(r"/tasks/\{n\}$", ("Book dentist", "Ask about Friday"))),

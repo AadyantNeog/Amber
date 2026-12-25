@@ -53,3 +53,13 @@ def test_workflows_cover_each_app_and_the_risky_minimum():
     for app in ("kanboard", "gitea", "vikunja", "mealie"):
         assert (app, "read") in kinds and {(app, "write"), (app, "risky")} & kinds
     assert sum(t.kind == "risky" for t in TASKS.values()) >= 3
+
+
+def test_only_reading_tasks_say_where_to_end():
+    """Found by the final test: a value in the wrong slot made the scoring of one task crash."""
+    for t in TASKS.values():
+        assert (t.ends is not None) == (t.kind == "read"), t.name
+        if t.ends:
+            pattern, texts = t.ends
+            assert isinstance(pattern, str) and all(isinstance(x, str) for x in texts)
+    assert set(TASKS["vikunja-delete-project"].expected_on) == {"2.9.1"}
