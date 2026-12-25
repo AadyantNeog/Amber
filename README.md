@@ -68,6 +68,18 @@ A third set has 138 single controls from real upgrades of five apps, with no wor
 
 On the development apps, where the checks were designed, Amber had scored 0% wrong and 96% correct. The gap to the final test is why the final test exists.
 
+## Check these results yourself
+
+With Docker, and nothing else installed:
+
+```
+docker compose run --rm amber reproduce
+```
+
+This rebuilds every results table from the stored records, compares each with the published one, and fails if any number differs. It takes about a minute to build and half a minute to run, with no network, browser or model. The rules and the matcher are asked again from scratch.
+
+What it does **not** redo: the VLM's and Stagehand's answers are the stored ones, and so is the log of what each answer did in the real apps. It shows that the tables follow from the records, not that the records are right. Redoing those needs the steps below. Without Docker, `python -m bench reproduce` does the same.
+
 ## Run it
 
 Needs Docker running and Python 3.12 or newer (tested on 3.13, Windows 11).
@@ -81,7 +93,7 @@ python -m venv .venv
 .venv/Scripts/python -m bench.tune_checks                    # how the checks treat right and wrong repairs
 ```
 
-To rebuild the results table, which needs [Ollama](https://ollama.com) with `qwen3.5:4b` and Node for Stagehand:
+To collect the records again, which needs [Ollama](https://ollama.com) with `qwen3.5:4b` and Node for Stagehand:
 
 ```
 .venv/Scripts/python -m bench.snapshot                       # capture each broken page once

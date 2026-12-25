@@ -328,9 +328,9 @@ docker compose run --rm amber reproduce
 
 | Mode | Needs | Does |
 |---|---|---|
-| `reproduce` (default) | Docker | Rebuilds every table and chart from stored case records |
-| `reproduce --replay` | Docker, more time | Reruns apps, matcher and checks using stored VLM and Stagehand answers |
-| `reproduce --live` | Docker, API key | Also calls the VLM again. Results will vary |
+| `reproduce` (default) | Docker | **Built.** Rebuilds every table from stored records, asks the rules and matcher again, and fails if a number differs from the published one |
+| `reproduce --replay` | Docker, more time | Not built as one command. `python -m bench.observe_all` does it on the host |
+| `reproduce --live` | Docker, API key | Not built as one command. The steps are in the README, using a local model instead of an API key |
 
 Stored VLM answers are keyed by case, system and prompt version, not by a hash of the request. Screenshots can differ by a few pixels between machines, which would break a hash.
 
@@ -361,7 +361,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **M3. Baselines** (done) | Rules, VLM and Stagehand without checks | Development-app results table |
 | **M4. Checks** (done) | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
 | **M5. Matcher** (done) | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
-| **M6. Final** (test and report done; one-command rebuild, demo video and write-up left) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
+| **M6. Final** (test, report and one-command rebuild done; demo video and write-up left) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
 
 **If time runs short, cut in this order:** the cross-encoder (keep the trees), set D, Gitea workflows. Never cut the judge, the no-correct-element cases or real upgrades.
 
@@ -384,7 +384,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 
 ## 11. Definition of done
 
-- One command rebuilds the results table on a clean machine.
+- One command rebuilds the results table on a clean machine. **Done**, tested on a fresh clone with an uncached build; not yet on a second computer.
 - H1-H3 are each marked supported, not supported or inconclusive on the test apps. **Done:** H1 supported, H2 inconclusive, H3 inconclusive as frozen and supported after correcting one answer key. (On the development apps all three were supported.)
 - The README opens with the result, then shows **where Amber fails**, with at least five real examples of false heals or missed repairs.
 - Limitations cover trial copies, test size, label quality and the four-app scope.
