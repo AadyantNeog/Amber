@@ -1,6 +1,6 @@
 # Amber: project spec
 
-Status: draft v1, 24 December 2026
+Status: all milestones done, 25 December 2026. Written on 24 December and updated as the work went on.
 
 Amber turns one successful AI browser run into a script that replays without AI. When the website changes, it proposes a repair, tests that repair, and saves it only if the evidence holds up.
 
@@ -362,7 +362,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **M3. Baselines** (done) | Rules, VLM and Stagehand without checks | Development-app results table |
 | **M4. Checks** (done) | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
 | **M5. Matcher** (done) | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
-| **M6. Final** (test, report, one-command rebuild and demo video done; write-up left) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
+| **M6. Final** (done; `reproduce` was tested on a fresh clone, not yet on a second computer) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
 
 **If time runs short, cut in this order:** the cross-encoder (keep the trees), set D, Gitea workflows. Never cut the judge, the no-correct-element cases or real upgrades.
 
@@ -387,9 +387,10 @@ Checks come before the matcher because H1 and H2 depend on them.
 
 - One command rebuilds the results table on a clean machine. **Done**, tested on a fresh clone with an uncached build; not yet on a second computer.
 - H1-H3 are each marked supported, not supported or inconclusive on the test apps. **Done:** H1 supported, H2 inconclusive, H3 inconclusive as frozen and supported after correcting one answer key. (On the development apps all three were supported.)
-- The README opens with the result, then shows **where Amber fails**, with at least five real examples of false heals or missed repairs.
-- Limitations cover trial copies, test size, label quality and the four-app scope.
+- The README opens with the result, then shows **where Amber fails**, with at least five real examples of false heals or missed repairs. **Done:** eight.
+- Limitations cover trial copies, test size, label quality and the four-app scope. **Done**, in the README.
 - The demo video shows one repair saved and one wrong repair rejected. **Done:** `docs/demo.webm`, made from real runs by `python -m bench.demo`.
+- A short write-up explains the result to someone new to it. **Done:** `docs/writeup.md`.
 
 ## 12. Descriptions
 

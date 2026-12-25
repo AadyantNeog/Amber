@@ -2,7 +2,7 @@
 
 Amber turns one successful browser run into a script that replays without AI. When the website changes, it proposes a repair, tries it on a disposable copy of the app, and saves it only if the checks pass.
 
-The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. See [SPEC.md](SPEC.md).
+The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. New here? Start with the [short write-up](docs/writeup.md). The full plan is in [SPEC.md](SPEC.md).
 
 **In the final test, on two apps nothing was tuned on, Amber saved a wrong repair on 4% of steps broken by generated page changes, against 44% for Stagehand's self-healing and 34% for Amber without its checks. But on real app upgrades, the checks also refused about half of the correct repairs.**
 
