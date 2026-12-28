@@ -1,2 +1,2 @@
-* text=auto eol=lf
-*.sqlite binary
+*.cmd text eol=crlf
+*.xz binary

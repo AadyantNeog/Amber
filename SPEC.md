@@ -364,7 +364,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **M3. Baselines** (done) | Rules, VLM and Stagehand without checks | Development-app results table |
 | **M4. Checks** (done) | Pre-check, trial, post-check, approval, injection cases | H1 and H2 measurable on development apps |
 | **M5. Matcher** (done) | Trees, cross-encoder, calibration, fallback to VLM | H3 measurable on development apps |
-| **M6. Final** (done; `reproduce` was tested on a fresh clone, not yet on a second computer) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
+| **M6. Final** (done; `reproduce` runs on a clean GitHub machine at every push) | Freeze, one test run, report, README, demo video, write-up | `reproduce` works on a clean machine |
 
 **If time runs short, cut in this order:** the cross-encoder (keep the trees), set D, Gitea workflows. Never cut the judge, the no-correct-element cases or real upgrades.
 
@@ -387,7 +387,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 
 ## 11. Definition of done
 
-- One command rebuilds the results table on a clean machine. **Done**, tested on a fresh clone with an uncached build; not yet on a second computer.
+- One command rebuilds the results table on a clean machine. **Done.** GitHub does it on a clean machine at every push.
 - H1-H3 are each marked supported, not supported or inconclusive on the test apps. **Done:** H1 supported, H2 inconclusive, H3 inconclusive as frozen and supported after correcting one answer key. (On the development apps all three were supported.)
 - The README opens with the result, then shows **where Amber fails**, with at least five real examples of false heals or missed repairs. **Done:** eight.
 - Limitations cover trial copies, test size, label quality and the four-app scope. **Done**, in the README.

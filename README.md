@@ -1,5 +1,7 @@
 # Amber
 
+[![checks](https://github.com/AadyantNeog/Amber/actions/workflows/checks.yml/badge.svg)](https://github.com/AadyantNeog/Amber/actions/workflows/checks.yml)
+
 Amber turns one successful browser run into a script that replays without AI. When the website changes, it proposes a repair, tries it on a disposable copy of the app, and saves it only if the checks pass.
 
 The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. New here? Start with the [short write-up](docs/writeup.md). The full plan is in [SPEC.md](SPEC.md), and it is being turned into [an app](app/README.md) ([plan](PRODUCT.md)).
