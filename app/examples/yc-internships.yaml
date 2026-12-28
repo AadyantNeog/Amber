@@ -1,0 +1,28 @@
+name: yc-internships
+title: Internships at Y Combinator startups
+site: https://www.ycombinator.com
+workflow:
+  workflow: yc-internships
+  app: www.ycombinator.com
+  inputs: {}
+  steps:
+  - id: open
+    action: goto
+    value: /internships
+    risk: read
+    expect_url: /internships
+  version: 1
+  background: []
+  reviewed_by: null
+  history: []
+collect:
+  item:
+    tag: a
+    path: div>div>div>ul>li>div>div>div>a
+    cls: font-semibold leading-tight md:leading-normal md:text-base text-linkColor text-sm
+    parent: flex flex-col items-start md:text-left
+  links: /companies/*/jobs/*
+  usual: 6
+  keep:
+  - intern
+  - internship

@@ -1,0 +1,71 @@
+name: lever-internships
+title: Internships at Palantir (Lever board)
+site: https://jobs.lever.co
+workflow:
+  workflow: lever-internships
+  app: jobs.lever.co
+  inputs:
+    company: palantir
+  steps:
+  - id: open
+    action: goto
+    value: /${company}
+    risk: read
+    expect_url: /${company}
+  - id: click-filter-by-work-type-all
+    action: click
+    target:
+      locator:
+        role: button
+        name: 'Filter by Work type: All'
+      fingerprint:
+        tag: div
+        role: button
+        name: 'Filter by Work type: All'
+        text: WORK TYPE
+        cls: filter-button-wrapper filter-button-wrapper-margin-right
+        neighbours: LOCATION TYPE LOCATION TEAM WORK TYPE
+        css: body > div:nth-of-type(4) > div > div > div > div:nth-of-type(1) > div:nth-of-type(4)
+        box:
+        - 827
+        - 90
+        - 173
+        - 40
+    risk: read
+    expect_url: /${company}
+  - id: click-internship
+    action: click
+    target:
+      locator:
+        role: link
+        name: Internship
+      fingerprint:
+        tag: a
+        role: link
+        name: Internship
+        text: Internship
+        cls: category-link
+        href: ?commitment=Internship
+        neighbours: All Fixed-Term Full-time Internship
+        css: body > div:nth-of-type(4) > div > div > div > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2)
+          > ul > li:nth-of-type(4) > a
+        box:
+        - 827
+        - 233
+        - 132
+        - 30
+    risk: read
+    expect_url: /${company}?commitment=Internship
+  version: 1
+  background: []
+  reviewed_by: null
+  history: []
+collect:
+  item:
+    tag: h5
+    path: div>div>div>div>div>div>div>a>h5
+    cls: ''
+    parent: posting-title
+  links: /${company}/*
+  usual: 46
+  keep: []

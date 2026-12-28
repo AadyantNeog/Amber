@@ -1,0 +1,53 @@
+name: ashby-internships
+title: Internships at Ramp (Ashby board)
+site: https://jobs.ashbyhq.com
+workflow:
+  workflow: ashby-internships
+  app: jobs.ashbyhq.com
+  inputs:
+    company: ramp
+  steps:
+  - id: open
+    action: goto
+    value: /${company}
+    risk: read
+    expect_url: /${company}
+  - id: select-employment
+    action: select
+    value: Intern (4)
+    target:
+      locator:
+        role: combobox
+        name: Employment
+      fingerprint:
+        tag: select
+        role: combobox
+        name: Employment
+        text: Employment Type All Employment Types Full time (174) Intern (4)
+        name_attr: employmentType
+        cls: _filter_6tago_136 ashby-job-board-filter
+        heading: Open Positions (178)
+        neighbours: 'Department All Departments Business Development (1) Compliance (4) Customer Experience (5)
+          Data (1) Deal Desk (1) Design (5) Engineering (35) Finance (5) Legal '
+        css: '[id="root"] > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) >
+          div:nth-of-type(2) > select'
+        box:
+        - 646
+        - 209
+        - 330
+        - 38
+    risk: read
+    expect_url: /${company}?employmentType=Intern
+  version: 1
+  background: []
+  reviewed_by: null
+  history: []
+collect:
+  item:
+    tag: h3
+    path: div>div>div>div>div>a>div>h3
+    cls: ashby-job-posting-brief-title
+    parent: ashby-job-posting-brief
+  links: /${company}/*
+  usual: 4
+  keep: []

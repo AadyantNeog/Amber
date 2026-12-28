@@ -1,0 +1,52 @@
+name: trending-papers
+title: Trending papers on Hugging Face
+site: https://huggingface.co
+workflow:
+  workflow: trending-papers
+  app: huggingface.co
+  inputs: {}
+  steps:
+  - id: open
+    action: goto
+    value: /papers
+    risk: read
+    expect_url: /papers
+  - id: click-trending-papers
+    action: click
+    target:
+      locator:
+        role: link
+        name: Trending Papers
+      fingerprint:
+        tag: a
+        role: link
+        name: Trending Papers
+        cls: mx-3 flex size-5 items-center justify-center rounded transition-all text-amber-500 dark:bg-gray-850
+          dark:text-amber-400 dark:hover:text-amber-300
+        href: /papers/trending
+        heading: byAK and the research community
+        neighbours: Daily Weekly Monthly
+        css: main > div:nth-of-type(2) > section > div:nth-of-type(1) > div:nth-of-type(4) > div > div:nth-of-type(1)
+          > a
+        box:
+        - 1033
+        - 162
+        - 20
+        - 20
+    risk: read
+    expect_url: /papers/trending
+    expect_text:
+    - NVIDIA
+  version: 1
+  background: []
+  reviewed_by: null
+  history: []
+collect:
+  item:
+    tag: a
+    path: div>main>div>section>div>article>div>div>h3>a
+    cls: cursor-pointer text-balance
+    parent: dark:text-white font-semibold hover:underline text-xl
+  links: /papers/*
+  usual: 50
+  keep: []

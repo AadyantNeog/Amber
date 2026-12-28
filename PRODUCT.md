@@ -27,7 +27,7 @@ Amber had only ever run on apps hosted for its own tests, so this was tried befo
 | Ashby (OpenAI) | Filter by employment type | Finished before the page had redrawn | 5 of 5 |
 | Y Combinator | Science jobs | 0 of 5 | 5 of 5 |
 
-The three fixes, tried in a throwaway script and not yet in Amber:
+The three fixes, first tried in a throwaway script and now part of [the app](app/README.md):
 1. A blocked request is not a data change. Visitor tracking was stopping three of the sites.
 2. A run ends only when the recorded address is reached and the page is still.
 3. A page counts as open once it can be used, not when its last picture has loaded.
@@ -36,16 +36,18 @@ This is one afternoon on six sites. It says nothing yet about how long a recordi
 
 **Sites are used only where their rules for automated visitors allow it.** arXiv allows its daily lists but not its search, and asks for 15 seconds between pages. Internshala does not allow its internship search or detail pages, and LinkedIn is left out. Amber does not disguise itself or get around blocks.
 
-## What has to be fixed in the engine
+## What had to be fixed in the engine
+
+All of these are in `app/`. The research engine in `amber/` is unchanged, because the published results depend on it.
 
 | Problem | Where it was seen | Plan |
 |---|---|---|
 | Finishing too early and calling it a success | Greenhouse, arXiv, Ashby | The fixes above, and compare the whole address, including the search words |
 | Saving an error page as a success | Hugging Face's weekly page did not exist yet | Treat "not found" and empty results as a failure |
 | Stopping when nothing is wrong | Upgraded test apps, see the README | If a check is unsure on a read-only step, show the page and ask. Remember the answer |
-| Changing data by mistake on read-only tasks | A star button in the final test | Block every request that could change data before it leaves |
+| Changing data by mistake on read-only tasks | A star button in the final test | Block every request that could change data before it leaves. A repair can then be tried on the real site, with no copy |
 | Only one repair per run | Upgraded test apps | Repair several steps, and save them together |
-| No way to collect anything | Never built | Collect a list, a table, the text or a file |
+| No way to collect anything | Never built | Collect a list. Files come later |
 | Dates and counts inside names | "Contract (1)", "week/2026-W53" | Recognise them when recording and let the user name them |
 
 The vision model is dropped. On generated changes it made results slightly worse.
@@ -55,7 +57,7 @@ The vision model is dropped. On generated changes it made results slightly worse
 | Step | Done when |
 |---|---|
 | 1. Try real sites | **Done**, above |
-| 2. Fix the engine and collect results | The six tasks run from the command line, collect a list, and the old tests still pass |
+| 2. Fix the engine and collect results | **Done.** Six tasks run from the command line and collect a list. Results and limits are in [app/README.md](app/README.md). Downloading files is left for later |
 | 3. Build the web page | The author can teach, run and approve a task without the command line |
 | 4. Use it every day for a month | Published: how often it worked, broke, asked for help and got something wrong |
 

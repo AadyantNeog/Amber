@@ -2,7 +2,7 @@
 
 Amber turns one successful browser run into a script that replays without AI. When the website changes, it proposes a repair, tries it on a disposable copy of the app, and saves it only if the checks pass.
 
-The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. New here? Start with the [short write-up](docs/writeup.md). The full plan is in [SPEC.md](SPEC.md), and the plan for turning it into an app is in [PRODUCT.md](PRODUCT.md).
+The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. New here? Start with the [short write-up](docs/writeup.md). The full plan is in [SPEC.md](SPEC.md), and it is being turned into [an app](app/README.md) ([plan](PRODUCT.md)).
 
 **In the final test, on two apps nothing was tuned on, Amber saved a wrong repair on 4% of steps broken by generated page changes, against 44% for Stagehand's self-healing and 34% for Amber without its checks. But on real app upgrades its checks were far too strict: it finished 14 of 39 whole workflows, one more than replaying them with no repairs at all.**
 
@@ -162,6 +162,7 @@ Full counts are in `results/m1b/`. To redo them (about four minutes): `python -m
 | Folder | Job |
 |---|---|
 | `amber/` | Record, compile, replay, propose, check, save |
+| `app/` | The app being built on it: tasks on real websites that end in a list ([how to use it](app/README.md)) |
 | `matcher/` | Training data from eight other apps, and training |
 | `judge/` | Compares the app's database before and after to decide what really happened. `amber/` cannot import it, and a test enforces that |
 | `bench/` | App copies, workflows, page changes, test sets, labelling |

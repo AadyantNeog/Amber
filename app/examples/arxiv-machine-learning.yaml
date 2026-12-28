@@ -1,0 +1,52 @@
+name: arxiv-machine-learning
+title: New machine learning papers on arXiv
+site: https://arxiv.org
+workflow:
+  workflow: arxiv-machine-learning
+  app: arxiv.org
+  inputs: {}
+  steps:
+  - id: open
+    action: goto
+    value: /list/cs.LG/recent
+    risk: read
+    expect_url: /list/cs.LG/recent
+  - id: click-new
+    action: click
+    target:
+      locator:
+        role: link
+        name: new
+      fingerprint:
+        tag: a
+        role: link
+        name: new
+        text: new
+        id: new-cs.LG
+        href: /list/cs.LG/new
+        heading: Authors and titles for recent submissions
+        neighbours: See today's new changes
+        css: '[id="dlpage"] > p > a'
+        box:
+        - 90
+        - 273
+        - 24
+        - 15
+    risk: read
+    expect_url: /list/cs.LG/new
+    expect_text:
+    - ', storage per sketched block is independent of spatial resolution. The empirically selected'
+    - is the only additional tuning parameter. We derive a sufficient condition on
+  version: 1
+  background: []
+  reviewed_by: null
+  history: []
+collect:
+  item:
+    tag: div
+    path: div>main>div>div>div>dl>dd>div>div
+    cls: list-title mathjax
+    parent: meta
+  links: /abs/*
+  usual: 365
+  keep: []

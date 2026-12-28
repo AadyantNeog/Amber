@@ -22,6 +22,7 @@ def imports(folder: str) -> set[str]:
     # sqlite3 and subprocess would let Amber open the app's database or call Docker directly.
     ("amber", {"judge", "bench", "sqlite3", "subprocess"}),
     ("judge", {"amber", "bench"}),
+    ("app", {"judge", "bench", "subprocess"}),
 ])
 def test_does_not_import(folder, banned):
     found = imports(folder)
