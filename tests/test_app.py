@@ -5,14 +5,14 @@ from urllib.parse import parse_qs, urlsplit
 
 import pytest
 
-from app import collect, teach
+from app import collect, work
 from app.browser import visit
 from app.collect import Collect
 from app.engine import run
 from app.rules import Rules, parse
 from app.store import Store
 from app.task import everything, read, save, undo
-from app.teach import Teacher, make, prove
+from app.teach import Talk, Teacher, lesson, make, prove
 
 JOBS = ["Research Intern", "Data Engineer", "Machine Learning Internship", "Office Manager", "Internal Auditor", "Robotics Intern"]
 EASY = Rules(pause=0)
@@ -25,7 +25,8 @@ class Shop:
         self.jobs, self.posts = list(JOBS), []
         self.menu, self.menu_to, self.jobs_label = "Careers", "/careers", "Open jobs"
         self.search, self.moved, self.missing, self.count = True, False, False, 3
-        self.extra = ""
+        self.extra = self.extra_script = ""
+        self.per_page = 100
 
     def home(self):
         link = f'<a href="{self.menu_to}">{self.menu}</a>' if self.menu else "<span>Careers are closed</span>"
@@ -34,13 +35,15 @@ class Shop:
     def careers(self):
         return f"<h1>Work here</h1><a href='/careers/jobs'>{self.jobs_label}</a> <a href='/careers/life'>Life at Acme</a>"
 
-    def list(self, q):
+    def list(self, q, page=1):
         shown = [(i, j) for i, j in enumerate(self.jobs) if q.lower() in j.lower()]
+        more = f"<a href='/careers/jobs?page={page + 1}'>Next</a>" if len(shown) > page * self.per_page else ""
+        shown = shown[(page - 1) * self.per_page:page * self.per_page]
         rows = "".join(f"<li class='job'><a class='title' href='/job/{i}'>{j}</a><p class='place'>Pune</p></li>" for i, j in shown)
         # The address and the list follow the typing after a delay, as on real job boards.
         return f"""<h1>Jobs</h1><label>Search <input id="q" value="{q}"></label>
           <label>Type <select id="t"><option>All</option><option>Contract ({self.count})</option></select></label>
-          <button id="star" aria-label="Follow">Follow</button><ul class="jobs">{rows}</ul><a href="/about">About us</a>
+          <button id="star" aria-label="Follow">Follow</button><ul class="jobs">{rows}</ul>{more}<a href="/about">About us</a>
           <script>let t; q.oninput = () => {{ clearTimeout(t); t = setTimeout(() => {{ location.href = '/careers/jobs?q=' + encodeURIComponent(q.value); }}, 700); }};
           star.onclick = () => fetch('/follow', {{method: 'POST'}});
           document.getElementById('t').onchange = (e) => {{ history.pushState({{}}, '', '/careers/jobs?type=' + e.target.selectedIndex); }};</script>"""
@@ -53,15 +56,15 @@ def shop():
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             u = urlsplit(self.path)
-            q = parse_qs(u.query).get("q", [""])[0]
-            pages = {"/": s.home, "/careers": s.careers, "/careers/jobs": lambda: s.list(q), "/work": s.careers,
+            q, page = parse_qs(u.query).get("q", [""])[0], int(parse_qs(u.query).get("page", ["1"])[0])
+            pages = {"/": s.home, "/careers": s.careers, "/careers/jobs": lambda: s.list(q, page), "/work": s.careers,
                      "/find": lambda: f"<h1>Find</h1><form action='/careers/jobs'><input name='q' aria-label='Find a job'></form>"}
             body = None if s.missing and u.path == "/careers/jobs" else pages.get(u.path)
             self.send_response(200 if body else 404)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.end_headers()
             # Every page tells a tracker that it was opened, which must not count as a change.
-            self.wfile.write(((body() if body else "<h1>Page not found</h1>") + "<script>navigator.sendBeacon('/track', 'x')</script>").encode())
+            self.wfile.write(((body() if body else "<h1>Page not found</h1>") + f"<script>navigator.sendBeacon('/track', 'x'); {s.extra_script}</script>").encode())
 
         def do_POST(self):
             s.posts.append(self.path)
@@ -102,7 +105,7 @@ def test_repeats_a_task_and_collects_the_list(browser, shop):
     task = taught(browser, shop, do=BROWSE)
     r = run(browser, task, rules=EASY)
     assert (r.status, titles(r)) == ("ok", JOBS)
-    assert r.items[0] == {"title": "Research Intern", "link": f"{shop.url}/job/0", "detail": "Pune"}
+    assert r.items[0] == {"title": "Research Intern", "link": f"{shop.url}/job/0", "file": "", "detail": "Pune"}
     assert task.collect.links == "/job/*"
 
 
@@ -222,7 +225,7 @@ def test_a_doubtful_run_does_not_mark_items_as_seen(browser, shop, tmp_path):
     r.status = "check"
     store.add(r)
     assert len(store.add(r)[1]) == len(JOBS)
-    store.approve(store.last("jobs"))
+    store.answer(store.last("jobs"), "approved")
     assert store.add(r)[1] == []
 
 
@@ -237,25 +240,60 @@ def test_an_item_gets_its_own_link_not_its_authors(browser):
     page.close()
 
 
-def test_teaching_by_hand(browser, shop, tmp_path, monkeypatch):
-    """The whole conversation, with a stand-in for the person at the browser and the keyboard."""
-    def person(v, question):
-        if "Do the task" in question:
-            v.page.get_by_role("link", name="Careers").click()
-            v.page.get_by_role("link", name="Open jobs").click()
-            v.page.get_by_label("Search").press_sequentially("intern", delay=30)
-            v.page.wait_for_timeout(1200)
-            return ""
-        return "y" if "Is that right" in question else "what" if "You typed" in question else ""
+# Stands in for a person: does the task, then points at the second result whenever Amber waits for a click.
+PERSON = """addEventListener('load', () => {
+  if (!window.__amberBar) return;  // only in the window where a person is teaching
+  const go = (t) => [...document.querySelectorAll('a')].find((a) => a.textContent === t)?.click();
+  if (location.pathname === '/') go('Careers');
+  if (location.pathname === '/careers') go('Open jobs');
+  const q = document.getElementById('q');
+  if (q && !q.value) { q.focus(); q.value = 'intern'; q.dispatchEvent(new Event('input', {bubbles: true})); }
+  setInterval(() => { if (window.__amberPicked === null) document.querySelectorAll('.title')[1].click(); }, 200);
+});"""
 
-    monkeypatch.setattr(teach, "ask", person)
-    monkeypatch.setattr(teach, "read_rules", lambda site: EASY)
-    # Pointing at an example happens while Amber waits for a click, so the page clicks for the person.
-    monkeypatch.setattr(teach, "_POINT", teach._POINT.replace("() => new Promise((done) => {", """() => new Promise((done) => {
-      setTimeout(() => document.querySelectorAll('.title')[1].click(), 200);""", 1))
-    task = teach.interactive(browser, "found", shop.url + "/", tmp_path)
-    assert task.workflow.inputs == {"what": "intern"} and shop.posts == []
+
+class Answers(Talk):
+    """Presses the right button at every stage, as the page would."""
+
+    def __init__(self, details):
+        super().__init__()
+        self.details, self.stages = details, []
+
+    def changed(self):
+        self.stages.append(self.stage)
+        if self.stage == "confirm":
+            self.press("yes")
+        elif self.stage == "details":
+            self.offered = self.detail["may_change"]
+            self.press("details", self.details)
+
+    def wait(self, v, *wanted):
+        if "done" in wanted:
+            v.page.wait_for_url("**/careers/jobs?q=intern")
+            v.settle()
+            return "done", None
+        return super().wait(v, *wanted)
+
+
+def test_teaching_by_hand(browser, shop, tmp_path, monkeypatch):
+    monkeypatch.setattr("app.teach.read_rules", lambda site: EASY)
+    shop.extra_script = PERSON
+    talk = Answers({"title": "Intern jobs", "inputs": {"what": "intern"}, "keep": [], "pages": 1})
+    task = lesson(browser, "found", shop.url, talk, tmp_path)
+    assert talk.stages == ["doing", "reading", "pointing", "confirm", "details", "proving"]
+    assert talk.offered == [{"value": "intern", "what": "you typed “intern”", "name": "search"}]
+    assert task.title == "${what} jobs" and shop.posts == []
+    shop.extra_script = ""
     assert titles(run(browser, everything(tmp_path)["found"], {"what": "robot"}, rules=EASY)) == ["Robotics Intern"]
+
+
+def test_reads_more_pages(browser, shop):
+    shop.per_page = 2
+    task = taught(browser, shop, do=BROWSE)
+    task.collect.pages = 2
+    assert titles(run(browser, task, rules=EASY)) == JOBS[:4]
+    task.collect.pages = 9
+    assert titles(run(browser, task, rules=EASY)) == JOBS
 
 
 def test_words_to_keep_are_whole_words():

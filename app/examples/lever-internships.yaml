@@ -1,5 +1,5 @@
 name: lever-internships
-title: Internships at Palantir (Lever board)
+title: Internships at ${company} (Lever)
 site: https://jobs.lever.co
 workflow:
   workflow: lever-internships

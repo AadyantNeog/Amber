@@ -28,9 +28,11 @@
              ![...row.parentElement.querySelectorAll(want.tag)].some((x) => x !== e && all.has(x))) row = row.parentElement;
       const links = [e.closest('a[href]') || e.querySelector('a[href]'), row.querySelector('a[href]'),
         row.previousElementSibling?.querySelector('a[href]')].map((a) => a ? a.href : '');
+      const near = [...row.querySelectorAll('a[href]'), ...(row.previousElementSibling?.querySelectorAll('a[href]') || [])];
+      const file = near.find((a) => /\.pdf($|[?#])|\/pdf\//i.test(a.href))?.href || '';
       const title = text(e);
       const detail = [...new Set((row.innerText || row.textContent || '').split('\n').map(clean))].filter((l) => l && l !== title).join(' · ');
-      return { title: title.slice(0, 300), links, detail: detail.slice(0, 600) };
+      return { title: title.slice(0, 300), links, file, detail: detail.slice(0, 600) };
     });
     // The item's own link differs for every item. A link shared by several is an author, a tag or a company.
     const apart = [0, 1, 2].map((n) => new Set(rows.map((r) => r.links[n]).filter(Boolean)).size);

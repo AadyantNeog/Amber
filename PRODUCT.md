@@ -47,7 +47,7 @@ All of these are in `app/`. The research engine in `amber/` is unchanged, becaus
 | Stopping when nothing is wrong | Upgraded test apps, see the README | If a check is unsure on a read-only step, show the page and ask. Remember the answer |
 | Changing data by mistake on read-only tasks | A star button in the final test | Block every request that could change data before it leaves. A repair can then be tried on the real site, with no copy |
 | Only one repair per run | Upgraded test apps | Repair several steps, and save them together |
-| No way to collect anything | Never built | Collect a list. Files come later |
+| No way to collect anything | Never built | Collect a list, and save a PDF when asked |
 | Dates and counts inside names | "Contract (1)", "week/2026-W53" | Recognise them when recording and let the user name them |
 
 The vision model is dropped. On generated changes it made results slightly worse.
@@ -57,8 +57,8 @@ The vision model is dropped. On generated changes it made results slightly worse
 | Step | Done when |
 |---|---|
 | 1. Try real sites | **Done**, above |
-| 2. Fix the engine and collect results | **Done.** Six tasks run from the command line and collect a list. Results and limits are in [app/README.md](app/README.md). Downloading files is left for later |
-| 3. Build the web page | The author can teach, run and approve a task without the command line |
+| 2. Fix the engine and collect results | **Done.** Six tasks run from the command line and collect a list. Results and limits are in [app/README.md](app/README.md) |
+| 3. Build the web page | **Done.** Teaching, running, approving, topic filters, several companies per task, daily runs, more pages of results and saving PDFs all work from the page. Tested by scripts; the author has not used it for real yet |
 | 4. Use it every day for a month | Published: how often it worked, broke, asked for help and got something wrong |
 
 Changes to the checks must be measured on apps not used so far. The answers for Vikunja and Mealie have been seen.

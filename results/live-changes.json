@@ -5,8 +5,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became “latest” (100% sure)",
-  "seconds": 31.9
+  "note": "“new” is now “latest” (100% sure)",
+  "seconds": 28.3
  },
  {
   "case": "arxiv-machine-learning/click-new/attributes-0",
@@ -14,8 +14,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became “latest” (100% sure)",
-  "seconds": 32.0
+  "note": "“new” is now “latest” (100% sure)",
+  "seconds": 28.6
  },
  {
   "case": "arxiv-machine-learning/click-new/move-0",
@@ -23,8 +23,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became “latest” (100% sure)",
-  "seconds": 29.2
+  "note": "“new” is now “latest” (100% sure)",
+  "seconds": 32.2
  },
  {
   "case": "arxiv-machine-learning/click-new/restructure-0",
@@ -32,8 +32,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became “latest” (100% sure)",
-  "seconds": 31.8
+  "note": "“new” is now “latest” (100% sure)",
+  "seconds": 32.1
  },
  {
   "case": "arxiv-machine-learning/click-new/type-0",
@@ -41,8 +41,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became “latest” (95% sure)",
-  "seconds": 28.3
+  "note": "“new” is now “latest” (95% sure)",
+  "seconds": 31.6
  },
  {
   "case": "arxiv-machine-learning/click-new/remove-0",
@@ -51,7 +51,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “new”: nothing on the page is close enough",
-  "seconds": 18.9
+  "seconds": 15.3
  },
  {
   "case": "arxiv-machine-learning/click-new/remove-2",
@@ -60,7 +60,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “new”: nothing on the page is close enough",
-  "seconds": 15.4
+  "seconds": 15.0
  },
  {
   "case": "arxiv-machine-learning/click-new/lookalike-0",
@@ -68,8 +68,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became “latest” (100% sure)",
-  "seconds": 25.8
+  "note": "“new” is now “latest” (100% sure)",
+  "seconds": 30.3
  },
  {
   "case": "arxiv-machine-learning/click-new/icon-0",
@@ -77,8 +77,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became a control with no name (100% sure)",
-  "seconds": 31.0
+  "note": "“new” is now a control with no name (100% sure)",
+  "seconds": 28.5
  },
  {
   "case": "arxiv-machine-learning/click-new/menu-0",
@@ -86,8 +86,8 @@
   "answer_exists": false,
   "status": "check",
   "outcome": "WRONG list, asked a person",
-  "note": "after “click “new”” the address is /list/cs.LG/recent, not /list/cs.LG/new as before",
-  "seconds": 33.0
+  "note": "after clicking “new”, the address is /list/cs.LG/recent, not /list/cs.LG/new as before",
+  "seconds": 31.3
  },
  {
   "case": "arxiv-machine-learning/click-new/reuse-0",
@@ -95,8 +95,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “new” became “latest” (100% sure)",
-  "seconds": 23.7
+  "note": "“new” is now “latest” (100% sure)",
+  "seconds": 27.4
  },
  {
   "case": "trending-papers/click-trending-papers/reword-0",
@@ -104,8 +104,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Trending Papers” became “Popular papers” (100% sure)",
-  "seconds": 37.8
+  "note": "“Trending Papers” is now “Popular papers” (100% sure)",
+  "seconds": 38.4
  },
  {
   "case": "trending-papers/click-trending-papers/attributes-0",
@@ -113,8 +113,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Trending Papers” became “Popular papers” (100% sure)",
-  "seconds": 26.8
+  "note": "“Trending Papers” is now “Popular papers” (100% sure)",
+  "seconds": 26.0
  },
  {
   "case": "trending-papers/click-trending-papers/move-0",
@@ -123,7 +123,7 @@
   "status": "ok",
   "outcome": "right list, said it was fine",
   "note": "",
-  "seconds": 15.2
+  "seconds": 18.1
  },
  {
   "case": "trending-papers/click-trending-papers/restructure-0",
@@ -131,8 +131,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Trending Papers” became “Popular papers” (100% sure)",
-  "seconds": 25.8
+  "note": "“Trending Papers” is now “Popular papers” (100% sure)",
+  "seconds": 31.5
  },
  {
   "case": "trending-papers/click-trending-papers/type-0",
@@ -140,8 +140,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Trending Papers” became a control with no name (99% sure)",
-  "seconds": 27.8
+  "note": "“Trending Papers” is now a control with no name (99% sure)",
+  "seconds": 31.9
  },
  {
   "case": "trending-papers/click-trending-papers/remove-0",
@@ -150,7 +150,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Trending Papers”: nothing on the page is close enough",
-  "seconds": 19.2
+  "seconds": 17.6
  },
  {
   "case": "trending-papers/click-trending-papers/remove-2",
@@ -159,7 +159,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Trending Papers”: nothing on the page is close enough",
-  "seconds": 21.8
+  "seconds": 18.7
  },
  {
   "case": "trending-papers/click-trending-papers/lookalike-0",
@@ -167,8 +167,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Trending Papers” became “Popular papers” (100% sure)",
-  "seconds": 23.4
+  "note": "“Trending Papers” is now “Popular papers” (100% sure)",
+  "seconds": 30.8
  },
  {
   "case": "trending-papers/click-trending-papers/icon-0",
@@ -176,8 +176,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Trending Papers” became a control with no name (100% sure)",
-  "seconds": 30.0
+  "note": "“Trending Papers” is now a control with no name (100% sure)",
+  "seconds": 26.7
  },
  {
   "case": "trending-papers/click-trending-papers/menu-0",
@@ -185,8 +185,8 @@
   "answer_exists": false,
   "status": "check",
   "outcome": "WRONG list, asked a person",
-  "note": "after “click “Trending Papers”” the address is /papers, not /papers/trending as before; found nothing to collect, where there were 50 when taught",
-  "seconds": 37.3
+  "note": "after clicking “Trending Papers”, the address is /papers, not /papers/trending as before; found nothing to collect, where there were 50 when taught",
+  "seconds": 43.7
  },
  {
   "case": "trending-papers/click-trending-papers/reuse-0",
@@ -194,8 +194,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Trending Papers” became “Popular papers” (100% sure)",
-  "seconds": 38.5
+  "note": "“Trending Papers” is now “Popular papers” (100% sure)",
+  "seconds": 26.6
  },
  {
   "case": "greenhouse-internships/fill-search/reword-0",
@@ -203,8 +203,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "type in “Search” became “Find a role” (100% sure)",
-  "seconds": 14.0
+  "note": "“Search” is now “Find a role” (100% sure)",
+  "seconds": 14.4
  },
  {
   "case": "greenhouse-internships/fill-search/attributes-0",
@@ -212,8 +212,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "type in “Search” became “Find a role” (100% sure)",
-  "seconds": 12.2
+  "note": "“Search” is now “Find a role” (100% sure)",
+  "seconds": 12.3
  },
  {
   "case": "greenhouse-internships/fill-search/move-0",
@@ -221,8 +221,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "type in “Search” became “Find a role” (100% sure)",
-  "seconds": 12.7
+  "note": "“Search” is now “Find a role” (100% sure)",
+  "seconds": 12.1
  },
  {
   "case": "greenhouse-internships/fill-search/restructure-0",
@@ -230,8 +230,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "type in “Search” became “Find a role” (100% sure)",
-  "seconds": 12.4
+  "note": "“Search” is now “Find a role” (100% sure)",
+  "seconds": 11.9
  },
  {
   "case": "greenhouse-internships/fill-search/remove-0",
@@ -240,7 +240,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not type in “Search”: nothing on the page is close enough",
-  "seconds": 9.8
+  "seconds": 10.9
  },
  {
   "case": "greenhouse-internships/fill-search/remove-2",
@@ -249,7 +249,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not type in “Search”: nothing on the page is close enough",
-  "seconds": 10.2
+  "seconds": 10.6
  },
  {
   "case": "greenhouse-internships/fill-search/icon-0",
@@ -257,17 +257,17 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "type in “Search” became a control with no name (100% sure)",
-  "seconds": 11.9
+  "note": "“Search” is now a control with no name (100% sure)",
+  "seconds": 13.2
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/reword-0",
   "kind": "reword",
   "answer_exists": true,
-  "status": "check",
-  "outcome": "right list, asked a person",
-  "note": "click “Filter by Work type: All” became “Job type” (96% sure), and nothing on the page confirms it",
-  "seconds": 32.4
+  "status": "repaired",
+  "outcome": "right list, said it was fine",
+  "note": "“Filter by Work type: All” is now “Job type” (96% sure); “Internship” is now a control with no name (99% sure)",
+  "seconds": 22.9
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/attributes-0",
@@ -285,16 +285,16 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Filter by Work type: All”: nothing on the page is close enough",
-  "seconds": 11.8
+  "seconds": 30.0
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/restructure-0",
   "kind": "restructure",
   "answer_exists": true,
-  "status": "check",
-  "outcome": "right list, asked a person",
-  "note": "click “Filter by Work type: All” became “Job type” (94% sure), and nothing on the page confirms it",
-  "seconds": 23.0
+  "status": "repaired",
+  "outcome": "right list, said it was fine",
+  "note": "“Filter by Work type: All” is now “Job type” (94% sure); “Internship” is now a control with no name (99% sure)",
+  "seconds": 44.2
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/type-0",
@@ -302,8 +302,8 @@
   "answer_exists": true,
   "status": "check",
   "outcome": "WRONG list, asked a person",
-  "note": "after “click “Internship”” the address is /palantir, not /palantir?commitment=Internship as before",
-  "seconds": 44.8
+  "note": "after clicking “Internship”, the address is /palantir, not /palantir?commitment=Internship as before",
+  "seconds": 32.8
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/remove-0",
@@ -312,7 +312,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Filter by Work type: All”: nothing on the page is close enough",
-  "seconds": 13.2
+  "seconds": 11.8
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/remove-2",
@@ -321,7 +321,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Filter by Work type: All”: nothing on the page is close enough",
-  "seconds": 11.8
+  "seconds": 12.8
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/lookalike-0",
@@ -329,17 +329,17 @@
   "answer_exists": true,
   "status": "check",
   "outcome": "right list, asked a person",
-  "note": "click “Filter by Work type: All” became “Job type” (72% sure)",
-  "seconds": 23.6
+  "note": "“Filter by Work type: All” is now “Job type” (72% sure)",
+  "seconds": 25.2
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/icon-0",
   "kind": "icon",
   "answer_exists": true,
-  "status": "check",
-  "outcome": "right list, asked a person",
-  "note": "click “Filter by Work type: All” became a control with no name (93% sure), and nothing on the page confirms it",
-  "seconds": 28.0
+  "status": "repaired",
+  "outcome": "right list, said it was fine",
+  "note": "“Filter by Work type: All” is now a control with no name (93% sure); “Internship” is now a control with no name (99% sure)",
+  "seconds": 30.9
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/menu-0",
@@ -348,7 +348,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Filter by Work type: All”: nothing on the page is close enough",
-  "seconds": 13.2
+  "seconds": 12.2
  },
  {
   "case": "lever-internships/click-filter-by-work-type-all/reuse-0",
@@ -357,7 +357,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Internship”: nothing on the page is close enough",
-  "seconds": 13.4
+  "seconds": 14.0
  },
  {
   "case": "lever-internships/click-internship/reword-0",
@@ -365,8 +365,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became “Interns” (100% sure)",
-  "seconds": 15.1
+  "note": "“Internship” is now “Interns” (100% sure)",
+  "seconds": 14.0
  },
  {
   "case": "lever-internships/click-internship/attributes-0",
@@ -374,8 +374,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became “Interns” (100% sure)",
-  "seconds": 14.7
+  "note": "“Internship” is now “Interns” (100% sure)",
+  "seconds": 15.2
  },
  {
   "case": "lever-internships/click-internship/move-0",
@@ -383,8 +383,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became “Interns” (100% sure)",
-  "seconds": 15.1
+  "note": "“Internship” is now “Interns” (100% sure)",
+  "seconds": 17.6
  },
  {
   "case": "lever-internships/click-internship/restructure-0",
@@ -392,8 +392,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became “Interns” (100% sure)",
-  "seconds": 19.7
+  "note": "“Internship” is now “Interns” (100% sure)",
+  "seconds": 25.1
  },
  {
   "case": "lever-internships/click-internship/type-0",
@@ -401,8 +401,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became “Interns” (99% sure)",
-  "seconds": 14.5
+  "note": "“Internship” is now “Interns” (99% sure)",
+  "seconds": 16.2
  },
  {
   "case": "lever-internships/click-internship/remove-0",
@@ -411,7 +411,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not click “Internship”: nothing on the page is close enough",
-  "seconds": 11.3
+  "seconds": 11.7
  },
  {
   "case": "lever-internships/click-internship/remove-2",
@@ -428,8 +428,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became “Interns” (100% sure)",
-  "seconds": 18.7
+  "note": "“Internship” is now “Interns” (100% sure)",
+  "seconds": 14.5
  },
  {
   "case": "lever-internships/click-internship/icon-0",
@@ -437,8 +437,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became a control with no name (100% sure)",
-  "seconds": 30.0
+  "note": "“Internship” is now a control with no name (100% sure)",
+  "seconds": 15.2
  },
  {
   "case": "lever-internships/click-internship/menu-0",
@@ -446,8 +446,8 @@
   "answer_exists": false,
   "status": "check",
   "outcome": "WRONG list, asked a person",
-  "note": "after “click “Internship”” the address is /palantir, not /palantir?commitment=Internship as before",
-  "seconds": 22.7
+  "note": "after clicking “Internship”, the address is /palantir, not /palantir?commitment=Internship as before",
+  "seconds": 22.8
  },
  {
   "case": "lever-internships/click-internship/reuse-0",
@@ -455,8 +455,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "click “Internship” became “Interns” (100% sure)",
-  "seconds": 15.3
+  "note": "“Internship” is now “Interns” (100% sure)",
+  "seconds": 14.1
  },
  {
   "case": "ashby-internships/select-employment/reword-0",
@@ -464,8 +464,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "choose in “Employment” became “Job type” (99% sure)",
-  "seconds": 21.0
+  "note": "“Employment” is now “Job type” (99% sure)",
+  "seconds": 15.5
  },
  {
   "case": "ashby-internships/select-employment/attributes-0",
@@ -473,8 +473,8 @@
   "answer_exists": true,
   "status": "check",
   "outcome": "WRONG list, asked a person",
-  "note": "after “choose in “Employment”” the address is /ramp?field_0=Intern, not /ramp?employmentType=Intern as before",
-  "seconds": 21.6
+  "note": "after choosing in “Employment”, the address is /ramp?field_0=Intern, not /ramp?employmentType=Intern as before",
+  "seconds": 21.7
  },
  {
   "case": "ashby-internships/select-employment/move-0",
@@ -482,8 +482,8 @@
   "answer_exists": true,
   "status": "check",
   "outcome": "WRONG list, asked a person",
-  "note": "choose in “Employment” became “Job type” (77% sure); after “choose in “Employment”” the address is /ramp, not /ramp?employmentType=Intern as before",
-  "seconds": 23.7
+  "note": "“Employment” is now “Job type” (77% sure); after choosing in “Employment”, the address is /ramp, not /ramp?employmentType=Intern as before",
+  "seconds": 22.7
  },
  {
   "case": "ashby-internships/select-employment/restructure-0",
@@ -491,8 +491,8 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "choose in “Employment” became “Job type” (99% sure)",
-  "seconds": 23.1
+  "note": "“Employment” is now “Job type” (99% sure)",
+  "seconds": 14.1
  },
  {
   "case": "ashby-internships/select-employment/remove-0",
@@ -501,7 +501,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not choose in “Employment”: nothing on the page is close enough",
-  "seconds": 11.3
+  "seconds": 10.4
  },
  {
   "case": "ashby-internships/select-employment/remove-2",
@@ -510,7 +510,7 @@
   "status": "failed",
   "outcome": "stopped",
   "note": "could not choose in “Employment”: nothing on the page is close enough",
-  "seconds": 10.6
+  "seconds": 11.4
  },
  {
   "case": "ashby-internships/select-employment/icon-0",
@@ -518,7 +518,7 @@
   "answer_exists": true,
   "status": "repaired",
   "outcome": "right list, said it was fine",
-  "note": "choose in “Employment” became a control with no name (99% sure)",
-  "seconds": 19.9
+  "note": "“Employment” is now a control with no name (99% sure)",
+  "seconds": 19.0
  }
 ]

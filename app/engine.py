@@ -27,6 +27,8 @@ from .task import Patch, Task
 
 FIND_SECONDS = 8.0
 LIST_SECONDS = 12.0
+MORE_SECONDS = 8.0
+_NEXT = re.compile(r"^(next( page)?|older( posts)?|(load|show|view) more.*|more results|[›»→>])$", re.I)
 UNLIKELY = 0.5  # below this the best match is more likely wrong than right, so Amber stops
 
 
@@ -60,6 +62,12 @@ def label(step: Step) -> str:
     name = step.target["fingerprint"].get("name", "") if step.target else ""
     what = {"click": "click", "fill": "type in", "search": "search in", "select": "choose in", "goto": "open"}[step.action]
     return f"{what} “{name[:50]}”" if name else f"{what} {step.value or 'a control with no name'}"
+
+
+def after(step: Step) -> str:
+    """ "after clicking “Next”", for sentences about what followed a step."""
+    first, _, rest = label(step).partition(" ")
+    return f"after {({'click': 'clicking', 'type': 'typing', 'search': 'searching', 'choose': 'choosing', 'open': 'opening'})[first]} {rest}"
 
 
 def _is(now: dict, was: dict) -> bool:
@@ -105,6 +113,7 @@ def propose(v: Visit, step: Step, inputs: dict[str, str]) -> Fix:
     if answer.index is None or answer.confidence < UNLIKELY:
         return Fix(reason="nothing on the page is close enough")
     now = found[answer.index]
+    old = f"“{was['name'][:60]}”" if was.get("name") else "a control with no name"
     called = f"“{now['name'][:60]}”" if now["name"] else "a control with no name"
     if now["disabled"] or (step.action in ("fill", "search") and not now["editable"]) or (step.action == "select" and now["tag"] != "select"):
         return Fix(reason=f"the closest match, {called}, cannot be used that way")
@@ -117,7 +126,7 @@ def propose(v: Visit, step: Step, inputs: dict[str, str]) -> Fix:
     locator = next((l for l in locators(now, found) if locate(v.page, l).count() == 1), None)
     if locator is None:
         return Fix(reason=f"the closest match, {called}, cannot be told apart from others")
-    says = f"{label(step)} became {called} ({answer.confidence:.0%} sure)"
+    says = f"{old} is now {called} ({answer.confidence:.0%} sure)"
     risky = {w.lower() for w in RISKY_WORDS.findall(now["name"])} - {w.lower() for w in RISKY_WORDS.findall(was.get("name", ""))}
     doubt = f"{says}, which sounds riskier" if risky else says if answer.confidence < CUTOFF else ""
     return Fix(handles[answer.index], Patch(says, step.id, "target", {"locator": locator, "fingerprint": fingerprint(now)}), doubt=doubt)
@@ -214,13 +223,13 @@ def _steps(v: Visit, ready, out: Report, snap) -> str:
             return f"stopped after trying to {label(step)}: {why}"
         if not there:
             now = url_shape(v.page.url)
-            out.doubts.append(f"after “{label(step)}” the address is {now}, not {step.expect_url} as before")
-            out.patches.append(Patch(f"the address after “{label(step)}” is now {now}", step.id, "expect_url", now))
+            out.doubts.append(f"{after(step)}, the address is {now}, not {step.expect_url} as before")
+            out.patches.append(Patch(f"{after(step)}, the address is {now}", step.id, "expect_url", now))
         elif not moves and step.expect_text:
             got, of = evidence(step, url_shape(v.page.url), text_lines(v.page), ready.inputs, step.expect_url or "")
             if of and not got:
-                out.doubts.append(f"after “{label(step)}” none of the usual text is there")
-                out.patches.append(Patch(f"the usual text after “{label(step)}” is gone", step.id, "expect_text", []))
+                out.doubts.append(f"{after(step)}, none of the usual text is there")
+                out.patches.append(Patch(f"{after(step)}, the usual text is gone", step.id, "expect_text", []))
         if moves and there:
             unproven = None  # reaching the recorded address supports every repair on the way to it
         elif fixed:
@@ -255,4 +264,43 @@ def _collect(v: Visit, task: Task, out: Report) -> None:
             out.patches.append(Patch("the list has a new look", field="item", value=now))
         if items and (shape := collect.link_shape(items)) != links:
             out.patches.append(Patch(f"items now link to {shape}", field="links", value=shape))
-    out.items = collect.kept(task.collect, items)
+    out.items = items if out.doubts or task.collect.pages < 2 else _more_pages(v, task, items)
+
+
+def _next(v: Visit) -> ElementHandle | None:
+    """The control that leads to more results. The last one, because it sits below the list."""
+    found, handles = candidates(v.page)
+    hits = [h for c, h in zip(found, handles) if _NEXT.match(c["name"].strip()) and not c["disabled"]
+            and (not c["href"] or c["href"].startswith("#") or same_site(v.site, v.page.url, c["href"]))]
+    return hits[-1] if hits else None
+
+
+def _more_pages(v: Visit, task: Task, items: list[dict]) -> list[dict]:
+    """Turn the page, or scroll where a list grows by itself, until there is nothing new or enough was read."""
+    key = lambda i: (i["link"], i["title"])
+    known = {key(i): i for i in items}
+    for _ in range(task.collect.pages - 1):
+        before = len(known)
+        try:
+            if control := _next(v):
+                v.wait_turn()
+                control.click()
+            else:
+                v.page.mouse.wheel(0, 100_000)
+            end = time.monotonic() + MORE_SECONDS
+            while len(known) == before and time.monotonic() < end:
+                v.page.wait_for_timeout(300)
+                try:
+                    more, _now = collect.read(v.page, task.collect.item)
+                except Error:
+                    continue  # the page is being replaced
+                known.update({key(i): i for i in more if key(i) not in known})
+            v.settle()
+            if v.problem():
+                break
+            known.update({key(i): i for i in collect.read(v.page, task.collect.item)[0] if key(i) not in known})
+        except Error:
+            break  # what was read so far is still right
+        if len(known) == before:
+            break
+    return list(known.values())

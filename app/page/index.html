@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="amber" content="SECRET">
+<title>Amber</title>
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+<body>
+<header>
+  <a class="brand" href="#/"><img src="/icon.svg" alt="" width="26" height="26">Amber</a>
+  <p id="busy" role="status"></p>
+  <button id="run-all" type="button">Run all now</button>
+  <a class="button plain" href="#/teach">Teach a task</a>
+</header>
+<div id="layout">
+  <nav aria-label="Tasks">
+    <a class="row" href="#/" id="to-new"><span class="t">New</span><span class="n"></span></a>
+    <h2>Tasks</h2>
+    <div id="tasks"></div>
+    <div id="daily"></div>
+    <p id="record"></p>
+  </nav>
+  <main id="view" tabindex="-1"></main>
+</div>
+<div id="say" role="alert"></div>
+</body>
+</html>

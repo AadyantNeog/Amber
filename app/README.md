@@ -1,34 +1,35 @@
 # The app
 
-Show Amber a web task that ends in a list. It repeats the task without AI, tells you what is new, and asks when it is not sure. It only reads: every request that could change something is stopped before it leaves your computer.
+Show Amber a web task that ends in a list, such as internships at a company or new papers in your field. It repeats the task without AI, shows you what is new, and asks when it is not sure.
 
-This is the engine, used from the command line. The web page comes next ([plan](../PRODUCT.md)).
+It only reads. Every request that could change something is stopped before it leaves your computer, so it cannot apply, send, buy or delete anything.
+
+![Amber's page, with new internships and papers](../docs/app.png)
+
+## Start it
+
+Once, in the Amber folder (Docker and Ollama are not needed):
+
+```
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt
+.venv/Scripts/python -m playwright install chromium
+```
+
+Then double-click `Amber.cmd`, or run `.venv/Scripts/python -m app open`. The page opens in your browser. Leave the black window open while you use it.
 
 ## Use it
 
-After the setup in the [main README](../README.md#run-it) (Docker and Ollama are not needed):
+- **Run all now** runs every task. The first run lists everything, and later runs mark only what is new. Six examples come with it: machine learning papers on arXiv, trending papers on Hugging Face, and internships at Scale AI, Palantir, Ramp and Y Combinator startups.
+- **Teach a task** opens a window. Do the task once, press Done, and click the title of one result. Amber finds the others, asks what may change later, and repeats the task to be sure.
+- **What to show**, on a task's page, keeps only items with your words, such as "robotics".
+- **Run it for something else too** repeats a task for another company on the same job board.
+- **Run every day** works while Amber is open. A run missed while it was closed is made when you open it.
+- **Save PDF** appears where a list links to one.
+- **Needs a look** means that Amber finished but is not sure. It shows what it saw and what it would remember. Nothing is trusted until you say yes.
+- **This list is wrong** takes a list back, along with any repair it saved. Please use it: the count at the bottom left is how the app is measured.
 
-```
-.venv/Scripts/python -m app run                                   # run every task and list what is new
-.venv/Scripts/python -m app also ashby-internships company=notion # watch another company on the same job board
-.venv/Scripts/python -m app teach my-task https://example.com     # show it a task of your own
-.venv/Scripts/python -m app show NAME                             # the last run, with its pictures
-.venv/Scripts/python -m app approve NAME                          # accept what it asked about
-.venv/Scripts/python -m app undo NAME                             # go back to the version before
-```
-
-New items are listed in `my/new.md`, and full lists are in `my/results`. Everything about you stays in `my/`, which git ignores.
-
-Six examples come with it: new machine learning papers on arXiv, trending papers on Hugging Face, and internships at Scale AI, Palantir, Ramp and Y Combinator startups.
-
-## What a run can say
-
-| | |
-|---|---|
-| ok | Everything went as taught |
-| ok, after a repair | Something had changed. Amber was at least 90% sure of the repair, the page supported it, and it was saved |
-| PLEASE CHECK | It finished, but the address, the list or a repair is in doubt. Nothing is saved until you approve |
-| FAILED | It could not finish, and shows no list |
+Everything about you stays in the `my` folder, which git ignores. The same things can be done from the command line: `python -m app help`.
 
 ## How well it works
 
@@ -38,21 +39,19 @@ Six examples come with it: new machine learning papers on arXiv, trending papers
 
 | | Control still there (42) | Control gone (16) |
 |---|---|---|
-| Right list, reported as fine | 32 | - |
-| Right list, asked first | 4 | - |
+| Right list, reported as fine | 35 | - |
+| Right list, asked first | 1 | - |
 | Wrong list, asked first | 3 | 3 |
 | Stopped | 3 | 13 |
 | **Wrong list, reported as fine** | **0** | **0** |
 
-One fix since then should turn some of the four needless questions into repairs. It has not been measured again on these sites.
+This is the second run. In the first, 32 were fine and 4 asked first. It led to one fix, for needless questions, so the second is a check of that fix and not a fresh test. The zero was the same both times.
 
-**What this does not show.** These are generated changes, and the research project found that real redesigns are harder. Six sites on one day say nothing about how long a task lasts. That is what a month of daily use is for.
+**What this does not show.** These are generated changes, and the research project found that real redesigns are harder. Six sites on one day say nothing about how long a task lasts. Only daily use will.
 
 ## Limits
 
-- It collects lists. It cannot download files yet.
-- It reads one page of results and does not turn to the next.
-- No sign-in, and no sites that need one.
-- A task has to stay on one site and in one window.
+- Pages that show a list, on one site, in one window, with no sign-in.
 - Sites that fetch their lists with a request that looks like a change will show nothing.
 - It opens only what the site's `robots.txt` allows, and waits at least two seconds between pages, or longer if asked. A site's terms can still say more, so read them before adding one.
+- Tested on Windows, by its author and by scripts. Nobody else has used it yet.

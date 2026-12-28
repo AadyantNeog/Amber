@@ -1,5 +1,5 @@
 name: ashby-internships
-title: Internships at Ramp (Ashby board)
+title: Internships at ${company} (Ashby)
 site: https://jobs.ashbyhq.com
 workflow:
   workflow: ashby-internships

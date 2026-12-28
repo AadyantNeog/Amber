@@ -17,7 +17,8 @@ class Collect:
     item: dict  # what an item looks like: tag, path of tags, class names
     links: str = ""  # the shape of the items' links, with * where they differ
     usual: int = 0  # how many there were when it was taught
-    keep: list[str] = field(default_factory=list)  # only items with one of these words; empty keeps all
+    keep: list[str] = field(default_factory=list)  # show only items with one of these words; empty shows all
+    pages: int = 1  # how many pages of results to read
 
 
 def describe(element: ElementHandle) -> dict:

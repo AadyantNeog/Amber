@@ -1,13 +1,14 @@
 """Learn a task from one demonstration: the steps, then one example of what to collect."""
 from __future__ import annotations
 
+import contextlib
 import queue
 import re
 import threading
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from playwright.sync_api import Browser, ElementHandle
+from playwright.sync_api import Browser, ElementHandle, Error
 
 from amber.compile import compile_recording
 from amber.dom import HELPERS, url_shape
@@ -18,7 +19,7 @@ from .browser import Visit, visit
 from .collect import Collect
 from .engine import run
 from .rules import Rules, read as read_rules
-from .task import Task, save
+from .task import Task, named, save
 
 # Pressing Enter in a field is often what starts a search, and the research recorder does not note it.
 _ENTER = """document.addEventListener('keydown', (e) => {
@@ -65,20 +66,56 @@ def joined(events: list[dict]) -> list[dict]:
 
 
 # The next click points at an example. It is swallowed, so that pointing at a link does not open it.
-_POINT = """() => new Promise((done) => {
-  const stop = (e) => { e.preventDefault(); e.stopImmediatePropagation(); };
+_POINT = """() => {
+  const events = ['pointerdown', 'mousedown', 'pointerup', 'mouseup'];
+  const ours = (e) => e.target?.id === 'amber-bar';
+  const stop = (e) => { if (ours(e)) return; e.preventDefault(); e.stopImmediatePropagation(); };
   const end = (e) => {
+    if (ours(e)) return;
     stop(e);
-    for (const k of ['pointerdown', 'mousedown', 'pointerup', 'mouseup']) window.removeEventListener(k, stop, true);
-    window.removeEventListener('click', end, true);
+    window.__amberStopPointing();
     let t = e.target;
     const same = (a, b) => a.innerText?.trim() === b?.innerText?.trim();
     while (/^(SPAN|B|EM|I|STRONG|MARK|SMALL)$/.test(t.tagName) && same(t, t.parentElement)) t = t.parentElement;
-    done(t);
+    window.__amberPicked = t;
   };
-  for (const k of ['pointerdown', 'mousedown', 'pointerup', 'mouseup']) window.addEventListener(k, stop, true);
+  window.__amberPicked = null;
+  window.__amberStopPointing = () => {
+    for (const k of events) window.removeEventListener(k, stop, true);
+    window.removeEventListener('click', end, true);
+  };
+  for (const k of events) window.addEventListener(k, stop, true);
   window.addEventListener('click', end, true);
-})"""
+}"""
+
+# A bar in the taught window that says what to do next. It lives in a closed shadow root, so neither the
+# recorder nor the matcher can see it, and the site's own styles cannot reach it.
+_BAR = """(() => {
+  if (window.top !== window) return;
+  let root = null, box = null;
+  const css = (e, s) => { Object.assign(e.style, s); return e; };
+  window.__amberShow = (state) => {
+    if (!document.body) return;
+    if (!root || !root.isConnected) {
+      root = css(document.createElement('div'), {all: 'initial', position: 'fixed', left: '50%', bottom: '20px', transform: 'translateX(-50%)', zIndex: '2147483647'});
+      root.id = 'amber-bar';
+      box = root.attachShadow({mode: 'closed'}).appendChild(document.createElement('div'));
+      document.documentElement.append(root);
+    }
+    box.replaceChildren();
+    css(box, {display: 'flex', alignItems: 'center', gap: '14px', maxWidth: '760px', padding: '12px 14px 12px 20px', background: '#23180a',
+      color: '#fff6e6', font: '500 16px/1.4 "Segoe UI", system-ui, sans-serif', borderRadius: '14px', boxShadow: '0 8px 30px #0006'});
+    box.append(css(Object.assign(document.createElement('span'), {textContent: state.text}), {}));
+    for (const [id, label] of state.buttons) {
+      const b = css(Object.assign(document.createElement('button'), {textContent: label, type: 'button'}), {font: 'inherit', fontWeight: '600', color: '#23180a',
+        background: '#ffb52e', border: '0', borderRadius: '9px', padding: '9px 16px', cursor: 'pointer', whiteSpace: 'nowrap'});
+      b.addEventListener('click', () => window.__amberPress(id));
+      box.append(b);
+    }
+  };
+  const start = () => window.__amberBar().then((s) => s && window.__amberShow(s));
+  document.readyState === 'loading' ? addEventListener('DOMContentLoaded', start) : start();
+})();"""
 
 
 class Teacher(Recorder):
@@ -93,7 +130,7 @@ class Teacher(Recorder):
         v.page.add_init_script(_ENTER)
         v.goto(path)
         v.settle()
-        self.opened_at = url_shape(v.page.url)
+        self.opened_at = ""
         if why := v.problem():
             raise PermissionError(why)
 
@@ -104,6 +141,8 @@ class Teacher(Recorder):
         if why := self.session.problem():
             raise ValueError(f"the page you ended on cannot be used: {why}")
         self.events = joined(self.events)
+        # Where the first action was made. A quick person may have moved on before the first page was still.
+        self.opened_at = url_shape(self.events[0]["url"] if self.events else page.url)
         out = super().finish()
         for i, (step, event) in enumerate(zip(out["steps"], self.events)):
             step["data_changes"] = step["saves"] = []  # none of them were let out
@@ -135,7 +174,7 @@ def make(teacher: Teacher, recording: dict, example: ElementHandle, name: str, t
     for step in flow.steps:
         step.expect_text = [t for t in step.expect_text if t not in listed]
     links = "/".join(next((f"${{{k}}}" for k, value in inputs.items() if value == part), part) for part in collect.link_shape(items).split("/"))
-    return Task(name, title or name.replace("-", " ").capitalize(), v.site, flow, Collect(item, links, len(items), keep or [])), items
+    return Task(name, named(title or name.replace("-", " ").capitalize(), inputs), v.site, flow, Collect(item, links, len(items), keep or [])), items
 
 
 def prove(browser: Browser, task: Task, items: list[dict], rules: Rules) -> None:
@@ -143,7 +182,7 @@ def prove(browser: Browser, task: Task, items: list[dict], rules: Rules) -> None
     again = run(browser, task, rules=rules)
     if again.status != "ok":
         raise ValueError(f"it could not be repeated: {again.note}")
-    wanted = {i["link"] or i["title"] for i in collect.kept(task.collect, items)}
+    wanted = {i["link"] or i["title"] for i in items}
     got = {i["link"] or i["title"] for i in again.items}
     if len(wanted & got) < 0.8 * len(wanted):
         raise ValueError(f"repeating it found other things: {len(wanted & got)} of {len(wanted)} items were the same")
@@ -154,43 +193,134 @@ def split(address: str) -> tuple[str, str]:
     return f"{u.scheme}://{u.netloc}", (u.path or "/") + (f"?{u.query}" if u.query else "")
 
 
-def ask(v: Visit, question: str) -> str:
-    """Wait for an answer in the terminal while keeping the browser alive."""
-    answers: queue.Queue[str] = queue.Queue()
-    print(question, end=" ", flush=True)
-    threading.Thread(target=lambda: answers.put(input()), daemon=True).start()
-    while answers.empty():
-        v.page.wait_for_timeout(100)
-    return answers.get().strip()
+class Stopped(Exception):
+    """The person gave up on teaching."""
 
 
-def interactive(browser: Browser, name: str, address: str, home: Path | None = None) -> Task:
-    """`browser` must be one the person can see."""
+class Talk:
+    """What teaching asks the person. Answers can come from the bar in the taught window or from `press`."""
+
+    def __init__(self):
+        self.pressed: queue.Queue = queue.Queue()
+        self.bar: dict | None = None
+        self.stage, self.detail = "opening", {}
+
+    def press(self, what, with_=None) -> None:
+        self.pressed.put((what, with_))
+
+    def changed(self) -> None:
+        """Called whenever there is something new to show."""
+
+    def show(self, v: Visit | None, stage: str, text: str, buttons: list[tuple[str, str]] = (), **detail) -> None:
+        self.stage, self.detail = stage, {"text": text, **detail}
+        self.bar = {"text": text, "buttons": list(buttons)}
+        while not self.pressed.empty():  # an answer to the question before is not an answer to this one
+            if self.pressed.get()[0] == "stop":
+                raise Stopped
+        if v:
+            with contextlib.suppress(Error):  # the page may be changing; the new one asks for the bar itself
+                v.page.evaluate("(s) => window.__amberShow?.(s)", self.bar)
+        self.changed()
+
+    def wait(self, v: Visit, *wanted: str):
+        """Keep the browser alive until one of the wanted answers comes."""
+        while True:
+            v.page.wait_for_timeout(100)
+            while not self.pressed.empty():
+                what, with_ = self.pressed.get()
+                if what == "stop":
+                    raise Stopped
+                if what in wanted:
+                    return what, with_
+
+    def picked(self, v: Visit) -> ElementHandle:
+        """The element the person clicks next."""
+        v.page.evaluate(_POINT)
+        while True:
+            v.page.wait_for_timeout(100)
+            if not self.pressed.empty() and self.pressed.get()[0] == "stop":
+                raise Stopped
+            if v.page.evaluate("() => !!window.__amberPicked"):
+                return v.page.evaluate_handle("() => window.__amberPicked").as_element()
+
+
+def may_change(recording: dict) -> list[dict]:
+    """What was typed, and the parts of the first address: the things a person may want to vary."""
+    out = []
+    for s in recording["steps"]:
+        if s["kind"] in ("fill", "search") and s["value"]:
+            out.append({"value": s["value"], "what": f"you typed “{s['value']}”", "name": _short(s["element"]["name"]) or "search"})
+    for part in recording["start"].split("?")[0].strip("/").split("/"):
+        if re.fullmatch(r"[A-Za-z][\w.-]{2,}", part) and part not in ("jobs", "careers", "search", "list", "papers", "index.html"):
+            out.append({"value": part, "what": f"“{part}” in the address", "name": ""})
+    return list({o["value"]: o for o in reversed(out)}.values())[::-1]
+
+
+def _short(text: str) -> str:
+    return "_".join(re.findall(r"[a-z0-9]+", text.lower())[:2])
+
+
+def lesson(browser: Browser, name: str, address: str, talk: Talk, home: Path | None = None) -> Task:
+    """Teach one task. `browser` must be one the person can see."""
     site, path = split(address)
     rules = read_rules(site)
     if not rules.allows(site + path):
         raise PermissionError(f"{site} asks automated visitors not to open {path}")
     with visit(browser, site, rules) as v:
+        v.page.expose_binding("__amberBar", lambda _source: talk.bar)
+        v.page.expose_binding("__amberPress", lambda _source, what: talk.press(what))
+        v.page.add_init_script(_BAR)
         teacher = Teacher(v, path)
-        ask(v, "Do the task in the browser window, up to the page with the results.\nThen press Enter here:")
+        talk.show(v, "doing", "Do the task here. When you can see the results, press Done.", [("done", "Done")])
+        talk.wait(v, "done")
+        talk.show(v, "reading", "One moment…")
         recording = teacher.finish()
         while True:
-            print("Now click the title of one result in the browser. The others will be found from it.")
-            example = v.page.evaluate_handle(_POINT).as_element()
-            _, items = make(teacher, recording, example, name)
-            print(f"\nFound {len(items)}. The first few:")
-            for i in items[:5]:
-                print(f"  {i['title'][:90]}\n    {i['link']}")
-            if ask(v, "\nIs that right? (y/n)").lower().startswith("y"):
+            talk.show(v, "pointing", "Now click the title of one result.")
+            example = talk.picked(v)
+            try:
+                _, items = make(teacher, recording, example, name)
+            except ValueError as e:
+                talk.show(v, "confirm", f"That did not work: {e}.", [("again", "Try another")], items=[], count=0)
+                talk.wait(v, "again")
+                continue
+            titles = ", ".join(f"“{i['title'][:40]}”" for i in items[:2])
+            talk.show(v, "confirm", f"Found {len(items)}: {titles}{' and more' if len(items) > 2 else ''}. Is that the whole list?",
+                      [("yes", "Yes"), ("again", "No, pick again")], items=items[:8], count=len(items))
+            if talk.wait(v, "yes", "again")[0] == "yes":
                 break
-        inputs = {}
-        for s in recording["steps"]:
-            if s["kind"] in ("fill", "search") and s["value"]:
-                if called := ask(v, f"You typed “{s['value']}”. If it may change between runs, give it a short name, or press Enter:"):
-                    inputs[re.sub(r"\W+", "_", called)] = s["value"]
-        keep = [w.strip() for w in ask(v, "Keep only results with certain words? List them with commas, or press Enter:").split(",") if w.strip()]
-        task, items = make(teacher, recording, example, name, inputs=inputs, keep=keep)
-        print("Repeating it once to be sure...")
+        talk.show(v, "details", "Almost done. Answer the last questions in Amber.", may_change=may_change(recording))
+        _, more = talk.wait(v, "details")
+        task, items = make(teacher, recording, example, name, more.get("title", ""), more.get("inputs"), more.get("keep"))
+        talk.show(v, "proving", "Repeating the task once, to be sure it works…")
     prove(browser, task, items, rules)
+    task.collect.pages = max(1, min(int(more.get("pages") or 1), 10))
     save(task, home)
     return task
+
+
+class Terminal(Talk):
+    """Asks in the terminal. The bar in the window works too."""
+
+    def changed(self) -> None:
+        print(f"\n{self.detail['text']}")
+        for i in self.detail.get("items", [])[:5]:
+            print(f"  {i['title'][:90]}\n    {i['link']}")
+
+    def _ask(self, v: Visit, question: str) -> str:
+        answers: queue.Queue[str] = queue.Queue()
+        print(question, end=" ", flush=True)
+        threading.Thread(target=lambda: answers.put(input()), daemon=True).start()
+        while answers.empty():
+            v.page.wait_for_timeout(100)
+        return answers.get().strip()
+
+    def wait(self, v: Visit, *wanted: str):
+        if "details" not in wanted:
+            return super().wait(v, *wanted)
+        inputs = {}
+        for o in self.detail["may_change"]:
+            if called := self._ask(v, f"If {o['what']} may change between runs, give it a short name, or press Enter:"):
+                inputs[_short(called)] = o["value"]
+        keep = [w.strip() for w in self._ask(v, "Show only results with certain words? List them with commas, or press Enter:").split(",") if w.strip()]
+        return "details", {"inputs": inputs, "keep": keep}

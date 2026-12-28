@@ -1,5 +1,5 @@
 name: greenhouse-internships
-title: Internships at Scale AI (Greenhouse board)
+title: Internships at ${company} (Greenhouse)
 site: https://job-boards.greenhouse.io
 workflow:
   workflow: greenhouse-internships
