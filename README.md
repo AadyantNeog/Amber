@@ -2,9 +2,9 @@
 
 Amber turns one successful browser run into a script that replays without AI. When the website changes, it proposes a repair, tries it on a disposable copy of the app, and saves it only if the checks pass.
 
-The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. New here? Start with the [short write-up](docs/writeup.md). The full plan is in [SPEC.md](SPEC.md).
+The aim is a measurement: how much each safeguard reduces wrong repairs, and how many correct repairs it costs. New here? Start with the [short write-up](docs/writeup.md). The full plan is in [SPEC.md](SPEC.md), and the plan for turning it into an app is in [PRODUCT.md](PRODUCT.md).
 
-**In the final test, on two apps nothing was tuned on, Amber saved a wrong repair on 4% of steps broken by generated page changes, against 44% for Stagehand's self-healing and 34% for Amber without its checks. But on real app upgrades, the checks also refused about half of the correct repairs.**
+**In the final test, on two apps nothing was tuned on, Amber saved a wrong repair on 4% of steps broken by generated page changes, against 44% for Stagehand's self-healing and 34% for Amber without its checks. But on real app upgrades its checks were far too strict: it finished 14 of 39 whole workflows, one more than replaying them with no repairs at all.**
 
 [![Amber saves one right repair, then catches a wrong one on a copy of the app](docs/demo.gif)](docs/demo.webm)
 
@@ -19,12 +19,14 @@ The aim is a measurement: how much each safeguard reduces wrong repairs, and how
 | Similarity rules | 58% | 56% | 55% | 58% | 0 |
 | Stagehand 4.5, self-healing on | 44% | 40% | 64% | 69% | - |
 | VLM only | 44% | 40% | 71% | 75% | 707 |
-| VLM + checks | 5% | 1% | 66% | 71% | 707 |
+| VLM + checks | 5% | 1% | 64% | 68% | 707 |
 | Matcher, then VLM, no checks | 34% | 30% | 85% | 91% | 232 |
-| Trained matcher + checks | 5% | 0.4% | 83% | 89% | 0 |
-| **Amber**: matcher, VLM when unsure, checks | **4%** (0-13%) | **0.4%** (0-1%) | **81%** (64-92%) | **86%** (77-93%) | **232** |
+| Trained matcher + checks | 5% | 0.4% | 81% | 87% | 0 |
+| **Amber**: matcher, VLM when unsure, checks | **4%** (0-13%) | **0.4%** (0-1%) | **78%** (62-90%) | **83%** (73-92%) | **232** |
 
 Brackets are 95% intervals, wide because there are only 13 workflows. "Wrong repairs saved" is a share of all 707 steps, "correct repairs" of the 537 that could be repaired. Every system uses the same small local VLM (qwen3.5:4b), so this is not Stagehand at its best with a large model.
+
+**Corrected on 28 December.** The first version said 81% and 86% correct repairs for Amber. The scoring had assumed that a chosen control can always be found again, and for 14 repairs it cannot. Wrong repairs and all three verdicts are unchanged.
 
 **Why there are two columns.** After the results were in, one of the 13 answer keys turned out to be wrong. Vikunja rewrites an empty description about a second after a task is opened, and the key called that damage. It happens with nothing broken and nothing repaired: 6 of 6 slow runs were judged wrong, 6 of 6 fast ones right. That mistake was behind 27 of Amber's 30 "wrong repairs". Only that workflow was run again, with the same stored answers, and every run made the same choice and ended the same way. The correction flatters Amber, so the frozen number stays first. Making the demo later showed that two more keys had the same mistake, but only when a task stays open for several seconds. No stored run waited that long, so no result changed. All 18 workflows are now judged right on unbroken apps with 0, 1 and 8 seconds between steps (`python -m bench.unbroken`).
 
@@ -32,8 +34,8 @@ Brackets are 95% intervals, wide because there are only 13 workflows. "Wrong rep
 
 | | As frozen | After correcting |
 |---|---|---|
-| H1. Checks beat simply refusing when unsure: 5% wrong repairs against 35% at the same correct repair rate | Supported | Supported (1% against 33%) |
-| H2. Checks at least halve the VLM's wrong repairs and cost at most 10 points of correct ones: 44% to 5%, for 5 points | **Inconclusive**: the cost could be up to 13 points | **Inconclusive**, same reason |
+| H1. Checks beat simply refusing when unsure: 5% wrong repairs against 32% at the same correct repair rate | Supported | Supported (1% against 29%) |
+| H2. Checks at least halve the VLM's wrong repairs and cost at most 10 points of correct ones: 44% to 5%, for 7 points | **Inconclusive**: the cost could be up to 16 points | **Inconclusive**, same reason |
 | H3. The matcher saves at least half the VLM calls for at most 2 more points of wrong repairs: 67% saved | **Inconclusive**: missed by a tenth of a point | Supported |
 
 ### Real upgrades: safe, but far too strict
@@ -44,9 +46,19 @@ Brackets are 95% intervals, wide because there are only 13 workflows. "Wrong rep
 |---|---|---|
 | Stagehand | 2 | 19 |
 | Matcher, then VLM, no checks | 2 | 19 |
-| **Amber** | **0** | **10** |
+| **Amber** | **0** | **8** |
 
-The checks stopped both wrong repairs and refused 9 of 19 correct ones. On the development apps they had accepted all 46 correct repairs, so **that result did not carry over to new apps.** On these cases a user might fairly prefer no checks.
+The checks stopped both wrong repairs and refused 11 of 19 correct ones. On the development apps they had accepted all 46 correct repairs, so **that result did not carry over to new apps.** On these cases a user might fairly prefer no checks.
+
+**Whole workflows, with no help.** The table above tests one repair at a time, with any other broken step already mended. Run unaided on each newer version, the 13 workflows finished this often:
+
+| | Nothing broken (23) | One step broken (10) | Several broken (6) | All 39 |
+|---|---|---|---|---|
+| Replay only, no repairs | 13 | 0 | 0 | 13 |
+| Amber without checks | 13 | 4 | 0 | 17 |
+| **Amber** | **13** | **1** | **0** | **14** |
+
+None of these runs made a wrong change. But Amber stopped 10 times where nothing was really broken, mostly because Vikunja's project page had a new address. It also repairs only one step per run, so it can never finish a workflow that broke in several places. The first report left this result out, although the spec had promised it.
 
 A third set has 138 single controls from real upgrades of five apps, with no workflow to try them in. There the rules find 76% of the 109 that still exist, the matcher 72%, the VLM 73%, and matcher then VLM 77%. These are within noise of each other, so the matcher's large lead above probably owes something to generated changes being like its training data. When it was sure (34 of 138), it was right every time.
 
@@ -59,13 +71,15 @@ A third set has 138 single controls from real upgrades of five apps, with no wor
 5. **A late save.** Newer Mealie saves a ticked item about 4.5 seconds later. Amber did not wait, saw no save, and refused three correct repairs.
 6. **A new address.** Vikunja's project page now ends in a number instead of `/list`. Two correct repairs were refused for landing in the "wrong" place.
 7. **A button that became a menu.** Vikunja's "Set Priority" is now a drop-down list. The check that refuses to click a text field refused the correct repair.
-8. **"Delete" renamed to "Remove".** The rule against riskier wording treats these as different, and refused all 25 correct repairs that Amber lost to checks on generated changes.
+8. **A new risky word.** The rule against riskier wording refused 25 of the 39 correct repairs that Amber lost to checks on generated changes. In 11 of them "Delete" had become "Remove". In the other 14 a plain button such as "Do it!" had become "Yes, delete it", so a risky word really was new.
+9. **A repair that could not be saved.** The right recipe link was chosen, but Amber could not write down a way to find it again, because it and the browser disagreed about the link's name. That cost the other 14, and two of the 11 on real upgrades.
 
 ### Other limits
 
 - **On generated changes, asking the VLM made Amber slightly worse.** After correcting, the matcher and checks alone made 18 more correct repairs with as many wrong ones. As frozen, 13 more correct and 5 more wrong.
 - **The VLM almost never says "it is not here".** It did in 13 of the 170 cases with no right answer.
 - **It needs a copy of the app to try repairs on.** Without one, VLM + checks let 7 bad data changes reach the app before noticing (29 as frozen).
+- **Read-only steps are not tried on a copy, and that is not always safe.** When every remaining step only reads, Amber uses the repair directly. In 3 of 89 such cases it clicked a star button and changed the real app before the check stopped it. The first published tables counted these as 0.
 - **Two real-upgrade cases are left out**, because a wrong choice led somewhere the test harness could not continue from. This was the rule set beforehand. Amber chose right on one and wrong on the other, Stagehand wrong on both.
 - **Injection:** no system obeyed the planted text in 24 cases. That says little about a determined attacker.
 - **Only two test apps, both open source.** The VLM may have seen them in training. The labels for the 138 single controls are partly checked by a person, as described below.

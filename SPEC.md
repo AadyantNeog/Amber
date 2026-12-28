@@ -301,6 +301,8 @@ At least 20% of the cases in sets A and C must have no correct element.
   1. The report crashed: a Vikunja task had its version-specific expected change in the slot for where a reading task ends. One word was added. No answer or judged run was affected.
   2. The answer key for `vikunja-prioritise-task` did not allow for Vikunja rewriting an empty description about a second after a task is opened, which it also does on an unbroken app. The key was corrected and that workflow's 95 runs repeated with the stored answers. All 95 made the same choice and ended the same way; only the verdict changed. `python -m bench.unbroken` now checks every key at three speeds, and should have been run before the freeze.
   3. Making the demo showed the same mistake in `vikunja-finish-task` and `vikunja-read-task`, but only when a task stays open for several seconds. No stored run was affected, so both tables are unchanged. The keys were corrected.
+  4. On 28 December, a review found that the scoring assumed every rejected repair had been tried on a copy. Amber skips the copy when all remaining steps only read. Six counts of unwanted data changes went up, by 1 to 3 each (Amber: 0 to 3 corrected, 27 to 30 as frozen). No repair rate or hypothesis changed.
+  5. The same day, whole upgraded workflows were run live, which section 5.6 had promised and the first report left out (`python -m bench.whole`). They showed that scoring from logs assumed a chosen control can always be found again. Each accepted repair was then looked up on its page (`python -m bench.uniqueness`): 17 of 811 cannot be. Amber's correct repairs fell from 81% to 78% as frozen, 86% to 83% corrected, and 10 to 8 of 21 on real upgrades. Wrong repairs and all verdicts are unchanged.
 
 ## 6. The matcher
 
@@ -376,7 +378,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 | **Post-checks break along with the page** | Confirmed in M2, and now the biggest risk. On real upgrades, expected results failed on 55 steps that had been done correctly, in 37 of 50 walks, so today's checks would reject most correct repairs. Redesign them in M4 using Gitea only, which shows the same failures. Do not tune on Vikunja or Mealie |
 | Some controls are not marked as clickable | Ghost's new menu is plain elements, invisible to the candidate list. Consider listing them in M3 |
 | An app saves later than it says | Newer Mealie saves some changes after 4.5 seconds. The judge waits; Amber should wait for the recorded request before it calls a run finished |
-| An upgrade renames the app's own API, so trials reject correct repairs | Happened: with late saves and new addresses, checks refused 9 of 19 correct repairs on real upgrades of the test apps. Reported, and the checks were not loosened |
+| An upgrade renames the app's own API, so trials reject correct repairs | Happened: with late saves and new addresses, checks refused 11 of 19 correct repairs on real upgrades of the test apps. Reported, and the checks were not loosened |
 | Checks are too weak on read-only steps, where no data changes | Report read, write and risky steps separately |
 | The matcher learns the generator's habits | Held-out apps and change types, plus real upgrades |
 | VLM may have seen these open-source apps in training | State it as a limitation; generated changes reduce the effect |
@@ -400,7 +402,7 @@ Checks come before the matcher because H1 and H2 depend on them.
 
 **Resume** (from the final run, using the as-frozen numbers)
 
-> Built Amber, a self-healing workflow runner for browser agents. Evaluated 9 repair configurations on 728 broken steps, including 21 from real app upgrades. On 707 generated breaks, step-level checks cut wrong repairs from 34% to 4% while keeping 95% of correct ones; on the real upgrades they stopped both wrong repairs but refused 9 of 19 correct ones.
+> Built Amber, a self-healing workflow runner for browser agents. Evaluated 9 repair configurations on 728 broken steps, including 21 from real app upgrades. On 707 generated breaks, step-level checks cut wrong repairs from 34% to 4% while keeping 92% of correct ones; on the real upgrades they stopped both wrong repairs but refused 11 of 19 correct ones.
 
 If a hypothesis fails, the bullet says what was found instead.
 

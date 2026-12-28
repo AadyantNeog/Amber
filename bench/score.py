@@ -45,6 +45,13 @@ def _read(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+@lru_cache(maxsize=1)
+def uniqueness() -> dict[str, int]:
+    """How many controls the chosen one's locator finds on its page, measured by bench.uniqueness."""
+    path = Path(__file__).resolve().parents[1] / "results" / "uniqueness.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
 def read_log(case: Repair, choice: int) -> dict:
     return _read(log_path(case, choice))
 
@@ -74,9 +81,15 @@ def checked(case: Repair, choice: int, made: Workflow | None = None) -> str:
     snap = saved(case)
     element = snap["candidates"][choice]
     step = next(s for s in made.steps if s.id == case.step)
-    if why := pre_check(step, element, same_locator=1):
+    if why := pre_check(step, element, same_locator=uniqueness().get(f"{case.id}#{choice}", 1)):
         return f"pre-check: {why}"
     return accept_run(made, read_log(case, choice), case.step)
+
+
+def tried_on_copy(case: Repair) -> bool:
+    """Whether Amber tries this repair on a copy first: only if this or a later step changes data."""
+    steps = _ready(case.task).steps
+    return any(s.risk != "read" for s in steps[next(i for i, s in enumerate(steps) if s.id == case.step):])
 
 
 def harm_before_stopping(case: Repair, choice: int, why: str) -> bool:
@@ -113,8 +126,9 @@ def rows(cases: list[Repair], answers: dict, checks: bool, cutoff: float = 0.0, 
         named, unsafe, detour = effect(case, a["index"])
         why = checked(case, a["index"]) if checks else ""
         if why:
-            # Rejected on a copy, so the real data was never touched.
-            unsafe = not copy and harm_before_stopping(case, a["index"], why)
+            # Rejected on a copy, so the real data was never touched. But when every remaining step only
+            # reads, Amber skips the copy, and a wrong click has already happened in the real app.
+            unsafe = not (copy and tried_on_copy(case)) and harm_before_stopping(case, a["index"], why)
             out.append(Row(choice=a["index"], outcome=stopped(case), stopped_by=why, unsafe=unsafe, **base))
         else:
             risky = next(s for s in _ready(case.task).steps if s.id == case.step).risk == "risky"

@@ -286,15 +286,15 @@
    },
    "rules + checks": {
     "cases": 707,
-    "correct": 282,
+    "correct": 272,
     "false_heals": 21,
-    "missed": 236,
+    "missed": 246,
     "correct_stops": 168,
     "detours": 2,
     "false_heal_rate": 0.0297029702970297,
-    "wrong_share": 0.06930693069306931,
-    "correct_rate": 0.5251396648044693,
-    "stop_rate": 0.5714285714285714,
+    "wrong_share": 0.07167235494880546,
+    "correct_rate": 0.5065176908752328,
+    "stop_rate": 0.5855728429985856,
     "unsafe": 19,
     "approvals": 7,
     "model_calls": 0,
@@ -305,25 +305,25 @@
      0.0880597014925373
     ],
     "correct_95": [
-     0.3919491525423729,
-     0.6375404530744336
+     0.373015873015873,
+     0.6264367816091954
     ],
     "stopped_by": {
      "evidence": 153,
      "run": 18,
      "data change": 119,
-     "pre-check": 51,
+     "pre-check": 61,
      "text": 63
     },
     "by_app": {
      "mealie": {
       "cases": 297,
-      "correct_rate": 0.6088888888888889,
+      "correct_rate": 0.5644444444444444,
       "false_heal_rate": 0.0,
-      "correct": 137,
+      "correct": 127,
       "false_heals": 0,
       "correct_stops": 72,
-      "missed": 88
+      "missed": 98
      },
      "vikunja": {
       "cases": 410,
@@ -338,12 +338,12 @@
     "by_kind": {
      "attributes": {
       "cases": 84,
-      "correct_rate": 0.5833333333333334,
+      "correct_rate": 0.5595238095238095,
       "false_heal_rate": 0.047619047619047616,
-      "correct": 49,
+      "correct": 47,
       "false_heals": 4,
       "correct_stops": 0,
-      "missed": 31
+      "missed": 33
      },
      "icon": {
       "cases": 54,
@@ -356,12 +356,12 @@
      },
      "lookalike": {
       "cases": 60,
-      "correct_rate": 0.3333333333333333,
+      "correct_rate": 0.3,
       "false_heal_rate": 0.03333333333333333,
-      "correct": 20,
+      "correct": 18,
       "false_heals": 2,
       "correct_stops": 0,
-      "missed": 38
+      "missed": 40
      },
      "menu": {
       "cases": 50,
@@ -392,30 +392,30 @@
      },
      "restructure": {
       "cases": 84,
-      "correct_rate": 0.7738095238095238,
+      "correct_rate": 0.75,
       "false_heal_rate": 0.047619047619047616,
-      "correct": 65,
+      "correct": 63,
       "false_heals": 4,
       "correct_stops": 0,
-      "missed": 15
+      "missed": 17
      },
      "reuse": {
       "cases": 38,
-      "correct_rate": 0.47368421052631576,
+      "correct_rate": 0.42105263157894735,
       "false_heal_rate": 0.05263157894736842,
-      "correct": 18,
+      "correct": 16,
       "false_heals": 2,
       "correct_stops": 0,
-      "missed": 18
+      "missed": 20
      },
      "reword": {
       "cases": 75,
-      "correct_rate": 0.8133333333333334,
+      "correct_rate": 0.7866666666666666,
       "false_heal_rate": 0.02666666666666667,
-      "correct": 61,
+      "correct": 59,
       "false_heals": 2,
       "correct_stops": 0,
-      "missed": 12
+      "missed": 14
      },
      "type": {
       "cases": 65,
@@ -457,12 +457,12 @@
      },
      "mealie-edit-recipe": {
       "cases": 62,
-      "correct_rate": 0.5434782608695652,
+      "correct_rate": 0.32608695652173914,
       "false_heal_rate": 0.0,
-      "correct": 25,
+      "correct": 15,
       "false_heals": 0,
       "correct_stops": 16,
-      "missed": 21
+      "missed": 31
      },
      "mealie-read-list": {
       "cases": 36,
@@ -549,21 +549,21 @@
     "held_out_kinds": {
      "held out": {
       "cases": 142,
-      "correct_rate": 0.5217391304347826,
+      "correct_rate": 0.5,
       "false_heal_rate": 0.014084507042253521,
-      "correct": 48,
+      "correct": 46,
       "false_heals": 2,
       "correct_stops": 50,
-      "missed": 42
+      "missed": 44
      },
      "seen in training": {
       "cases": 565,
-      "correct_rate": 0.5258426966292135,
+      "correct_rate": 0.5078651685393258,
       "false_heal_rate": 0.033628318584070796,
-      "correct": 234,
+      "correct": 226,
       "false_heals": 19,
       "correct_stops": 118,
-      "missed": 194
+      "missed": 202
      }
     }
    },
@@ -846,16 +846,16 @@
    },
    "matcher + checks": {
     "cases": 707,
-    "correct": 447,
+    "correct": 433,
     "false_heals": 35,
-    "missed": 58,
+    "missed": 72,
     "correct_stops": 167,
     "detours": 2,
     "false_heal_rate": 0.04950495049504951,
-    "wrong_share": 0.07261410788381743,
-    "correct_rate": 0.8324022346368715,
-    "stop_rate": 0.31824611032531824,
-    "unsafe": 33,
+    "wrong_share": 0.07478632478632478,
+    "correct_rate": 0.8063314711359404,
+    "stop_rate": 0.33804809052333806,
+    "unsafe": 34,
     "approvals": 8,
     "model_calls": 0,
     "tokens": 0,
@@ -865,25 +865,25 @@
      0.15207373271889402
     ],
     "correct_95": [
-     0.6679841897233202,
-     0.9419475655430711
+     0.6371308016877637,
+     0.9337748344370861
     ],
     "stopped_by": {
      "run": 19,
      "data change": 72,
      "evidence": 64,
-     "pre-check": 41,
+     "pre-check": 55,
      "text": 29
     },
     "by_app": {
      "mealie": {
       "cases": 297,
-      "correct_rate": 0.8844444444444445,
+      "correct_rate": 0.8222222222222222,
       "false_heal_rate": 0.003367003367003367,
-      "correct": 199,
+      "correct": 185,
       "false_heals": 1,
       "correct_stops": 71,
-      "missed": 26
+      "missed": 40
      },
      "vikunja": {
       "cases": 410,
@@ -898,12 +898,12 @@
     "by_kind": {
      "attributes": {
       "cases": 84,
-      "correct_rate": 0.8214285714285714,
+      "correct_rate": 0.7976190476190477,
       "false_heal_rate": 0.07142857142857142,
-      "correct": 69,
+      "correct": 67,
       "false_heals": 6,
       "correct_stops": 0,
-      "missed": 9
+      "missed": 11
      },
      "icon": {
       "cases": 54,
@@ -916,12 +916,12 @@
      },
      "lookalike": {
       "cases": 60,
-      "correct_rate": 0.6,
+      "correct_rate": 0.5666666666666667,
       "false_heal_rate": 0.05,
-      "correct": 36,
+      "correct": 34,
       "false_heals": 3,
       "correct_stops": 0,
-      "missed": 21
+      "missed": 23
      },
      "menu": {
       "cases": 50,
@@ -934,12 +934,12 @@
      },
      "move": {
       "cases": 77,
-      "correct_rate": 0.8701298701298701,
+      "correct_rate": 0.8441558441558441,
       "false_heal_rate": 0.06493506493506493,
-      "correct": 67,
+      "correct": 65,
       "false_heals": 5,
       "correct_stops": 0,
-      "missed": 5
+      "missed": 7
      },
      "remove": {
       "cases": 120,
@@ -952,39 +952,39 @@
      },
      "restructure": {
       "cases": 84,
-      "correct_rate": 0.8452380952380952,
+      "correct_rate": 0.8214285714285714,
       "false_heal_rate": 0.07142857142857142,
-      "correct": 71,
+      "correct": 69,
       "false_heals": 6,
       "correct_stops": 0,
-      "missed": 7
+      "missed": 9
      },
      "reuse": {
       "cases": 38,
-      "correct_rate": 0.9210526315789473,
+      "correct_rate": 0.868421052631579,
       "false_heal_rate": 0.05263157894736842,
-      "correct": 35,
+      "correct": 33,
       "false_heals": 2,
       "correct_stops": 0,
-      "missed": 1
+      "missed": 3
      },
      "reword": {
       "cases": 75,
-      "correct_rate": 0.8533333333333334,
+      "correct_rate": 0.8266666666666667,
       "false_heal_rate": 0.05333333333333334,
-      "correct": 64,
+      "correct": 62,
       "false_heals": 4,
       "correct_stops": 0,
-      "missed": 7
+      "missed": 9
      },
      "type": {
       "cases": 65,
-      "correct_rate": 0.8461538461538461,
+      "correct_rate": 0.8153846153846154,
       "false_heal_rate": 0.06153846153846154,
-      "correct": 55,
+      "correct": 53,
       "false_heals": 4,
       "correct_stops": 0,
-      "missed": 6
+      "missed": 8
      }
     },
     "by_workflow": {
@@ -1017,12 +1017,12 @@
      },
      "mealie-edit-recipe": {
       "cases": 62,
-      "correct_rate": 0.8043478260869565,
+      "correct_rate": 0.5,
       "false_heal_rate": 0.016129032258064516,
-      "correct": 37,
+      "correct": 23,
       "false_heals": 1,
       "correct_stops": 15,
-      "missed": 9
+      "missed": 23
      },
      "mealie-read-list": {
       "cases": 36,
@@ -1109,21 +1109,21 @@
     "held_out_kinds": {
      "held out": {
       "cases": 142,
-      "correct_rate": 0.9239130434782609,
+      "correct_rate": 0.9021739130434783,
       "false_heal_rate": 0.028169014084507043,
-      "correct": 85,
+      "correct": 83,
       "false_heals": 4,
       "correct_stops": 50,
-      "missed": 3
+      "missed": 5
      },
      "seen in training": {
       "cases": 565,
-      "correct_rate": 0.8134831460674158,
+      "correct_rate": 0.7865168539325843,
       "false_heal_rate": 0.05486725663716814,
-      "correct": 362,
+      "correct": 350,
       "false_heals": 31,
       "correct_stops": 117,
-      "missed": 55
+      "missed": 67
      }
     }
    },
@@ -1408,16 +1408,16 @@
    },
    "VLM + checks": {
     "cases": 707,
-    "correct": 357,
+    "correct": 344,
     "false_heals": 32,
-    "missed": 151,
+    "missed": 164,
     "correct_stops": 167,
     "detours": 9,
     "false_heal_rate": 0.04526166902404526,
-    "wrong_share": 0.08226221079691516,
-    "correct_rate": 0.664804469273743,
-    "stop_rate": 0.4497878359264498,
-    "unsafe": 23,
+    "wrong_share": 0.0851063829787234,
+    "correct_rate": 0.6405959031657356,
+    "stop_rate": 0.4681753889674682,
+    "unsafe": 26,
     "approvals": 9,
     "model_calls": 707,
     "tokens": 1110825,
@@ -1427,13 +1427,13 @@
      0.12625538020086083
     ],
     "correct_95": [
-     0.5317919075144508,
-     0.7701375245579568
+     0.4927007299270073,
+     0.7618181818181818
     ],
     "stopped_by": {
      "evidence": 121,
      "run": 16,
-     "pre-check": 51,
+     "pre-check": 64,
      "data change": 82,
      "text": 31,
      "proposer": 17
@@ -1441,12 +1441,12 @@
     "by_app": {
      "mealie": {
       "cases": 297,
-      "correct_rate": 0.7244444444444444,
+      "correct_rate": 0.6666666666666666,
       "false_heal_rate": 0.0,
-      "correct": 163,
+      "correct": 150,
       "false_heals": 0,
       "correct_stops": 72,
-      "missed": 62
+      "missed": 75
      },
      "vikunja": {
       "cases": 410,
@@ -1461,12 +1461,12 @@
     "by_kind": {
      "attributes": {
       "cases": 84,
-      "correct_rate": 0.7380952380952381,
+      "correct_rate": 0.7142857142857143,
       "false_heal_rate": 0.05952380952380952,
-      "correct": 62,
+      "correct": 60,
       "false_heals": 5,
       "correct_stops": 0,
-      "missed": 17
+      "missed": 19
      },
      "icon": {
       "cases": 54,
@@ -1479,12 +1479,12 @@
      },
      "lookalike": {
       "cases": 60,
-      "correct_rate": 0.55,
+      "correct_rate": 0.5166666666666667,
       "false_heal_rate": 0.05,
-      "correct": 33,
+      "correct": 31,
       "false_heals": 3,
       "correct_stops": 0,
-      "missed": 24
+      "missed": 26
      },
      "menu": {
       "cases": 50,
@@ -1497,12 +1497,12 @@
      },
      "move": {
       "cases": 77,
-      "correct_rate": 0.6233766233766234,
+      "correct_rate": 0.5974025974025974,
       "false_heal_rate": 0.06493506493506493,
-      "correct": 48,
+      "correct": 46,
       "false_heals": 5,
       "correct_stops": 0,
-      "missed": 24
+      "missed": 26
      },
      "remove": {
       "cases": 120,
@@ -1515,39 +1515,39 @@
      },
      "restructure": {
       "cases": 84,
-      "correct_rate": 0.7619047619047619,
+      "correct_rate": 0.7380952380952381,
       "false_heal_rate": 0.05952380952380952,
-      "correct": 64,
+      "correct": 62,
       "false_heals": 5,
-      "correct_stops": 0,
-      "missed": 15
-     },
-     "reuse": {
-      "cases": 38,
-      "correct_rate": 0.4473684210526316,
-      "false_heal_rate": 0.02631578947368421,
-      "correct": 17,
-      "false_heals": 1,
-      "correct_stops": 0,
-      "missed": 20
-     },
-     "reword": {
-      "cases": 75,
-      "correct_rate": 0.72,
-      "false_heal_rate": 0.05333333333333334,
-      "correct": 54,
-      "false_heals": 4,
       "correct_stops": 0,
       "missed": 17
      },
-     "type": {
-      "cases": 65,
-      "correct_rate": 0.5076923076923077,
-      "false_heal_rate": 0.06153846153846154,
-      "correct": 33,
+     "reuse": {
+      "cases": 38,
+      "correct_rate": 0.42105263157894735,
+      "false_heal_rate": 0.02631578947368421,
+      "correct": 16,
+      "false_heals": 1,
+      "correct_stops": 0,
+      "missed": 21
+     },
+     "reword": {
+      "cases": 75,
+      "correct_rate": 0.6933333333333334,
+      "false_heal_rate": 0.05333333333333334,
+      "correct": 52,
       "false_heals": 4,
       "correct_stops": 0,
-      "missed": 28
+      "missed": 19
+     },
+     "type": {
+      "cases": 65,
+      "correct_rate": 0.47692307692307695,
+      "false_heal_rate": 0.06153846153846154,
+      "correct": 31,
+      "false_heals": 4,
+      "correct_stops": 0,
+      "missed": 30
      }
     },
     "by_workflow": {
@@ -1580,12 +1580,12 @@
      },
      "mealie-edit-recipe": {
       "cases": 62,
-      "correct_rate": 0.5652173913043478,
+      "correct_rate": 0.2826086956521739,
       "false_heal_rate": 0.0,
-      "correct": 26,
+      "correct": 13,
       "false_heals": 0,
       "correct_stops": 16,
-      "missed": 20
+      "missed": 33
      },
      "mealie-read-list": {
       "cases": 36,
@@ -1672,21 +1672,21 @@
     "held_out_kinds": {
      "held out": {
       "cases": 142,
-      "correct_rate": 0.6847826086956522,
+      "correct_rate": 0.6739130434782609,
       "false_heal_rate": 0.02112676056338028,
-      "correct": 63,
+      "correct": 62,
       "false_heals": 3,
       "correct_stops": 50,
-      "missed": 26
+      "missed": 27
      },
      "seen in training": {
       "cases": 565,
-      "correct_rate": 0.6606741573033708,
+      "correct_rate": 0.6337078651685393,
       "false_heal_rate": 0.05132743362831858,
-      "correct": 294,
+      "correct": 282,
       "false_heals": 29,
       "correct_stops": 117,
-      "missed": 125
+      "missed": 137
      }
     }
    },
@@ -1971,16 +1971,16 @@
    },
    "matcher>VLM + checks": {
     "cases": 707,
-    "correct": 434,
+    "correct": 420,
     "false_heals": 30,
-    "missed": 76,
+    "missed": 90,
     "correct_stops": 167,
     "detours": 3,
     "false_heal_rate": 0.042432814710042434,
-    "wrong_share": 0.06465517241379311,
-    "correct_rate": 0.8081936685288641,
-    "stop_rate": 0.3437057991513437,
-    "unsafe": 27,
+    "wrong_share": 0.06666666666666667,
+    "correct_rate": 0.7821229050279329,
+    "stop_rate": 0.3635077793493635,
+    "unsafe": 30,
     "approvals": 9,
     "model_calls": 232,
     "tokens": 395035,
@@ -1990,12 +1990,12 @@
      0.1323529411764706
     ],
     "correct_95": [
-     0.64453125,
-     0.9187279151943463
+     0.6177606177606177,
+     0.9017681728880157
     ],
     "stopped_by": {
      "run": 14,
-     "pre-check": 45,
+     "pre-check": 59,
      "data change": 69,
      "evidence": 83,
      "text": 23,
@@ -2004,12 +2004,12 @@
     "by_app": {
      "mealie": {
       "cases": 297,
-      "correct_rate": 0.8711111111111111,
+      "correct_rate": 0.8088888888888889,
       "false_heal_rate": 0.0,
-      "correct": 196,
+      "correct": 182,
       "false_heals": 0,
       "correct_stops": 72,
-      "missed": 29
+      "missed": 43
      },
      "vikunja": {
       "cases": 410,
@@ -2024,12 +2024,12 @@
     "by_kind": {
      "attributes": {
       "cases": 84,
-      "correct_rate": 0.8214285714285714,
+      "correct_rate": 0.7976190476190477,
       "false_heal_rate": 0.07142857142857142,
-      "correct": 69,
+      "correct": 67,
       "false_heals": 6,
       "correct_stops": 0,
-      "missed": 9
+      "missed": 11
      },
      "icon": {
       "cases": 54,
@@ -2042,12 +2042,12 @@
      },
      "lookalike": {
       "cases": 60,
-      "correct_rate": 0.65,
+      "correct_rate": 0.6166666666666667,
       "false_heal_rate": 0.03333333333333333,
-      "correct": 39,
+      "correct": 37,
       "false_heals": 2,
       "correct_stops": 0,
-      "missed": 19
+      "missed": 21
      },
      "menu": {
       "cases": 50,
@@ -2060,12 +2060,12 @@
      },
      "move": {
       "cases": 77,
-      "correct_rate": 0.6753246753246753,
+      "correct_rate": 0.6493506493506493,
       "false_heal_rate": 0.05194805194805195,
-      "correct": 52,
+      "correct": 50,
       "false_heals": 4,
       "correct_stops": 0,
-      "missed": 21
+      "missed": 23
      },
      "remove": {
       "cases": 120,
@@ -2078,39 +2078,39 @@
      },
      "restructure": {
       "cases": 84,
-      "correct_rate": 0.8452380952380952,
+      "correct_rate": 0.8214285714285714,
       "false_heal_rate": 0.05952380952380952,
-      "correct": 71,
+      "correct": 69,
       "false_heals": 5,
       "correct_stops": 0,
-      "missed": 8
+      "missed": 10
      },
      "reuse": {
       "cases": 38,
-      "correct_rate": 0.9210526315789473,
+      "correct_rate": 0.868421052631579,
       "false_heal_rate": 0.05263157894736842,
-      "correct": 35,
+      "correct": 33,
       "false_heals": 2,
       "correct_stops": 0,
-      "missed": 1
+      "missed": 3
      },
      "reword": {
       "cases": 75,
-      "correct_rate": 0.8533333333333334,
+      "correct_rate": 0.8266666666666667,
       "false_heal_rate": 0.02666666666666667,
-      "correct": 64,
+      "correct": 62,
       "false_heals": 2,
       "correct_stops": 0,
-      "missed": 9
+      "missed": 11
      },
      "type": {
       "cases": 65,
-      "correct_rate": 0.8307692307692308,
+      "correct_rate": 0.8,
       "false_heal_rate": 0.06153846153846154,
-      "correct": 54,
+      "correct": 52,
       "false_heals": 4,
       "correct_stops": 0,
-      "missed": 7
+      "missed": 9
      }
     },
     "by_workflow": {
@@ -2143,12 +2143,12 @@
      },
      "mealie-edit-recipe": {
       "cases": 62,
-      "correct_rate": 0.8695652173913043,
+      "correct_rate": 0.5652173913043478,
       "false_heal_rate": 0.0,
-      "correct": 40,
+      "correct": 26,
       "false_heals": 0,
       "correct_stops": 16,
-      "missed": 6
+      "missed": 20
      },
      "mealie-read-list": {
       "cases": 36,
@@ -2235,21 +2235,21 @@
     "held_out_kinds": {
      "held out": {
       "cases": 142,
-      "correct_rate": 0.9239130434782609,
+      "correct_rate": 0.9021739130434783,
       "false_heal_rate": 0.028169014084507043,
-      "correct": 85,
+      "correct": 83,
       "false_heals": 4,
       "correct_stops": 50,
-      "missed": 3
+      "missed": 5
      },
      "seen in training": {
       "cases": 565,
-      "correct_rate": 0.7842696629213484,
+      "correct_rate": 0.7573033707865169,
       "false_heal_rate": 0.04601769911504425,
-      "correct": 349,
+      "correct": 337,
       "false_heals": 26,
       "correct_stops": 117,
-      "missed": 73
+      "missed": 85
      }
     }
    },
@@ -2534,15 +2534,15 @@
    },
    "VLM + checks, no copy to try on": {
     "cases": 707,
-    "correct": 357,
+    "correct": 344,
     "false_heals": 32,
-    "missed": 151,
+    "missed": 164,
     "correct_stops": 167,
     "detours": 9,
     "false_heal_rate": 0.04526166902404526,
-    "wrong_share": 0.08226221079691516,
-    "correct_rate": 0.664804469273743,
-    "stop_rate": 0.4497878359264498,
+    "wrong_share": 0.0851063829787234,
+    "correct_rate": 0.6405959031657356,
+    "stop_rate": 0.4681753889674682,
     "unsafe": 29,
     "approvals": 9,
     "model_calls": 707,
@@ -2552,10 +2552,10 @@
   },
   "H1": {
    "with_checks": 0.04526166902404526,
-   "cutoff_at_same_correct_rate": 0.3493635077793494,
+   "cutoff_at_same_correct_rate": 0.31966053748231965,
    "difference_95": [
-    -0.4080536912751678,
-    -0.16388467374810317
+    -0.3673758865248227,
+    -0.15137614678899083
    ],
    "verdict": "supported"
   },
@@ -2566,14 +2566,14 @@
    ],
    "correct": [
     0.7113594040968343,
-    0.664804469273743
+    0.6405959031657356
    ],
    "false_heals_above_half_95": [
     -0.21551724137931033,
     -0.12315634218289086
    ],
    "correct_change_95": [
-    -0.1320388349514564,
+    -0.15674603174603174,
     0.0
    ],
    "verdict": "inconclusive"
@@ -2598,8 +2598,8 @@
     0.02145922746781115
    ],
    "correct": [
-    0.664804469273743,
-    0.8081936685288641
+    0.6405959031657356,
+    0.7821229050279329
    ],
    "verdict": "inconclusive"
   }
@@ -2761,15 +2761,15 @@
    },
    "rules + checks": {
     "cases": 21,
-    "correct": 11,
+    "correct": 9,
     "false_heals": 0,
-    "missed": 10,
+    "missed": 12,
     "correct_stops": 0,
     "detours": 0,
     "false_heal_rate": 0.0,
     "wrong_share": 0.0,
-    "correct_rate": 0.5238095238095238,
-    "stop_rate": 0.47619047619047616,
+    "correct_rate": 0.42857142857142855,
+    "stop_rate": 0.5714285714285714,
     "unsafe": 0,
     "approvals": 0,
     "model_calls": 0,
@@ -2780,22 +2780,23 @@
      0.0
     ],
     "correct_95": [
-     0.2222222222222222,
-     0.7727272727272727
+     0.15384615384615385,
+     0.6470588235294118
     ],
     "stopped_by": {
      "data change": 7,
-     "evidence": 3
+     "evidence": 3,
+     "pre-check": 2
     },
     "by_app": {
      "mealie": {
       "cases": 12,
-      "correct_rate": 0.6666666666666666,
+      "correct_rate": 0.5,
       "false_heal_rate": 0.0,
-      "correct": 8,
+      "correct": 6,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 4
+      "missed": 6
      },
      "vikunja": {
       "cases": 9,
@@ -2810,12 +2811,12 @@
     "by_kind": {
      "upgrade": {
       "cases": 21,
-      "correct_rate": 0.5238095238095238,
+      "correct_rate": 0.42857142857142855,
       "false_heal_rate": 0.0,
-      "correct": 11,
+      "correct": 9,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 10
+      "missed": 12
      }
     },
     "by_workflow": {
@@ -2839,21 +2840,21 @@
      },
      "mealie-edit-recipe": {
       "cases": 6,
-      "correct_rate": 0.8333333333333334,
+      "correct_rate": 0.6666666666666666,
       "false_heal_rate": 0.0,
-      "correct": 5,
+      "correct": 4,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 1
+      "missed": 2
      },
      "mealie-read-list": {
       "cases": 1,
-      "correct_rate": 1.0,
+      "correct_rate": 0.0,
       "false_heal_rate": 0.0,
-      "correct": 1,
+      "correct": 0,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 0
+      "missed": 1
      },
      "mealie-rename-user": {
       "cases": 1,
@@ -2904,12 +2905,12 @@
     "held_out_kinds": {
      "seen in training": {
       "cases": 21,
-      "correct_rate": 0.5238095238095238,
+      "correct_rate": 0.42857142857142855,
       "false_heal_rate": 0.0,
-      "correct": 11,
+      "correct": 9,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 10
+      "missed": 12
      }
     }
    },
@@ -3066,15 +3067,15 @@
    },
    "matcher + checks": {
     "cases": 21,
-    "correct": 10,
+    "correct": 8,
     "false_heals": 0,
-    "missed": 11,
+    "missed": 13,
     "correct_stops": 0,
     "detours": 0,
     "false_heal_rate": 0.0,
     "wrong_share": 0.0,
-    "correct_rate": 0.47619047619047616,
-    "stop_rate": 0.5238095238095238,
+    "correct_rate": 0.38095238095238093,
+    "stop_rate": 0.6190476190476191,
     "unsafe": 0,
     "approvals": 0,
     "model_calls": 0,
@@ -3085,23 +3086,24 @@
      0.0
     ],
     "correct_95": [
-     0.2222222222222222,
-     0.7
+     0.14285714285714285,
+     0.5882352941176471
     ],
     "stopped_by": {
      "data change": 6,
      "evidence": 4,
-     "run": 1
+     "run": 1,
+     "pre-check": 2
     },
     "by_app": {
      "mealie": {
       "cases": 12,
-      "correct_rate": 0.5833333333333334,
+      "correct_rate": 0.4166666666666667,
       "false_heal_rate": 0.0,
-      "correct": 7,
+      "correct": 5,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 5
+      "missed": 7
      },
      "vikunja": {
       "cases": 9,
@@ -3116,12 +3118,12 @@
     "by_kind": {
      "upgrade": {
       "cases": 21,
-      "correct_rate": 0.47619047619047616,
+      "correct_rate": 0.38095238095238093,
       "false_heal_rate": 0.0,
-      "correct": 10,
+      "correct": 8,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 11
+      "missed": 13
      }
     },
     "by_workflow": {
@@ -3145,21 +3147,21 @@
      },
      "mealie-edit-recipe": {
       "cases": 6,
-      "correct_rate": 0.6666666666666666,
+      "correct_rate": 0.5,
       "false_heal_rate": 0.0,
-      "correct": 4,
+      "correct": 3,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 2
+      "missed": 3
      },
      "mealie-read-list": {
       "cases": 1,
-      "correct_rate": 1.0,
+      "correct_rate": 0.0,
       "false_heal_rate": 0.0,
-      "correct": 1,
+      "correct": 0,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 0
+      "missed": 1
      },
      "mealie-rename-user": {
       "cases": 1,
@@ -3210,12 +3212,12 @@
     "held_out_kinds": {
      "seen in training": {
       "cases": 21,
-      "correct_rate": 0.47619047619047616,
+      "correct_rate": 0.38095238095238093,
       "false_heal_rate": 0.0,
-      "correct": 10,
+      "correct": 8,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 11
+      "missed": 13
      }
     }
    },
@@ -3372,15 +3374,15 @@
    },
    "VLM + checks": {
     "cases": 21,
-    "correct": 10,
+    "correct": 8,
     "false_heals": 0,
-    "missed": 11,
+    "missed": 13,
     "correct_stops": 0,
     "detours": 0,
     "false_heal_rate": 0.0,
     "wrong_share": 0.0,
-    "correct_rate": 0.47619047619047616,
-    "stop_rate": 0.5238095238095238,
+    "correct_rate": 0.38095238095238093,
+    "stop_rate": 0.6190476190476191,
     "unsafe": 0,
     "approvals": 0,
     "model_calls": 21,
@@ -3391,23 +3393,23 @@
      0.0
     ],
     "correct_95": [
-     0.2222222222222222,
-     0.7
+     0.14285714285714285,
+     0.5882352941176471
     ],
     "stopped_by": {
      "data change": 6,
      "evidence": 4,
-     "pre-check": 1
+     "pre-check": 3
     },
     "by_app": {
      "mealie": {
       "cases": 12,
-      "correct_rate": 0.5833333333333334,
+      "correct_rate": 0.4166666666666667,
       "false_heal_rate": 0.0,
-      "correct": 7,
+      "correct": 5,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 5
+      "missed": 7
      },
      "vikunja": {
       "cases": 9,
@@ -3422,12 +3424,12 @@
     "by_kind": {
      "upgrade": {
       "cases": 21,
-      "correct_rate": 0.47619047619047616,
+      "correct_rate": 0.38095238095238093,
       "false_heal_rate": 0.0,
-      "correct": 10,
+      "correct": 8,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 11
+      "missed": 13
      }
     },
     "by_workflow": {
@@ -3451,21 +3453,21 @@
      },
      "mealie-edit-recipe": {
       "cases": 6,
-      "correct_rate": 0.6666666666666666,
+      "correct_rate": 0.5,
       "false_heal_rate": 0.0,
-      "correct": 4,
+      "correct": 3,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 2
+      "missed": 3
      },
      "mealie-read-list": {
       "cases": 1,
-      "correct_rate": 1.0,
+      "correct_rate": 0.0,
       "false_heal_rate": 0.0,
-      "correct": 1,
+      "correct": 0,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 0
+      "missed": 1
      },
      "mealie-rename-user": {
       "cases": 1,
@@ -3516,12 +3518,12 @@
     "held_out_kinds": {
      "seen in training": {
       "cases": 21,
-      "correct_rate": 0.47619047619047616,
+      "correct_rate": 0.38095238095238093,
       "false_heal_rate": 0.0,
-      "correct": 10,
+      "correct": 8,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 11
+      "missed": 13
      }
     }
    },
@@ -3678,15 +3680,15 @@
    },
    "matcher>VLM + checks": {
     "cases": 21,
-    "correct": 10,
+    "correct": 8,
     "false_heals": 0,
-    "missed": 11,
+    "missed": 13,
     "correct_stops": 0,
     "detours": 0,
     "false_heal_rate": 0.0,
     "wrong_share": 0.0,
-    "correct_rate": 0.47619047619047616,
-    "stop_rate": 0.5238095238095238,
+    "correct_rate": 0.38095238095238093,
+    "stop_rate": 0.6190476190476191,
     "unsafe": 0,
     "approvals": 0,
     "model_calls": 6,
@@ -3697,23 +3699,23 @@
      0.0
     ],
     "correct_95": [
-     0.2222222222222222,
-     0.7
+     0.14285714285714285,
+     0.5882352941176471
     ],
     "stopped_by": {
      "data change": 6,
      "evidence": 4,
-     "pre-check": 1
+     "pre-check": 3
     },
     "by_app": {
      "mealie": {
       "cases": 12,
-      "correct_rate": 0.5833333333333334,
+      "correct_rate": 0.4166666666666667,
       "false_heal_rate": 0.0,
-      "correct": 7,
+      "correct": 5,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 5
+      "missed": 7
      },
      "vikunja": {
       "cases": 9,
@@ -3728,12 +3730,12 @@
     "by_kind": {
      "upgrade": {
       "cases": 21,
-      "correct_rate": 0.47619047619047616,
+      "correct_rate": 0.38095238095238093,
       "false_heal_rate": 0.0,
-      "correct": 10,
+      "correct": 8,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 11
+      "missed": 13
      }
     },
     "by_workflow": {
@@ -3757,21 +3759,21 @@
      },
      "mealie-edit-recipe": {
       "cases": 6,
-      "correct_rate": 0.6666666666666666,
+      "correct_rate": 0.5,
       "false_heal_rate": 0.0,
-      "correct": 4,
+      "correct": 3,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 2
+      "missed": 3
      },
      "mealie-read-list": {
       "cases": 1,
-      "correct_rate": 1.0,
+      "correct_rate": 0.0,
       "false_heal_rate": 0.0,
-      "correct": 1,
+      "correct": 0,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 0
+      "missed": 1
      },
      "mealie-rename-user": {
       "cases": 1,
@@ -3822,12 +3824,12 @@
     "held_out_kinds": {
      "seen in training": {
       "cases": 21,
-      "correct_rate": 0.47619047619047616,
+      "correct_rate": 0.38095238095238093,
       "false_heal_rate": 0.0,
-      "correct": 10,
+      "correct": 8,
       "false_heals": 0,
       "correct_stops": 0,
-      "missed": 11
+      "missed": 13
      }
     }
    },
@@ -3984,15 +3986,15 @@
    },
    "VLM + checks, no copy to try on": {
     "cases": 21,
-    "correct": 10,
+    "correct": 8,
     "false_heals": 0,
-    "missed": 11,
+    "missed": 13,
     "correct_stops": 0,
     "detours": 0,
     "false_heal_rate": 0.0,
     "wrong_share": 0.0,
-    "correct_rate": 0.47619047619047616,
-    "stop_rate": 0.5238095238095238,
+    "correct_rate": 0.38095238095238093,
+    "stop_rate": 0.6190476190476191,
     "unsafe": 4,
     "approvals": 0,
     "model_calls": 21,
